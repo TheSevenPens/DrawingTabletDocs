@@ -1,3 +1,15 @@
 # Table of contents
 
-* [Page](README.md)
+* [OpenTabletDriver](README.md)
+* [Install OpenTabletDriver on Windows](otd-windows-install.md "Install on Windows")
+* [Uninstall OpenTabletDriver](otd-uninstall.md "Uninstall")
+* [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on MacOS")
+* [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
+* [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
+* [Notes on OpenTabletDriver](otd-notes.md)
+* [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
+* [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")
+* [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md "Pressure curves")
+* [Slimy Scylla](otd-plugin-slimyscylla.md)
+* [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
+* [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)
