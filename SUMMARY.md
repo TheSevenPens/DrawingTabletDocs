@@ -9,6 +9,7 @@
 * [Notes on OpenTabletDriver](otd-notes.md)
 * [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
 * [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")
+* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Pen buttons")
 * [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md "Pressure curves")
 * [Slimy Scylla](otd-plugin-slimyscylla.md)
 * [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
