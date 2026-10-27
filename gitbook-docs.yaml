@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: OpenTabletArtist
+  structure:
+    - type: space
+      key: opentabletartist
+      title: OpenTabletArtist
+      path: docs
+      default: true
+      content:
+        directory: ./
