@@ -1,6 +1,6 @@
 # Table of contents
 
-* [About OTA](README.md)
+* [About OpenTabletArtist](README.md)
 
 ## Get started
 
