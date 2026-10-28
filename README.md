@@ -13,15 +13,15 @@ OTA was built with Claude and Codex.&#x20;
 ## Key features OTA adds
 
 * Much friendlier UX
-* Will install all prerequisites for you
-* You don't need to know anything about Windows Ink, VMulti, Plug-ins
+* Will download and install all prerequisites for you.
+* You don't need to know anything about Windows Ink, VMulti, Plug-ins, etc.
 * Integrated health check system lets you know if anything is misconfigured or not installed. If something is wrong, it usually takes a single click to fix it.&#x20;
 * Calibration for pen displays
 * Pressure curve and pressure smoothing with a drawing test area
 * Scribble - a mini drawing app to try out the settings
 * Much simpler UX to configure the pen buttons
 * Configurable hotkeys to switcht the mapped display
-* Themeing: Light, Dark, Sakura, and Custom (experimental) &#x20;
+* Theming: Light, Dark, Sakura, and Custom (experimental) &#x20;
 
 ## Limitations
 
@@ -36,8 +36,11 @@ OTA is another user interface that talks to the OpenTabletDriver daemon, which i
 ## FAQ
 
 * **Q: Is OTA vibe-coded?** YES. Remember that OTA is just a user interface. The driver it uses is OTD which is NOT vibe-coded.
-* **Q: Are you working on a MacOS version?** Yes, once OTA works well on Windows I will adjust it to work on MacOS.  &#x20;
+* **Q: Is OTA part of the OTD project?** No. OTA is a completely separate project.
+* **Q: Are you working on a MacOS version?** Yes, once OTA works well on Windows I will adjust it to work on MacOS.
+* **Q: Why was OTA created?** Two reasons (1) To make it easy for me personally to install and configure OTA and (2) to explore ideas in how to improve the experience of tablet drivers. &#x20;
 * **Q: Which tablets does it support?** Any tablets that OTD supports.
+* **Q: Where should I ask questions about OTA?** See [Asking for Help](help.md)
 
 ## Feedback
 
