@@ -1,17 +1,10 @@
 # Tablet page
 
-## Overview&#x20;
+## Overview
 
-* View tablet information.
-* Choose a display and adjust the tablet's active area.
-* Calibrate the pen position.
-* Assign actions to tablet buttons, dials, and wheels.
-
-## Tabs
-
-* [About tab](tablet/about-tab.md)
-* [Mapping tab](tablet/mapping-tab.md)
-* [Calibration tab](tablet/calibration-tab.md)
-* [Buttons tab](tablet/buttons-tab.md)
-* [Wheels tab](tablet/wheels-tab.md)
-* [Filters tab](tablet/filters-tab.md)
+* [About tab](tablet/about-tab.md): View tablet information.
+* [Mapping tab](tablet/mapping-tab.md): Choose a display and adjust the tablet's active area.
+* [Calibration tab](tablet/calibration-tab.md): Calibrate the pen position.
+* [Buttons tab](tablet/buttons-tab.md): Assign actions to tablet buttons.
+* [Wheels tab](tablet/wheels-tab.md): Assign actions to tablet dials and wheels.
+* [Filters tab](tablet/filters-tab.md): Review the filters on the tablet's profile. This is a developer view, hidden unless you turn it on.
