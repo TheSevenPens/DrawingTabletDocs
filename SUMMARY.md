@@ -8,12 +8,12 @@
 
 ## Use OTA
 
-* [Home](home.md)
-* [Tablet](tablet.md)
-* [Pen](pen.md)
-* [Scribble](scribble.md)
-* [Settings](settings.md)
-* [Advanced](advanced.md)
+* [Home page](home.md)
+* [Tablet page](tablet.md)
+* [Pen page](pen.md)
+* [Scribble page](scribble.md)
+* [Settings page](settings.md)
+* [Advanced page](advanced.md)
 
 ## Get help
 
