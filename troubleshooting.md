@@ -8,6 +8,14 @@
 
 If the daemon page reports that **OpenTabletDriver.Daemon.exe wasn't found**, the daemon exe is missing from your install. The app checks for it before every connection attempt and says so plainly instead of silently timing out. Re-extract the release zip completely — the **`Daemon/`** subfolder must sit next to `OpenTabletArtist.exe`.
 
+## "OpenTabletDriver needs the .NET 10 runtime"
+
+The OpenTabletDriver daemon that comes with OTA needs the **.NET 10 runtime**, and OTA doesn't include it. Earlier versions of OTA needed .NET 8; having that installed is not enough now. Without .NET 10 the daemon quits as soon as it starts, so OTA can't connect to it.
+
+1. Open **Advanced → Daemon**.
+2. Choose **Get .NET 10 from Microsoft**. It opens Microsoft's download page for your PC in your browser.
+3. Run the installer, then come back to OTA and choose **Check again**.
+
 ## "No Tablet Detected" even though my tablet is plugged in
 
 1. Make sure the daemon is running (Advanced → Daemon).

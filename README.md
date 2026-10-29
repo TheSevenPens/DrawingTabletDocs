@@ -18,6 +18,7 @@ OTA was built with Claude and Codex.&#x20;
 * Integrated health check system lets you know if anything is misconfigured or not installed. If something is wrong, it usually takes a single click to fix it.&#x20;
 * Calibration for pen displays
 * Pressure curve and pressure smoothing with a drawing test area
+* A live view of your pen's tilt
 * Scribble - a mini drawing app to try out the settings
 * Much simpler UX to configure the pen buttons
 * Configurable hotkeys to switcht the mapped display

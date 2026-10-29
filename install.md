@@ -18,7 +18,7 @@ Check **Needs attention** on the right side of the **Home** page. If anything ap
 * Detect conflicting tablet drivers and guide you through removing them.
 * Help you install the **VMulti** driver, which is required for pressure sensitivity and tilt.&#x20;
   * When you install VMulti, OTA will recommend that you restart your computer. Do that!
-* Provide a download link for the **.NET 8 runtime**, which OpenTabletDriver requires. You'll need to download and install it yourself.
+* Tell you if the **.NET 10 runtime** is missing, which OpenTabletDriver requires. On **Advanced → Daemon**, **Get .NET 10 from Microsoft** opens Microsoft's download page. Run the installer, then come back and choose **Check again**. Having only .NET 8, which earlier versions of OTA needed, is not enough.
 
 ## Step 3 Configure your drawing apps
 
