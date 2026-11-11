@@ -2,15 +2,25 @@
 
 ## "Not connected to daemon" on Home
 
-1. Click **Fix** on the "Not connected to daemon" card — it starts the daemon (built from the submodule) and connects, morphing into a "Connecting to daemon…" state while it works.
+1. Click **Fix** on the "Not connected to daemon" card — it starts the daemon that comes with OTA and connects, morphing into a "Connecting to daemon…" state while it works.
 2. If that doesn't resolve it, click **Open daemon page** (Advanced → Daemon) for the full controls — **Start**, **Restart**, and a **Refresh** to re-check the connection.
 3. The daemon auto-starts on app launch — if it didn't, check whether another OTD instance is already running.
 
 If the daemon page reports that **OpenTabletDriver.Daemon.exe wasn't found**, the daemon exe is missing from your install. The app checks for it before every connection attempt and says so plainly instead of silently timing out. Re-extract the release zip completely — the **`Daemon/`** subfolder must sit next to `OpenTabletArtist.exe`.
 
+## "OpenTabletDriver ... is running, but this version of OpenTabletArtist needs ..."
+
+OTA works with the OpenTabletDriver release it ships with, and it won't connect to a daemon from a different release. The message names the version that is running and the one OTA needs. A daemon is usually already running because OpenTabletDriver was started separately.
+
+Stop that daemon, then start the one that comes with OTA. OTA never stops another program without asking first. See the [Daemon tab](advanced/daemon-tab.md).
+
 ## "OpenTabletDriver needs the .NET 10 runtime"
 
-The OpenTabletDriver daemon that comes with OTA needs the **.NET 10 runtime**, and OTA doesn't include it. Earlier versions of OTA needed .NET 8; having that installed is not enough now. Without .NET 10 the daemon quits as soon as it starts, so OTA can't connect to it.
+OTA and the OpenTabletDriver daemon that comes with it both need the **.NET 10 runtime**, and neither includes it. Earlier versions of OTA needed .NET 8, or none at all; having .NET 8 installed is not enough now.
+
+**If OTA won't open** and Windows says "You must install .NET to run this application", the runtime is missing. [Open Microsoft's download page for the .NET 10 runtime](https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=win-x64&os=win10&apphost_version=10.0.0), run the x64 installer, then start OTA again.
+
+**If OTA opens but can't connect**, the daemon quits as soon as it starts without .NET 10:
 
 1. Open **Advanced → Daemon**.
 2. Choose **Get .NET 10 from Microsoft**. It opens Microsoft's download page for your PC in your browser.

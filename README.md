@@ -13,7 +13,7 @@ OTA was built with Claude and Codex.&#x20;
 ## Key features OTA adds
 
 * Much friendlier UX
-* Will download and install all prerequisites for you.
+* Will download and install most prerequisites for you, such as the VMulti driver and the Windows Ink plugin. The exception is the .NET 10 runtime, which you install before you run OTA (see [Install](install.md)).
 * You don't need to know anything about Windows Ink, VMulti, Plug-ins, etc.
 * Integrated health check system lets you know if anything is misconfigured or not installed. If something is wrong, it usually takes a single click to fix it.&#x20;
 * Calibration for pen displays
@@ -21,7 +21,8 @@ OTA was built with Claude and Codex.&#x20;
 * A live view of your pen's tilt
 * Scribble - a mini drawing app to try out the settings
 * Much simpler UX to configure the pen buttons
-* Configurable hotkeys to switcht the mapped display
+* Presets you can load from the tray menu, from Home, or with a hotkey
+* Configurable hotkeys to switch the mapped display or load a preset
 * Theming: Light, Dark, Sakura, and Custom (experimental) &#x20;
 
 ## Limitations

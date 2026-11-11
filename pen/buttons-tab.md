@@ -6,7 +6,7 @@ This tab only appears for a pen that has barrel buttons. A picture of the pen si
 
 When the window is wide enough the cards sit side by side, with a line from each button on the pen to its card; in a narrow window they stack and the lines go. Each card shows three choices side by side, with the current one highlighted:
 
-* **Default action**: the pen's own button. In Windows Ink mode this is the Barrel Switch (right-click / context menu), and your drawing software decides what it does through its own stylus settings. All the barrel buttons share this one action, so a card tells you when two buttons do the same thing.
+* **Default action**: the pen's own button. In Windows Ink mode this is the Barrel Switch (right-click / context menu), and your drawing software decides what it does through its own stylus settings. All the barrel buttons share this one action. When two or more buttons use it, their numbers on the pen and on their cards take one shared colour, and each of those cards carries a tag such as "same as 2" that says which buttons it matches. A line under the card says how to give a button a different action.
 * **Keyboard shortcut**: opens an editor where you press **Record** and then the shortcut on your keyboard, or pick the keys on screen. The card then shows the shortcut as keys, with a **Change…** button beside it. The shortcut is held down for as long as you hold the pen button, so a modifier on its own (for example **Alt** for the eyedropper) works too. If you close the editor without saving, nothing changes.
 * **Disabled**: the button does nothing.
 

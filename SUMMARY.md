@@ -15,13 +15,13 @@
   * [Calibration tab](tablet/calibration-tab.md)
   * [Buttons tab](tablet/buttons-tab.md)
   * [Wheels tab](tablet/wheels-tab.md)
-  * [Filters tab](tablet/filters-tab.md)
 * [Pen page](pen.md)
   * [basics tab](pen/basics-tab.md)
   * [pressure tab](pen/pressure-tab.md)
   * [tilt tab](pen/tilt-tab.md)
   * [buttons tab](pen/buttons-tab.md)
 * [Scribble page](scribble.md)
+* [Health page](health.md)
 * [Settings page](settings.md)
   * [Presets tab](settings/presets-tab.md)
   * [Hotkeys tab](settings/hotkeys-tab.md)
@@ -32,6 +32,7 @@
   * [Daemon tab](advanced/daemon-tab.md)
   * [Console tab](advanced/console-tab.md)
   * [Configs tab](advanced/configs-tab.md)
+  * [Filters tab](advanced/filters-tab.md)
   * [Plugins tab](advanced/plugins-tab.md)
 
 ## Get help

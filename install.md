@@ -5,22 +5,31 @@
 * **Windows version** - OTA currently works with **Windows 11, 64-bit (x64)**. Windows 7, 32-bit Windows, and Windows on ARM are not supported.
 * **Verify your tablet is supported** by OTD by checking the [supported tablets list](https://opentabletdriver.net/Tablets).
 
-## Step 1 Download and run
+## Step 1 Install the .NET 10 runtime
+
+OTA and the OpenTabletDriver daemon it ships both need the **.NET 10 runtime**, and neither includes it. Install it once, before you run OTA.
+
+1. [Open Microsoft's download page for the .NET 10 runtime](https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=win-x64&os=win10&apphost_version=10.0.0). It takes you to the **x64** installer.
+2. Run the installer.
+
+You can skip this step if you already have .NET 10. Having only .NET 8 or .NET 9 is not enough.
+
+## Step 2 Download and run
 
 Get the [latest release](https://github.com/TheSevenPens/OpenTabletArtist/releases/latest) and run **OpenTabletArtist.exe**.&#x20;
 
 **Do not run it as Administrator.**
 
-## Step 2 Follow OTA's guidance
+If Windows says "You must install .NET to run this application" instead of opening OTA, the .NET 10 runtime is missing. Install it from Step 1, then run OTA again.
 
-Check **Needs attention** on the right side of the **Home** page. If anything appears there, follow its directions. OTA will:
+## Step 3 Follow OTA's guidance
+
+Check the **health** section on the **Home** page, or the **health** tab. If anything is listed, follow its directions. OTA will:
 
 * Detect conflicting tablet drivers and guide you through removing them.
 * Help you install the **VMulti** driver, which is required for pressure sensitivity and tilt.&#x20;
   * When you install VMulti, OTA will recommend that you restart your computer. Do that!
-* Tell you if the **.NET 10 runtime** is missing, which OpenTabletDriver requires. On **Advanced → Daemon**, **Get .NET 10 from Microsoft** opens Microsoft's download page. Run the installer, then come back and choose **Check again**. Having only .NET 8, which earlier versions of OTA needed, is not enough.
-
-## Step 3 Configure your drawing apps
+## Step 4 Configure your drawing apps
 
 Make sure your drawing apps use **Windows Ink**, not **Wintab**.
 
