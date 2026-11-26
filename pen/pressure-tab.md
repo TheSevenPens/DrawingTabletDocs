@@ -1,11 +1,35 @@
-# pressure tab
+# pen pressure tab
+
+On this page, you'll be able to overall control whether pressure is enabled or disabled, and also customize how pressure is treated.
 
 <figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>pen page > pressure tab</p></figcaption></figure>
 
-* Choose **Enabled** or **Disabled**. **Enabled** sends apps how hard you press. **Disabled** sends none, so strokes are flat. The choice is greyed out while the pen presses like a mouse.
-* Adjust the pressure curve with the three preset thumbnails (Soft, linear and Hard), the **Softness** slider, the **Deadzone** slider, and the nodes on the curve itself. While pressure is disabled, or the pen presses like a mouse, the curve has no effect, and the tab says so.
-  * **Softness** is how much the curve bends. Negative is firmer and positive is lighter. It is the same setting as dragging the amber node in the middle of the curve up or down.
-  * **Deadzone** is how hard the pen must press before it registers. It is the same setting as dragging the pink node at the lower left of the curve sideways, so moving either one moves the other. Dragging that node up or down sets the lowest pressure that apps receive, which has no slider of its own.
-* Adjust **Pressure smoothing** to steady a pressure that jumps around, at the cost of a little lag.
-* Each of the **Softness**, **Deadzone** and **Pressure smoothing** sliders has a reset arrow beside its value. It lights up once the value is off its default, and clicking it puts the slider back to no change: a straight curve, no deadzone, no smoothing.
-* Test the settings with the drawing previews, which draw with the raw pressure and with the processed pressure side by side, and the live **raw** and **processed** readouts.
+The curve
+
+Use the pressure curve to modify how pressure is treated. By default, the pressure curve is set to go from the lower left corner to the upper right corner without any curve or bending. This means that whatever pressure the pen is sending will be sent to all applications. You can control how much the curve bends.&#x20;
+
+Curve amount&#x20;
+
+You can control how much the curve bends. This is also called the softness, by directly moving the orange dot on the curve graph or by changing the softness slider.&#x20;
+
+This is also called the softness, by directly moving the orange dot on the curve graph or by changing the softness slider. You can get the driver to ignore the lower end of pressure by setting the dead zone.&#x20;
+
+The deadzone
+
+You can do that by directly moving the dead zone slider or by dragging the red dot on the pressure curve graph. This is very useful if you have a pen that draws even while it's hovering. And also for some artistic cases, you might like to increase the dead zone to prevent certain weird artifacts when you're drawing at low pressure.&#x20;
+
+Pressure smoothing
+
+The pressure smoothing slider adds a little bit of EMA smoothing to the pressure. It's completely unrelated to the pressure curve. This will be especially useful when you have very sensitive EMR pens that might have slightly erratic pressure when you're getting very close to the initial activation force.&#x20;
+
+What actually is happening to the pressure
+
+To help you understand how pressure is working, this page allows you to see the actual raw pressure value that the driver is getting from the tablet, as well as any result of any transformation of that pressure due to the pressure curve or smoothing. That is called the processed pressure.&#x20;
+
+Testing out the pressure
+
+And then on the right, you can draw in two boxes. If you draw in one box, that same stroke will be reflected in the other box. But the difference between the boxes is that the left box will show you what a stroke will look like with the unprocessed pressure, in other words, the raw pressure. But the box on the right will show you the effects of the pressure curve and smoothing.
+
+
+
+*
