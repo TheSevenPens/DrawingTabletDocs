@@ -4,6 +4,8 @@
 
 Choosing the right resolution that will work for you on a Pen display is very important. Higher resolutions aren't automatically better, and lower resolutions aren't automatically bad. What will work well for you will depend on your preferences, your prior experiences, and the size of the Pen display.
 
+For more information, see: [Display resolution](../guides/pen-displays/display-resolution.md)
+
 ## Summary
 
 Based on my experience, here are a few things I'd like to point out. As a Pen display gets bigger, it does become more useful to have a higher resolution. As Pen displays get smaller, having high resolution doesn't help as much and, in fact, may cause problems. Keep in mind, some users feel that specific resolutions such as 2560 by 1440 require some extra work to use well with Mac OS.
@@ -22,7 +24,7 @@ Depending on the size and resolution you're considering, the combination will gi
 
 Here are some known pixel densities for iPads
 
-| **Model Lineup** |  **Diagonal Sizes**                                                   | **Native Resolution**                           | **Pixel Density**                       |
+| **Model Lineup** | **Diagonal Sizes**                                                    | **Native Resolution**                           | **Pixel Density**                       |
 | ---------------- | --------------------------------------------------------------------- | ----------------------------------------------- | --------------------------------------- |
 | iPad Pro         | <p>11" (Ultra Retina XDR)</p><p><br></p><p>13" (Ultra Retina XDR)</p> | <p>2420 × 1668</p><p><br></p><p>2752 × 2064</p> | <p>264 ppi</p><p><br></p><p>264 ppi</p> |
 | iPad Air         | <p>11" (Liquid Retina)</p><p><br></p><p>13" (Liquid Retina)</p>       | <p>2360 × 1640</p><p><br></p><p>2732 × 2048</p> | <p>264 ppi</p><p><br></p><p>264 ppi</p> |
@@ -57,9 +59,13 @@ One of the questions posed in the survey was for users to identify the ideal res
 
 **16" -** We see a strong preference for 2.5K compared to 2K. We see some interest in 4K. My take: I agree that 2.5K is great at this size. Though I have no difficulty working at 2K. 4K is still excessive at this size.
 
-**22"** - People strongly shift to 4K with some still preferring 2.5K. My take" Many people will benefit from 4K resolution here. I am totally fine working with 2.5K at this size.&#x20;
+**22"** - People strongly shift to 4K with some still preferring 2.5K. My take" Many people will benefit from 4K resolution here. I am totally fine working with 2.5K at this size.
 
 **≥ 24"** - We see a strong preference for 4K. My take: I would definitely agree that the vast majority of people should look for 4K at these sizes. At resolutions less than 4K, people will start noticing a lot below 4K.
+
+## **Anti-glare sparkle**
+
+The smaller the pixels - the more densely packed they are in an area - can increase the changes that anti-glare sparkle will appear. That doesn't mean that higher-resolution displays always have AG sparkle - too many factors affect whether you will see AG sparkle. You will need to either actually look at specific pen display screen or ask people about it to find out if AG sparkle is present.
 
 ## MacOS
 
@@ -73,10 +79,9 @@ Especially at the 13" and 16" sizes, a 2.5K display delivers a massive increase 
 
 This video illustrates some differences: [Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!](https://www.youtube.com/watch?v=0C2DnfPTcmE) 2018-04-05
 
-<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-24_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For.png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a> </p></figcaption></figure>
+<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-24_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For.png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
 
-
-
-<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-27_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For (1).png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a> </p></figcaption></figure>
+<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-27_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For (1).png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
 
 Here's another resouce from tablet enthusiast Koyo to help you decide between 2.5K and 4K: [https://koyodraw.gitbook.io/drawtab/tablet-basics/24-inch-pen-display-1440p-or-4k](https://koyodraw.gitbook.io/drawtab/tablet-basics/24-inch-pen-display-1440p-or-4k)
+

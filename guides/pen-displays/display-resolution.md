@@ -33,17 +33,17 @@ For example:
 * Macintoshes have difficulty supporting 2.5K resolutions
 * Some systems support the higher resolutions but not a high-enough refresh rate. For example one of my laptops supports 4K but only at 30Hz instead of the standard 60Hz.
 
-## Recommendations for resolution
-
-[Choosing the right display resolution for a pen display](../../buying/choosing-pendisplay-resolution.md)
-
-## macOS considerations
+### macOS
 
 **macOS** works with resolution differently than Windows. In particular, it renders text differently, and this can make text a little fuzzy at certain resolutions. Fortunately, there are ways to mitigate the problem. See: [Fuzzy text on displays with MacOS](../platforms/macos/display-resolution.md)
 
-## **Anti-glare sparkle**
+### **Anti-glare sparkle**
 
 Given a specific physical size for a display panel, anti-glare sparkle is more noticeable on higher resolutions. See this document for more information: [Anti-glare sparkle](ag-sparkle.md).
+
+## Recommendations for resolution
+
+[Choosing the right display resolution for a pen display](../../buying/choosing-pendisplay-resolution.md)
 
 ## Pixel density: Pixels-per-inch (PPI)
 
