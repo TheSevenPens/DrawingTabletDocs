@@ -33,7 +33,7 @@ The numbers below are my best guesses based on information that I've managed to 
 
 I do not have a way to directly measure response times for the pen displays I own. Any data in this document is based on manufacturer-reported response times.
 
-## Data aboutt response times in pen displays
+## Data about response times in pen displays
 
 Across the 10 years ending in 2026, pen displays show a wide distribution of reported response times. Some are much higher than you would expect from a typical monitor.
 
