@@ -12,38 +12,37 @@ There are several ways to measure response time. These include:
 * Black-to-White-to-Black (BWB)
 * Moving Picture Response Time (MPRT)
 
-When looking at pen displays, it is often unclear which measurement is used. However, we believe it is probably GTG.
-
 ## What is a good response time for a pen display?
 
 Generally speaking, you want a low response time. What someone needs depends on their personal preferences and how they use the display.
 
 The numbers below are my best guesses based on information that I've managed to collect.
 
-* 2D digital art (static, no animation) – 5 ms to 12 ms
-* Animation and video editing – 3ms to 6ms
-* Video editing – 4 ms to 8 ms
+* 2D digital art (static, no animation) – 5 ms to 15 ms
+* Business productivity – 5 ms to 15 ms
+* Animation & video editing – 4 ms to 8 ms
+* Casual gaming – 3 ms to 6 ms
 * Competitive gaming:
   * <3 ms for LCD
   * <0.5 ms for OLED
-* Casual gaming – 3 ms to 6 ms
-* Business productivity – 5 ms to 10 ms
 
 ## Note
 
 I do not have a way to directly measure response times for the pen displays I own. Any data in this document is based on manufacturer-reported response times.
 
+When looking at pen displays, it is often unclear which measurement is used by manufacturers. However, we believe it is probably GTG in many cases when it is not stated. Though sometimes manufacturers use other metrics for response time.&#x20;
+
 ## Data about response times in pen displays
 
-Across the 10 years ending in 2026, pen displays show a wide distribution of reported response times. Some are much higher than you would expect from a typical monitor.
+See the chart below. Across the 10 years ending in 2026, pen displays show a wide distribution of reported response times. Some are much higher than you would expect from a typical monitor.
 
-<figure><img src="../../.gitbook/assets/image (121).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
 
 Looking at the last five years, there is still a wide distribution. Some response times are again much higher than you might expect.
 
-<figure><img src="../../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
 
-Looking at the last 10 years, here is data on the pen displays with the lowest response times I found.
+The chart below lits the pen displays released in the past 10 uyears with the lowest stated reponse time.
 
 <figure><img src="../../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
 
@@ -55,9 +54,7 @@ If low response times are important to you, consider a pen display with an OLED 
 
 ## Display panel type
 
-OLED panels have a much lower response time than IPS panels.
-
-VA panels tend to have higher response times.
+OLED panels have a much lower response time than IPS panels. VA panels tend to have higher response times.&#x20;
 
 * OLED: <0.1 ms GTG
 * IPS and TN: 1 ms to 5 ms
@@ -79,6 +76,18 @@ My eyes are not particularly sensitive to response time or refresh rate on pen d
 
 Most of the time, I use a pen display for drawing in Clip Studio Paint, watching YouTube videos, or browsing the web. I have almost never used a pen display for gaming. In the few cases where I have, I have not noticed response times of 10 ms to 15 ms bothering me.
 
-Below, you can see the pen displays in my inventory and their response times. I enjoy using all of them. For example, the Huion Kamvas 22 Gen 3 is one of my favorite pen displays, but it has a 14 ms response time. I cannot tell the difference between it and the Cintiq Pro 32, which has an 8 ms response time.
+Below, you can see the pen displays in my inventory and their response times. I enjoy using all of them. For example, the Huion Kamvas 22 Gen 3 is one of my favorite pen displays, but it has a 14 ms response time. My firsthand experience is that cannot virually tell the difference between it and the Cintiq Pro 32, which has an 8 ms response time.
 
 <figure><img src="../../.gitbook/assets/image (125).png" alt=""><figcaption></figcaption></figure>
+
+## Links
+
+* **Measurement types**
+  * [Blur Busters: GtG vs MPRT](https://blurbusters.com/gtg-versus-mprt-frequently-asked-questions-about-display-pixel-response/)&#x20;
+* **Try it out on TestUFO:**&#x20;
+  * [Ghosting](https://testufo.com/ghosting) &#x20;
+  * [Eye Tracking](https://testufo.com/eyetracking) &#x20;
+  * [MPRT Indicator](https://testufo.com/mprt)&#x20;
+* **Data**
+  * [RTINGS’ CAD method](https://www.rtings.com/monitor/tests/motion/cumulative-absolute-deviation) transition heatmaps, overshoot, and pursuit photos at different refresh rates.&#x20;
+  * [Blur Busters’ pursuit-camera guide](https://blurbusters.com/motion-tests/pursuit-camera/)&#x20;
