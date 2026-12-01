@@ -6,15 +6,14 @@ The X4 pen series was introduced with the X4 Smart Chip Stylus pen that came wit
 
 ## Pressure range
 
-XP-pen states:
+[XP-Pen specifies](https://www.xp-pen.com/product/artist-12-3rd.html) an initial activation force (IAF) of **2 gf**. It doesn't state how much force is needed to reach maximum reported pressure.
 
-* IAF: 2gf
-* Max pressure: NOT STATED
+On November 27, 2026, I measured four X4 Smart Chip Stylus (PD52) units on the same Artist 12 GEN3 (CD121FH), using the XP-Pen driver on Windows:
 
-My measurements:
+* **Initial activation force:** 3.75–8.8 gf across eight readings.
+* **Force to reach maximum reported pressure:** 360–440 gf across four readings.
 
-* I have not measured it yet. When I get 3 of them I will measure.
-* But subjectively, I would agree that IAF is close to what XP-Pen states, and the max pressure seemed to be in the GOOD range (>350gf).
+These are the ranges I recorded on this setup, not manufacturer specifications. The [measurements are in DrawTabData](https://github.com/TheSevenPens/DrawTabData/blob/9f9b60ec3857bf582697c6bcd2783aed45aedf52/data/pressure-range/XPPEN-pressure-range.json#L607).
 
 ## Design
 
@@ -24,11 +23,11 @@ My measurements:
 
 ## Pen feel
 
-From my XP-Pen Artist 12 GEN3 (CD121FH) livestream:
+My impressions from the XP-Pen Artist 12 GEN3 (CD121FH) livestream, before I took the measurements above:
 
 * It draws under its own weight.
 * It was easy to keep the pressure in the low range.
-* I had to press harder than I expected to reach max pressure. My guess was that it's over 350 gf, probably 350 to 400 gf. I haven't measured it.
+* I had to press harder than I expected to reach maximum pressure. At the time I guessed it took roughly 350–400 gf.
 
 ## Misc
 
