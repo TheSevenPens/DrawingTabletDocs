@@ -1,5 +1,11 @@
 # Recommendations
 
+{% hint style="info" %}
+**New: try the recommendations browser (preview)**
+
+I'm building a new way to browse my recommendations: [Drawing tablet recommendations browser](https://thesevenpens.github.io/drawtab-recs-demo/). It lets you browse all the recommendations in one place and filter them by size, cost, and more. It's an early prototype, so give it a try. This page will stay up to date in the meantime.
+{% endhint %}
+
 Below are tablets I would personally recommend separated by device type. These recommendations are centered around using the tablets for **drawing**.
 
 * If you are new to drawing tablets, read the [Beginner's guide to drawing tablets](../basics/beginners-guide.md) which has it own [Beginner recommendations](scenario-recs/beginner-recs/).

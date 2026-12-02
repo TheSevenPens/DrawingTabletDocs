@@ -1,5 +1,11 @@
 # Pen tablet recommendations (MEDIUM)
 
+{% hint style="info" %}
+**New: try the recommendations browser (preview)**
+
+I'm building a new way to browse my recommendations: [Drawing tablet recommendations browser](https://thesevenpens.github.io/drawtab-recs-demo/). It lets you browse all the recommendations in one place and filter them by size, cost, and more. It's an early prototype, so give it a try. This page will stay up to date in the meantime.
+{% endhint %}
+
 {% hint style="warning" %}
 #### Before you purchase
 
