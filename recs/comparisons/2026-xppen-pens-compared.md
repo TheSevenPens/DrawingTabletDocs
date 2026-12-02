@@ -2,15 +2,17 @@
 
 ## Overview
 
-This compares the six XP-Pen pens you are most likely to find on tablets for sale today. Pressure handling is determined by the pen, not the tablet, so the pen that comes with a tablet matters a lot.
+Summary:&#x20;
 
-Summary: the X3 Pro series pens are very good, the X3 Elite and X4 pens are good, and the P05 pen is just okay.
+* The X3 Pro series pens are **very good** - but not quite matching a Wacom Pro Pen
+* The X3 Elite and X4 pens are **good**
+* The P05 pen is just **okay**
 
-| Tier          | Pens                                     | My rating | Notes                                                                                       |
-| ------------- | ---------------------------------------- | --------- | ------------------------------------------------------------------------------------------- |
-| X3 Pro series | X3 Pro, X3 Pro Roller, X3 Pro Slim       | VERY GOOD | Easy to recommend. Not yet excellent like the Wacom Pro Pen 2 or Pro Pen 3.                 |
-| X3 Elite / X4 | X3 Elite, X4 Smart Chip Stylus           | GOOD      | Fine for beginners and intermediate users.                                                  |
-| P05           | P05                                      | OK        | An older pen. Fine for a starter tablet or non-drawing uses such as note-taking.            |
+| Pen(s)        | Pens                                          | My rating | Notes                                                                            |
+| ------------- | --------------------------------------------- | --------- | -------------------------------------------------------------------------------- |
+| X3 Pro series | <p>X3 Pro<br>X3 Pro Roller<br>X3 Pro Slim</p> | VERY GOOD | Easy to recommend. Not yet excellent like the Wacom Pro Pen 2 or Pro Pen 3.      |
+| X3 Elite / X4 | <p>X3 Elite<br>X4 Smart Chip Stylus</p>       | GOOD      | Fine for beginners and intermediate users.                                       |
+| P05           | P05                                           | OK        | An older pen. Fine for a starter tablet or non-drawing uses such as note-taking. |
 
 Notes on each pen:
 
@@ -34,12 +36,12 @@ Notes on each pen:
 | X4 Smart Chip Stylus | PD52     | NO      | NO      |
 | P05                  | P05      | NO      | NO      |
 
-* **Eraser** - Only the X3 Pro has an eraser. Some people love erasers. I don't find it a critical feature because I don't use it. But if an eraser is important to you, the X3 Pro is the one to get.
-* **Roller** - The X3 Pro Roller has a small wheel on the barrel that you can set to do things like increase or decrease brush size. Some people like it. I'm not a big fan: I accidentally rotate it and it bumps into my thumb. If it works for you, great.
+* **Eraser** - Only the X3 Pro has an eraser.&#x20;
+* **Roller** - The X3 Pro Roller is the only pen in this set that has a small wheel on the barrel that you can set to do things like increase or decrease brush size.&#x20;
 
 ## Which tablets come with these pens
 
-This is a partial list, taken from the tablets' included pen in DrawTabData.
+NOTE: This is a partial list. More here: [XP-Pen pens](../../catalog/pens/xppen-pens/)
 
 * **X3 Pro**
   * Artist Pro 14 GEN2 - [XP-Pen Artist Pro 14 GEN2 (MD140FH) notes](../../catalog/drawtabs/xppen/xppen-md140fh-notes.md)
@@ -70,20 +72,17 @@ This is a partial list, taken from the tablets' included pen in DrawTabData.
   * Deco 01 V3 - [XP-Pen Deco 01 V3 notes](../../catalog/drawtabs/xppen/xppen-deco01v3-notes.md)
   * Deco 01 V2, Deco 03, Artist 13.3 V2, Artist 15.6, Star G640S V2
 
-As always, confirm which pen a tablet ships with before you buy, and check compatibility with XP-Pen before buying a replacement pen. More here: [XP-Pen pens](../../catalog/pens/xppen-pens/README.md)
+{% hint style="info" %}
+As always, confirm which pen a tablet ships with before you buy, and check compatibility with XP-Pen before buying a replacement pen.&#x20;
+{% endhint %}
 
-## Pressure
-
-The rest of this comparison is about pressure: the initial activation force (IAF) and the maximum pressure.
+## Pressure handling
 
 ### How to read the numbers
 
 * All numbers are in gram-force (gf), from my own measurements in [DrawTabData](https://github.com/TheSevenPens/DrawTabData).
-* I have measured many of these pens multiple times over the past few years. To make the units comparable, each pen unit gets one value: the median of all its measurements. The ranges below are across units.
-* Where a unit has no direct measurement, its value is estimated from its pressure response sessions.
-* A tight range across units matters. If you lose your pen and buy a replacement, you want the replacement to behave like the pen you lost.
-
-The tiers I use:
+* I have measured many of these pens multiple times over the past few years.&#x20;
+* A tight range across units matters. If you lose your pen and buy a replacement, you want the replacement to behave like the pen you replaced.
 
 | Tier | IAF (lower is better) | Max pressure (higher is better) |
 | ---- | --------------------- | ------------------------------- |
@@ -94,12 +93,18 @@ The tiers I use:
 | D    | 6 gf to 10 gf         | 100 gf to 200 gf                |
 | F    | 10 gf or more         | under 100 gf                    |
 
-### Wacom baseline
+### Understand the Wacom baseline
 
-Wacom is the industry leader, so I set expectations with Wacom's pens first. The Wacom numbers and tiers are in their own comparison: [2026 Wacom pens compared](2026-wacom-pens-compared.md). In short:
+Wacom is the industry leader, so set your expectations with Wacom's pens first. The Wacom numbers and tiers are in their own comparison: [2026 Wacom pens compared](2026-wacom-pens-compared.md).&#x20;
 
-* **Wacom Pro Pen 2, Pro Pen 3 and Art Pen 2** - IAF in the B and C tiers, tightly clustered, and maximum pressure solidly in the S tier. Treat these as the baseline for excellent: a pen that comes close to them is excellent.
-* **Wacom One Pen (CP-913) and Wacom One 2023 Standard Pen (CP-923)** - Higher IAF that varies a lot by unit. Okay at best.
+In short:
+
+* **Wacom Pro Pen 2, Pro Pen 3 and Art Pen 2** -&#x20;
+  * IAF in the B and C tiers, tightly clustered
+  * Maximum pressure solidly in the S tier.&#x20;
+  * A pen that comes close to the Wacom Pro Pen tiers should be considered excellent.
+* **Wacom One Pen (CP-913) and Wacom One 2023 Standard Pen (CP-923)**&#x20;
+  * Higher IAF that varies a lot by unit. Okay at best.
 
 ### XP-Pen pens
 
@@ -111,8 +116,6 @@ Wacom is the industry leader, so I set expectations with Wacom's pens first. The
 | X3 Elite             | 4     | 3.7 to 9.3     | 5.2             | B to D    | 340 to 391              | 389             | B         |
 | X4 Smart Chip Stylus | 4     | 3.8 to 8.5     | 5.8             | B to D    | 360 to 440              | 395             | B to A    |
 | P05                  | 4     | 6.1 to 8.0     | 6.6             | D         | 250 to 335              | 259             | C to B    |
-
-The X3 Elite and P05 maximum pressure values are estimated from pressure response sessions. Everything else in this table is directly measured.
 
 ### IAF
 
@@ -129,13 +132,20 @@ The X3 Elite and P05 maximum pressure values are estimated from pressure respons
 
 ## Recommendations
 
-* **X3 Pro series** - I easily recommend these, especially the X3 Pro, which I think is on the verge of greatness. If XP-Pen makes the maximum pressure a little more consistent, these would join the ranks of the Wacom Pro Pen 2, Wacom Pro Pen 3 and the [Huion PW600 series](../../catalog/pens/huion-pens/huion-pw600-notes.md). See also: [2025 Professional pens compared](2025-pro-pens-compared.md)
-* **X3 Elite and X4** - Good pens that work great for beginners and intermediate users. If it's your first tablet, it's a great choice. But if you are used to a Wacom Pro Pen 2 or Pro Pen 3, you will probably notice the difference in pressure and be unsatisfied.
-* **P05** - Okay for a first, starter tablet. Comparable to the Wacom One pens, and better in some ways. It works well for non-drawing tasks such as whiteboarding, note-taking, digital signatures and marking up documents. If you are an artist, get a tablet with at least an X4 or X3 Elite pen, or better, one of the X3 Pro series.
+* **X3 Pro series**&#x20;
+  * Easy to recommend these, especially the X3 Pro
+    * X3 Pro - I think is "on the verge of greatness." If XP-Pen makes the maximum pressure a little more consistent, these would join the ranks of the Wacom Pro Pen 2, Wacom Pro Pen 3 and the [Huion PW600 series](../../catalog/pens/huion-pens/huion-pw600-notes.md). See also: [2025 Professional pens compared](2025-pro-pens-compared.md)
+* **X3 Elite and X4**&#x20;
+  * Good pens that work great for beginners and intermediate users. If it's your first tablet, it's a great choice.&#x20;
+  * If you are already accustomed to a Wacom Pro Pen 2 or Pro Pen 3, you will probably notice the difference in pressure and be unsatisfied.
+* **P05**&#x20;
+  * Okay for a beginner or a starter tablet. Comparable to the Wacom One pens, and better in some ways.&#x20;
+  * May work for non-drawing tasks such as whiteboarding, note-taking, digital signatures and marking up documents.
+  * If you are an artist, get a tablet with at least an X4 or X3 Elite pen, or better, one of the X3 Pro series.
 
 Related:
 
-* [Beginner drawing tablet recommendations](../scenario-recs/beginner-recs/README.md)
+* [Beginner drawing tablet recommendations](../scenario-recs/beginner-recs/)
 * [Whiteboarding recommendations](../scenario-recs/whiteboarding-recs.md)
 * [Note-taking recommendations](../scenario-recs/note-taking-recs.md)
 
@@ -149,5 +159,3 @@ Explore the measurements in the DrawTabData Explorer:
 * [X3 Elite (PH10B)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.ph10b)
 * [X4 Smart Chip Stylus (PD52)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd52)
 * [P05](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.p05)
-
-The numbers on this page come from [DrawTabData at commit a6de0b5](https://github.com/TheSevenPens/DrawTabData/tree/a6de0b51ac69fde66421b4bcc7882924bdd79bdd/data), as of December 2026.
