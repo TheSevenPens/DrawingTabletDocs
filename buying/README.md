@@ -201,8 +201,11 @@ Drawing tablets have been released over many years, so when you shop online you 
 
 * **Wacom** - Wacom models from any year are good quality. However, keep in mind that their latest drivers will eventually drop support for older models.
 * **Huion & XP-Pen** - Huion and XP-Pen have many models, and some that use older pen tech are released in the same year as tablets with newer pen tech. The easiest way to know whether you are getting a truly modern tablet is to look at the pen it uses.
-  * XP-Pen: Look for tablets with X3 in their name
-    * These are the X3 Elite, X3 Roller, and X3 Pro
+  * XP-Pen: Look for tablets that come with an X3 or X4 pen
+    * X3 Pro series (X3 Pro, X3 Pro Roller, X3 Pro Slim) - very good
+    * X3 Elite and X4 - good
+    * Avoid older pens such as the P05 if you plan to draw
+    * More here: [2026 XP-Pen pens compared](../recs/comparisons/2026-xppen-pens-compared.md)
   * Huion: Look for tablets that use more recent Huion PenTech versions:
     * PenTech 3.0: PW517, PW515, PW110
     * PenTech 3.0+: PW550, PW550S - in my research, these are clearly better pens than PenTech 3.0, and in terms of pressure range they are as good as PenTech 4.0.

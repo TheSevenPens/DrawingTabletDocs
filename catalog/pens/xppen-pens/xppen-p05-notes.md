@@ -47,6 +47,10 @@ I found the max pressure to be okay.
 * Typical: 260gf
 * Range: 250 gf to 340 gf
 
+## Versus other XP-Pen pens
+
+The P05 is OK: fine for a starter tablet or for note-taking and whiteboarding, but artists should prefer a tablet with an X4, X3 Elite or X3 Pro series pen. See: [2026 XP-Pen pens compared](../../../recs/comparisons/2026-xppen-pens-compared.md)
+
 ## Photos
 
 <figure><img src="../../../.gitbook/assets/xppen-p05-notes-1.jpg" alt=""><figcaption></figcaption></figure>
