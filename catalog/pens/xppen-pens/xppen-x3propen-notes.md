@@ -48,4 +48,5 @@ This is what it shows in the driver when the pen is at full pressure.
 
 ## X3 Pro versus other pens
 
-See: [2025 Professional pens compared](../../../recs/comparisons/2025-pro-pens-compared.md)
+* Versus other XP-Pen pens: [2026 XP-Pen pens compared](../../../recs/comparisons/2026-xppen-pens-compared.md). The X3 Pro series is the best XP-Pen pen series: VERY GOOD.
+* Versus other professional pens: [2025 Professional pens compared](../../../recs/comparisons/2025-pro-pens-compared.md)

@@ -54,6 +54,7 @@
   * [Pen-enabled mobile device recommendations](recs/mobile-device-recs.md "Standalone - Mobile devices")
   * [Pen-enabled 2-in-1 laptop recommendations](recs/2-in-1-laptop-recs.md "Standalone - 2-in-1 laptops")
   * [Comparisons](recs/comparisons/README.md)
+    * [2026 XP-Pen pens compared](recs/comparisons/2026-xppen-pens-compared.md "2026 XP-Pen pens")
     * [2025 Professional pens compared](recs/comparisons/2025-pro-pens-compared.md "2025 Professional pens")
     * [2025 Drawing tablet tier list](recs/comparisons/2025-drawtab-tier-list.md)
     * [2024 Drawing tablet tier list](recs/comparisons/2024-drawtab-tier-list.md)

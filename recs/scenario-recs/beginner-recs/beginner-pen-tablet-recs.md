@@ -94,7 +94,7 @@ Models:
 
 These are okay tablets.
 
-* Both use the same P05 pen, which has slightly higher IAF than I would like.
+* Both use the same P05 pen, which has slightly higher IAF than I would like. More here: [2026 XP-Pen pens compared](../../comparisons/2026-xppen-pens-compared.md)
 * XP-Pen Deco 01 V3 is supposed to work well with Android, but I could not get it to work correctly with my Android devices. Strokes were distorted. Some people report that it works.
 
 ## Tablets to avoid

@@ -34,3 +34,7 @@ I found the IAF to vary from as low as 3.7gf to 9.8gf with a median of 5.3gf. Th
 ## Max Pressure
 
 Clustered around 370gf - which is good.
+
+## Versus other XP-Pen pens
+
+The X3 Elite is GOOD: a fine pen for beginners and intermediate users, but a step below the X3 Pro series. See: [2026 XP-Pen pens compared](../../../recs/comparisons/2026-xppen-pens-compared.md)

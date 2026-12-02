@@ -13,7 +13,7 @@ In 2023 and 2024, Huion and XP-Pen released models with upgraded tech that chall
 * XP-Pen Deco Pro GEN2
 * XP-Pen Artist Pro GEN2
 
-A lot of the improvement in these tablets comes from their pens handling pressure better, with lower IAF and much wider pressure ranges than before.
+A lot of the improvement in these tablets comes from their pens handling pressure better, with lower IAF and much wider pressure ranges than before. For XP-Pen, see [2026 XP-Pen pens compared](../recs/comparisons/2026-xppen-pens-compared.md).
 
 ## What Huion and XP-Pen do well
 

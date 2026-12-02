@@ -53,6 +53,7 @@ Summary: All of these are good pens. I have used each extensively and am happy w
 * Pressure
   * IAF - GOOD - XP-Pen says 3gf
   * Max Pressure: 250gf to \~450gf (OK+ to VERY GOOD). I'd like this to be higher like the other pens and more consistent, but in practice I am happy with this pen.
+* How it compares with XP-Pen's other pens: [2026 XP-Pen pens compared](2026-xppen-pens-compared.md)
 
 ## Pressure response charts
 

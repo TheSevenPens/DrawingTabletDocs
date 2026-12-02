@@ -23,7 +23,7 @@ As of 2026, Wacom professional pens still have the lowest IAF in the industry, m
 
 If having a pen that is extremely sensitive to pressure is important to you - one that detects very light strokes - you may not enjoy the transition to another brand.
 
-More here: [2025 Professional pens compared](../../recs/comparisons/2025-pro-pens-compared.md)
+More here: [2025 Professional pens compared](../recs/comparisons/2025-pro-pens-compared.md)
 
 ## Old Wacom vs new non-Wacom
 
@@ -54,9 +54,11 @@ For non-Wacom brands, here are the pens that indicate a tablet uses the latest t
 
 * Huion PW550, PW550S
 * Huion PW600 series
-* XP-Pen X3 Pro
+* XP-Pen X3 Pro series
 * XP-Pen X3 Elite
 * XP-Pen X4
+
+For how the XP-Pen pens compare, see [2026 XP-Pen pens compared](../recs/comparisons/2026-xppen-pens-compared.md).
 
 ## Drivers
 
