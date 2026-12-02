@@ -188,3 +188,7 @@ Wirth thee units the median max pressure I found was \~570gf.
 <figure><img src="../../../.gitbook/assets/wacom-acp700-notes-11.jpg" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/wacom-acp700-notes-12.jpg" alt=""><figcaption></figcaption></figure>
+
+## Versus other Wacom pens
+
+See: [2026 Wacom pens compared](../../../recs/comparisons/2026-wacom-pens-compared.md)

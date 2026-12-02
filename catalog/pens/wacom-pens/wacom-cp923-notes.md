@@ -96,3 +96,7 @@ In my testing across 4 pens I found the IAF to vary between about 7.5gf to 10.5g
 Max pressure also varied quite a bit - between 200gf to about 500gf depending on the unit and when it was measured.
 
 <figure><img src="../../../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
+
+## Versus other Wacom pens
+
+See: [2026 Wacom pens compared](../../../recs/comparisons/2026-wacom-pens-compared.md)

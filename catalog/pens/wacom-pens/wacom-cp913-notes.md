@@ -61,3 +61,7 @@ The CP-913 can be used with several Wacom and non-Wacom tablets:
 * Wacom One S (CTC4110WL)
 * Wacom One M (CTC6110WL)
 * Samsung Galaxy Tab S series
+
+## Versus other Wacom pens
+
+See: [2026 Wacom pens compared](../../../recs/comparisons/2026-wacom-pens-compared.md)

@@ -94,22 +94,12 @@ The tiers I use:
 | D    | 6 gf to 10 gf         | 100 gf to 200 gf                |
 | F    | 10 gf or more         | under 100 gf                    |
 
-Measuring IAF is complicated and my scale may change as my methods improve. For now, the Wacom professional pens land in the B and C tiers for IAF in my data. Treat them as the baseline for an excellent IAF in the industry: a pen that comes close to them has an excellent IAF.
-
 ### Wacom baseline
 
-Wacom is the industry leader, so I set expectations with Wacom's pens first.
+Wacom is the industry leader, so I set expectations with Wacom's pens first. The Wacom numbers and tiers are in their own comparison: [2026 Wacom pens compared](2026-wacom-pens-compared.md). In short:
 
-| Pen                                  | Units (IAF / max) | IAF range (gf) | IAF tiers | Max pressure range (gf) | Max tiers |
-| ------------------------------------ | ----------------- | -------------- | --------- | ----------------------- | --------- |
-| [Wacom Pro Pen 2 (KP-504E)](../../catalog/pens/wacom-pens/wacom-kp504e-notes.md) | 7     | 3.1 to 4.1     | B to C    | 690 to 880              | S         |
-| [Wacom Pro Pen 3 (ACP-500)](../../catalog/pens/wacom-pens/wacom-acp500-notes.md) | 12 / 6 | 3.0 to 5.0     | B to C    | 600 to 700              | S         |
-| [Wacom Art Pen 2 (ACP-700)](../../catalog/pens/wacom-pens/wacom-acp700-notes.md) | 3     | 3.2 to 3.4     | B         | 550 to 600              | S         |
-| [Wacom One Pen (CP-913)](../../catalog/pens/wacom-pens/wacom-cp913-notes.md) | 4     | 5.5 to 12.7    | C to F    | 330 to 360              | B         |
-| [Wacom One 2023 Standard Pen (CP-923)](../../catalog/pens/wacom-pens/wacom-cp923-notes.md) | 4     | 8.0 to 9.6     | D         | 200 to 310              | D to B    |
-
-* **Wacom Pro Pen 2, Pro Pen 3 and Art Pen 2** - Low IAF, tightly clustered across units, and maximum pressure solidly in the S tier. This is why they are the best pens.
-* **Wacom One pens** - Not great, okay at best. IAF is higher and varies a lot by unit: some Wacom One Pen (CP-913) units are in the C tier and some are in the F tier. The CP-913's maximum pressure is fine and nicely clustered in the B tier. The CP-923's maximum pressure is much more variable. This is one reason I prefer the CP-913 over the CP-923.
+* **Wacom Pro Pen 2, Pro Pen 3 and Art Pen 2** - IAF in the B and C tiers, tightly clustered, and maximum pressure solidly in the S tier. Treat these as the baseline for excellent: a pen that comes close to them is excellent.
+* **Wacom One Pen (CP-913) and Wacom One 2023 Standard Pen (CP-923)** - Higher IAF that varies a lot by unit. Okay at best.
 
 ### XP-Pen pens
 
