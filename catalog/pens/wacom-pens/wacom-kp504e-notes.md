@@ -69,3 +69,7 @@ The pressure response is remarkably consistent across multiple units tested. The
 
 * Two buttons
 * Eraser
+
+## Versus other Wacom pens
+
+See: [2026 Wacom pens compared](../../../recs/comparisons/2026-wacom-pens-compared.md)

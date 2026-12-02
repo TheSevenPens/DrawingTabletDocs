@@ -236,3 +236,7 @@ It looks awkward, but it has some benefits:
 * Prevents the pen from rolling away on the desk.
 
 <figure><img src="../../../.gitbook/assets/wacom-acp500-notes-9.jpg" alt=""><figcaption></figcaption></figure>
+
+## Versus other Wacom pens
+
+See: [2026 Wacom pens compared](../../../recs/comparisons/2026-wacom-pens-compared.md)

@@ -8,9 +8,9 @@ The **XP-Pen X3 Pro** series of pens was introduced in 2023 to accompany XP-Pen'
 
 There are three models:
 
-* X3 Pro
-* X3 Pro Slim
-* X3 Pro Roller
+* X3 Pro (2023)
+* X3 Pro Slim (2024)
+* X3 Pro Roller (2023)
 
 <figure><img src="../../../.gitbook/assets/xppen-x3propen-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
