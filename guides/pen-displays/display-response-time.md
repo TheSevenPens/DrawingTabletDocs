@@ -30,7 +30,7 @@ The numbers below are my best guesses based on information that I've managed to 
 
 I do not have a way to directly measure response times for the pen displays I own. Any data in this document is based on manufacturer-reported response times.
 
-When looking at pen displays, it is often unclear which measurement is used by manufacturers. However, we believe it is probably GTG in many cases when it is not stated. Though sometimes manufacturers use other metrics for response time.&#x20;
+When looking at pen displays, it is often unclear which measurement is used by manufacturers. However, we believe it is probably GTG in many cases when it is not stated. Though sometimes manufacturers use other metrics for response time.
 
 ## Data about response times in pen displays
 
@@ -44,7 +44,7 @@ Looking at the last five years, there is still a wide distribution. Some respons
 
 The chart below lits the pen displays released in the past 10 uyears with the lowest stated reponse time.
 
-<figure><img src="../../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
 
 ## Guidance for buyers
 
@@ -54,7 +54,7 @@ If low response times are important to you, consider a pen display with an OLED 
 
 ## Display panel type
 
-OLED panels have a much lower response time than IPS panels. VA panels tend to have higher response times.&#x20;
+OLED panels have a much lower response time than IPS panels. VA panels tend to have higher response times.
 
 * OLED: <0.1 ms GTG
 * IPS and TN: 1 ms to 5 ms
@@ -83,11 +83,11 @@ Below, you can see the pen displays in my inventory and their response times. I 
 ## Links
 
 * **Measurement types**
-  * [Blur Busters: GtG vs MPRT](https://blurbusters.com/gtg-versus-mprt-frequently-asked-questions-about-display-pixel-response/)&#x20;
-* **Try it out on TestUFO:**&#x20;
-  * [Ghosting](https://testufo.com/ghosting) &#x20;
-  * [Eye Tracking](https://testufo.com/eyetracking) &#x20;
-  * [MPRT Indicator](https://testufo.com/mprt)&#x20;
+  * [Blur Busters: GtG vs MPRT](https://blurbusters.com/gtg-versus-mprt-frequently-asked-questions-about-display-pixel-response/)
+* **Try it out on TestUFO:**
+  * [Ghosting](https://testufo.com/ghosting)
+  * [Eye Tracking](https://testufo.com/eyetracking)
+  * [MPRT Indicator](https://testufo.com/mprt)
 * **Data**
-  * [RTINGS’ CAD method](https://www.rtings.com/monitor/tests/motion/cumulative-absolute-deviation) transition heatmaps, overshoot, and pursuit photos at different refresh rates.&#x20;
-  * [Blur Busters’ pursuit-camera guide](https://blurbusters.com/motion-tests/pursuit-camera/)&#x20;
+  * [RTINGS’ CAD method](https://www.rtings.com/monitor/tests/motion/cumulative-absolute-deviation) transition heatmaps, overshoot, and pursuit photos at different refresh rates.
+  * [Blur Busters’ pursuit-camera guide](https://blurbusters.com/motion-tests/pursuit-camera/)

@@ -13,7 +13,9 @@ If your computer has a DVI port:
 
 Here's an example of such an adapter.
 
-<figure><img src="../../../.gitbook/assets/dvi-to-hdmi-adapters-1.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (121).png" alt=""><figcaption></figcaption></figure>
+
+
 
 ## DVI port types
 

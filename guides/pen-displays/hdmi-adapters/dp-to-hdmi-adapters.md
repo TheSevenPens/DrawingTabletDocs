@@ -2,7 +2,7 @@
 
 These will be MALE DisplayPort to FEMALE HDMI.
 
-<figure><img src="../../../.gitbook/assets/dp-to-hdmi-adapters-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (129).png" alt=""><figcaption></figcaption></figure>
 
 DisplayPort is the most popular video port on GPUs, so a DisplayPort-to-HDMI adapter is usually your most reliable option. I've used these many times and found them dependable.
 
