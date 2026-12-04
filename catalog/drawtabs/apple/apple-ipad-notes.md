@@ -10,6 +10,7 @@ iPads - specifically those that are compatible with the Apple Pencil 2nd gen or 
 
 * [Apple iPad vs drawing tablets](ipad-vs-drawtab.md)
 * [Apple iPad versus Samsung Galaxy Tab S](apple-ipad-vs-samsung-tab-s.md)
+* [Apple 2026 iPad mini (A20 Pro) notes](apple-2026-ipad-mini-notes.md)
 
 ## Terminology
 
