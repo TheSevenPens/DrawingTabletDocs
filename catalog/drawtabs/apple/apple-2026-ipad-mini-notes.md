@@ -2,28 +2,34 @@
 
 ## The specific model I purchased
 
-I ordered the WiFi-only model with Nanotexture.
+I ordered the Wi‑Fi-only model with Nano-texture glass.
 
-## Setup&#x20;
+## Setup
 
-* Getting it setup was easy. I transerred the settings from my older (2024 iPad mini (A17 Pro)&#x20;
-* Connecting my apple pencil pro was seamless
+* Setting it up was easy. I transferred the settings from my older 2024 iPad mini (A17 Pro).
+
+## Pen
+
+Like other Apple iPads, this device did NOT come with an Apple Pencil Pro. I used one that I already had connected to an older iPad.
+
+Connecting my Apple Pencil Pro was seamless. It took just a second.
 
 ## Performance
 
-I have the previous generation iPad mini (2024 iPad mini (A17 Pro) and I guess this new version is a little faster though to be honest I didn't really notice a huge difference I'll have to pay more attention to that as I go on.
+I have the previous-generation iPad mini (2024 iPad mini with A17 Pro). This new version seems a little faster. To be honest, I did not notice a huge difference. I will pay more attention as I use it.
 
 ## Case
 
-I ordered the standard apple folio case for this device and it works OK my biggest complaint about the case is that it does not very tightly secure itself to the iPad mini so for example it's rather easy to move the iPad off its case and this sometimes happens just when I'm normally handling the device. I noticed the same issue with the 2024 version of the iPad mini I truly wish there was something that attached itself much more strongly. For example the magic keyboard for the apple IPad attaches itself very strongly to the iPad. And it's very difficult to accidentally dislodge the iPad from that magic keyboard. If we could get that same thing for the iPad mini that would be great.
+I ordered the standard Apple folio case for this device. It works OK. My biggest complaint is that it does not secure itself tightly to the iPad mini. For example, it is easy to move the iPad off its case. This sometimes happens during normal handling.
+
+I noticed the same issue with the 2024 iPad mini. I truly wish there were an option that attached much more strongly. For example, the Magic Keyboard attaches very strongly to the iPad. It is difficult to accidentally dislodge the iPad from it. It would be great to have the same option for the iPad mini.
 
 ## Display experience
 
-* the nanotexture looks really good. Yes it does definitely reduce the brightness a little bit and the crystal clear clarity of the screen a bit. But this screen still looks excellent
-* the nanotexture does add a little bit of anti glare sparkle - it is not a lot and the pixels are really small so it's a very fine grain but to be honest it's a little bit more than I expected. And I think some people who are used to a traditional glossy iPad screen might be a little surprised to see the anti glare sparkle on this device.
+* The Nano-texture glass looks really good. It reduces brightness and screen clarity a little. However, the screen still looks excellent.
+* The Nano-texture glass adds a little anti-glare sparkle. It is subtle because the pixels are very small. To be honest, it is a little more than I expected. People used to a traditional glossy iPad screen may be surprised by it.
 
 ## Drawing experience
 
-* The nanotexture does definitely feel better to draw on. The pen does not feel like it's slippery anymore. Having said that the nanotexture does not make it feel like paper and I would say it feels no different than drawing on many other pen displays. But I did not do a direct comparison to a device like a Wacom Cintiq pro. All I can say is it was very pleasant to draw with.
-* It's a great size for drawing in bed
-
+* The Nano-texture glass feels better to draw on. The pen no longer feels slippery. However, it does not feel like paper. It feels similar to many other pen displays. I did not compare it directly with a device like a Wacom Cintiq Pro. Still, it was very pleasant to draw on.
+* It is a great size for drawing in bed.
