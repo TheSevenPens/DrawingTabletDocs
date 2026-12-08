@@ -48,7 +48,13 @@ Some people worry that their desired art quality requires a pen display. Do not 
 
 If you have never had any kind of drawing tablet before - explore a pen tablet first. Learn its workflow. If you cannot adjust after a few weeks, return it and choose a pen display.
 
-If you have drawing using a pen on device like an iPad or Samsung Galaxy Tab S device, you alrady have some experience similar to using a drawing tablet. I still think you should explore pen tablets, but if you want a similar experience to what you are already used to then it makes sense to think about a pen display/
+If you've drawn with a pen on an iPad or Samsung Galaxy Tab S, a pen display will feel more familiar because you can draw directly on the screen. A pen tablet is still worth trying, even if you're used to drawing directly on a screen.
+
+### Getting used to a screenless tablet
+
+* Turn on the brush cursor in your drawing app if it's hidden. Hover the pen to see where the next stroke will start, then look at the cursor rather than at your hand.
+* Map the tablet to the monitor you draw on and [match its proportions](../guides/customizing/force-proportions.md) before practicing. Try simple lines and circles, then a sketch or animation exercise you already know. If you're also learning a new app, a familiar exercise makes it easier to tell which part feels awkward.
+* Give it a few short sessions before deciding, and check your return window first. There is no fixed adjustment time.
 
 ## Computer requirements
 
@@ -60,7 +66,7 @@ Pen tablets and pen displays need a computer. Neither works independently like a
 
 <mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
-With a pen tablet, you draw with better posture. Your back stays upright, and you look straight ahead at your monitor. With a pen display, you almost always lean forward and look down, which can strain your lower back and neck. This pattern drives many pen-display returns. Learn more: [Body posture when using drawing tablets](../guides/ergonomics/posture.md)
+With a pen tablet, you can put the monitor at a comfortable viewing height and keep the tablet low and close to you. With a pen display, you have to look at and reach the same surface. Raising or tilting it can reduce how much you look down, but putting it too high or too far away can leave your drawing arm unsupported. Adjust height, tilt, and reach together. Learn more: [Body posture when using drawing tablets](../guides/ergonomics/posture.md)
 
 ## Cost
 
@@ -95,7 +101,7 @@ Even with equal lag, a pen display makes the delay more noticeable. You see the 
 
 <mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
-Many pen tablets support wireless connectivity, typically through Bluetooth.
+Many pen tablets support wireless connectivity, typically through Bluetooth. If you don't need wireless and want to avoid charging or having a tablet battery age, consider a wired, USB-powered model with no tablet battery.
 
 No pen display supports wireless connectivity. You need at least one cable between your pen display and computer. Larger pen displays, at 16 inches or above, almost certainly need two cables: one for your computer and one for power.
 
@@ -125,7 +131,23 @@ Pen tablets require very little power. When connected to a laptop, they barely d
 
 A pen display mimics drawing on paper in many ways, usually to your advantage. It also shares some paper limitations. In particular, your hand and arm sit between you and your drawing. You need to draw from another angle or rotate the canvas.
 
-With a pen tablet, your drawing hand never blocks the screen.
+With a pen tablet, your drawing hand never blocks the screen. You can watch how a stroke fits into the whole image without lifting your hand to see what is underneath it.
+
+## Choice of monitor
+
+A pen tablet separates drawing area from screen size. You can pair a medium tablet with a large monitor you already like, or upgrade the monitor later without changing tablets. A larger monitor gives your canvas and tool panels more room without requiring a larger drawing surface. With a pen display, the screen you draw directly on is part of the tablet.
+
+## Pen tip and cursor alignment
+
+On a pen display, you can see when the cursor appears beside the pen tip instead of directly under it. That can be due to [parallax](../guides/pen-displays/parallax.md), which changes with your viewing angle, or an actual alignment error that [pen position calibration](../guides/customizing/calibrate-pen-position.md) may help on supported models. Pen tablets avoid the need to line up the physical tip with an on-screen cursor, but still need correct mapping.
+
+## Touch and palm rejection
+
+If a pen display supports finger touch, check how it handles a palm resting on the screen. Accidental touches can pan or zoom the canvas. If you don't need gestures, look for a way to turn touch off. This matters only on models with finger touch, including the few screenless tablets that support it.
+
+## Heat
+
+A pen display can feel slightly warm where you rest your hand, especially in some areas of the screen. If that bothers you during long sessions, a screenless tablet usually stays closer to room temperature. Learn more: [Heat](../guides/ergonomics/heat.md).
 
 ## Physical size and weight
 
@@ -140,6 +162,8 @@ Pen tablets are considerably thinner and lighter.
 * Pen displays feel more natural because you look where you draw. With a pen tablet, your eyes and hand work in separate places.
 * Most people press **Undo** less frequently with a pen display, because strokes more often land as intended.
 * With a pen tablet, you **must** match the active area to your display's aspect ratio. This prevents distortion. Use the tablet driver's "Force proportions" setting. Pen displays arrive with the correct proportions. Learn more: [Matching aspect ratios with Force Proportions](../guides/customizing/force-proportions.md).
+
+Some artists prefer drawing directly on the screen for precise line placement, while others prefer a pen tablet for painting or 3D sculpting because their hand stays out of the way. These are preferences, not rules. Try the tasks you do most often before deciding.
 
 Learn more: [The drawing experience](../basics/drawing-experience.md)
 
@@ -175,7 +199,9 @@ Pen displays include surface texture, but less than pen tablets.
 
 ## You can use both kinds of tablets
 
-No rule requires you to use only one tablet type. Many people own both types and switch according to the task. See: [Connecting multiple drawing tablets at the same time](../guides/general/connecting-multiple-drawtabs.md)
+No rule requires you to use only one tablet type. You can keep sketching on an iPad and use a pen tablet for desktop illustration or animation, for example. Some pen displays can also work as screenless tablets so you can draw on your main monitor. Check your model's instructions, such as [Huion's pen tablet mode guide](https://support.huion.com/en/support/solutions/articles/44002345306-how-to-activate-the-pen-tablet-mode-on-your-pen-display).
+
+See also: [Connecting multiple drawing tablets at the same time](../guides/general/connecting-multiple-drawtabs.md).
 
 ## VESA mounting
 
@@ -184,3 +210,7 @@ No rule requires you to use only one tablet type. Many people own both types and
   * Tablets larger than 16 inches almost always include VESA mounting holes.
 * Pen tablets do **not** support VESA mounting.
 * For more information, see [VESA](../tech/vesa.md).
+
+## Reader experiences
+
+[Reddit: Switching from an iPad to a screenless tablet](https://www.reddit.com/r/drawingtablet/comments/1yfglod/someone_convince_me_that_its_good_that_i_got_a/) includes firsthand accounts from artists who use both types of tablet.
