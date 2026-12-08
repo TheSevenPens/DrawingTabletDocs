@@ -717,7 +717,7 @@
     * [Pens that support UD EMR 2nd gen](tech/wacom-ud-emr/ud-emr-pens.md)
     * [Tablets that support UD EMR 2nd gen](tech/wacom-ud-emr/ud-emr-tablets.md)
   * [Digital pen tech](tech/digital-pen-tech.md)
-  * [OLED Longevity](tech/oled-longevity.md)
+  * [OLED](tech/oled.md)
   * [Implementing pressure curves](tech/pressure-curve-implement.md)
   * [IPS display tech](tech/ips-display-tech.md)
 * [Misc](misc/README.md)
