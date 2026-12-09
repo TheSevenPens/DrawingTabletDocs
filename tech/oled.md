@@ -8,7 +8,10 @@ More: [https://en.wikipedia.org/wiki/OLED](https://en.wikipedia.org/wiki/OLED)
 
 ## OLED pen displays
 
-The dates below are retail availability, not announcement dates, and may vary by region. Standalone tablets such as the iPad Pro or MovinkPad Pro.
+NOTES:
+
+* The retail availability dates may vary by region.&#x20;
+* Only includes pen displays and not standalone tablets such as the iPad Pro or MovinkPad Pro.
 
 | Pen display                   | First documented availability | Source                                                                                                                                                                                                                                     |
 | ----------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
