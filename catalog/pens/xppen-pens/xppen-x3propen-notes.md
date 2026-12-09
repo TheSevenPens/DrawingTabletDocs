@@ -4,13 +4,15 @@
 
 The **XP-Pen X3 Pro** series of pens was introduced in 2023 to accompany XP-Pen's new professional drawing tablets, such as the Deco Pro GEN2 series and Artist Pro GEN2 series.
 
+Overall I rate this series of pens: VERY GOOD - though they don't quite live up to Wacom Pro Pen 2 or Wacom Pro Pen 3. See: [2025 Professional pens compared](../../../recs/comparisons/2025-pro-pens-compared.md)
+
 ## Models
 
 There are three models:
 
-* X3 Pro (2023)
-* X3 Pro Slim (2024)
-* X3 Pro Roller (2023)
+* X3 Pro PD21, PD21C, PD21D
+* X3 Pro Slim PD51B
+* X3 Pro Roller PD22
 
 <figure><img src="../../../.gitbook/assets/xppen-x3propen-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -50,7 +52,4 @@ This is what it shows in the driver when the pen is at full pressure.
 
 ![](../../../.gitbook/assets/xppen-x3propen-notes-1.png)
 
-## X3 Pro versus other pens
-
-* Versus other XP-Pen pens: [2026 XP-Pen pens compared](../../../recs/comparisons/2026-xppen-pens-compared.md). The X3 Pro series is the best XP-Pen pen series: VERY GOOD.
-* Versus other professional pens: [2025 Professional pens compared](../../../recs/comparisons/2025-pro-pens-compared.md)
+*
