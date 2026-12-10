@@ -39,6 +39,27 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 * OTD does not support 32-bit versions of Windows.
 * OTD now publishes a Windows on ARM build (`win-arm64`), but these instructions do **not** cover it.
 
+### Two ways to set up OTD on Windows
+
+For pressure and tilt to work on Windows, OTD needs a way to pass your pen's input to Windows. There are two ways to do this. Which one you use depends on your version of Windows.
+
+| Setup | Use it if you have | What you install |
+| --- | --- | --- |
+| **Windows Pen Pointer** (recommended) | Windows 11, version 24H2 or later, with recent updates installed | Only the **Windows Pen Pointer** plugin, from inside OTD |
+| **VMulti** | Windows 10, or Windows 11 older than version 24H2 | The **VMulti** driver, plus the **Windows Ink** plugin from inside OTD |
+
+**Windows Pen Pointer** is a newer OTD plugin. It uses a feature built into Windows 11 to send your pen's position, pressure, tilt, and rotation straight to Windows. You do not need to install the separate VMulti driver, which makes OTD easier to set up and to uninstall. It also sends the pen's position more precisely than a screen pixel, which keeps lines smooth.
+
+**VMulti** is the older way. It adds a separate driver to Windows that acts like a pen. It still works, and it is the way to go on Windows 10.
+
+{% hint style="info" %}
+**Why "with recent updates"?** The precise-position feature that Windows Pen Pointer needs on Windows 11 was added by Microsoft in 2026, for Windows 11 version 24H2 and later. Microsoft first released it to software developers in July 2026. Microsoft has not said exactly which monthly Windows update brought it to users, so the simplest rule is: make sure Windows Update has nothing left to install.
+{% endhint %}
+
+{% hint style="info" %}
+**Pressure levels:** Windows Pen Pointer sends 1,024 levels of pressure. The VMulti setup can send more (the Windows Ink plugin supports up to 16,384). If you need every pressure level your pen offers in a particular app, the VMulti setup is still available on Windows 11.
+{% endhint %}
+
 ## PHASE 1: Preparation
 
 ### STEP 1.1: Verify that OTD supports your tablet
@@ -66,10 +87,26 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 * I prefer to use `C:\OpenTabletDriver`.
 * All instructions in this document use `C:\OpenTabletDriver`.
 
-### STEP 1.4: Download the VMulti driver
+### STEP 1.4: Check your Windows version and choose your setup
 
-{% hint style="danger" %}
-<mark style="color:red;">You must install the</mark> <mark style="color:red;">**VMulti driver**</mark> <mark style="color:red;">if you want pressure sensitivity and tilt to work with your tablet on Windows.</mark>
+* Press **Windows key + R**, type `winver`, then press **Enter**.
+* A window called **About Windows** opens. Look at the line that starts with **Version**, for example `Version 24H2 (OS Build 26100.xxxx)`.
+* Use this table to choose your setup:
+
+| What **About Windows** shows | Your setup |
+| --- | --- |
+| Windows 11, Version **24H2**, **25H2**, or later | **Windows Pen Pointer**. First, open **Settings** > **Windows Update** and install all available updates. |
+| Windows 11, Version **21H2**, **22H2**, or **23H2** | **VMulti**. Or, update Windows to version 24H2 or later, then use **Windows Pen Pointer**. |
+| Windows 10 (any version) | **VMulti** |
+
+{% hint style="success" %}
+**Windows Pen Pointer setup:** Skip STEP 1.5 and STEP 1.6. Go straight to STEP 1.7.
+{% endhint %}
+
+### STEP 1.5: Download the VMulti driver (VMulti setup only)
+
+{% hint style="warning" %}
+Do this step and the next one **only** if you chose the **VMulti** setup in STEP 1.4. If you use Windows Pen Pointer, skip to STEP 1.7.
 {% endhint %}
 
 * Download `Multi.Driver.zip` from this location:
@@ -78,7 +115,7 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 * Right-click the zip file, then select **Extract All**.
   * This creates a `C:\OpenTabletDriver\VMulti.Driver` folder.
 
-### STEP 1.5: Install the VMulti driver
+### STEP 1.6: Install the VMulti driver (VMulti setup only)
 
 {% hint style="danger" %}
 <mark style="color:red;">The next step may restart your computer without warning. Close any applications before you install VMulti.</mark>
@@ -87,7 +124,7 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 * Close all applications.
 * In the `C:\OpenTabletDriver\VMulti.Driver` folder, right-click `install_hiddriver.bat`, then select **Run as Administrator**.
 
-### STEP 1.6: Install the .NET 10 Desktop Runtime
+### STEP 1.7: Install the .NET 10 Desktop Runtime
 
 {% hint style="warning" %}
 OTD requires a specific version of the .NET Runtime to be installed on your computer. It will not work otherwise.
@@ -103,7 +140,7 @@ Starting with OTD `v0.6.8`, that version is **.NET 10**. If you installed the .N
   * A download will start for a file with a name like `windowsdesktop-runtime-10.0.16-win-x64.exe`.
 * Once the `.exe` file downloads, run it to install the .NET Runtime.
 
-### STEP 1.7: Download OpenTabletDriver
+### STEP 1.8: Download OpenTabletDriver
 
 * Open a browser and go to:
   * [https://github.com/OpenTabletDriver/OpenTabletDriver/releases/latest](https://github.com/OpenTabletDriver/OpenTabletDriver/releases/latest)
@@ -125,7 +162,7 @@ Do **not** launch the OTD app with **Run as Administrator**. This will cause pro
 
 * In the `C:\OpenTabletDriver\OpenTabletDriver-n.n.n.n_win-x64` folder, launch `OpenTabletDriver.UX.Wpf.exe`.
   * This launches the OTD app. (Do not launch it as Administrator)
-* If you see a message that ".NET 10 Desktop Runtime X64 is not installed," follow its instructions, or go back to STEP 1.6. Then relaunch `OpenTabletDriver.UX.Wpf.exe`.
+* If you see a message that ".NET 10 Desktop Runtime X64 is not installed," follow its instructions, or go back to STEP 1.7. Then relaunch `OpenTabletDriver.UX.Wpf.exe`.
   * This message should not appear because you installed the .NET Runtime in a previous step.
 * The **OpenTabletDriver Guide** will automatically start.
 * Click the X in the upper-right corner to close the guide.
@@ -201,20 +238,28 @@ To keep things simple for now, I suggest that you always click **Apply** and the
 **If you close OTD without clicking Save, you lose your changes.**
 {% endhint %}
 
-### STEP 3.3: Install the Windows Ink plugin
+### STEP 3.3: Install the output plugin
 
 * In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
-* Click the **Windows Ink** plugin, then click **Install**.
-* The Windows Ink plugin will appear at the top of the plugin list.
+* Install the plugin for the setup you chose in STEP 1.4:
+  * **Windows Pen Pointer setup:** click the **Windows Pen Pointer** plugin, then click **Install**.
+  * **VMulti setup:** click the **Windows Ink** plugin, then click **Install**.
+* The plugin will appear at the top of the plugin list.
 * Close the **Plugin Manager** window.
 
-### STEP 3.4: Configure Windows Ink mapping mode
+{% hint style="info" %}
+Install only one of these two plugins. You do not need both.
+{% endhint %}
 
-* At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Ink Absolute Mode**.
+### STEP 3.4: Configure the output mode
+
+* At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to:
+  * **Windows Pen Pointer setup:** **Windows Pen Pointer**
+  * **VMulti setup:** **Windows Ink Absolute Mode**
 * Click **Apply**, then click **Save**.
 
 {% hint style="info" %}
-**Note:** You will only see **Windows Ink Absolute Mode** if you previously enabled the Windows Ink plugin.
+**Note:** You will only see these modes in the dropdown after you install the matching plugin in STEP 3.3.
 {% endhint %}
 
 ### STEP 3.5: Configure the pen
@@ -240,6 +285,8 @@ To change what the pen buttons do, see [Customize pen buttons with OpenTabletDri
 
 If pressure does not work in a particular app, check that app's own tablet or pressure settings first. Also check if the same problem exists in another app. This will help troubleshoot the problem.
 
+Both setups send the pen to apps through **Windows Ink**, so this step is the same for both.
+
 ### STEP 3.7: Checkpoint
 
 At this point, you should be able to draw effectively with OTD. Pressure and tilt should work.
@@ -247,6 +294,17 @@ At this point, you should be able to draw effectively with OTD. Pressure and til
 I suggest that you install Krita and configure it to use Windows Ink.
 
 Try some basic drawing and see if everything is working.
+
+### If Windows Pen Pointer does not work
+
+If you chose the Windows Pen Pointer setup and the pen does not move, or pressure does not work:
+
+* **Check your Windows version again** with `winver` (see STEP 1.4). Windows Pen Pointer needs Windows 11 version 24H2 or later.
+* **Install all Windows updates.** Open **Settings** > **Windows Update**, install everything available, and restart. Windows Pen Pointer needs a Windows feature that Microsoft added in 2026, so a PC that has not been updated in a while may not have it yet.
+* **Look for an error in OTD.** Open the **Console** tab in OTD and look for red error messages that mention `WinPenPointer` or `CreateSyntheticPointerDevice2`. An error that mentions `CreateSyntheticPointerDevice2` most likely means your copy of Windows does not have the feature yet. Update Windows, or switch to the VMulti setup.
+* **Check that the Mode is set to Windows Pen Pointer** (STEP 3.4), and that you clicked **Apply**.
+
+If none of that helps, use the **VMulti** setup instead: in OTD, open the **Plugin Manager** and uninstall **Windows Pen Pointer**, then follow STEP 1.5 and STEP 1.6, and choose the VMulti options in STEP 3.3 and STEP 3.4.
 
 ## PHASE 4: Optional customization
 

@@ -25,6 +25,19 @@ If you only read one part of this page, read this.
 * **Apple Silicon Macs (M1 and later) get their own download** starting with `v0.6.8`. You no longer need Rosetta.
 * **Wheels and dials on many tablets now work**, starting with `v0.6.7`.
 * **OTD no longer updates itself.** Since `v0.6.5.1`, you download each new version yourself.
+* **On Windows 11, you may no longer need VMulti.** The **Windows Pen Pointer** plugin (see below) gives pressure and tilt without installing the VMulti driver.
+
+## Plugin news: Windows Pen Pointer
+
+Plugins are add-ons you install from inside OTD. They get updated separately from OTD itself.
+
+**Windows Pen Pointer** is an OTD plugin for Windows. It first appeared in June 2026, and on November 28, 2026 it got an important update.
+
+* **What it does:** It sends your pen's position, pressure, tilt, and rotation to Windows using a feature built into Windows itself. Before, you had to install a separate driver called VMulti to get pressure and tilt on Windows.
+* **What changed in November 2026:** On Windows 11, it now sends the pen's position more precisely than a single screen pixel, which keeps lines smooth. Before this, VMulti was the only way to get that precision.
+* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On Windows 10 and older versions of Windows 11, keep using VMulti.
+
+See [Install OpenTabletDriver on Windows](otd-windows-install.md) for which setup to use and how to set it up.
 
 ## Updates by version
 
