@@ -6,7 +6,7 @@ This document explains how to change what the pen's buttons do when you use OTD 
 
 ## MacOS and Windows behave differently
 
-Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup requires the Windows Ink plugin. he Windows Ink plugin limits what you can do with the pen buttons.s Ink plugin is not needed, and there are more options for configuration.
+Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup requires the Windows Ink plugin. The Windows Ink plugin limits what you can do with the pen buttons. On macOS, the Windows Ink plugin is not needed, and there are more options for configuration.
 
 {% hint style="info" %}
 For general information about pen buttons, such as how many a pen has and what people usually assign to them, see [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons).
@@ -16,7 +16,8 @@ For the buttons on the tablet itself, see [Configure tablet buttons with OpenTab
 
 ## Notes
 
-* This document is based on OTD `v0.6.7` and, on Windows, the Windows Ink plugin `v0.5.2`.
+* This document is based on OTD `v0.6.8.1` and, on Windows, the Windows Ink plugin `v0.5.5`.
+  * On OTD `v0.6.8` and later, the **Plugin Manager** installs Windows Ink `v0.5.5`. Older versions of the plugin are for older versions of OTD.
 * The Windows parts apply to **Windows Ink Absolute Mode** from the Windows install instructions.
 * The macOS parts describe how OTD's macOS output works - but I have not carefully checked them on a Mac.
 
@@ -28,7 +29,7 @@ For the buttons on the tablet itself, see [Configure tablet buttons with OpenTab
 
 What the button does is up to the app and Windows. Many apps treat it as a right-click or a context menu. Some let you change it in their own settings. For Windows' own pen settings, see [Windows Pen & Windows Ink settings](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pen-and-windows-ink-settings).
 
-Every button set to Adaptive Binding will perform the same action set to adaptive binding will perform the same action on Windows.
+Every button set to Adaptive Binding will perform the same action on Windows.
 
 #### Adaptive binding on MacOS
 
@@ -44,18 +45,30 @@ The pen tip and the eraser end each send a left-click.
 
 * **Windows (Windows Ink):** Works.
 * **macOS:** Works. Needs the Accessibility permission from the install steps. When you type key names in the **Advanced Binding Editor**, OTD calls the Command key `Application`, the Option key `Alt`, and the Control key `Control`. Shift is `Shift`.
+* For a **Multi-Key Binding**, join the keys with `+`. For example: `Control+Alt+C`.
+* On macOS, OTD `v0.6.8` fixed the `Equal` and `Slash` keys. Before, they sent the keypad `=` and the backslash `\` instead. If you set up either key on an older version, check it still does what you want.
 
 ### Mouse Button Binding & Mouse Scroll Binding
 
 * **Windows (Windows Ink):** Does not work.
 * **macOS:** Works.
 
-`Mouse Button Binding` and `Mouse Scroll Binding` are available on macOS. Use the **Advanced Binding Editor** to choose one. If you assign a mouse action and notice unstable input, as the [macOS install guide](otd-macos-install.md) warns can happen, set the button back to `Adaptive Binding` or to a keyboard shortcut.
+`Mouse Button Binding` and `Mouse Scroll Binding` are available on macOS. Use the **Advanced Binding Editor** to choose one.
+
+Starting with OTD `v0.6.8`, `Mouse Scroll Binding` has an **Invert** setting that reverses the scroll direction. If you assign a mouse action and notice unstable input, as the [macOS install guide](otd-macos-install.md) warns can happen, set the button back to `Adaptive Binding` or to a keyboard shortcut.
 
 ### Windows Ink binding (eraser on a button)
 
 * **Windows (Windows Ink):** Available.
 * **macOS:** Not applicable.
+
+In the **Advanced Binding Editor**, set **Type** to `Windows Ink`, then pick a **Button**:
+
+* `Pen Tip` - acts as the pen tip.
+* `Eraser Tip` - works the same as `Pen Tip`. It is meant for the eraser end of the pen. New in the Windows Ink plugin for OTD `v0.6.8`.
+* `Pen Button` - the pen's barrel button.
+* `Eraser (Toggle)` - each press switches the eraser on or off.
+* `Eraser (Hold)` - the eraser is on while you hold the button.
 
 ### Clear (button does nothing)
 
@@ -74,6 +87,7 @@ The pen tip and the eraser end each send a left-click.
 3. Each one shows what it is set to. Out of the box, **Pen Binding 1** shows `Adaptive Binding: (Binding: Button 1)`, **Pen Binding 2** shows `Adaptive Binding: (Binding: Button 2)`, and so on.
 4. Click that text to change it in the **Binding Editor**.
 5. Click the **...** button beside it to open the **Advanced Binding Editor**, which has a **Type** dropdown that lists every kind of setting OTD offers.
+   * Since OTD `v0.6.8`, you can resize this window. If you change the **Type** and then change it back, your earlier settings for that type come back.
 
 After any change, click **Apply**, then click **Save**. The install guides explain what those two buttons do.
 
