@@ -59,7 +59,7 @@ There are none. The macOS download is self-contained.
 Differences from installing OTD on Windows:
 
 * For macOS, you do **not** need to install the .NET Runtime. The macOS build bundles it (.NET 10 as of OTD `v0.6.8`). This is why the macOS download is much larger than the Windows one.
-* For macOS, there is no VMulti driver to install, and no Windows Ink plugin. On macOS, pressure and tilt work through the driver itself once OTD is running.
+* For macOS, there is no VMulti driver to install, and no Windows Pen Pointer or Windows Ink plugin. On macOS, pressure and tilt work through the driver itself once OTD is running.
 {% endhint %}
 
 ## PHASE 1: Preparation

@@ -27,9 +27,9 @@ In comparison to manufacturer drivers:
 
 * OTD is more difficult to install.
 * OTD binaries are not signed. This means macOS and Windows will warn you when you first try to run them, and you have to take a special action to run them.
-* OTD on Windows requires the installation of a driver called VMulti (separate download and install) and a "Windows Ink plug-in" (integrated download and install in the OTD UI)
+* OTD on Windows needs a plug-in for pressure and tilt (integrated download and install in the OTD UI). On Windows 11 version 24H2 or later, that is the "Windows Pen Pointer" plug-in, and nothing else is needed. On Windows 10 and older Windows 11, it is the "Windows Ink" plug-in plus a separate driver called VMulti (separate download and install).
 * OTD on Windows requires your drawing app to use Windows Ink. WinTab will not work.
-* OTD uninstall is more difficult on Windows because you have to manually uninstall VMulti
+* If you use VMulti, OTD uninstall is more difficult on Windows because you have to manually uninstall VMulti
 * OTD is simple to install on MacOS - but will require some additional Mac security configuration just as a manufacturer driver does
 
 ## Tablet mapping to displays
@@ -45,7 +45,7 @@ In comparison to manufacturer drivers:
 
 * OTD supports buttons for many tablets, but not all.
 * On Windows, OTD can set a pen button to a keyboard shortcut or to the pen's own button action. The pen's own button action is the same for every button, so if you want a second, different action, make it a keyboard shortcut.
-* Mouse actions on a pen button, such as left-click, middle-click, or scroll, are not reliable with Windows Ink. See [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
+* Mouse actions on a pen button, such as left-click, middle-click, or scroll, are not reliable with Windows Ink or Windows Pen Pointer. See [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
 
 ## Configuration
 

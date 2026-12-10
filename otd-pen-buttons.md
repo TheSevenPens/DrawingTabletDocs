@@ -6,7 +6,7 @@ This document explains how to change what the pen's buttons do when you use OTD 
 
 ## MacOS and Windows behave differently
 
-Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup requires the Windows Ink plugin. The Windows Ink plugin limits what you can do with the pen buttons. On macOS, the Windows Ink plugin is not needed, and there are more options for configuration.
+Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup uses either the **Windows Pen Pointer** plugin or the **Windows Ink** plugin (see [Install OpenTabletDriver on Windows](otd-windows-install.md)). Both limit what you can do with the pen buttons. On macOS, neither plugin is needed, and there are more options for configuration.
 
 {% hint style="info" %}
 For general information about pen buttons, such as how many a pen has and what people usually assign to them, see [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons).
@@ -16,9 +16,8 @@ For the buttons on the tablet itself, see [Configure tablet buttons with OpenTab
 
 ## Notes
 
-* This document is based on OTD `v0.6.8.1` and, on Windows, the Windows Ink plugin `v0.5.5`.
-  * On OTD `v0.6.8` and later, the **Plugin Manager** installs Windows Ink `v0.5.5`. Older versions of the plugin are for older versions of OTD.
-* The Windows parts apply to **Windows Ink Absolute Mode** from the Windows install instructions.
+* This document is based on OTD `v0.6.8.1` and, on Windows, the Windows Pen Pointer plugin `v0.5.6` and the Windows Ink plugin `v0.5.5`.
+* The Windows parts apply to both Windows setups from the Windows install instructions: the **Windows Pen Pointer** mode, and **Windows Ink Absolute Mode** (VMulti setup). Where they differ, this page says so.
 * The macOS parts describe how OTD's macOS output works - but I have not carefully checked them on a Mac.
 
 ## Settings
@@ -43,14 +42,14 @@ The pen tip and the eraser end each send a left-click.
 
 ### Keyboard shortcut (Key Binding, Multi-Key Binding)
 
-* **Windows (Windows Ink):** Works.
+* **Windows (both setups):** Works.
 * **macOS:** Works. Needs the Accessibility permission from the install steps. When you type key names in the **Advanced Binding Editor**, OTD calls the Command key `Application`, the Option key `Alt`, and the Control key `Control`. Shift is `Shift`.
 * For a **Multi-Key Binding**, join the keys with `+`. For example: `Control+Alt+C`.
 * On macOS, OTD `v0.6.8` fixed the `Equal` and `Slash` keys. Before, they sent the keypad `=` and the backslash `\` instead. If you set up either key on an older version, check it still does what you want.
 
 ### Mouse Button Binding & Mouse Scroll Binding
 
-* **Windows (Windows Ink):** Does not work.
+* **Windows (both setups):** Does not work.
 * **macOS:** Works.
 
 `Mouse Button Binding` and `Mouse Scroll Binding` are available on macOS. Use the **Advanced Binding Editor** to choose one.
@@ -59,7 +58,8 @@ Starting with OTD `v0.6.8`, `Mouse Scroll Binding` has an **Invert** setting tha
 
 ### Windows Ink binding (eraser on a button)
 
-* **Windows (Windows Ink):** Available.
+* **Windows (VMulti setup, Windows Ink Absolute Mode):** Available.
+* **Windows (Windows Pen Pointer):** Not available. This binding only works with the Windows Ink plugin's own mode. With Windows Pen Pointer, the pen's eraser end works through `Adaptive Binding`, but you cannot turn a pen button into an eraser.
 * **macOS:** Not applicable.
 
 In the **Advanced Binding Editor**, set **Type** to `Windows Ink`, then pick a **Button**:
@@ -72,12 +72,12 @@ In the **Advanced Binding Editor**, set **Type** to `Windows Ink`, then pick a *
 
 ### Clear (button does nothing)
 
-* **Windows (Windows Ink):** Works.
+* **Windows (both setups):** Works.
 * **macOS:** Works.
 
 ### Tip and eraser
 
-* **Windows (Windows Ink):** Leave on Adaptive Binding.
+* **Windows (both setups):** Leave on Adaptive Binding.
 * **macOS:** Leave on Adaptive Binding.
 
 ## Settings location
