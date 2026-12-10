@@ -17,6 +17,8 @@ This guide summarizes several in-depth topics. For more detail, consult the [Dra
 
 ## Dispelling common myths
 
+{% embed url="https://youtu.be/lCBUFhMdoWI" %}
+
 ### MYTH: Pen displays are inherently better pen tablets
 
 <mark style="color:red;">**FALSE. REALITY: Neither is inherently better. Your needs determine the right choice.**</mark>
@@ -62,11 +64,17 @@ If you've drawn with a pen on an iPad or Samsung Galaxy Tab S, a pen display wil
 
 Pen tablets and pen displays need a computer. Neither works independently like an Apple iPad.
 
+## Size
+
+{% embed url="https://youtu.be/N407U9pQfg4" %}
+
 ## Posture
 
 <mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
 With a pen tablet, you can put the monitor at a comfortable viewing height and keep the tablet low and close to you. With a pen display, you have to look at and reach the same surface. Raising or tilting it can reduce how much you look down, but putting it too high or too far away can leave your drawing arm unsupported. Adjust height, tilt, and reach together. Learn more: [Body posture when using drawing tablets](../guides/ergonomics/posture.md)
+
+{% embed url="https://youtu.be/sBQSuN6B8C8" %}
 
 ## Cost
 
@@ -83,19 +91,19 @@ Pen tablets cost much less than pen displays. Even premium pen tablets cost less
 
 Pen tablets clearly win on reliability. Their simpler design uses far fewer components, so fewer parts can fail. Their components also tolerate more wear.
 
-## Cabling
+{% embed url="https://youtu.be/PCDCsOivQW4" %}
+
+## Connecting and cabling
 
 <mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
 Pen tablets work through one USB cable, and some connect wirelessly. Pen displays need more complex connections. Your computer and pen display determine the cabling options. Configuration can prove difficult. Learn more: [Connecting a pen display](../guides/connecting/connecting-pen-display/)
 
-## Pointer lag
 
-<mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
-All tablets introduce some pointer lag. In my observation, pen tablets introduce less lag than pen displays.
+{% embed url="https://youtu.be/FhR28n9RqyQ" %}
 
-Even with equal lag, a pen display makes the delay more noticeable. You see the pen tip and cursor together on one screen. Their close proximity makes the lag apparent. Learn more: [Pointer lag](../core/pointer-lag.md)
+{% embed url="https://youtu.be/DtuQOASRs9s" %}
 
 ## Wireless connectivity
 
@@ -104,6 +112,14 @@ Even with equal lag, a pen display makes the delay more noticeable. You see the 
 Many pen tablets support wireless connectivity, typically through Bluetooth. If you don't need wireless and want to avoid charging or having a tablet battery age, consider a wired, USB-powered model with no tablet battery.
 
 No pen display supports wireless connectivity. You need at least one cable between your pen display and computer. Larger pen displays, at 16 inches or above, almost certainly need two cables: one for your computer and one for power.
+
+## Pointer lag
+
+<mark style="background-color:purple;">WINNER: Pen tablets</mark>
+
+All tablets introduce some pointer lag. In my observation, pen tablets introduce less lag than pen displays.
+
+Even with equal lag, a pen display makes the delay more noticeable. You see the pen tip and cursor together on one screen. Their close proximity makes the lag apparent. Learn more: [Pointer lag](../core/pointer-lag.md)
 
 ## Taking notes
 
