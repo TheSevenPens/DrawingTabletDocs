@@ -33,8 +33,9 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 #### OTD version
 
-* These instructions cover OTD version `v0.6.6.2`.
+* These instructions cover OTD version `v0.6.8.1`.
 * Use OTD version `v0.6.5` or later. Earlier versions do not support pressure or tilt on macOS.
+* Use OTD version `v0.6.8` or later if you have an Apple Silicon Mac. It is the first version with a native Apple Silicon build.
 
 #### macOS versions
 
@@ -43,11 +44,12 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 #### CPU architecture
 
-OTD runs on both Intel and Apple Silicon Macs, but there is only one macOS build and it is Intel-only (`osx-x64`). OTD does not ship a native Apple Silicon build currently but one is being developed.
+Starting with `v0.6.8`, OTD ships two macOS builds. Download the one that matches your Mac.
 
-* On an **Intel** Mac, the build runs natively.
-* On an **Apple Silicon** Mac (M1 and later), the build runs through **Rosetta 2**. If Rosetta 2 is not already installed, macOS prompts you to install it the first time you launch OTD. Accept the prompt.
-* **OTD for Native Apple Silicon is coming!** Eventually Apple will discontinue Rosetta. But do not worry, the OTD dev team has been preparing and plans to support Apple Silicon before Rosetta is discontinued.
+* On an **Apple Silicon** Mac (M1 and later), use the `osx-arm64` build. It runs natively. You no longer need Rosetta 2.
+* On an **Intel** Mac, use the `osx-x64` build.
+
+To check which kind of Mac you have, click the **Apple menu → About This Mac**. If the **Chip** line says **Apple M1**, **M2**, or later, you have Apple Silicon. If it shows a **Processor** line with **Intel**, you have an Intel Mac.
 
 ### Prerequisites
 
@@ -56,7 +58,7 @@ There are none. The macOS download is self-contained.
 {% hint style="info" %}
 Differences from installing OTD on Windows:
 
-* For macOS, you do **not** need to install the .NET Runtime. The macOS build bundles it. This is why the macOS download is much larger than the Windows one.
+* For macOS, you do **not** need to install the .NET Runtime. The macOS build bundles it (.NET 10 as of OTD `v0.6.8`). This is why the macOS download is much larger than the Windows one.
 * For macOS, there is no VMulti driver to install, and no Windows Ink plugin. On macOS, pressure and tilt work through the driver itself once OTD is running.
 {% endhint %}
 
@@ -79,8 +81,10 @@ Differences from installing OTD on Windows:
 
 ### STEP 1.3: Download OpenTabletDriver
 
-* Click this link to download [OpenTabletDriver 0.6.6.2 for macOS](https://github.com/OpenTabletDriver/OpenTabletDriver/releases/download/v0.6.6.2/OpenTabletDriver-0.6.6.2_osx-x64.tar.gz).
-* This downloads a file called `OpenTabletDriver-0.6.6.2_osx-x64.tar.gz` to your Downloads folder.
+* Click the link for your kind of Mac:
+  * **Apple Silicon:** [OpenTabletDriver 0.6.8.1 for macOS (Apple Silicon)](https://github.com/OpenTabletDriver/OpenTabletDriver/releases/download/v0.6.8.1/OpenTabletDriver-0.6.8.1_osx-arm64.tar.gz)
+  * **Intel:** [OpenTabletDriver 0.6.8.1 for macOS (Intel)](https://github.com/OpenTabletDriver/OpenTabletDriver/releases/download/v0.6.8.1/OpenTabletDriver-0.6.8.1_osx-x64.tar.gz)
+* This downloads a file called `OpenTabletDriver-0.6.8.1_osx-arm64.tar.gz` or `OpenTabletDriver-0.6.8.1_osx-x64.tar.gz` to your Downloads folder.
 * Double-click on the tar.gz file that was downloaded.
 * When extraction finishes, your **Downloads** folder will contain the extracted file called `OpenTabletDriver`.
 * Drag `OpenTabletDriver` into **Applications**.
