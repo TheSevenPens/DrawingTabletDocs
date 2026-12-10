@@ -30,13 +30,14 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 #### OTD version
 
-* These instructions cover OTD version `v0.6.6.2`.
+* These instructions cover OTD version `v0.6.8.1`.
+* Starting with `v0.6.8`, OTD requires the **.NET 10** Desktop Runtime. Earlier versions used .NET 8.
 
 #### Windows versions
 
 * These instructions are for Windows x64 systems only.
 * OTD does not support 32-bit versions of Windows.
-* OTD does **not** support Windows on ARM.
+* OTD now publishes a Windows on ARM build (`win-arm64`), but these instructions do **not** cover it.
 
 ## PHASE 1: Preparation
 
@@ -86,16 +87,20 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 * Close all applications.
 * In the `C:\OpenTabletDriver\VMulti.Driver` folder, right-click `install_hiddriver.bat`, then select **Run as Administrator**.
 
-### STEP 1.6: Install the .NET Runtime
+### STEP 1.6: Install the .NET 10 Desktop Runtime
 
 {% hint style="warning" %}
 OTD requires a specific version of the .NET Runtime to be installed on your computer. It will not work otherwise.
+
+Starting with OTD `v0.6.8`, that version is **.NET 10**. If you installed the .NET 8 runtime for an older version of OTD, you must still install .NET 10. You can leave .NET 8 installed. It does no harm.
 {% endhint %}
 
-* Open [https://opentabletdriver.net/Framework](https://opentabletdriver.net/Framework).
-  * It opens a page that lists different versions of the .NET framework for OTD to use.
-* Under **Windows**, click the link labeled **x64**.
-  * A download will start for `windowsdesktop-runtime-8.0.22-win-x64.exe`.
+* Open [https://dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
+  * The OTD site also links to it from [https://opentabletdriver.net/Framework](https://opentabletdriver.net/Framework).
+* Find the section called **.NET Desktop Runtime 10.0.x**, where `x` is the latest update number.
+  * Make sure it says **Desktop Runtime**. The plain **.NET Runtime** is not enough for the OTD app on Windows.
+* In that section, next to **Windows**, under **Installers**, click **x64**.
+  * A download will start for a file with a name like `windowsdesktop-runtime-10.0.16-win-x64.exe`.
 * Once the `.exe` file downloads, run it to install the .NET Runtime.
 
 ### STEP 1.7: Download OpenTabletDriver
@@ -103,11 +108,12 @@ OTD requires a specific version of the .NET Runtime to be installed on your comp
 * Open a browser and go to:
   * [https://github.com/OpenTabletDriver/OpenTabletDriver/releases/latest](https://github.com/OpenTabletDriver/OpenTabletDriver/releases/latest)
 * Scroll down to the **Assets** section.
-* Look for a file with a name like `OpenTabletDriver-0.6.6.2_win-x64.zip`.
+* Look for a file with a name like `OpenTabletDriver-0.6.8.1_win-x64.zip`.
+  * Do not pick the `win-arm64` file unless you have a Windows on ARM computer. These instructions do not cover that case.
 * Download that zip file.
 * Move the zip file into the `C:\OpenTabletDriver` folder.
 * Right-click the zip file, then select **Extract All**.
-  * This creates a folder with a name like `C:\OpenTabletDriver\OpenTabletDriver-0.6.6.2_win-x64`.
+  * This creates a folder with a name like `C:\OpenTabletDriver\OpenTabletDriver-0.6.8.1_win-x64`.
 
 ## PHASE 2: OTD basics and connecting to a tablet
 
@@ -119,7 +125,7 @@ Do **not** launch the OTD app with **Run as Administrator**. This will cause pro
 
 * In the `C:\OpenTabletDriver\OpenTabletDriver-n.n.n.n_win-x64` folder, launch `OpenTabletDriver.UX.Wpf.exe`.
   * This launches the OTD app. (Do not launch it as Administrator)
-* If you see a message that ".NET X Desktop Runtime X64 is not installed," follow its instructions. Then relaunch `OpenTabletDriver.UX.Wpf.exe`.
+* If you see a message that ".NET 10 Desktop Runtime X64 is not installed," follow its instructions, or go back to STEP 1.6. Then relaunch `OpenTabletDriver.UX.Wpf.exe`.
   * This message should not appear because you installed the .NET Runtime in a previous step.
 * The **OpenTabletDriver Guide** will automatically start.
 * Click the X in the upper-right corner to close the guide.
