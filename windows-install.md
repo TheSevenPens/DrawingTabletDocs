@@ -115,8 +115,12 @@ Download and install the runtime yourself:
 
 * Open [https://dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
   * The OTD site also links to it from [https://opentabletdriver.net/Framework](https://opentabletdriver.net/Framework).
+* There are several things listed on this page:
+  * .**NET Runtime** -> you don't need this and downloading it will not help
+  * **SDK** -> you don't need this and downloading it will not help
+  * **.NET Desktop Runtime** -> this is what you need
 * Find the section called **.NET Desktop Runtime 10.0.x**, where `x` is the latest update number.
-  * Make sure it says **Desktop Runtime**. The plain **.NET Runtime** is not enough for the OTD app on Windows.
+  * Make sure it says **Desktop Runtime**.&#x20;
 * In that section, next to **Windows**, under **Installers**, click **x64**.
   * A download will start for a file with a name like `windowsdesktop-runtime-10.0.16-win-x64.exe`.
 * Once the `.exe` file downloads, run it to install the .NET Runtime.
