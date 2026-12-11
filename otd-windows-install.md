@@ -297,6 +297,10 @@ I suggest that you install Krita and configure it to use Windows Ink.
 
 Try some basic drawing and see if everything is working.
 
+{% hint style="info" %}
+**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. If you do not like it, see [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
+{% endhint %}
+
 ### If Windows Pen Pointer does not work
 
 If you chose the Windows Pen Pointer setup and the pen does not move, or pressure does not work:
