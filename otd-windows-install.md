@@ -55,10 +55,9 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 #### Supported versions of Windows
 
-OTD `v0.6.8.1` needs the .NET 10 Desktop Runtime, so it can only be supported on versions of Windows that Microsoft supports for .NET 10.
+**OTD will work better, and be much easier to set up, if you use a recent version of Windows 11: version 24H2 or later.**
 
-* **Supported by Microsoft for .NET 10:** Windows 11 version 24H2 and later, plus some Enterprise, IoT, and LTSC editions of Windows 10 and of older Windows 11. See Microsoft's list: [.NET 10 supported operating systems](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md).
-* **Not on that list:** for example, Windows 10 Home and Pro, and Windows 11 Home and Pro older than version 24H2. OTD and .NET 10 may still install and run there, but that is not supported, and it may stop working.
+OTD will work on Windows 10, but it may be more complicated to set up.
 
 ### Two ways to set up OTD on Windows
 
@@ -67,7 +66,7 @@ For pressure and tilt to work on Windows, OTD needs a way to pass your pen's inp
 | Setup | Use it if you have | What you install |
 | --- | --- | --- |
 | **Windows Pen Pointer** (recommended) | Windows 11, version 24H2 or later, with recent updates installed | Only the **Windows Pen Pointer** plugin, from inside OTD |
-| **VMulti** (legacy) | Older versions of Windows that can still run OTD and the .NET 10 Desktop Runtime (see [Supported versions of Windows](#supported-versions-of-windows)) | The **VMulti** driver, plus the **Windows Ink** plugin from inside OTD |
+| **VMulti** (legacy) | Windows 10, or an older version of Windows 11 | The **VMulti** driver, plus the **Windows Ink** plugin from inside OTD |
 
 **Windows Pen Pointer** is a newer OTD plugin. It uses a feature built into Windows 11 to send your pen's position, pressure, tilt, and rotation straight to Windows. You do not need to install the separate VMulti driver, which makes OTD easier to set up and to uninstall. It also sends the pen's position more precisely than a screen pixel, which keeps lines smooth.
 
@@ -121,8 +120,8 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 | What **About Windows** shows | Your setup |
 | --- | --- |
 | Windows 11, Version **24H2**, **25H2**, **26H2**, or later | **Windows Pen Pointer**. First, open **Settings** > **Windows Update** and install all available updates. |
-| Windows 11, Version **21H2**, **22H2**, or **23H2** | Best: update Windows to version 24H2 or later, then use **Windows Pen Pointer**. Otherwise: **VMulti** (legacy path), if your system can run OTD and the .NET 10 Desktop Runtime. |
-| Windows 10 | **VMulti** (legacy path). Only if your system can run OTD and the .NET 10 Desktop Runtime. See [Supported versions of Windows](#supported-versions-of-windows). |
+| Windows 11, Version **21H2**, **22H2**, or **23H2** | Best: update Windows to version 24H2 or later, then use **Windows Pen Pointer**. Otherwise: **VMulti** (legacy path). |
+| Windows 10 | **VMulti** (legacy path). |
 
 {% hint style="success" %}
 **Windows Pen Pointer setup:** Skip STEP 1.5 and STEP 1.6. Go straight to STEP 1.7.
