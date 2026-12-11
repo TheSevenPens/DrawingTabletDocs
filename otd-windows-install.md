@@ -234,31 +234,33 @@ To keep things simple for now, I suggest that you always click **Apply** and the
 **If you close OTD without clicking Save, you lose your changes.**
 {% endhint %}
 
-### STEP 3.3: Install the output plugin
+### STEP 3.3: Install the plugin and set the output mode
 
-* In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
-* Install the plugin for your version of Windows:
-  * **Windows 11 version 24H2 or later:** click the **Windows Pen Pointer** plugin, then click **Install**.
-  * **Older versions of Windows:** click the **Windows Ink** plugin, then click **Install**.
-* The plugin will appear at the top of the plugin list.
-* Close the **Plugin Manager** window.
+Follow **only** the instructions for your version of Windows.
 
-{% hint style="info" %}
-Install only one of these two plugins. You do not need both.
+#### If you have Windows 11 version 24H2 or later
+
+1. In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
+2. Click the **Windows Pen Pointer** plugin, then click **Install**.
+3. Close the **Plugin Manager** window.
+4. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Pen Pointer**.
+5. Click **Apply**, then click **Save**.
+
+#### If you have an older version of Windows
+
+You should have already installed VMulti in STEP 1.5.
+
+1. In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
+2. Click the **Windows Ink** plugin, then click **Install**.
+3. Close the **Plugin Manager** window.
+4. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Ink Absolute Mode**.
+5. Click **Apply**, then click **Save**.
+
+{% hint style="danger" %}
+**Did you click Apply, and then Save?** If not, do it now. Your pen pressure will not work without **Apply**, and you will lose your changes without **Save**.
 {% endhint %}
 
-### STEP 3.4: Configure the output mode
-
-* At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to:
-  * **Windows 11 version 24H2 or later:** **Windows Pen Pointer**
-  * **Older versions of Windows:** **Windows Ink Absolute Mode**
-* Click **Apply**, then click **Save**.
-
-{% hint style="info" %}
-**Note:** You will only see these modes in the dropdown after you install the matching plugin in STEP 3.3.
-{% endhint %}
-
-### STEP 3.5: Configure the pen
+### STEP 3.4: Configure the pen
 
 Navigate to the **Pen Settings** tab.
 
@@ -274,7 +276,7 @@ Click **Apply**, then click **Save**.
 
 To change what the pen buttons do, see [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
 
-### STEP 3.6: Configure your drawing application to use Windows Ink
+### STEP 3.5: Configure your drawing application to use Windows Ink
 
 * The specific instructions vary by app.
 * See [Configure Windows Ink for apps](https://docs.sevenpens.com/drawtab/guides/platforms/windows/winink/winink-config-apps).
@@ -283,7 +285,7 @@ If pressure does not work in a particular app, check that app's own tablet or pr
 
 This step is the same for all versions of Windows.
 
-### STEP 3.7: Checkpoint
+### STEP 3.6: Checkpoint
 
 To test, I suggest that you install Krita and configure it to use Windows Ink. Then try some basic drawing.
 
@@ -306,9 +308,9 @@ If you are using Windows Pen Pointer and the pen does not move, or pressure does
 * **Check your Windows version again** with `winver` (see STEP 1.4). Windows Pen Pointer needs Windows 11 version 24H2 or later. The only tested configuration for these docs is Version 26H2 (OS Build 26300.10075).
 * **Install all Windows updates.** Open **Settings** > **Windows Update**, install everything available, and restart. Windows Pen Pointer needs a Windows feature that Microsoft added in 2026, so a PC that has not been updated in a while may not have it yet.
 * **Look for an error in OTD.** Open the **Console** tab in OTD and look for red error messages that mention `WinPenPointer` or `CreateSyntheticPointerDevice2`. An error that mentions `CreateSyntheticPointerDevice2` most likely means your copy of Windows does not have the feature yet. Update Windows, or switch to VMulti.
-* **Check that the Mode is set to Windows Pen Pointer** (STEP 3.4), and that you clicked **Apply**.
+* **Check that the Mode is set to Windows Pen Pointer** (STEP 3.3), and that you clicked **Apply**.
 
-If none of that helps, use **VMulti** instead: in OTD, open the **Plugin Manager** and uninstall **Windows Pen Pointer**. Then install [VMulti](otd-vmulti.md), and follow the instructions for older versions of Windows in STEP 3.3 and STEP 3.4.
+If none of that helps, use **VMulti** instead: in OTD, open the **Plugin Manager** and uninstall **Windows Pen Pointer**. Then install [VMulti](otd-vmulti.md), and follow the instructions for older versions of Windows in STEP 3.3.
 
 ## PHASE 4: Optional customization
 
