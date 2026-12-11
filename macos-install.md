@@ -4,10 +4,6 @@
 
 This document is for creatives who want to use OpenTabletDriver (OTD) on macOS and need features such as pressure sensitivity and tilt.
 
-{% hint style="warning" %}
-**This document is IN PROGRESS and going through some significant edits. You might encounter incomplete sections.**
-{% endhint %}
-
 ### Some expertise is required
 
 Using OTD for artwork is an advanced setup. Try this only if you are confident in your technical skills or can get someone to help you.
@@ -233,7 +229,7 @@ At this point, the checked items should work. The unchecked items may not work y
 If the pointer does not move:
 
 * **Check the tablet name.** If it is not shown at the bottom left of the OTD window, reconnect the tablet, then click **Tablets** > **Detect tablet**.
-* **Check both permissions.** See [If a permission looks granted but OTD still does not work](#if-a-permission-looks-granted-but-otd-still-does-not-work).
+* **Check both permissions.** See [If a permission looks granted but OTD still does not work](macos-install.md#if-a-permission-looks-granted-but-otd-still-does-not-work).
 * **Check for another tablet driver.** Make sure your manufacturer's driver is uninstalled (STEP 1.2).
 * **Look for an error.** Open the **Console** tab in OTD and look for red error messages.
 
