@@ -348,3 +348,4 @@ If you would rather see the normal mouse arrow, you can change a Windows setting
 * [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
 * [OpenTabletDriver application data directory](otd-app-data-directory.md)
+* [Notes on OpenTabletDriver](otd-notes.md)
