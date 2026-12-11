@@ -1,3 +1,6 @@
+# Redirects for pages that were moved or deleted.
+# GitBook can ignore a redirect that arrives in the same sync that deletes
+# its page. Editing this file makes GitBook read the redirects again.
 redirects:
   otd-uninstall: otd-windows-uninstall.md
   otd-notes: otd-limitations.md
