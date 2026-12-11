@@ -38,7 +38,7 @@ If Slimy Scylla is installed, you will see many filters whose names begin with *
 
 ![](.gitbook/assets/otd-plugin-slimyscylla-3.png)
 
-To use a filter, enable it, then click **Save**.
+To use a filter, enable it. Click **Apply** to test; click **Save** to keep the change.
 
 ## Position smoothing
 
@@ -56,7 +56,7 @@ This is what the configuration looks like:
 
 <figure><img src=".gitbook/assets/slimyscylla-config-1.png" alt=""><figcaption></figcaption></figure>
 
-To enable the filter, click **Enable Slimy Scylla ...** at the top, then click **Apply**.
+To enable the filter, click **Enable Slimy Scylla ...** at the top. Click **Apply** to test; click **Save** to keep the change.
 
 **Amount** = how much smoothing to apply, from 0.0 to 1.0. Start with 0.1.
 
