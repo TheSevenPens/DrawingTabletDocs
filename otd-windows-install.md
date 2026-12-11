@@ -351,12 +351,13 @@ If none of that helps, use the **VMulti** setup instead: in OTD, open the **Plug
 
 ### Display toggle
 
-To switch between monitors, you have two options:
+OTD does not have a built-in display toggle. To switch between monitors, use presets. Save one preset for each monitor, each mapping the tablet to a different monitor. Then switch between them:
 
-* **Switching presets** — Different presets can map the activate area differently.
-  * You can switch presents manually in the OTD app.
-  * OTD does not have a hotkey feature for switching presets. You could use the a tool like AutoHotKey (Windows-only) for switching presets.
-* The **Monitor toggle** plug-in - I have never used this plug-in, so I do not have instructions for it.
+* **In the OTD app**: load a different preset by hand.
+* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](otd-updates.md).
+* **With a keyboard shortcut**: OTD does not have its own global keyboard shortcuts. A separate tool such as AutoHotKey can be used for this.
+
+A plugin called **Monitor Toggle** has offered display switching in the past, but as of OTD `v0.6.8.1` it is not listed in the OTD Plugin Manager. See [https://opentabletdriver.net/Plugins](https://opentabletdriver.net/Plugins).
 
 ### Windows Ink hover cursor
 

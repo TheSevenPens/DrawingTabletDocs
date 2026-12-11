@@ -14,13 +14,14 @@ In comparison to manufacturer drivers:
 * Is missing some features you might expect
 * The UI is more complex
 * OTD supports drivers from multiple brands
-* OTD supports MANY tablet models 330+
+* OTD supports MANY tablet models: 360+ as of December 2026 (OTD `v0.6.8.1`). Check your exact model at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
 
 ## Basics
 
-* OTD is a "user-mode" driver. Think of this more as a companion app that you run when you need to use your tablet. You have to launch it and minimize the app. If you exit the app, you won't be able to use the driver.
+* OTD is a "user-mode" driver. Think of this more as a companion app that you run when you need to use your tablet. The part that does the work is a background program called the **daemon**. The daemon must stay running for your tablet to work.
+  * On Windows and macOS, when you launch the OTD app, it starts the daemon for you, and it stops the daemon when you exit the app. So in the normal setup, keep the app running and hide it (in the system tray on Windows, or in the menu bar on macOS). If you start the daemon yourself before the app, you can open and close the app freely.
 * OTD UI is more challenging to use
-* OTD only supports one tablet plugged in at one time.
+* OTD can use more than one tablet at the same time, starting with OTD `v0.6.0`. Not every combination of tablets has been tested.
 * You cannot mix and match OTD with manufacturer drivers. You must uninstall manufacturer drivers to use OTD.
 
 ## Installation
@@ -34,8 +35,11 @@ In comparison to manufacturer drivers:
 
 ## Tablet mapping to displays
 
-* OTD does not support precision mode
-* OTD does not support the display toggle - there is no hotkey or pen button that can switch between displays
+* **Precision mode:** OTD does not have a built-in precision mode. A plugin called **Precision Control** has offered one, but as of OTD `v0.6.8.1` it is not listed in the OTD Plugin Manager. See [https://opentabletdriver.net/Plugins](https://opentabletdriver.net/Plugins).
+* **Display toggle:** OTD does not have a built-in display toggle. Your options:
+  * Save a preset for each display, and set a pen or tablet button to load a preset (**Preset Binding**, starting with OTD `v0.6.6`).
+  * OTD does not have its own global keyboard shortcuts. A separate tool, such as AutoHotKey on Windows, can be used to switch presets with the keyboard.
+  * A plugin called **Monitor Toggle** has offered display switching, but as of OTD `v0.6.8.1` it is not listed in the OTD Plugin Manager. See [https://opentabletdriver.net/Plugins](https://opentabletdriver.net/Plugins).
 
 ## Pen tracking
 
@@ -59,5 +63,11 @@ In comparison to manufacturer drivers:
 
 ## Touch
 
-* OTD does not yet support TOUCH on tablets
+* OTD's standard output modes do not turn tablet touch into pointer movement or gestures.
+* On some tablets, touch may be handled by the operating system instead, or by a plugin with a limited touch mode. This depends on the exact model. Check [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
+
+## Wireless
+
+* OTD does not support tablets connected over Bluetooth. Connect the tablet with a USB cable.
+* OTD has partial support for tablets connected through a USB wireless dongle. Check your exact model at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
 
