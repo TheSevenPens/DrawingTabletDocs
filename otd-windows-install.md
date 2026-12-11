@@ -2,17 +2,7 @@
 
 ## Overview
 
-This document is for creatives who want to use OpenTabletDriver on Windows and need features such as pressure sensitivity and tilt.
-
-{% hint style="info" %}
-If you do not know about OpenTabletDriver or why you might use it, read [OpenTabletDriver](./).
-
-To uninstall it, see [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
-{% endhint %}
-
-{% hint style="info" %}
-What follows are the detailed steps I personally use to install OTD on Windows. This document **does not** replace the official OTD documentation: [https://opentabletdriver.net/Wiki](https://opentabletdriver.net/Wiki).
-{% endhint %}
+This document is for creatives who want to use OpenTabletDriver (OTD) on Windows and need features such as pressure sensitivity and tilt.
 
 ### Some expertise is required
 
@@ -20,25 +10,26 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 ### Get familiar with OpenTabletDriver
 
-**Use the OTD Discord to get help**
+#### What OTD is
 
-* Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
-* **DO** ask questions in the `#support-windows` channel.
-* **DO NOT** ask for support via DMs.
+If you do not know about OTD or why you might use it, read [OpenTabletDriver](./).
 
-**Your tablet manufacturer will not help with OTD**
+#### What OTD cannot do
 
-<mark style="color:red;">**Your tablet manufacturer WILL NOT help or support you in any way when you are using OpenTabletDriver instead of their own drivers.**</mark>
+OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
 
-**Know what OTD cannot do** - OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+#### Your drawing apps must use Windows Ink
 
-**Your drawing apps must use Windows Ink** - OTD on Windows only works with apps that use **Windows Ink**, not **WinTab**. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
+OTD on Windows only works with apps that use Windows Ink, not WinTab. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
 
-### Supported tablets
+#### Where to get help
 
-* OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
-* See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
-* In that list, your tablet may be marked as needing `Zadig WinUSB`. There are special requirements for that case. These instructions do **not** cover them.
+Use the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
+
+* **Do** ask questions in the `#support-windows` channel.
+* **Do not** ask for support via DMs.
+
+Your tablet manufacturer **will not** help you with OTD.
 
 ### Version information
 
@@ -67,6 +58,8 @@ OTD will work on Windows 10, but it may be more complicated to set up.
 ## PHASE 1: Preparation
 
 ### STEP 1.1: Verify that OTD supports your tablet
+
+OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
 
 * Find your tablet at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
   * Some tablets are listed by name, and some are listed by model number.
@@ -105,12 +98,6 @@ If you have an older version of Windows (Windows 10, or Windows 11 before versio
 If you have Windows 11 version 24H2 or later, skip this step.
 
 ### STEP 1.6: Install the .NET 10 Desktop Runtime
-
-{% hint style="warning" %}
-OTD requires a specific version of the .NET Runtime to be installed on your computer. It will not work otherwise.
-
-Starting with OTD `v0.6.8`, that version is **.NET 10**. If you installed the .NET 8 runtime for an older version of OTD, you must still install .NET 10. You can leave .NET 8 installed. It does no harm.
-{% endhint %}
 
 * Right-click the **Start** button, then select **Terminal**. On Windows 10, select **Windows PowerShell**.
 * Copy this command, paste it into the window, then press **Enter**:
@@ -260,9 +247,11 @@ You should have already installed VMulti in STEP 1.5.
 **Did you click Apply, and then Save?** If not, do it now. Your pen pressure will not work without **Apply**, and you will lose your changes without **Save**.
 {% endhint %}
 
-### STEP 3.4: Your pointer will look different
+### STEP 3.4: Your pointer will look different when you use the pen
 
-If you have Windows 11 version 24H2 or later, your pointer now looks like a small diamond when you use the pen. This is normal.
+If you are using the **Windows Pen Pointer** plugin, you will see the **Windows Ink hover cursor**, a small diamond, when you use the pen. This is normal.
+
+When you use your mouse, you will still see the normal mouse pointer.
 
 <figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
 
