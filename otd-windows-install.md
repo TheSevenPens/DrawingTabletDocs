@@ -189,11 +189,13 @@ This is an important thing to learn, because you will be doing it a lot.
 
 ### STEP 2.5: Checkpoint
 
-At this point, moving the pen on the tablet should move the mouse pointer.
+At this point, the checked items should work. The unchecked items will not work yet. We will cover them soon.
 
-Do not worry about which monitor the mouse is on. We will cover that soon.
-
-Pressure and tilt will not work right now. We will cover that soon.
+* [x] OTD detects your tablet
+* [x] Moving the pen on the tablet moves the mouse pointer
+* [ ] The mouse pointer is on the correct monitor
+* [ ] Pressure
+* [ ] Tilt
 
 ## PHASE 3: Configuring OTD to work with your tablet
 
