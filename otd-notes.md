@@ -36,7 +36,3 @@ As I've gotten a chance to use open tablet driver here are some notes I've colle
 ## **OpenTabletDriver on Windows**
 
 OTD on Windows only works with apps that use **Windows Ink**, not **WinTab**. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
-
-## Pen hover height
-
-OTD does not limit how high above the tablet your pen is detected, so the hover height may be greater than with your manufacturer's driver. See [Pen hover height with OpenTabletDriver](otd-hover-height.md).
