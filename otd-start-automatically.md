@@ -79,4 +79,3 @@ If the pointer does not move, check that OTD still has the **Input Monitoring** 
 * [OpenTabletDriver](./)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Install OpenTabletDriver on macOS](otd-macos-install.md)
-* [Notes on OpenTabletDriver](otd-notes.md)

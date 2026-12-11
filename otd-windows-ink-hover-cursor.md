@@ -77,4 +77,3 @@ If you had changed Windows' pen settings before, for example by turning off **Sh
 
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Windows PnP support for drawing tablets](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pnp-support)
-* [Notes on OpenTabletDriver](otd-notes.md)

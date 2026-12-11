@@ -104,5 +104,4 @@ See [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons) fo
 * [Install OpenTabletDriver on macOS](otd-macos-install.md)
 * [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons)
 * [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
-* [Notes on OpenTabletDriver](otd-notes.md)
 * [Windows Pen & Windows Ink settings](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pen-and-windows-ink-settings)

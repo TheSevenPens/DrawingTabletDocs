@@ -7,8 +7,6 @@ This document is for creatives who want to use OpenTabletDriver on Windows and n
 {% hint style="info" %}
 If you do not know about OpenTabletDriver or why you might use it, read [OpenTabletDriver](./).
 
-Familiarize yourself with [Notes on OpenTabletDriver](otd-notes.md).
-
 To uninstall it, see [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
 {% endhint %}
 
@@ -20,9 +18,25 @@ What follows are the detailed steps I personally use to install OTD on Windows. 
 
 Using OTD for artwork is an advanced setup. Try this only if you are confident in your technical skills or can get someone to help you.
 
+### Get familiar with OpenTabletDriver
+
+**Use the OTD Discord to get help**
+
+* Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
+* **DO** ask questions in the `#support-windows` channel.
+* **DO NOT** ask for support via DMs.
+
+**Your tablet manufacturer will not help with OTD**
+
+<mark style="color:red;">**Your tablet manufacturer WILL NOT help or support you in any way when you are using OpenTabletDriver instead of their own drivers.**</mark>
+
+**Know what OTD cannot do** - OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+
+**Your drawing apps must use Windows Ink** - OTD on Windows only works with apps that use **Windows Ink**, not **WinTab**. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
+
 ### Supported tablets
 
-* OTD supports 300+ tablets from different brands as of November 2025.
+* OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
 * See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
 * In that list, your tablet may be marked as needing `Zadig WinUSB`. There are special requirements for that case. These instructions do **not** cover them.
 
@@ -348,3 +362,4 @@ If you would rather see the normal mouse arrow, you can change a Windows setting
 * [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
 * [OpenTabletDriver application data directory](otd-app-data-directory.md)
+* [Limitations of OpenTabletDriver](otd-limitations.md)
