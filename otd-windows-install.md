@@ -285,11 +285,15 @@ This step is the same for all versions of Windows.
 
 ### STEP 3.7: Checkpoint
 
-At this point, you should be able to draw effectively with OTD. Pressure and tilt should work.
+To test, I suggest that you install Krita and configure it to use Windows Ink. Then try some basic drawing.
 
-I suggest that you install Krita and configure it to use Windows Ink.
+At this point, everything should work:
 
-Try some basic drawing and see if everything is working.
+* [x] OTD detects your tablet
+* [x] Moving the pen on the tablet moves the mouse pointer
+* [x] The mouse pointer is on the correct monitor
+* [x] Pressure
+* [x] Tilt
 
 {% hint style="info" %}
 **If you use Windows Pen Pointer, the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. You do not need to change anything. If you prefer the normal mouse arrow, [Windows Ink hover cursor](#windows-ink-hover-cursor) in PHASE 4 explains a change you can try.
