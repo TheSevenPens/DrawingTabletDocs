@@ -2,6 +2,7 @@
 
 * [OpenTabletDriver](README.md)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md "Install on Windows")
+* [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md "Windows Ink hover cursor")
 * [Uninstall OpenTabletDriver](otd-uninstall.md "Uninstall")
 * [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on MacOS")
 * [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")

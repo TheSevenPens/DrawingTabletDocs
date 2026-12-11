@@ -54,6 +54,8 @@ For pressure and tilt to work on Windows, OTD needs a way to pass your pen's inp
 
 {% hint style="info" %}
 **Why "with recent updates"?** The precise-position feature that Windows Pen Pointer needs on Windows 11 was added by Microsoft in 2026, for Windows 11 version 24H2 and later. Microsoft first released it to software developers in July 2026. Microsoft has not said exactly which monthly Windows update brought it to users, so the simplest rule is: make sure Windows Update has nothing left to install.
+
+**Confirmed working:** Windows 11 Pro, Version 26H2 (OS Build 26300.10075), with OTD `v0.6.8.1` and Windows Pen Pointer `v0.5.6`, and with VMulti not installed. If your build number is the same or higher, Windows Pen Pointer should work.
 {% endhint %}
 
 {% hint style="info" %}
@@ -95,7 +97,7 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 
 | What **About Windows** shows | Your setup |
 | --- | --- |
-| Windows 11, Version **24H2**, **25H2**, or later | **Windows Pen Pointer**. First, open **Settings** > **Windows Update** and install all available updates. |
+| Windows 11, Version **24H2**, **25H2**, **26H2**, or later | **Windows Pen Pointer**. First, open **Settings** > **Windows Update** and install all available updates. |
 | Windows 11, Version **21H2**, **22H2**, or **23H2** | **VMulti**. Or, update Windows to version 24H2 or later, then use **Windows Pen Pointer**. |
 | Windows 10 (any version) | **VMulti** |
 
@@ -295,11 +297,15 @@ I suggest that you install Krita and configure it to use Windows Ink.
 
 Try some basic drawing and see if everything is working.
 
+{% hint style="info" %}
+**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. If you do not like it, see [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
+{% endhint %}
+
 ### If Windows Pen Pointer does not work
 
 If you chose the Windows Pen Pointer setup and the pen does not move, or pressure does not work:
 
-* **Check your Windows version again** with `winver` (see STEP 1.4). Windows Pen Pointer needs Windows 11 version 24H2 or later.
+* **Check your Windows version again** with `winver` (see STEP 1.4). Windows Pen Pointer needs Windows 11 version 24H2 or later. It is confirmed to work on Version 26H2 (OS Build 26300.10075).
 * **Install all Windows updates.** Open **Settings** > **Windows Update**, install everything available, and restart. Windows Pen Pointer needs a Windows feature that Microsoft added in 2026, so a PC that has not been updated in a while may not have it yet.
 * **Look for an error in OTD.** Open the **Console** tab in OTD and look for red error messages that mention `WinPenPointer` or `CreateSyntheticPointerDevice2`. An error that mentions `CreateSyntheticPointerDevice2` most likely means your copy of Windows does not have the feature yet. Update Windows, or switch to the VMulti setup.
 * **Check that the Mode is set to Windows Pen Pointer** (STEP 3.4), and that you clicked **Apply**.
