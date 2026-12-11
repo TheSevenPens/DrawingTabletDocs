@@ -35,7 +35,7 @@ Plugins are add-ons you install from inside OTD. They get updated separately fro
 
 * **What it does:** It sends your pen's position, pressure, tilt, and rotation to Windows using a feature built into Windows itself. Before, you had to install a separate driver called VMulti to get pressure and tilt on Windows.
 * **What changed in November 2026:** On Windows 11, it now sends the pen's position more precisely than a single screen pixel, which keeps lines smooth. Before this, VMulti was the only way to get that precision.
-* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On Windows 10 and older versions of Windows 11, keep using VMulti.
+* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On other versions of Windows that can still run OTD and the .NET 10 Desktop Runtime, keep using VMulti. Windows Pen Pointer only replaces VMulti: you still need the .NET 10 Desktop Runtime.
 
 See [Install OpenTabletDriver on Windows](otd-windows-install.md) for which setup to use and how to set it up.
 
