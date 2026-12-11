@@ -4,3 +4,23 @@
 redirects:
   otd-uninstall: otd-windows-uninstall.md
   otd-notes: otd-limitations.md
+  # The groups in SUMMARY.md add a folder to each page's address.
+  # These keep the old addresses working.
+  otd-vs-manufacturer-drivers: otd-vs-manufacturer-drivers.md
+  otd-limitations: otd-limitations.md
+  otd-windows-install: otd-windows-install.md
+  otd-macos-install: otd-macos-install.md
+  otd-start-automatically: otd-start-automatically.md
+  otd-pen-buttons: otd-pen-buttons.md
+  otd-tablet-buttons: otd-tablet-buttons.md
+  pressure-curves-in-otd: pressure-curves-in-otd.md
+  otd-smoothing: otd-smoothing.md
+  otd-hover-height: otd-hover-height.md
+  otd-plugin-slimyscylla: otd-plugin-slimyscylla.md
+  otd-windows-ink-vs-wintab: otd-windows-ink-vs-wintab.md
+  otd-windows-ink-hover-cursor: otd-windows-ink-hover-cursor.md
+  otd-updates: otd-updates.md
+  otd-export-diagnostics: otd-export-diagnostics.md
+  otd-app-data-directory: otd-app-data-directory.md
+  otd-windows-uninstall: otd-windows-uninstall.md
+  otd-macos-uninstall: otd-macos-uninstall.md
