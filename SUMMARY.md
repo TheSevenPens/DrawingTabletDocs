@@ -2,7 +2,6 @@
 
 * [OpenTabletDriver](README.md)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md "Install on Windows")
-* [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md "Windows Ink hover cursor")
 * [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md "Uninstall on Windows")
 * [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on MacOS")
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md "Uninstall on MacOS")
@@ -19,3 +18,4 @@
 * [Slimy Scylla](otd-plugin-slimyscylla.md)
 * [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)
+* [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md "Windows Ink hover cursor")
