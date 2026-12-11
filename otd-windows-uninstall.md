@@ -41,6 +41,21 @@ stop-process -name OpenTabletDriver.Daemon
 * Navigate to the folder that contains VMulti.
 * Run **uninstall\_hiddriver.bat** as an administrator.
 
+## STEP 4: Remove the application data folder
+
+OTD keeps your settings, presets, plugins, and logs in a separate folder from the one you deleted in STEP 2. Removing it deletes them all.
+
+{% hint style="warning" %}
+If you might reinstall OTD later and want to keep your settings and plugins, skip this step.
+{% endhint %}
+
+* Make sure OTD is not running (see STEP 2).
+* Press **Windows key + R**, type `%localappdata%`, then press **Enter**.
+* A folder opens. Its path looks like `C:\Users\username\AppData\Local`.
+* Delete the `OpenTabletDriver` folder inside it.
+
+For more about this folder, see [OpenTabletDriver application data directory](otd-app-data-directory.md).
+
 ## Going back to your manufacturer driver
 
 If you want your manufacturer driver back, install it after removing OTD, then restart your computer.
@@ -51,4 +66,5 @@ If you want your manufacturer driver back, install it after removing OTD, then r
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md)
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
+* [OpenTabletDriver application data directory](otd-app-data-directory.md)
 * [Notes on OpenTabletDriver](otd-notes.md)
