@@ -67,11 +67,9 @@ The easiest way to see if this is how Windows is interacting with your tablet is
 
 On the desktop, your pointer normally looks like this when you use a mouse. It also looks like this when you install a tablet driver. However, when Windows uses the PnP driver, it appears as a small, fuzzy diamond. The official name for this cursor is the "Windows Ink hover cursor."
 
-<figure><img src="../../../.gitbook/assets/windows-pnp-support-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/mouse-vs-ink-16x9-actual-size-8x-blue-labeled.png" alt=""><figcaption></figcaption></figure>
 
 > **Note:** It is hard to capture this pointer onscreen. This image uses a phone camera.
-
-<img src="../../../.gitbook/assets/diag-windows-pnp-tablet-drivers-1.png" alt="" data-size="original">
 
 ### The Windows Ink hover cursor may not appear, even with PnP drivers
 
