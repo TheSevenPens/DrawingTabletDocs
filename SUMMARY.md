@@ -8,6 +8,7 @@
 * [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
 * [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
 * [Notes on OpenTabletDriver](otd-notes.md)
+* [Pen hover height with OpenTabletDriver](otd-hover-height.md "Pen hover height")
 * [OpenTabletDriver updates](otd-updates.md "Updates")
 * [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
 * [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")

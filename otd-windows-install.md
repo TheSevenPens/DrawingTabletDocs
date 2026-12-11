@@ -324,6 +324,8 @@ If none of that helps, use the **VMulti** setup instead: in OTD, open the **Plug
 
 **Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](otd-start-automatically.md).
 
+**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Pen hover height with OpenTabletDriver](otd-hover-height.md).
+
 ### Display toggle
 
 To switch between monitors, you have two options:
