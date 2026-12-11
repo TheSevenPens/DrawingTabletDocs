@@ -321,7 +321,7 @@ I suggest that you install Krita and configure it to use Windows Ink.
 Try some basic drawing and see if everything is working.
 
 {% hint style="info" %}
-**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. You do not need to change anything. If you prefer the normal mouse arrow, [Windows Ink hover cursor](#windows-ink-hover-cursor) in PHASE 4 explains how to get it back.
+**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. You do not need to change anything. If you prefer the normal mouse arrow, [Windows Ink hover cursor](#windows-ink-hover-cursor) in PHASE 4 explains a change you can try.
 {% endhint %}
 
 ### If Windows Pen Pointer does not work
@@ -365,7 +365,7 @@ This only applies to the **Windows Pen Pointer** setup.
 
 When you use the pen, Windows shows the **Windows Ink hover cursor**, a small, fuzzy diamond, instead of the normal mouse arrow. This is Windows' standard pointer for pens. It is harmless, and I recommend leaving it as it is.
 
-If you would rather see the normal mouse arrow, you can change a Windows setting. It takes a restart to apply, and you can undo it the same way. See [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
+If you would rather see the normal mouse arrow, you can try changing two Windows settings. The result depends on your configuration. Record your current settings first, so that you can put them back exactly. See [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
 
 ## Related topics
 
