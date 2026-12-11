@@ -35,11 +35,6 @@ As I've gotten a chance to use open tablet driver here are some notes I've colle
 
 ## **OpenTabletDriver on Windows**
 
-### **Running OTD as admin**
-
-* <mark style="color:red;">**DO NOT run OTD as administrator**</mark>.
-* OTD will not work correctly if you do.
-
 ### **Windows Ink & WinTab**
 
 * There are two Pen APIs in the Windows ecosystem: **WinTab** which is older, and **Windows Ink** which is newer.
