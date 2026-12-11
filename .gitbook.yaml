@@ -37,7 +37,7 @@ redirects:
   maintain-and-troubleshoot/otd-windows-uninstall: windows-uninstall.md
   maintain-and-troubleshoot/otd-macos-uninstall: macos-uninstall.md
   maintain-and-troubleshoot/otd-export-diagnostics: export-diagnostics.md
-  # "otd" was removed from the file names.
+  # "otd" was removed from the file names. These keep the old addresses working.
   maintain/otd-app-data-directory: app-data-directory.md
   troubleshoot/otd-export-diagnostics: export-diagnostics.md
   customize/otd-hover-height: hover-height.md
