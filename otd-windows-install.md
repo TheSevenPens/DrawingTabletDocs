@@ -112,6 +112,20 @@ OTD requires a specific version of the .NET Runtime to be installed on your comp
 Starting with OTD `v0.6.8`, that version is **.NET 10**. If you installed the .NET 8 runtime for an older version of OTD, you must still install .NET 10. You can leave .NET 8 installed. It does no harm.
 {% endhint %}
 
+* Right-click the **Start** button, then select **Terminal**. On Windows 10, select **Windows PowerShell**.
+* Copy this command, paste it into the window, then press **Enter**:
+
+```powershell
+winget install --id Microsoft.DotNet.DesktopRuntime.10 -e --source winget
+```
+
+* If Windows asks for permission to make changes, click **Yes**.
+* Wait for the message that says the installation was successful, then close the window.
+
+#### If the winget command does not work
+
+Download and install the runtime yourself:
+
 * Open [https://dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
   * The OTD site also links to it from [https://opentabletdriver.net/Framework](https://opentabletdriver.net/Framework).
 * Find the section called **.NET Desktop Runtime 10.0.x**, where `x` is the latest update number.
