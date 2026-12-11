@@ -9,7 +9,7 @@ If you do not know about OpenTabletDriver or why you might use it, read [OpenTab
 
 Familiarize yourself with [Notes on OpenTabletDriver](otd-notes.md).
 
-To uninstall it, see [Uninstall OpenTabletDriver](otd-uninstall.md).
+To uninstall it, see [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
 {% endhint %}
 
 {% hint style="info" %}
@@ -345,6 +345,6 @@ If you would rather see the normal mouse arrow, you can change a Windows setting
 
 ## Related topics
 
-* [Uninstall OpenTabletDriver](otd-uninstall.md) - There is no uninstaller. You remove OTD by hand.
+* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
 * [OpenTabletDriver application data directory](otd-app-data-directory.md)

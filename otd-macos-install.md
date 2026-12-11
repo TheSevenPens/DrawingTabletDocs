@@ -9,6 +9,8 @@ If you do not know about OpenTabletDriver or why you might use it, read [OpenTab
 
 Familiarize yourself with [Notes on OpenTabletDriver](otd-notes.md).
 
+To uninstall it, see [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md).
+
 For Windows instructions, see [Install OpenTabletDriver on Windows](otd-windows-install.md).
 {% endhint %}
 
@@ -292,12 +294,11 @@ Try some basic drawing in your app of choice and confirm that:
 
 ## Related topics
 
-* [Uninstall OpenTabletDriver](otd-uninstall.md) - There is no uninstaller. You remove OTD by hand.
+* [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [OpenTabletDriver](./)
 * [Notes on OpenTabletDriver](otd-notes.md)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
-* [Uninstall OpenTabletDriver](otd-uninstall.md)
 * [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md)
 * [Smoothing with OpenTabletDriver](otd-smoothing.md)
 * [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
