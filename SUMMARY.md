@@ -1,21 +1,36 @@
 # Table of contents
 
 * [OpenTabletDriver](README.md)
-* [Install OpenTabletDriver on Windows](otd-windows-install.md "Install on Windows")
-* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md "Uninstall on Windows")
-* [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on MacOS")
-* [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md "Uninstall on MacOS")
-* [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
-* [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
-* [Limitations of OpenTabletDriver](otd-limitations.md "Limitations")
-* [Pen hover height with OpenTabletDriver](otd-hover-height.md "Pen hover height")
-* [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)
-* [OpenTabletDriver updates](otd-updates.md "Updates")
-* [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
-* [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")
-* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Pen buttons")
-* [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md "Pressure curves")
-* [Slimy Scylla](otd-plugin-slimyscylla.md)
-* [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
+
+## Before you install
+
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)
+* [Limitations of OpenTabletDriver](otd-limitations.md "Limitations")
+
+## Install
+
+* [Install OpenTabletDriver on Windows](otd-windows-install.md "Install on Windows")
+* [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on macOS")
+* [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
+
+## Configure
+
+* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Pen buttons")
+* [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")
+* [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md "Pressure curves")
+* [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
+* [Pen hover height with OpenTabletDriver](otd-hover-height.md "Pen hover height")
+* [Slimy Scylla](otd-plugin-slimyscylla.md)
+
+## Windows Ink
+
+* [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)
 * [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md "Windows Ink hover cursor")
+
+## Maintain and troubleshoot
+
+* [OpenTabletDriver updates](otd-updates.md "Updates")
+* [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
+* [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
+* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md "Uninstall on Windows")
+* [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md "Uninstall on macOS")
