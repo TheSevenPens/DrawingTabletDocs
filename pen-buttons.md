@@ -1,4 +1,4 @@
-# Customize pen buttons with OpenTabletDriver
+# Customize pen buttons
 
 ## Overview
 
@@ -6,12 +6,12 @@ This document explains how to change what the pen's buttons do when you use OTD 
 
 ## MacOS and Windows behave differently
 
-Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup uses either the **Windows Pen Pointer** plugin or the **Windows Ink** plugin (see [Install OpenTabletDriver on Windows](otd-windows-install.md)). Both limit what you can do with the pen buttons. On macOS, neither plugin is needed, and there are more options for configuration.
+Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup uses either the **Windows Pen Pointer** plugin or the **Windows Ink** plugin (see [Install OpenTabletDriver on Windows](windows-install.md)). Both limit what you can do with the pen buttons. On macOS, neither plugin is needed, and there are more options for configuration.
 
 {% hint style="info" %}
 For general information about pen buttons, such as how many a pen has and what people usually assign to them, see [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons).
 
-For the buttons on the tablet itself, see [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md).
+For the buttons on the tablet itself, see [Customize tablet buttons](tablet-buttons.md).
 {% endhint %}
 
 ## Notes
@@ -54,7 +54,7 @@ The pen tip and the eraser end each send a left-click.
 
 `Mouse Button Binding` and `Mouse Scroll Binding` are available on macOS. Use the **Advanced Binding Editor** to choose one.
 
-Starting with OTD `v0.6.8`, `Mouse Scroll Binding` has an **Invert** setting that reverses the scroll direction. If you assign a mouse action and notice unstable input, as the [macOS install guide](otd-macos-install.md) warns can happen, set the button back to `Adaptive Binding` or to a keyboard shortcut.
+Starting with OTD `v0.6.8`, `Mouse Scroll Binding` has an **Invert** setting that reverses the scroll direction. If you assign a mouse action and notice unstable input, as the [macOS install guide](macos-install.md) warns can happen, set the button back to `Adaptive Binding` or to a keyboard shortcut.
 
 ### Windows Ink binding (eraser on a button)
 
@@ -100,8 +100,8 @@ See [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons) fo
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)
 * [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons)
-* [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
+* [Customize tablet buttons](tablet-buttons.md)
 * [Windows Pen & Windows Ink settings](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pen-and-windows-ink-settings)

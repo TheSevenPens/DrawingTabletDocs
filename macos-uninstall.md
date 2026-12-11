@@ -7,9 +7,9 @@ This document covers removing OpenTabletDriver (OTD) from macOS.
 {% hint style="info" %}
 For information on OpenTabletDriver: [OpenTabletDriver](./)
 
-To install OTD, see [Install OpenTabletDriver on macOS](otd-macos-install.md).
+To install OTD, see [Install OpenTabletDriver on macOS](macos-install.md).
 
-For Windows, see [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
+For Windows, see [Uninstall OpenTabletDriver on Windows](windows-uninstall.md).
 {% endhint %}
 
 {% hint style="info" %}
@@ -42,7 +42,7 @@ If you might reinstall OTD later and want to keep your settings and plugins, ski
 * Drag the `OpenTabletDriver` folder to the Trash.
 * Do the same for the `OpenTabletDriver` folder in `~/Library/Caches`.
 
-For more about the application data folder, see [OpenTabletDriver application data directory](otd-app-data-directory.md).
+For more about the application data folder, see [OpenTabletDriver application data directory](app-data-directory.md).
 
 ## STEP 4: Remove the permissions
 
@@ -58,7 +58,7 @@ If you want your manufacturer driver back, install it after removing OTD, then r
 ## Related topics
 
 * [OpenTabletDriver](./)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
-* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md)
-* [Start OpenTabletDriver automatically](otd-start-automatically.md)
-* [OpenTabletDriver application data directory](otd-app-data-directory.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)
+* [Uninstall OpenTabletDriver on Windows](windows-uninstall.md)
+* [Start OpenTabletDriver automatically](auto-start.md)
+* [OpenTabletDriver application data directory](app-data-directory.md)

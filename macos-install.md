@@ -20,7 +20,7 @@ If you do not know about OTD or why you might use it, read [OpenTabletDriver](./
 
 #### What OTD cannot do
 
-OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](limitations.md).
 
 #### Where to get help
 
@@ -298,7 +298,7 @@ Click **Apply**, then click **Save**.
 **Note:** Assigning pen buttons to mouse actions, such as left-click, right-click, or middle-click, may cause unstable input.
 {% endhint %}
 
-To change what the pen buttons do, for example to assign a keyboard shortcut, see [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
+To change what the pen buttons do, for example to assign a keyboard shortcut, see [Customize pen buttons](pen-buttons.md).
 
 ### STEP 3.4: Configure your drawing application
 
@@ -321,17 +321,17 @@ At this point, everything should work:
 
 ## PHASE 4: Optional customization
 
-**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md)
+**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves.md)
 
-**Smoothing** - [Customize smoothing with OpenTabletDriver](otd-smoothing.md)
+**Smoothing** - [Customize smoothing](smoothing.md)
 
-**Tablet buttons** - [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
+**Tablet buttons** - [Customize tablet buttons](tablet-buttons.md)
 
-**Pen buttons** - [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md)
+**Pen buttons** - [Customize pen buttons](pen-buttons.md)
 
-**Start OpenTabletDriver when you log in** - See [Start OpenTabletDriver automatically](otd-start-automatically.md)
+**Start OpenTabletDriver when you log in** - See [Start OpenTabletDriver automatically](auto-start.md)
 
-**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height with OpenTabletDriver](otd-hover-height.md).
+**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](hover-height.md).
 
 ### Display toggle
 
@@ -339,17 +339,17 @@ OTD does not have a built-in display toggle. To switch between monitors, use pre
 
 * **From the menu bar**: click the OTD icon in the macOS menu bar, then select a preset. You do not need to open the OTD window.
 * **In the OTD app**: go to **File** > **Presets** and select a preset.
-* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](otd-updates.md).
+* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](updates.md).
 
 ## Related topics
 
-* [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
+* [Uninstall OpenTabletDriver on macOS](macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [OpenTabletDriver](./)
-* [Limitations of OpenTabletDriver](otd-limitations.md)
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Start OpenTabletDriver automatically](otd-start-automatically.md)
-* [OpenTabletDriver application data directory](otd-app-data-directory.md)
-* [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md)
-* [Customize smoothing with OpenTabletDriver](otd-smoothing.md)
-* [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
-* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md)
+* [Limitations of OpenTabletDriver](limitations.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Start OpenTabletDriver automatically](auto-start.md)
+* [OpenTabletDriver application data directory](app-data-directory.md)
+* [Customize pressure curves](pressure-curves.md)
+* [Customize smoothing](smoothing.md)
+* [Customize tablet buttons](tablet-buttons.md)
+* [Customize pen buttons](pen-buttons.md)

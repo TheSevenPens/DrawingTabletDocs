@@ -20,7 +20,7 @@ OTD versions look like `v0.6.8.1`.
 If you only read one part of this page, read this.
 
 * **The latest version is `v0.6.8.1`** (October 2026).
-* **Windows users must install a new version of .NET** (.NET 10) to run OTD `v0.6.8` or later. See [Install OpenTabletDriver on Windows](otd-windows-install.md).
+* **Windows users must install a new version of .NET** (.NET 10) to run OTD `v0.6.8` or later. See [Install OpenTabletDriver on Windows](windows-install.md).
 * **Mac users get pressure and tilt.** This started with `v0.6.5`. Before that, OTD on a Mac could not do pressure.
 * **Apple Silicon Macs (M1 and later) get their own download** starting with `v0.6.8`. You no longer need Rosetta.
 * **Wheels and dials on many tablets now work**, starting with `v0.6.7`.
@@ -37,7 +37,7 @@ Plugins are add-ons you install from inside OTD. They get updated separately fro
 * **What changed in November 2026:** On Windows 11, it now sends the pen's position more precisely than a single screen pixel, which keeps lines smooth. Before this, VMulti was the only way to get that precision.
 * **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On older versions of Windows, keep using VMulti.
 
-See [Install OpenTabletDriver on Windows](otd-windows-install.md) for which setup to use and how to set it up.
+See [Install OpenTabletDriver on Windows](windows-install.md) for which setup to use and how to set it up.
 
 ## Updates by version
 
@@ -56,7 +56,7 @@ A small fix-up release, one day after `v0.6.8`.
 * **Windows: needs .NET 10.** OTD is built on a Microsoft component called .NET, which must be installed on your PC. OTD now uses .NET 10 instead of .NET 8, because Microsoft is ending support for .NET 8. If you are upgrading from an older OTD, you must install the .NET 10 Desktop Runtime, or OTD will not start. Mac users do not need to do anything, because the Mac download includes .NET.
 * **Native Apple Silicon support.** There is now a separate download for Macs with Apple M-series chips (`osx-arm64`). Before, those Macs had to run OTD through Rosetta, Apple's translation tool. Intel Macs keep using the `osx-x64` download.
 * **Windows on ARM download.** There is now a download for Windows PCs with ARM processors (`win-arm64`). The setup guides on this site do not cover it yet.
-* **Pen rotation.** OTD can now read the rotation of the pen (twisting it in your fingers) on pens and tablets that support it. There is a new **Disable Rotation** option in **Pen Settings** if you do not want it. Whether your apps receive the rotation depends on your output mode. See [Limitations of OpenTabletDriver](otd-limitations.md) for details.
+* **Pen rotation.** OTD can now read the rotation of the pen (twisting it in your fingers) on pens and tablets that support it. There is a new **Disable Rotation** option in **Pen Settings** if you do not want it. Whether your apps receive the rotation depends on your output mode. See [Limitations of OpenTabletDriver](limitations.md) for details.
 
 **Other improvements**
 
@@ -108,7 +108,7 @@ An update after more than half a year of work.
 
 **Big changes**
 
-* **Adaptive Binding.** This is the new default setting for the pen tip, eraser, and pen buttons. It automatically does the right thing for the output mode you choose, so most people do not need to change anything. See [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
+* **Adaptive Binding.** This is the new default setting for the pen tip, eraser, and pen buttons. It automatically does the right thing for the output mode you choose, so most people do not need to change anything. See [Customize pen buttons](pen-buttons.md).
 * **Turn off pressure or tilt.** You can now switch off pressure or tilt for a tablet in **Pen Settings**, for example if an app misbehaves with them.
 * **Switch presets with a button.** You can set a pen or tablet button to load one of your saved presets.
 * **Tilt fix for many Huion, Gaomon, and Artisul tablets** whose tilt was reversed.
@@ -131,7 +131,7 @@ An update after more than half a year of work.
 
 **Big changes**
 
-* **Pressure and tilt on Mac.** For the first time, OTD on a Mac sends pressure and tilt to drawing apps. This made OTD a real option for artists on a Mac. See [Install OpenTabletDriver on macOS](otd-macos-install.md).
+* **Pressure and tilt on Mac.** For the first time, OTD on a Mac sends pressure and tilt to drawing apps. This made OTD a real option for artists on a Mac. See [Install OpenTabletDriver on macOS](macos-install.md).
 * **Windows: needed .NET 8.** OTD moved from .NET 6 to .NET 8. (`v0.6.8` later moved it again, to .NET 10.)
 * **Better tablet detection**, especially for tablets that show up to the computer as several devices at once.
 * **About 24 more tablets**, including the Huion Kamvas Pro 16 (4K), Wacom CTH-300, and several XP-Pen models.
@@ -144,7 +144,7 @@ An update after more than half a year of work.
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
-* [Limitations of OpenTabletDriver](otd-limitations.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)
+* [Limitations of OpenTabletDriver](limitations.md)
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)

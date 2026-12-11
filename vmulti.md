@@ -7,7 +7,7 @@ VMulti is a driver that OpenTabletDriver (OTD) needs on older versions of Window
 If you have Windows 11 version 24H2 or later, you do not need VMulti.
 
 {% hint style="info" %}
-This is STEP 1.5 of [Install OpenTabletDriver on Windows](otd-windows-install.md). The instructions below use the `C:\OpenTabletDriver` folder you created there. When you finish, go back and continue with STEP 1.6.
+This is STEP 1.5 of [Install OpenTabletDriver on Windows](windows-install.md). The instructions below use the `C:\OpenTabletDriver` folder you created there. When you finish, go back and continue with STEP 1.6.
 {% endhint %}
 
 ## STEP 1: Download VMulti
@@ -29,9 +29,9 @@ This is STEP 1.5 of [Install OpenTabletDriver on Windows](otd-windows-install.md
 
 ## Uninstalling VMulti
 
-See [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
+See [Uninstall OpenTabletDriver on Windows](windows-uninstall.md).
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Windows Ink versus WinTab](windows-ink-vs-wintab.md)

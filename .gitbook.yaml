@@ -2,38 +2,59 @@
 # GitBook can ignore a redirect that arrives in the same sync that deletes
 # its page. Editing this file makes GitBook read the redirects again.
 redirects:
-  otd-uninstall: otd-windows-uninstall.md
-  otd-notes: otd-limitations.md
+  otd-uninstall: windows-uninstall.md
+  otd-notes: limitations.md
   # The groups in SUMMARY.md add a folder to each page's address.
   # These keep the old addresses working.
   otd-vs-manufacturer-drivers: otd-vs-manufacturer-drivers.md
-  otd-limitations: otd-limitations.md
-  otd-windows-install: otd-windows-install.md
-  otd-macos-install: otd-macos-install.md
-  otd-start-automatically: otd-start-automatically.md
-  otd-pen-buttons: otd-pen-buttons.md
-  otd-tablet-buttons: otd-tablet-buttons.md
-  pressure-curves-in-otd: pressure-curves-in-otd.md
-  otd-smoothing: otd-smoothing.md
-  otd-hover-height: otd-hover-height.md
-  otd-plugin-slimyscylla: otd-plugin-slimyscylla.md
-  otd-windows-ink-vs-wintab: otd-windows-ink-vs-wintab.md
-  otd-windows-ink-hover-cursor: otd-windows-ink-hover-cursor.md
-  otd-updates: otd-updates.md
-  otd-export-diagnostics: otd-export-diagnostics.md
-  otd-app-data-directory: otd-app-data-directory.md
-  otd-windows-uninstall: otd-windows-uninstall.md
-  otd-macos-uninstall: otd-macos-uninstall.md
+  otd-limitations: limitations.md
+  otd-windows-install: windows-install.md
+  otd-macos-install: macos-install.md
+  otd-start-automatically: auto-start.md
+  otd-pen-buttons: pen-buttons.md
+  otd-tablet-buttons: tablet-buttons.md
+  pressure-curves-in-otd: pressure-curves.md
+  otd-smoothing: smoothing.md
+  otd-hover-height: hover-height.md
+  otd-plugin-slimyscylla: plugin-slimyscylla.md
+  otd-windows-ink-vs-wintab: windows-ink-vs-wintab.md
+  otd-windows-ink-hover-cursor: windows-ink-hover-cursor.md
+  otd-updates: updates.md
+  otd-export-diagnostics: export-diagnostics.md
+  otd-app-data-directory: app-data-directory.md
+  otd-windows-uninstall: windows-uninstall.md
+  otd-macos-uninstall: macos-uninstall.md
   # The "Configure" group was renamed to "Customize".
-  configure/otd-tablet-buttons: otd-tablet-buttons.md
-  configure/otd-pen-buttons: otd-pen-buttons.md
-  configure/pressure-curves-in-otd: pressure-curves-in-otd.md
-  configure/otd-smoothing: otd-smoothing.md
-  configure/otd-hover-height: otd-hover-height.md
-  configure/otd-plugin-slimyscylla: otd-plugin-slimyscylla.md
+  configure/otd-tablet-buttons: tablet-buttons.md
+  configure/otd-pen-buttons: pen-buttons.md
+  configure/pressure-curves-in-otd: pressure-curves.md
+  configure/otd-smoothing: smoothing.md
+  configure/otd-hover-height: hover-height.md
+  configure/otd-plugin-slimyscylla: plugin-slimyscylla.md
   # The "Maintain and troubleshoot" group was split in two.
-  maintain-and-troubleshoot/otd-updates: otd-updates.md
-  maintain-and-troubleshoot/otd-app-data-directory: otd-app-data-directory.md
-  maintain-and-troubleshoot/otd-windows-uninstall: otd-windows-uninstall.md
-  maintain-and-troubleshoot/otd-macos-uninstall: otd-macos-uninstall.md
-  maintain-and-troubleshoot/otd-export-diagnostics: otd-export-diagnostics.md
+  maintain-and-troubleshoot/otd-updates: updates.md
+  maintain-and-troubleshoot/otd-app-data-directory: app-data-directory.md
+  maintain-and-troubleshoot/otd-windows-uninstall: windows-uninstall.md
+  maintain-and-troubleshoot/otd-macos-uninstall: macos-uninstall.md
+  maintain-and-troubleshoot/otd-export-diagnostics: export-diagnostics.md
+  # "otd" was removed from the file names.
+  maintain/otd-app-data-directory: app-data-directory.md
+  troubleshoot/otd-export-diagnostics: export-diagnostics.md
+  customize/otd-hover-height: hover-height.md
+  before-you-install/otd-limitations: limitations.md
+  install/otd-macos-install: macos-install.md
+  maintain/otd-macos-uninstall: macos-uninstall.md
+  customize/otd-pen-buttons: pen-buttons.md
+  customize/otd-plugin-slimyscylla: plugin-slimyscylla.md
+  customize/otd-smoothing: smoothing.md
+  install/otd-start-automatically: auto-start.md
+  customize/otd-tablet-buttons: tablet-buttons.md
+  maintain/otd-updates: updates.md
+  windows-ink/otd-vmulti: vmulti.md
+  windows-ink/otd-windows-ink-hover-cursor: windows-ink-hover-cursor.md
+  windows-ink/otd-windows-ink-vs-wintab: windows-ink-vs-wintab.md
+  install/otd-windows-install: windows-install.md
+  troubleshoot/otd-windows-pen-pointer-troubleshooting: windows-pen-pointer-troubleshooting.md
+  windows-ink/otd-windows-tech-notes: windows-tech-notes.md
+  maintain/otd-windows-uninstall: windows-uninstall.md
+  customize/pressure-curves-in-otd: pressure-curves.md

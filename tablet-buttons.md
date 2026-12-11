@@ -1,4 +1,4 @@
-# Customize tablet buttons with OpenTabletDriver
+# Customize tablet buttons
 
 * Open the **Auxiliary Settings** tab.
 * Each button shows up as an **Auxiliary Binding**.
