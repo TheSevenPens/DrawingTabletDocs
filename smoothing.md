@@ -14,7 +14,7 @@ There are two ways to introduce smoothing:
 
 ## Installing the Slimy Scylla plug-in
 
-Instructions for installing Slimy Scylla are here: [Slimy Scylla](otd-plugin-slimyscylla.md)
+Instructions for installing Slimy Scylla are here: [Slimy Scylla](plugin-slimyscylla.md)
 
 ## Position smoothing
 

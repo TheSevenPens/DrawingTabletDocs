@@ -43,5 +43,5 @@ macOS hides the `Library` folder, so you will not see it by browsing in Finder.
 
 ## Related topics
 
-* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md)
-* [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md)
+* [Uninstall OpenTabletDriver on Windows](windows-uninstall.md)
+* [Uninstall OpenTabletDriver on macOS](macos-uninstall.md)

@@ -11,8 +11,8 @@ This document covers Windows and macOS. Pick the section for your operating syst
 
 Installation instructions are separate:
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)
 {% endhint %}
 
 ## Windows
@@ -52,7 +52,7 @@ On macOS, you add OTD to **Login Items**. Anything listed there opens when you l
 
 OTD now starts each time you log in.
 
-The OTD window may open when you log in. You can close it, and OTD keeps running. Do not quit OTD. See [Understanding the OTD app on macOS](otd-macos-install.md#step-2.4-understanding-the-otd-app-on-macos).
+The OTD window may open when you log in. You can close it, and OTD keeps running. Do not quit OTD. See [Understanding the OTD app on macOS](macos-install.md#step-2.4-understanding-the-otd-app-on-macos).
 
 ### Confirming it worked on macOS
 
@@ -60,7 +60,7 @@ The OTD window may open when you log in. You can close it, and OTD keeps running
 * Move your pen on the tablet. The pointer should move.
 
 {% hint style="info" %}
-If the pointer does not move, check that OTD still has the **Input Monitoring** and **Accessibility** permissions. See [Install OpenTabletDriver on macOS](otd-macos-install.md) for those steps, including what to do when a permission looks granted but is not in effect.
+If the pointer does not move, check that OTD still has the **Input Monitoring** and **Accessibility** permissions. See [Install OpenTabletDriver on macOS](macos-install.md) for those steps, including what to do when a permission looks granted but is not in effect.
 {% endhint %}
 
 ## Stopping OTD from starting automatically
@@ -79,5 +79,5 @@ If the pointer does not move, check that OTD still has the **Input Monitoring** 
 ## Related topics
 
 * [OpenTabletDriver](./)
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)

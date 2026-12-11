@@ -122,5 +122,5 @@ Windows' own pen settings, such as **Show visual effects** in **Settings** > **B
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
 * [Windows PnP support for drawing tablets](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pnp-support)

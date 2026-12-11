@@ -2,7 +2,7 @@
 
 ## Overview
 
-This page has extra technical details about the **Windows Pen Pointer** plugin. You do not need any of this to install or use OpenTabletDriver (OTD). For the instructions, see [Install OpenTabletDriver on Windows](otd-windows-install.md).
+This page has extra technical details about the **Windows Pen Pointer** plugin. You do not need any of this to install or use OpenTabletDriver (OTD). For the instructions, see [Install OpenTabletDriver on Windows](windows-install.md).
 
 ## Why Windows Pen Pointer needs recent Windows updates
 
@@ -10,7 +10,7 @@ The precise-position feature that Windows Pen Pointer needs on Windows 11 was ad
 
 ## Tested configuration
 
-Windows 11 Pro, Version 26H2 (OS Build 26300.10075), with OTD `v0.6.8.1` and Windows Pen Pointer `v0.5.6`, and with VMulti not installed. This is the only combination tested for these docs. Other builds may work, but they have not been tested. If Windows Pen Pointer does not work for you, see [Troubleshoot Windows Pen Pointer](otd-windows-pen-pointer-troubleshooting.md).
+Windows 11 Pro, Version 26H2 (OS Build 26300.10075), with OTD `v0.6.8.1` and Windows Pen Pointer `v0.5.6`, and with VMulti not installed. This is the only combination tested for these docs. Other builds may work, but they have not been tested. If Windows Pen Pointer does not work for you, see [Troubleshoot Windows Pen Pointer](windows-pen-pointer-troubleshooting.md).
 
 ## Pressure range
 
@@ -18,6 +18,6 @@ Windows Pen Pointer reports pressure to Windows as a value from 0 to 1024. That 
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)
-* [OpenTabletDriver updates](otd-updates.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Windows Ink versus WinTab](windows-ink-vs-wintab.md)
+* [OpenTabletDriver updates](updates.md)

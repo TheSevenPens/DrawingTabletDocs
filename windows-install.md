@@ -16,11 +16,11 @@ If you do not know about OTD or why you might use it, read [OpenTabletDriver](./
 
 #### What OTD cannot do
 
-OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](limitations.md).
 
 #### Your drawing apps must use Windows Ink
 
-OTD on Windows only works with apps that use Windows Ink, not WinTab. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
+OTD on Windows only works with apps that use Windows Ink, not WinTab. See [Windows Ink versus WinTab](windows-ink-vs-wintab.md).
 
 #### Where to get help
 
@@ -93,7 +93,7 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 
 ### STEP 1.5: Install VMulti if needed
 
-If you have an older version of Windows (Windows 10, or Windows 11 before version 24H2), you must install VMulti. Follow the instructions here: [VMulti](otd-vmulti.md).
+If you have an older version of Windows (Windows 10, or Windows 11 before version 24H2), you must install VMulti. Follow the instructions here: [VMulti](vmulti.md).
 
 If you have Windows 11 version 24H2 or later, skip this step.
 
@@ -255,7 +255,7 @@ When you use your mouse, you will still see the normal mouse pointer.
 
 <figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
 
-If you do not like it, see [how to switch back to the normal mouse pointer](otd-windows-ink-hover-cursor.md#switch-back-to-the-normal-mouse-pointer).
+If you do not like it, see [how to switch back to the normal mouse pointer](windows-ink-hover-cursor.md#switch-back-to-the-normal-mouse-pointer).
 
 ### STEP 3.5: Configure the pen
 
@@ -271,7 +271,7 @@ Click **Apply**, then click **Save**.
 
 **Note:** Assigning pen buttons to mouse actions, such as left-click, right-click, or middle-click, may cause problems. So I do not recommend it.
 
-To change what the pen buttons do, see [Customize pen buttons](otd-pen-buttons.md).
+To change what the pen buttons do, see [Customize pen buttons](pen-buttons.md).
 
 ### STEP 3.6: Configure your drawing application to use Windows Ink
 
@@ -294,36 +294,36 @@ At this point, everything should work:
 * [x] Pressure
 * [x] Tilt
 
-If you are using Windows Pen Pointer and something does not work, see [Troubleshoot Windows Pen Pointer](otd-windows-pen-pointer-troubleshooting.md).
+If you are using Windows Pen Pointer and something does not work, see [Troubleshoot Windows Pen Pointer](windows-pen-pointer-troubleshooting.md).
 
 ## PHASE 4: Optional customization
 
-**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves-in-otd.md)
+**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves.md)
 
-**Smoothing** - [Customize smoothing](otd-smoothing.md)
+**Smoothing** - [Customize smoothing](smoothing.md)
 
-**Tablet buttons** - [Customize tablet buttons](otd-tablet-buttons.md)
+**Tablet buttons** - [Customize tablet buttons](tablet-buttons.md)
 
-**Pen buttons** - [Customize pen buttons](otd-pen-buttons.md)
+**Pen buttons** - [Customize pen buttons](pen-buttons.md)
 
-**Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](otd-start-automatically.md).
+**Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](start-automatically.md).
 
-**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](otd-hover-height.md).
+**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](hover-height.md).
 
 ### Display toggle
 
 OTD does not have a built-in display toggle. To switch between monitors, use presets. Save one preset for each monitor, each mapping the tablet to a different monitor. Then switch between them:
 
 * **In the OTD app**: load a different preset by hand.
-* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](otd-updates.md).
+* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](updates.md).
 * **With a keyboard shortcut**: OTD does not have its own global keyboard shortcuts. A separate tool such as AutoHotKey can be used for this.
 
 A plugin called **Monitor Toggle** has offered display switching in the past, but as of OTD `v0.6.8.1` it is not listed in the OTD Plugin Manager. See [https://opentabletdriver.net/Plugins](https://opentabletdriver.net/Plugins).
 
 ## Related topics
 
-* [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
-* [Start OpenTabletDriver automatically](otd-start-automatically.md)
-* [OpenTabletDriver application data directory](otd-app-data-directory.md)
-* [Limitations of OpenTabletDriver](otd-limitations.md)
-* [Technical notes for OpenTabletDriver on Windows](otd-windows-tech-notes.md)
+* [Uninstall OpenTabletDriver on Windows](windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
+* [Start OpenTabletDriver automatically](start-automatically.md)
+* [OpenTabletDriver application data directory](app-data-directory.md)
+* [Limitations of OpenTabletDriver](limitations.md)
+* [Technical notes for OpenTabletDriver on Windows](windows-tech-notes.md)

@@ -18,11 +18,11 @@ OpenTabletDriver (OTD) does not do everything a manufacturer's tablet driver doe
     * Linux: the **Artist Mode** output sends rotation.
     * macOS: the standard macOS output in OTD `v0.6.8.1` does not send rotation.
     * This is based on reading the OTD and plugin source code. It has not been tested with real hardware yet.
-  * For other recent changes, see [OpenTabletDriver updates](otd-updates.md).
+  * For other recent changes, see [OpenTabletDriver updates](updates.md).
 * Features that a typical driver has, and OTD does not have built-in, but for which you can use OTD plug-ins to achieve the same result.
-  * OTD does not have a built in pressure curve, for that you should use an OTD plug-in like Slimy Scylla. [Customize pressure curves](pressure-curves-in-otd.md)
+  * OTD does not have a built in pressure curve, for that you should use an OTD plug-in like Slimy Scylla. [Customize pressure curves](pressure-curves.md)
 
 ## Related topics
 
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)
-* [OpenTabletDriver updates](otd-updates.md)
+* [OpenTabletDriver updates](updates.md)

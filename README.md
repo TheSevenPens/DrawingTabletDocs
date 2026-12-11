@@ -21,8 +21,8 @@ Normally, you should use your manufacturer-provided driver for your tablet. Howe
 
 ## Installation instructions
 
-* Windows: [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* MacOS: [Install OpenTabletDriver on MacOS](otd-macos-install.md)
+* Windows: [Install OpenTabletDriver on Windows](windows-install.md)
+* MacOS: [Install OpenTabletDriver on MacOS](macos-install.md)
 
 ## Key points
 
@@ -33,8 +33,8 @@ Normally, you should use your manufacturer-provided driver for your tablet. Howe
 * OTD runs on Windows, Linux, and MacOS.&#x20;
 * People use OTD as their normal tablet driver for playing osu! and even when they are doing creative tasks.
 * OTD has a very active discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR) &#x20;
-* For what OTD can and cannot do, see [Limitations of OpenTabletDriver](otd-limitations.md)
-* To see what has changed in recent versions of OTD, see [OpenTabletDriver updates](otd-updates.md)
+* For what OTD can and cannot do, see [Limitations of OpenTabletDriver](limitations.md)
+* To see what has changed in recent versions of OTD, see [OpenTabletDriver updates](updates.md)
 
 
 

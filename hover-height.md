@@ -16,5 +16,5 @@ You can install a plug-in to control the hover height and have whatever limit yo
 
 ## Related topics
 
-* [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Install OpenTabletDriver on macOS](otd-macos-install.md)
+* [Install OpenTabletDriver on Windows](windows-install.md)
+* [Install OpenTabletDriver on macOS](macos-install.md)
