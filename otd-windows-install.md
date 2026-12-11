@@ -298,7 +298,7 @@ I suggest that you install Krita and configure it to use Windows Ink.
 Try some basic drawing and see if everything is working.
 
 {% hint style="info" %}
-**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. If you do not like it, see [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
+**Windows Pen Pointer setup: the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. You do not need to change anything. If you prefer the normal mouse arrow, [Windows Ink hover cursor](#windows-ink-hover-cursor) in PHASE 4 explains how to get it back.
 {% endhint %}
 
 ### If Windows Pen Pointer does not work
@@ -332,6 +332,14 @@ To switch between monitors, you have two options:
   * You can switch presents manually in the OTD app.
   * OTD does not have a hotkey feature for switching presets. You could use the a tool like AutoHotKey (Windows-only) for switching presets.
 * The **Monitor toggle** plug-in - I have never used this plug-in, so I do not have instructions for it.
+
+### Windows Ink hover cursor
+
+This only applies to the **Windows Pen Pointer** setup.
+
+When you use the pen, Windows shows the **Windows Ink hover cursor**, a small, fuzzy diamond, instead of the normal mouse arrow. This is Windows' standard pointer for pens. It is harmless, and I recommend leaving it as it is.
+
+If you would rather see the normal mouse arrow, you can change a Windows setting. It takes a restart to apply, and you can undo it the same way. See [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
 
 ## Related topics
 
