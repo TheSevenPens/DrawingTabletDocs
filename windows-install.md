@@ -298,17 +298,12 @@ If you are using Windows Pen Pointer and something does not work, see [Troublesh
 
 ## PHASE 4: Optional customization
 
-**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves.md)
-
-**Smoothing** - [Customize smoothing](smoothing.md)
-
-**Tablet buttons** - [Customize tablet buttons](tablet-buttons.md)
-
-**Pen buttons** - [Customize pen buttons](pen-buttons.md)
-
-**Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](auto-start.md).
-
-**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](hover-height.md).
+* **Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves.md)
+* **Smoothing** - [Customize smoothing](smoothing.md)
+* **Tablet buttons** - [Customize tablet buttons](tablet-buttons.md)
+* **Pen buttons** - [Customize pen buttons](pen-buttons.md)
+* **To start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](auto-start.md).
+* **Pen hover height** - OTD does not limit how high above the tablet your pen is detected. Some people prefer a lower hover height. To set a limit, see [Customize pen hover height](hover-height.md).
 
 ### Display toggle
 
