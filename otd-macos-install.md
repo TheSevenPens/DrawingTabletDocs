@@ -29,7 +29,7 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 **Use the OTD Discord to get help**
 
 * Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
-* **DO** ask questions in the server's support channels.
+* **DO** ask questions in the `#support-macos` channel.
 * **DO NOT** ask for support via DMs.
 
 **Your tablet manufacturer will not help with OTD**
