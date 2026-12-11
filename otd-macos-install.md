@@ -4,18 +4,6 @@
 
 This document is for creatives who want to use OpenTabletDriver (OTD) on macOS and need features such as pressure sensitivity and tilt.
 
-{% hint style="info" %}
-If you do not know about OpenTabletDriver or why you might use it, read [OpenTabletDriver](./).
-
-To uninstall it, see [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md).
-
-For Windows instructions, see [Install OpenTabletDriver on Windows](otd-windows-install.md).
-{% endhint %}
-
-{% hint style="info" %}
-What follows is a detailed walkthrough for users unfamiliar with OTD. This document **does not** replace the official OTD documentation: [https://opentabletdriver.net/Wiki/Install/MacOS](https://opentabletdriver.net/Wiki/Install/MacOS).
-{% endhint %}
-
 {% hint style="warning" %}
 **This document is IN PROGRESS and going through some significant edits. You might encounter incomplete sections.**
 {% endhint %}
@@ -26,23 +14,22 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 ### Get familiar with OpenTabletDriver
 
-**Use the OTD Discord to get help**
+#### What OTD is
 
-* Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
-* **DO** ask questions in the `#support-macos` channel.
-* **DO NOT** ask for support via DMs.
+If you do not know about OTD or why you might use it, read [OpenTabletDriver](./).
 
-**Your tablet manufacturer will not help with OTD**
+#### What OTD cannot do
 
-<mark style="color:red;">**Your tablet manufacturer WILL NOT help or support you in any way when you are using OpenTabletDriver instead of their own drivers.**</mark>
+OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
 
-**Know what OTD cannot do** - OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+#### Where to get help
 
-### Supported tablets
+Use the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
 
-* OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
-* See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
-* Some notes in that list apply only to Windows, such as needing `Zadig WinUSB`. You can ignore those on a Mac.
+* **Do** ask questions in the `#support-macos` channel.
+* **Do not** ask for support via DMs.
+
+Your tablet manufacturer **will not** help you with OTD.
 
 ### Version information
 
@@ -71,20 +58,16 @@ To check which kind of Mac you have, click the **Apple menu → About This Mac**
 
 There are none. The macOS download is self-contained.
 
-{% hint style="info" %}
-Differences from installing OTD on Windows:
-
-* For macOS, you do **not** need to install the .NET Runtime. The macOS build bundles it (.NET 10 as of OTD `v0.6.8`). This is why the macOS download is much larger than the Windows one.
-* For macOS, there is no VMulti driver to install, and no Windows Pen Pointer or Windows Ink plugin. On macOS, pressure and tilt work through the driver itself once OTD is running.
-{% endhint %}
-
 ## PHASE 1: Preparation
 
 ### STEP 1.1: Verify that OTD supports your tablet
 
+OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
+
 * Find your tablet at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
   * Some tablets are listed by name, and some are listed by model number.
   * To find your tablet's model number, see [Finding the model number of your drawing tablet](https://docs.sevenpens.com/drawtab/guides/general/finding-tablet-model-number).
+  * Some notes in that list apply only to Windows, such as needing `Zadig WinUSB`. You can ignore those on a Mac.
 
 ### STEP 1.2: Uninstall existing tablet drivers
 
