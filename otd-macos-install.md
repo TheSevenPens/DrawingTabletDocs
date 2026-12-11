@@ -42,6 +42,7 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 * OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
 * See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
+* Some notes in that list apply only to Windows, such as needing `Zadig WinUSB`. You can ignore those on a Mac.
 
 ### Version information
 
@@ -53,7 +54,8 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 #### macOS versions
 
-* These instructions apply to macOS Tahoe.
+* These instructions apply to macOS Tahoe (26) and macOS 27. The install and permission steps were checked on macOS 27.0.1 with the Apple Silicon build. Most of the screenshots are from Tahoe.
+* In macOS 27, the **Accessibility** panel in **Privacy & Security** is called **Device Control and Data Access**.
 * Earlier versions, such as Sequoia, should require similar steps.
 
 #### CPU architecture
@@ -90,7 +92,7 @@ Differences from installing OTD on Windows:
 **You MUST uninstall any existing tablet drivers on your Mac. If you leave them installed, they will interfere with OTD.**
 {% endhint %}
 
-* If you have a Wacom, Huion, XP-Pen, or other tablet driver, uninstall it now.
+* If you have a Wacom, Huion, XP-Pen, or other tablet driver, uninstall it now. See the macOS section of [these instructions](https://docs.sevenpens.com/drawtab/guides/drivers/uninstalling-tablet-drivers).
 * After uninstalling it, restart your Mac.
 
 ### STEP 1.3: Download OpenTabletDriver
@@ -101,7 +103,8 @@ Differences from installing OTD on Windows:
 * This downloads a file called `OpenTabletDriver-0.6.8.1_osx-arm64.tar.gz` or `OpenTabletDriver-0.6.8.1_osx-x64.tar.gz` to your Downloads folder.
 * Double-click on the tar.gz file that was downloaded.
 * When extraction finishes, your **Downloads** folder will contain the extracted file called `OpenTabletDriver`.
-* Drag `OpenTabletDriver` into **Applications**.
+* If an older version of OTD is running, quit it.
+* Drag `OpenTabletDriver` into **Applications**. If macOS asks about an existing copy, choose **Replace**.
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-1.png" alt="" width="563"><figcaption><p>Extracted file sitting next to the tar.gz file</p></figcaption></figure></div>
 
@@ -120,8 +123,8 @@ Differences from installing OTD on Windows:
 This warning is normal. macOS is protecting your device. You will still be able to install OTD.
 {% endhint %}
 
-* Click **Done**.
-* To dismiss the “Apple is not able to verify that it is free from malware” warning, go to **System Settings → Privacy & Security**. Scroll down and click **Open Anyway**.
+* Click **Done**. Do **not** click **Move to Trash**, even though that button may be highlighted.
+* To dismiss the “Apple is not able to verify that it is free from malware” warning, go to **System Settings → Privacy & Security**. Scroll all the way down to the **Security** section, then click **Open Anyway**.
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-4.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
@@ -134,7 +137,7 @@ This warning is normal. macOS is protecting your device. You will still be able 
 
 ### STEP 2.2: Grant the Input Monitoring permission
 
-OTD needs **Input Monitoring** to read the current cursor position, and to send relative movements when you use relative mode.
+OTD needs **Input Monitoring** to receive input from your tablet.
 
 * OTD explains that it needs the **Input Monitoring** permission. You must grant this for OTD to work correctly.
 
@@ -145,13 +148,18 @@ OTD needs **Input Monitoring** to read the current cursor position, and to send 
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-7.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-* macOS also shows a **Keystroke Receiving** prompt. Click **Open System Settings**.
+* macOS also shows a **Keystroke Receiving** prompt. Click **Open System Settings**. It leads to the same **Input Monitoring** panel.
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-8.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
+* Once the toggle is on, go back to the OTD message and click **Next**. Do not click **Cancel**, because that quits OTD.
+* If macOS asks you to quit and reopen OTD, do that.
+
 ### STEP 2.3: Grant the Accessibility permission
 
-OTD needs **Accessibility** to control cursor movement. This is a different job from Input Monitoring, which is why macOS asks for both.
+OTD needs **Accessibility** to move the pointer and send pen input to your apps. This is a different job from Input Monitoring, which is why macOS asks for both.
+
+* OTD shows another message, this time about **Accessibility**. It works the same way as the one for Input Monitoring.
 
 {% hint style="warning" %}
 **Accessibility** is a second permission, separate from **Input Monitoring**. You must grant both. If you grant only Input Monitoring, OTD will not work correctly.
@@ -165,6 +173,14 @@ OTD needs **Accessibility** to control cursor movement. This is a different job 
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-10.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
+{% hint style="info" %}
+**macOS 27:** this panel is called **Device Control and Data Access**. The **Accessibility** item in the System Settings sidebar is something else. The panel you need is under **Privacy & Security**.
+{% endhint %}
+
+<div align="left"><figure><img src=".gitbook/assets/otd-macos-install-18.png" alt="" width="375"><figcaption><p>The same panel in macOS 27</p></figcaption></figure></div>
+
+* Go back to the OTD message and click **Next**. OTD then restarts itself.
+
 #### If a permission looks granted but OTD still does not work
 
 macOS sometimes keeps a stale permission, so the toggle appears to be on while the permission is not actually in effect. This is most likely after you replace or upgrade the app.
@@ -173,21 +189,31 @@ To fix it, for either permission:
 
 * In the **Input Monitoring** or **Accessibility** panel, select the **OpenTabletDriver** entry.
 * Click the **-** button to remove it.
-* Add it back with the **+** button, or restart OTD and grant the permission when it asks again.
+* Click the **+** button, then select **OpenTabletDriver** in **Applications** to add it back.
+* Make sure its toggle is on, then quit OTD and open it again.
+
+If you upgraded from an older version of OTD, expect to do this for both permissions.
 
 ### STEP 2.4: Understanding the OTD app on macOS
 
-For you to use OTD on macOS, the OpenTabletDriver app MUST always be running. The app contains the driver daemon that talks to your tablet. If you quit the app, your tablet stops working with OTD.
+For you to use OTD on macOS, the OpenTabletDriver app MUST always be running. The app starts a background program, called the daemon, that talks to your tablet.
 
-Although it must always be running, you do not have to keep it visible on your screen. You can hide the window and leave the app running.
+Although it must always be running, you do not have to keep it visible on your screen. You can close or minimize the window, and OTD keeps running.
+
+* To get the window back, click the OTD icon in the **menu bar** at the top of the screen, then select **Show OpenTabletDriver**. You can also open OTD again from **Applications**.
+* If you minimize the window, the OTD icon disappears from the Dock. This is normal.
 
 {% hint style="danger" %}
-**Quitting OpenTabletDriver stops your tablet from working. Closing or hiding the window is fine.**
+**Quitting OpenTabletDriver stops your tablet from working. Closing or minimizing the window is fine.**
 {% endhint %}
 
 ### STEP 2.5: Detect your tablet with OTD
 
 Launch OTD from **Applications**.
+
+The first time OTD starts, the **OpenTabletDriver Guide** may open. Close it. Until you do, the main OTD window only says **Connecting to OpenTabletDriver Daemon...**. To see the guide again, go to **Help** > **Show guide**.
+
+OTD tries to detect your tablet automatically. If needed, you can force detection by clicking **Tablets** > **Detect tablet**.
 
 If no tablet is connected, you see the following:
 
@@ -196,16 +222,19 @@ If no tablet is connected, you see the following:
 When you connect a tablet, the UI changes:
 
 {% hint style="info" %}
-The top blue rectangle in the example picture below is actually TWO monitors stacked on top of each other.
+The top blue rectangle in the example picture below covers TWO monitors: one above the other, and slightly offset.
 {% endhint %}
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-12.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-At the bottom left, you see:
+You see:
 
-* The output mode set to **Absolute Mode**.
-* The identified tablet. This example shows a Wacom PTH-660, or Wacom Intuos Pro 2017 Medium.
-* A vertical virtual desktop shape. It represents two vertically stacked monitors.
+* At the bottom left, the output mode set to **Absolute Mode**.
+* Below that, the identified tablet. This example shows a Wacom PTH-660, or Wacom Intuos Pro 2017 Medium.
+* In the **Display** area, a blue rectangle that covers all your monitors. If you have one monitor, it covers just that one.
+* In the **Tablet** area, a blue rectangle that covers the tablet's whole active area.
+
+The tabs at the top depend on your tablet. For example, the **Wheel 1 Bindings** tab is shown here because this tablet has a touch ring.
 
 ### STEP 2.6: Checkpoint
 
@@ -213,11 +242,18 @@ At this point, moving the pen on the tablet should move the mouse pointer.
 
 Do not worry about which monitor the pointer lands on. We will cover that soon.
 
+If the pointer does not move:
+
+* **Check the tablet name.** If it is not shown at the bottom left of the OTD window, reconnect the tablet, then click **Tablets** > **Detect tablet**.
+* **Check both permissions.** See [If a permission looks granted but OTD still does not work](#if-a-permission-looks-granted-but-otd-still-does-not-work).
+* **Check for another tablet driver.** Make sure your manufacturer's driver is uninstalled (STEP 1.2).
+* **Look for an error.** Open the **Console** tab in OTD and look for red error messages.
+
 ## PHASE 3: Configuring OTD to work with your tablet
 
 ### STEP 3.1: Configure tablet-to-display mapping
 
-Right-click a monitor and select the tablet mapping target.
+In the OTD app, go to the **Output** tab. In the **Display** area, right-click anywhere, then select **Set to display** and choose the display you want to use with the tablet.
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-13.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
@@ -225,11 +261,11 @@ The display now looks like this:
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-14.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-Right-click the bottom area and select **Lock Aspect Ratio**.
+In the **Tablet** area, right-click anywhere, then select **Lock aspect ratio**.
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-15.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-The bottom area changes slightly:
+The blue rectangle in the **Tablet** area changes shape to match your display. The white strips are parts of the tablet that are no longer used:
 
 <div align="left"><figure><img src=".gitbook/assets/otd-macos-install-16.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
@@ -286,6 +322,8 @@ If pressure does not work in a particular app, check that app's own tablet or pr
 
 At this point, you should be able to draw effectively with OTD, and pressure and tilt should work.
 
+If you do not have a drawing app yet, I suggest that you install Krita to test with.
+
 Try some basic drawing in your app of choice and confirm that:
 
 * The pointer stays on the display you mapped the tablet to.
@@ -306,6 +344,14 @@ Try some basic drawing in your app of choice and confirm that:
 
 **Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Pen hover height with OpenTabletDriver](otd-hover-height.md).
 
+### Display toggle
+
+OTD does not have a built-in display toggle. To switch between monitors, use presets. Map the tablet to one monitor, click **Apply**, then save a preset with **File** > **Save as preset**. Do the same for each of your other monitors. Then switch between them:
+
+* **From the menu bar**: click the OTD icon in the macOS menu bar, then select a preset. You do not need to open the OTD window.
+* **In the OTD app**: go to **File** > **Presets** and select a preset.
+* **With a pen or tablet button**: starting with OTD `v0.6.6`, you can set a button to load a saved preset (**Preset Binding**). See [OpenTabletDriver updates](otd-updates.md).
+
 ## Related topics
 
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
@@ -313,6 +359,7 @@ Try some basic drawing in your app of choice and confirm that:
 * [Limitations of OpenTabletDriver](otd-limitations.md)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
+* [OpenTabletDriver application data directory](otd-app-data-directory.md)
 * [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md)
 * [Smoothing with OpenTabletDriver](otd-smoothing.md)
 * [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)

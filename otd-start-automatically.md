@@ -52,6 +52,8 @@ On macOS, you add OTD to **Login Items**. Anything listed there opens when you l
 
 OTD now starts each time you log in.
 
+The OTD window may open when you log in. You can close it, and OTD keeps running. Do not quit OTD. See [Understanding the OTD app on macOS](otd-macos-install.md#step-2.4-understanding-the-otd-app-on-macos).
+
 ### Confirming it worked on macOS
 
 * Log out and log back in, or restart your Mac.
