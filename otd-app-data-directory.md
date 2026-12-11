@@ -1,5 +1,7 @@
 # OpenTabletDriver application data directory
 
+If you are doing more advanced things with OTD, you should be familiar with this folder.
+
 No matter where OpenTabletDriver is installed, when it is running, it will put its data into a user-specific application data folder on Windows.
 
 The location of the folder is here: `%localappdata%\OpenTabletDriver`
