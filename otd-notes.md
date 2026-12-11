@@ -35,11 +35,6 @@ As I've gotten a chance to use open tablet driver here are some notes I've colle
 
 ## **OpenTabletDriver on Windows**
 
-### **Running OTD as admin**
-
-* <mark style="color:red;">**DO NOT run OTD as administrator**</mark>.
-* OTD will not work correctly if you do.
-
 ### **Windows Ink & WinTab**
 
 * There are two Pen APIs in the Windows ecosystem: **WinTab** which is older, and **Windows Ink** which is newer.
@@ -48,16 +43,6 @@ As I've gotten a chance to use open tablet driver here are some notes I've colle
 * If you want pressure sensitivity, tilt, etc. - **you MUST configure OTD to send the pen through Windows Ink** and configure your apps to also use Windows Ink.
 * There are two ways to do this. On Windows 11 version 24H2 or later, use the **Windows Pen Pointer** plugin. On Windows 10 and older Windows 11, use the **VMulti** driver with the **Windows Ink** plugin. See [Install OpenTabletDriver on Windows](otd-windows-install.md).
 
-### Application data directory
-
-* OTD stores information in its application data directory
-* More here: [OpenTabletDriver application data directory](otd-app-data-directory.md)
-* If you are doing more advanced things with OTD you should be familiar with this folder.
-
 ## Pen hover height
 
-By default, OTD **has no restriction on the hover height of your pen**. Most drivers impose an artificial limit of about 10mm for a pen. But you'll often find with OTD that the hover height is increased substantially.
-
-The maximum hover height is dependent on the specific model of tablet involved. For example with a Wacom Intuos Pro (PTH-860) my hover height goes from 10mm with the Wacom Driver to 20mm with Open Tablet driver.
-
-You can install a plug-in to control the hover height and have whatever limit you want.
+OTD does not limit how high above the tablet your pen is detected, so the hover height may be greater than with your manufacturer's driver. See [Pen hover height with OpenTabletDriver](otd-hover-height.md).
