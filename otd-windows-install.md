@@ -271,7 +271,7 @@ Click **Apply**, then click **Save**.
 
 **Note:** Assigning pen buttons to mouse actions, such as left-click, right-click, or middle-click, may cause problems. So I do not recommend it.
 
-To change what the pen buttons do, see [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
+To change what the pen buttons do, see [Customize pen buttons](otd-pen-buttons.md).
 
 ### STEP 3.6: Configure your drawing application to use Windows Ink
 
@@ -298,17 +298,17 @@ If you are using Windows Pen Pointer and something does not work, see [Troublesh
 
 ## PHASE 4: Optional customization
 
-**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md)
+**Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves-in-otd.md)
 
-**Smoothing** - [Customize smoothing with OpenTabletDriver](otd-smoothing.md)
+**Smoothing** - [Customize smoothing](otd-smoothing.md)
 
-**Tablet buttons** - [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
+**Tablet buttons** - [Customize tablet buttons](otd-tablet-buttons.md)
 
-**Pen buttons** - [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md)
+**Pen buttons** - [Customize pen buttons](otd-pen-buttons.md)
 
 **Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](otd-start-automatically.md).
 
-**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height with OpenTabletDriver](otd-hover-height.md).
+**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](otd-hover-height.md).
 
 ### Display toggle
 

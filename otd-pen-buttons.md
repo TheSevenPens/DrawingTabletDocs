@@ -1,4 +1,4 @@
-# Customize pen buttons with OpenTabletDriver
+# Customize pen buttons
 
 ## Overview
 
@@ -11,7 +11,7 @@ Remember that the OTD instructions are for an artistic setup to enable Pressure 
 {% hint style="info" %}
 For general information about pen buttons, such as how many a pen has and what people usually assign to them, see [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons).
 
-For the buttons on the tablet itself, see [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md).
+For the buttons on the tablet itself, see [Customize tablet buttons](otd-tablet-buttons.md).
 {% endhint %}
 
 ## Notes
@@ -103,5 +103,5 @@ See [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons) fo
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Install OpenTabletDriver on macOS](otd-macos-install.md)
 * [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons)
-* [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md)
+* [Customize tablet buttons](otd-tablet-buttons.md)
 * [Windows Pen & Windows Ink settings](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pen-and-windows-ink-settings)

@@ -15,11 +15,11 @@
 
 ## Customize
 
-* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Customize pen buttons")
-* [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Customize tablet buttons")
-* [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md "Customize pressure curves")
-* [Customize smoothing with OpenTabletDriver](otd-smoothing.md "Customize smoothing")
-* [Customize pen hover height with OpenTabletDriver](otd-hover-height.md "Customize pen hover height")
+* [Customize pen buttons](otd-pen-buttons.md "Pen buttons")
+* [Customize tablet buttons](otd-tablet-buttons.md "Tablet buttons")
+* [Customize pressure curves](pressure-curves-in-otd.md "Pressure curves")
+* [Customize smoothing](otd-smoothing.md "Smoothing")
+* [Customize pen hover height](otd-hover-height.md "Pen hover height")
 * [Slimy Scylla](otd-plugin-slimyscylla.md)
 
 ## Windows Ink

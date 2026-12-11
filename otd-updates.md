@@ -108,7 +108,7 @@ An update after more than half a year of work.
 
 **Big changes**
 
-* **Adaptive Binding.** This is the new default setting for the pen tip, eraser, and pen buttons. It automatically does the right thing for the output mode you choose, so most people do not need to change anything. See [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
+* **Adaptive Binding.** This is the new default setting for the pen tip, eraser, and pen buttons. It automatically does the right thing for the output mode you choose, so most people do not need to change anything. See [Customize pen buttons](otd-pen-buttons.md).
 * **Turn off pressure or tilt.** You can now switch off pressure or tilt for a tablet in **Pen Settings**, for example if an app misbehaves with them.
 * **Switch presets with a button.** You can set a pen or tablet button to load one of your saved presets.
 * **Tilt fix for many Huion, Gaomon, and Artisul tablets** whose tilt was reversed.

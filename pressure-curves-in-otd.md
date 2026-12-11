@@ -1,4 +1,4 @@
-# Customize pressure curves with OpenTabletDriver
+# Customize pressure curves
 
 ## Overview
 
