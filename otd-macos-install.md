@@ -292,6 +292,8 @@ Try some basic drawing in your app of choice and confirm that:
 
 **Start OpenTabletDriver when you log in** - See [Start OpenTabletDriver automatically](otd-start-automatically.md)
 
+**Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Pen hover height with OpenTabletDriver](otd-hover-height.md).
+
 ## Related topics
 
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
