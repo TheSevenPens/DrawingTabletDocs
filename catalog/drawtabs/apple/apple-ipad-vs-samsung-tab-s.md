@@ -41,7 +41,7 @@ Support for hover has always been available with the Samsung Galaxy Tab series. 
 
 ## Pointer lag
 
-* Apple iPad + Apple Pencil - very low&#x20;
+* Apple iPad + Apple Pencil - very low
 * Samsung Galaxy Tab S + S Pen - very low
 
 In practice both are excellent in terms of pointer lag. Some apps (for example Procreate) also peform position prediction with the Apple Pencil which makes the Apple Pencil seem a little more responsive and have less lag than the hardware actually has
@@ -94,7 +94,7 @@ I think the 4x3 aspect ratio of the Apple iPad is in general a better choice. Th
 
 ### Overview
 
-People are very polarized on how the **Apple Pencil** works. Some people love it, some people hate it, some people tolerate it. I am in the tolerate camp. The Apple Pencil. Some people love the Apple Pencil, some people hate the Apple Pencil, and some tolerate it, but can't effectively use it. I myself am in the tolerate camp. The Apple Pencil behaves somewhat differently than an EMR pens like the Samsung S pen (and other UD EMR pen).&#x20;
+People are very polarized on how the **Apple Pencil** works. Some people love the Apple Pencil, some people hate the Apple Pencil, and some tolerate it, but can't effectively use it. I myself am in the tolerate camp. The Apple Pencil behaves somewhat differently than an EMR pens like the Samsung S pen (and other UD EMR pen).
 
 ### Pen pressure handling
 
@@ -149,7 +149,7 @@ The apple pencil has a smooth hard surface - it feels almost cerramic. EMR pens 
 
 The Apple Pencil has an internal batter that cannot be replaced and requires period recharging. Recharging is very quick.
 
-The S pen gets its power by being near the table t(about 10mm). It does not have an internal battery.&#x20;
+The S pen gets its power by being near the table t(about 10mm). It does not have an internal battery.
 
 ### Pen eraser
 
