@@ -1,4 +1,4 @@
-# Smoothing with OpenTabletDriver
+# Customize smoothing with OpenTabletDriver
 
 ## Overview
 

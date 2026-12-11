@@ -10,7 +10,7 @@ The precise-position feature that Windows Pen Pointer needs on Windows 11 was ad
 
 ## Tested configuration
 
-Windows 11 Pro, Version 26H2 (OS Build 26300.10075), with OTD `v0.6.8.1` and Windows Pen Pointer `v0.5.6`, and with VMulti not installed. This is the only combination tested for these docs. Other builds may work, but they have not been tested. If Windows Pen Pointer does not work for you, see [If Windows Pen Pointer does not work](otd-windows-install.md#if-windows-pen-pointer-does-not-work).
+Windows 11 Pro, Version 26H2 (OS Build 26300.10075), with OTD `v0.6.8.1` and Windows Pen Pointer `v0.5.6`, and with VMulti not installed. This is the only combination tested for these docs. Other builds may work, but they have not been tested. If Windows Pen Pointer does not work for you, see [Troubleshoot Windows Pen Pointer](otd-windows-pen-pointer-troubleshooting.md).
 
 ## Pressure range
 

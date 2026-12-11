@@ -24,3 +24,16 @@ redirects:
   otd-app-data-directory: otd-app-data-directory.md
   otd-windows-uninstall: otd-windows-uninstall.md
   otd-macos-uninstall: otd-macos-uninstall.md
+  # The "Configure" group was renamed to "Customize".
+  configure/otd-tablet-buttons: otd-tablet-buttons.md
+  configure/otd-pen-buttons: otd-pen-buttons.md
+  configure/pressure-curves-in-otd: pressure-curves-in-otd.md
+  configure/otd-smoothing: otd-smoothing.md
+  configure/otd-hover-height: otd-hover-height.md
+  configure/otd-plugin-slimyscylla: otd-plugin-slimyscylla.md
+  # The "Maintain and troubleshoot" group was split in two.
+  maintain-and-troubleshoot/otd-updates: otd-updates.md
+  maintain-and-troubleshoot/otd-app-data-directory: otd-app-data-directory.md
+  maintain-and-troubleshoot/otd-windows-uninstall: otd-windows-uninstall.md
+  maintain-and-troubleshoot/otd-macos-uninstall: otd-macos-uninstall.md
+  maintain-and-troubleshoot/otd-export-diagnostics: otd-export-diagnostics.md

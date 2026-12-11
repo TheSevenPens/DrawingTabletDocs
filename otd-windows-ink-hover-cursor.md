@@ -12,7 +12,7 @@ This page explains what it is, and a change you can try if you would rather see 
 
 ## What it looks like
 
-To see what the Windows Ink hover cursor looks like next to the normal mouse pointer, see [Windows Ink hover cursor](https://docs.sevenpens.com/drawtab/guides/platforms/windows/windows-pnp-support#windows-ink-hover-cursor).
+<figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
 
 ## Why you see it
 

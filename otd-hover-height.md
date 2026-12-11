@@ -1,4 +1,4 @@
-# Pen hover height with OpenTabletDriver
+# Customize pen hover height with OpenTabletDriver
 
 ## Overview
 
