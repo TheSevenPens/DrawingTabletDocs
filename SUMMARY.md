@@ -26,6 +26,7 @@
 
 * [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)
 * [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md "Windows Ink hover cursor")
+* [VMulti](otd-vmulti.md)
 * [Technical notes for OpenTabletDriver on Windows](otd-windows-tech-notes.md "Windows technical notes")
 
 ## Maintain and troubleshoot
