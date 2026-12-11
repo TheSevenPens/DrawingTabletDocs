@@ -54,4 +54,8 @@ There are computer desks that are made of metal and deliberately magnetized. The
 
 Some iPad cases have magnets in them, and they can interfere with the proper functioning of an Apple Pencil.
 
+In this video Teoh shows how a magnetic case affects an S Pen - you can see "dead zones" where the pen cannot draw and also lines bnd away from the magnets.
+
+{% embed url="https://www.youtube.com/watch?v=uXByIQ8UOoc" %}
+
 [/r/iPad - Some magnetic cases may interfere with the Apple Pencil Pro](https://www.reddit.com/r/ipad/comments/1d93ew0/some_magnetic_cases_may_interfere_with_the_apple/) 2024-06-05
