@@ -260,7 +260,15 @@ You should have already installed VMulti in STEP 1.5.
 **Did you click Apply, and then Save?** If not, do it now. Your pen pressure will not work without **Apply**, and you will lose your changes without **Save**.
 {% endhint %}
 
-### STEP 3.4: Configure the pen
+### STEP 3.4: Your pointer will look different
+
+If you have Windows 11 version 24H2 or later, your pointer now looks like a small diamond when you use the pen. This is normal.
+
+<figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
+
+If you do not like it, see [how to switch back to the normal mouse pointer](otd-windows-ink-hover-cursor.md#switch-back-to-the-normal-mouse-pointer).
+
+### STEP 3.5: Configure the pen
 
 Navigate to the **Pen Settings** tab.
 
@@ -276,7 +284,7 @@ Click **Apply**, then click **Save**.
 
 To change what the pen buttons do, see [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md).
 
-### STEP 3.5: Configure your drawing application to use Windows Ink
+### STEP 3.6: Configure your drawing application to use Windows Ink
 
 * The specific instructions vary by app.
 * See [Configure Windows Ink for apps](https://docs.sevenpens.com/drawtab/guides/platforms/windows/winink/winink-config-apps).
@@ -285,7 +293,7 @@ If pressure does not work in a particular app, check that app's own tablet or pr
 
 This step is the same for all versions of Windows.
 
-### STEP 3.6: Checkpoint
+### STEP 3.7: Checkpoint
 
 To test, I suggest that you install Krita and configure it to use Windows Ink. Then try some basic drawing.
 
@@ -297,20 +305,7 @@ At this point, everything should work:
 * [x] Pressure
 * [x] Tilt
 
-{% hint style="info" %}
-**If you use Windows Pen Pointer, the pointer looks different.** When you use the pen, the normal mouse arrow is replaced by a small, fuzzy diamond. This is the **Windows Ink hover cursor**, Windows' standard pointer for pens. It is normal and does not affect drawing. You do not need to change anything. If you prefer the normal mouse arrow, [Windows Ink hover cursor](#windows-ink-hover-cursor) in PHASE 4 explains a change you can try.
-{% endhint %}
-
-### If Windows Pen Pointer does not work
-
-If you are using Windows Pen Pointer and the pen does not move, or pressure does not work:
-
-* **Check your Windows version again** with `winver` (see STEP 1.4). Windows Pen Pointer needs Windows 11 version 24H2 or later. The only tested configuration for these docs is Version 26H2 (OS Build 26300.10075).
-* **Install all Windows updates.** Open **Settings** > **Windows Update**, install everything available, and restart. Windows Pen Pointer needs a Windows feature that Microsoft added in 2026, so a PC that has not been updated in a while may not have it yet.
-* **Look for an error in OTD.** Open the **Console** tab in OTD and look for red error messages that mention `WinPenPointer` or `CreateSyntheticPointerDevice2`. An error that mentions `CreateSyntheticPointerDevice2` most likely means your copy of Windows does not have the feature yet. Update Windows, or switch to VMulti.
-* **Check that the Mode is set to Windows Pen Pointer** (STEP 3.3), and that you clicked **Apply**.
-
-If none of that helps, use **VMulti** instead: in OTD, open the **Plugin Manager** and uninstall **Windows Pen Pointer**. Then install [VMulti](otd-vmulti.md), and follow the instructions for older versions of Windows in STEP 3.3.
+If you are using Windows Pen Pointer and something does not work, see [Troubleshoot Windows Pen Pointer](otd-windows-pen-pointer-troubleshooting.md).
 
 ## PHASE 4: Optional customization
 
@@ -335,14 +330,6 @@ OTD does not have a built-in display toggle. To switch between monitors, use pre
 * **With a keyboard shortcut**: OTD does not have its own global keyboard shortcuts. A separate tool such as AutoHotKey can be used for this.
 
 A plugin called **Monitor Toggle** has offered display switching in the past, but as of OTD `v0.6.8.1` it is not listed in the OTD Plugin Manager. See [https://opentabletdriver.net/Plugins](https://opentabletdriver.net/Plugins).
-
-### Windows Ink hover cursor
-
-This only applies if you use **Windows Pen Pointer**.
-
-When you use the pen, Windows shows the **Windows Ink hover cursor**, a small, fuzzy diamond, instead of the normal mouse arrow. This is Windows' standard pointer for pens. It is harmless, and I recommend leaving it as it is.
-
-If you would rather see the normal mouse arrow, you can try changing two Windows settings. The result depends on your configuration. Record your current settings first, so that you can put them back exactly. See [The Windows Ink hover cursor with OpenTabletDriver](otd-windows-ink-hover-cursor.md).
 
 ## Related topics
 

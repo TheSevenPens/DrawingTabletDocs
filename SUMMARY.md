@@ -32,6 +32,7 @@
 ## Maintain and troubleshoot
 
 * [OpenTabletDriver updates](otd-updates.md "Updates")
+* [Troubleshoot Windows Pen Pointer](otd-windows-pen-pointer-troubleshooting.md)
 * [Exporting OpenTabletDriver diagnostics](otd-export-diagnostics.md "Exporting diagnostics")
 * [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
 * [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md "Uninstall on Windows")
