@@ -7,8 +7,6 @@ This document is for creatives who want to use OpenTabletDriver (OTD) on macOS a
 {% hint style="info" %}
 If you do not know about OpenTabletDriver or why you might use it, read [OpenTabletDriver](./).
 
-Familiarize yourself with [Notes on OpenTabletDriver](otd-notes.md).
-
 To uninstall it, see [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md).
 
 For Windows instructions, see [Install OpenTabletDriver on Windows](otd-windows-install.md).
@@ -25,6 +23,20 @@ What follows is a detailed walkthrough for users unfamiliar with OTD. This docum
 ### Some expertise is required
 
 Using OTD for artwork is an advanced setup. Try this only if you are confident in your technical skills or can get someone to help you.
+
+### Get familiar with OpenTabletDriver
+
+**Use the OTD Discord to get help**
+
+* Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
+* **DO** ask questions in the server's support channels.
+* **DO NOT** ask for support via DMs.
+
+**Your tablet manufacturer will not help with OTD**
+
+<mark style="color:red;">**Your tablet manufacturer WILL NOT help or support you in any way when you are using OpenTabletDriver instead of their own drivers.**</mark>
+
+**Know what OTD cannot do** - OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
 
 ### Supported tablets
 

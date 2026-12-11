@@ -7,8 +7,6 @@ This document is for creatives who want to use OpenTabletDriver on Windows and n
 {% hint style="info" %}
 If you do not know about OpenTabletDriver or why you might use it, read [OpenTabletDriver](./).
 
-Familiarize yourself with [Notes on OpenTabletDriver](otd-notes.md).
-
 To uninstall it, see [Uninstall OpenTabletDriver on Windows](otd-windows-uninstall.md).
 {% endhint %}
 
@@ -19,6 +17,22 @@ What follows are the detailed steps I personally use to install OTD on Windows. 
 ### Some expertise is required
 
 Using OTD for artwork is an advanced setup. Try this only if you are confident in your technical skills or can get someone to help you.
+
+### Get familiar with OpenTabletDriver
+
+**Use the OTD Discord to get help**
+
+* Join the OTD Discord server: [https://discord.gg/9bcMaPkVAR](https://discord.gg/9bcMaPkVAR)
+* **DO** ask questions in the `#support-windows` channel.
+* **DO NOT** ask for support via DMs.
+
+**Your tablet manufacturer will not help with OTD**
+
+<mark style="color:red;">**Your tablet manufacturer WILL NOT help or support you in any way when you are using OpenTabletDriver instead of their own drivers.**</mark>
+
+**Know what OTD cannot do** - OTD does not do everything a manufacturer's driver does. See [Limitations of OpenTabletDriver](otd-limitations.md).
+
+**Your drawing apps must use Windows Ink** - OTD on Windows only works with apps that use **Windows Ink**, not **WinTab**. See [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md).
 
 ### Supported tablets
 
