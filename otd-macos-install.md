@@ -238,9 +238,14 @@ The tabs at the top depend on your tablet. For example, the **Wheel 1 Bindings**
 
 ### STEP 2.6: Checkpoint
 
-At this point, moving the pen on the tablet should move the mouse pointer.
+At this point, the checked items should work. The unchecked items may not work yet. We will cover them soon.
 
-Do not worry about which monitor the pointer lands on. We will cover that soon.
+* [x] OTD detects your tablet
+* [x] Moving the pen on the tablet moves the mouse pointer
+* [x] Pressure
+* [x] Tilt
+* [ ] The mouse pointer is on the correct monitor
+* [ ] A circle you draw looks like a circle, not a stretched oval
 
 If the pointer does not move:
 
@@ -320,15 +325,16 @@ If pressure does not work in a particular app, check that app's own tablet or pr
 
 ### STEP 3.5: Checkpoint
 
-At this point, you should be able to draw effectively with OTD, and pressure and tilt should work.
+To test, try some basic drawing. If you do not have a drawing app yet, I suggest that you install Krita.
 
-If you do not have a drawing app yet, I suggest that you install Krita to test with.
+At this point, everything should work:
 
-Try some basic drawing in your app of choice and confirm that:
-
-* The pointer stays on the display you mapped the tablet to.
-* A circle drawn on the tablet produces a circle on screen, not a stretched oval.
-* Pressing harder produces a heavier stroke.
+* [x] OTD detects your tablet
+* [x] Moving the pen on the tablet moves the mouse pointer
+* [x] Pressure
+* [x] Tilt
+* [x] The mouse pointer is on the correct monitor
+* [x] A circle you draw looks like a circle, not a stretched oval
 
 ## PHASE 4: Optional customization
 
