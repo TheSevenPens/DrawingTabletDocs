@@ -36,7 +36,7 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 ### Supported tablets
 
-* OTD supports 300+ tablets from different brands as of November 2025.
+* OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
 * See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
 * In that list, your tablet may be marked as needing `Zadig WinUSB`. There are special requirements for that case. These instructions do **not** cover them.
 

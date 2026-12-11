@@ -40,7 +40,7 @@ Using OTD for artwork is an advanced setup. Try this only if you are confident i
 
 ### Supported tablets
 
-* OTD supports 300+ tablets from different brands.
+* OTD supports 360+ tablets from different brands as of December 2026 (OTD `v0.6.8.1`).
 * See the complete list of supported tablets at [https://opentabletdriver.net/Tablets](https://opentabletdriver.net/Tablets).
 
 ### Version information
