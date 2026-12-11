@@ -10,11 +10,13 @@ By default, OTD performs no smoothing on the pen data. This is desirable because
 There are two ways to introduce smoothing:
 
 * **Application-level smoothing** - To add smoothing back to your drawing, the first and easiest option is to use the smoothing features in your drawing application. Learn more here: [Configure smoothing in applications](https://docs.sevenpens.com/drawtab/guides/drawing/configure-smoothing-in-apps)
-* **Driver-level smoothing in OTD** - This is a little more complex. Since OTD does not have built in smoothing, you have to install plug-ins to achieve driver-level smoothing. The specific plug-in I recommend is Slimy Scylla.&#x20;
+* **Driver-level smoothing in OTD** - This is a little more complex. Since OTD does not have built in smoothing, you have to install plug-ins to achieve driver-level smoothing. The specific plug-in I recommend is Slimy Scylla.
 
 ## Installing the Slimy Scylla plug-in
 
 Instructions for installing Slimy Scylla are here: [Slimy Scylla](plugin-slimyscylla.md)
+
+Documentation for Slimy Scylla is here: : [https://github.com/Kuuuube/Slimy\_Scylla/tree/main/docs](https://github.com/Kuuuube/Slimy_Scylla/tree/main/docs)
 
 ## Position smoothing
 
@@ -38,6 +40,4 @@ If you want to enable the filter, click **Enable Slimy Scylla ...** at the top. 
 
 **Always Apply to Hover** = leave this unchecked.
 
-## Slimy Scylla documentation
-
-See: [https://github.com/Kuuuube/Slimy\_Scylla/tree/main/docs](https://github.com/Kuuuube/Slimy_Scylla/tree/main/docs)
+##

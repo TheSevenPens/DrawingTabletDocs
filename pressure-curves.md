@@ -2,9 +2,12 @@
 
 ## Overview
 
-OpenTabletDriver lets you configure the pressure curve via plug-ins.
+OpenTabletDriver lets you configure the pressure curve via plug-ins. Specifically I recommend you use the **Slimy Scylla** plugin.
 
-## Installing the Slimy Scylla plug-in
+Documenataion for Slimy Scylla is here:
+
+* [https://github.com/Kuuuube/Slimy\_Scylla/tree/main/docs](https://github.com/Kuuuube/Slimy_Scylla/tree/main/docs)
+* [https://github.com/Kuuuube/Slimy\_Scylla/blob/main/docs/pressure\_curve/pressure\_curve.md](https://github.com/Kuuuube/Slimy_Scylla/blob/main/docs/pressure_curve/pressure_curve.md)
 
 Instructions for installing Slimy Scylla are here: [Slimy Scylla](plugin-slimyscylla.md)
 
@@ -25,11 +28,3 @@ The settings here will let you configure the pressure curve. Unfortunately, ther
 <figure><img src=".gitbook/assets/pressure-curves-in-otd-3.png" alt=""><figcaption></figcaption></figure>
 
 Whenever you change these settings, click **Apply** to test; click **Save** to keep the change.
-
-## Slimy Scylla documentation
-
-[https://github.com/Kuuuube/Slimy\_Scylla/tree/main/docs](https://github.com/Kuuuube/Slimy_Scylla/tree/main/docs)
-
-[https://github.com/Kuuuube/Slimy\_Scylla/blob/main/docs/pressure\_curve/pressure\_curve.md](https://github.com/Kuuuube/Slimy_Scylla/blob/main/docs/pressure_curve/pressure_curve.md)
-
-*
