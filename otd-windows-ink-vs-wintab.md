@@ -15,4 +15,3 @@ This page explains the two pen systems on Windows, and which one OpenTabletDrive
 ## Related topics
 
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
-* [Notes on OpenTabletDriver](otd-notes.md)

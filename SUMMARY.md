@@ -8,7 +8,6 @@
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md "Uninstall on MacOS")
 * [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
 * [OpenTabletDriver application data directory](otd-app-data-directory.md "Application data directory")
-* [Notes on OpenTabletDriver](otd-notes.md)
 * [Limitations of OpenTabletDriver](otd-limitations.md "Limitations")
 * [Pen hover height with OpenTabletDriver](otd-hover-height.md "Pen hover height")
 * [Windows Ink versus WinTab](otd-windows-ink-vs-wintab.md)

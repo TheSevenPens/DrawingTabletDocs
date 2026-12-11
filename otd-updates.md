@@ -146,5 +146,5 @@ An update after more than half a year of work.
 
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Install OpenTabletDriver on macOS](otd-macos-install.md)
-* [Notes on OpenTabletDriver](otd-notes.md)
+* [Limitations of OpenTabletDriver](otd-limitations.md)
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)

@@ -67,4 +67,3 @@ If you want your manufacturer driver back, install it after removing OTD, then r
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md)
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
 * [OpenTabletDriver application data directory](otd-app-data-directory.md)
-* [Notes on OpenTabletDriver](otd-notes.md)

@@ -21,4 +21,3 @@ OpenTabletDriver (OTD) does not do everything a manufacturer's tablet driver doe
 
 * [OpenTabletDriver vs manufacturer drivers](otd-vs-manufacturer-drivers.md)
 * [OpenTabletDriver updates](otd-updates.md)
-* [Notes on OpenTabletDriver](otd-notes.md)

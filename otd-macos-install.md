@@ -310,7 +310,7 @@ Try some basic drawing in your app of choice and confirm that:
 
 * [Uninstall OpenTabletDriver on macOS](otd-macos-uninstall.md) - There is no uninstaller. You remove OTD by hand.
 * [OpenTabletDriver](./)
-* [Notes on OpenTabletDriver](otd-notes.md)
+* [Limitations of OpenTabletDriver](otd-limitations.md)
 * [Install OpenTabletDriver on Windows](otd-windows-install.md)
 * [Start OpenTabletDriver automatically](otd-start-automatically.md)
 * [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md)
