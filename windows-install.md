@@ -306,7 +306,7 @@ If you are using Windows Pen Pointer and something does not work, see [Troublesh
 
 **Pen buttons** - [Customize pen buttons](pen-buttons.md)
 
-**Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](start-automatically.md).
+**Start OpenTabletDriver when Windows starts** - See [Start OpenTabletDriver automatically](auto-start.md).
 
 **Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](hover-height.md).
 
@@ -323,7 +323,7 @@ A plugin called **Monitor Toggle** has offered display switching in the past, bu
 ## Related topics
 
 * [Uninstall OpenTabletDriver on Windows](windows-uninstall.md) - There is no uninstaller. You remove OTD by hand.
-* [Start OpenTabletDriver automatically](start-automatically.md)
+* [Start OpenTabletDriver automatically](auto-start.md)
 * [OpenTabletDriver application data directory](app-data-directory.md)
 * [Limitations of OpenTabletDriver](limitations.md)
 * [Technical notes for OpenTabletDriver on Windows](windows-tech-notes.md)

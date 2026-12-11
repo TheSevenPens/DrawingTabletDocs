@@ -10,7 +10,7 @@ redirects:
   otd-limitations: limitations.md
   otd-windows-install: windows-install.md
   otd-macos-install: macos-install.md
-  otd-start-automatically: start-automatically.md
+  otd-start-automatically: auto-start.md
   otd-pen-buttons: pen-buttons.md
   otd-tablet-buttons: tablet-buttons.md
   pressure-curves-in-otd: pressure-curves.md
@@ -47,7 +47,7 @@ redirects:
   customize/otd-pen-buttons: pen-buttons.md
   customize/otd-plugin-slimyscylla: plugin-slimyscylla.md
   customize/otd-smoothing: smoothing.md
-  install/otd-start-automatically: start-automatically.md
+  install/otd-start-automatically: auto-start.md
   customize/otd-tablet-buttons: tablet-buttons.md
   maintain/otd-updates: updates.md
   windows-ink/otd-vmulti: vmulti.md

@@ -60,5 +60,5 @@ If you want your manufacturer driver back, install it after removing OTD, then r
 * [OpenTabletDriver](./)
 * [Install OpenTabletDriver on macOS](macos-install.md)
 * [Uninstall OpenTabletDriver on Windows](windows-uninstall.md)
-* [Start OpenTabletDriver automatically](start-automatically.md)
+* [Start OpenTabletDriver automatically](auto-start.md)
 * [OpenTabletDriver application data directory](app-data-directory.md)

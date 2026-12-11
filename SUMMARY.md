@@ -11,7 +11,7 @@
 
 * [Install OpenTabletDriver on Windows](windows-install.md "Install on Windows")
 * [Install OpenTabletDriver on macOS](macos-install.md "Install on macOS")
-* [Start OpenTabletDriver automatically](start-automatically.md "Start automatically")
+* [Start OpenTabletDriver automatically](auto-start.md "Start automatically")
 
 ## Customize
 

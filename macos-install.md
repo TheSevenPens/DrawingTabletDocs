@@ -329,7 +329,7 @@ At this point, everything should work:
 
 **Pen buttons** - [Customize pen buttons](pen-buttons.md)
 
-**Start OpenTabletDriver when you log in** - See [Start OpenTabletDriver automatically](start-automatically.md)
+**Start OpenTabletDriver when you log in** - See [Start OpenTabletDriver automatically](auto-start.md)
 
 **Pen hover height** - OTD does not limit how high above the tablet your pen is detected. To set a limit, see [Customize pen hover height](hover-height.md).
 
@@ -347,7 +347,7 @@ OTD does not have a built-in display toggle. To switch between monitors, use pre
 * [OpenTabletDriver](./)
 * [Limitations of OpenTabletDriver](limitations.md)
 * [Install OpenTabletDriver on Windows](windows-install.md)
-* [Start OpenTabletDriver automatically](start-automatically.md)
+* [Start OpenTabletDriver automatically](auto-start.md)
 * [OpenTabletDriver application data directory](app-data-directory.md)
 * [Customize pressure curves](pressure-curves.md)
 * [Customize smoothing](smoothing.md)
