@@ -32,7 +32,7 @@ This is what the configuration looks like:
 
 <figure><img src=".gitbook/assets/slimyscylla-config-1.png" alt=""><figcaption></figcaption></figure>
 
-If you want to enable the filter, click **Enable Slimy Scylla ...** at the top, then click **Apply**.
+If you want to enable the filter, click **Enable Slimy Scylla ...** at the top. Click **Apply** to test; click **Save** to keep the change.
 
 **Amount** = how much smoothing to apply. The range is 0.0 to 1.0. Try `0.1` to start.
 

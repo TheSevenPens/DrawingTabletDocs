@@ -35,7 +35,7 @@ Plugins are add-ons you install from inside OTD. They get updated separately fro
 
 * **What it does:** It sends your pen's position, pressure, tilt, and rotation to Windows using a feature built into Windows itself. Before, you had to install a separate driver called VMulti to get pressure and tilt on Windows.
 * **What changed in November 2026:** On Windows 11, it now sends the pen's position more precisely than a single screen pixel, which keeps lines smooth. Before this, VMulti was the only way to get that precision.
-* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On Windows 10 and older versions of Windows 11, keep using VMulti.
+* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On other versions of Windows that can still run OTD and the .NET 10 Desktop Runtime, keep using VMulti. Windows Pen Pointer only replaces VMulti: you still need the .NET 10 Desktop Runtime.
 
 See [Install OpenTabletDriver on Windows](otd-windows-install.md) for which setup to use and how to set it up.
 
@@ -56,7 +56,7 @@ A small fix-up release, one day after `v0.6.8`.
 * **Windows: needs .NET 10.** OTD is built on a Microsoft component called .NET, which must be installed on your PC. OTD now uses .NET 10 instead of .NET 8, because Microsoft is ending support for .NET 8. If you are upgrading from an older OTD, you must install the .NET 10 Desktop Runtime, or OTD will not start. Mac users do not need to do anything, because the Mac download includes .NET.
 * **Native Apple Silicon support.** There is now a separate download for Macs with Apple M-series chips (`osx-arm64`). Before, those Macs had to run OTD through Rosetta, Apple's translation tool. Intel Macs keep using the `osx-x64` download.
 * **Windows on ARM download.** There is now a download for Windows PCs with ARM processors (`win-arm64`). The setup guides on this site do not cover it yet.
-* **Pen rotation.** OTD can now read the rotation of the pen (twisting it in your fingers) on pens and tablets that support it. There is a new **Disable Rotation** option in **Pen Settings** if you do not want it.
+* **Pen rotation.** OTD can now read the rotation of the pen (twisting it in your fingers) on pens and tablets that support it. There is a new **Disable Rotation** option in **Pen Settings** if you do not want it. Whether your apps receive the rotation depends on your output mode. See [Limitations of OpenTabletDriver](otd-limitations.md) for details.
 
 **Other improvements**
 
