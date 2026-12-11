@@ -4,20 +4,15 @@
 
 This document explains how to change what the pen's buttons do when you use OTD on **Windows** or **macOS**.
 
-## MacOS and Windows behave differently
+### MacOS and Windows have different options for buttons
 
-Remember that the OTD instructions are for an artistic setup to enable Pressure and Tilt. This means on Windows, the setup uses either the **Windows Pen Pointer** plugin or the **Windows Ink** plugin (see [Install OpenTabletDriver on Windows](windows-install.md)). Both limit what you can do with the pen buttons. On macOS, neither plugin is needed, and there are more options for configuration.
+On Windows, we need a plug-in: either or **Windows Pen Pointer** plugin or the **Windows Ink**. These plugins limit what you can do with the pen buttons. This document will point out any differences with these plugins are they relate to the buttons.
 
-{% hint style="info" %}
-For general information about pen buttons, such as how many a pen has and what people usually assign to them, see [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons).
+On macOS, no plugin is needed and there there are more options for configuration of buttons.
 
-For the buttons on the tablet itself, see [Customize tablet buttons](tablet-buttons.md).
-{% endhint %}
-
-## Notes
+### Notes
 
 * This document is based on OTD `v0.6.8.1` and, on Windows, the Windows Pen Pointer plugin `v0.5.6` and the Windows Ink plugin `v0.5.5`.
-* The Windows parts apply to both Windows setups from the Windows install instructions: the **Windows Pen Pointer** mode, and **Windows Ink Absolute Mode** (VMulti setup). Where they differ, this page says so.
 * The macOS parts describe how OTD's macOS output works - but I have not carefully checked them on a Mac.
 
 ## Settings
@@ -42,14 +37,14 @@ The pen tip and the eraser end each send a left-click.
 
 ### Keyboard shortcut (Key Binding, Multi-Key Binding)
 
-* **Windows (both setups):** Works.
+* **Windows (Windows Pen Pointer & Windows Ink):** Works.
 * **macOS:** Works. Needs the Accessibility permission from the install steps. When you type key names in the **Advanced Binding Editor**, OTD calls the Command key `Application`, the Option key `Alt`, and the Control key `Control`. Shift is `Shift`.
 * For a **Multi-Key Binding**, join the keys with `+`. For example: `Control+Alt+C`.
 * On macOS, OTD `v0.6.8` fixed the `Equal` and `Slash` keys. Before, they sent the keypad `=` and the backslash `\` instead. If you set up either key on an older version, check it still does what you want.
 
 ### Mouse Button Binding & Mouse Scroll Binding
 
-* **Windows (both setups):** Does not work.
+* **Windows (Windows Pen Pointer & Windows Ink):** Does not work.
 * **macOS:** Works.
 
 `Mouse Button Binding` and `Mouse Scroll Binding` are available on macOS. Use the **Advanced Binding Editor** to choose one.
@@ -72,12 +67,12 @@ In the **Advanced Binding Editor**, set **Type** to `Windows Ink`, then pick a *
 
 ### Clear (button does nothing)
 
-* **Windows (both setups):** Works.
+* **Windows (Windows Pen Pointer & Windows Ink):** Works.
 * **macOS:** Works.
 
 ### Tip and eraser
 
-* **Windows (both setups):** Leave on Adaptive Binding.
+* **Windows (Windows Pen Pointer & Windows Ink):** Leave on Adaptive Binding.
 * **macOS:** Leave on Adaptive Binding.
 
 ## Settings location
@@ -95,8 +90,6 @@ After any change, click **Apply**, then click **Save**. The install guides expla
 
 * The keys are pressed when you press the pen button, and released when you release it.
 * That makes a key that an app uses while it is held work the way you would expect. For example, a button set to `Space` pans the canvas in many apps while you hold the button and drag.
-
-See [Pen buttons](https://docs.sevenpens.com/drawtab/guides/pens/pen-buttons) for common choices for assigning hotkeys.
 
 ## Related topics
 

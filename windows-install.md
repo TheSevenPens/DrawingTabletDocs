@@ -259,17 +259,11 @@ If you do not like it, see [how to switch back to the normal mouse pointer](wind
 
 ### STEP 3.5: Configure the pen
 
-Navigate to the **Pen Settings** tab.
-
-By default, the pen will be configured as shown below.
+Navigate to the **Pen Settings** tab and take a look. By default, the pen will be configured as shown below. Notice that the tip settings, eraser settings, and buttons use `Adaptive Binding`. For now, leave these unchanged.
 
 <figure><img src=".gitbook/assets/otd-windows-install-3.png" alt=""><figcaption><p>The default Pen Settings, with tip, eraser, and buttons all set to Adaptive Binding</p></figcaption></figure>
 
-Notice that the tip settings, eraser settings, and buttons use `Adaptive Binding`. For now, leave these unchanged.
-
 Click **Apply**, then click **Save**.
-
-**Note:** Assigning pen buttons to mouse actions, such as left-click, right-click, or middle-click, may cause problems. So I do not recommend it.
 
 To change what the pen buttons do, see [Customize pen buttons](pen-buttons.md).
 
