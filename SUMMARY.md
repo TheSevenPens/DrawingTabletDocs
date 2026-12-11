@@ -13,13 +13,13 @@
 * [Install OpenTabletDriver on macOS](otd-macos-install.md "Install on macOS")
 * [Start OpenTabletDriver automatically](otd-start-automatically.md "Start automatically")
 
-## Configure
+## Customize
 
-* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Pen buttons")
-* [Configure tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Tablet buttons")
-* [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md "Pressure curves")
-* [Smoothing with OpenTabletDriver](otd-smoothing.md "Smoothing")
-* [Pen hover height with OpenTabletDriver](otd-hover-height.md "Pen hover height")
+* [Customize pen buttons with OpenTabletDriver](otd-pen-buttons.md "Customize pen buttons")
+* [Customize tablet buttons with OpenTabletDriver](otd-tablet-buttons.md "Customize tablet buttons")
+* [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md "Customize pressure curves")
+* [Customize smoothing with OpenTabletDriver](otd-smoothing.md "Customize smoothing")
+* [Customize pen hover height with OpenTabletDriver](otd-hover-height.md "Customize pen hover height")
 * [Slimy Scylla](otd-plugin-slimyscylla.md)
 
 ## Windows Ink

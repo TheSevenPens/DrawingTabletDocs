@@ -20,7 +20,7 @@ OpenTabletDriver (OTD) does not do everything a manufacturer's tablet driver doe
     * This is based on reading the OTD and plugin source code. It has not been tested with real hardware yet.
   * For other recent changes, see [OpenTabletDriver updates](otd-updates.md).
 * Features that a typical driver has, and OTD does not have built-in, but for which you can use OTD plug-ins to achieve the same result.
-  * OTD does not have a built in pressure curve, for that you should use an OTD plug-in like Slimy Scylla. [Pressure curves in OpenTabletDriver](pressure-curves-in-otd.md)
+  * OTD does not have a built in pressure curve, for that you should use an OTD plug-in like Slimy Scylla. [Customize pressure curves with OpenTabletDriver](pressure-curves-in-otd.md)
 
 ## Related topics
 
