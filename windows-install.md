@@ -46,14 +46,17 @@ Your tablet manufacturer **will not** help you with OTD.
 
 #### Supported versions of Windows
 
-**OTD will work better, and be much easier to set up, if you use a recent version of Windows 11: version 24H2 or later.**
+These instructions work on Windows 10 and Windows 11. The setup is the same on both.
 
-OTD will work on Windows 10, but it may be more complicated to set up.
+### The setup these instructions use
 
-### Which setup to use
+Everyone follows the same steps, whatever their version of Windows:
 
-* **Windows 11 version 24H2 or later:** we will use a plugin called **Windows Pen Pointer**.
-* **Older versions of Windows:** we will need to install a driver called **VMulti**.
+* Install a driver called **VMulti**.
+* Install **both** of these OTD plugins: **Windows Ink** and **Windows Pen Pointer**.
+* Set each tablet to use **Windows Ink** (the output mode called **Windows Ink Absolute Mode**). This is the recommended setting.
+
+**Windows Pen Pointer** is a newer output mode. It does not need VMulti, and it needs Windows 11 version 24H2 or later. It works well in many apps, but some apps have problems with it. That is why these instructions use Windows Ink as the default, and keep Windows Pen Pointer as something you can try. Because both plugins are installed, you can switch between the two at any time. See [PHASE 4: Try Windows Pen Pointer](#phase-4-try-windows-pen-pointer-optional).
 
 ## PHASE 1: Preparation
 
@@ -86,16 +89,16 @@ If your tablet is marked as `Zadig WinUSB`, there are special installation requi
 
 ### STEP 1.4: Check your Windows version
 
+You do not need this to install OTD. You need it later, to know whether you can try Windows Pen Pointer, which needs Windows 11 version 24H2 or later.
+
 * Press **Windows key + R**, type `winver`, then press **Enter**.
 * A window called **About Windows** opens.
 * Find your version of Windows, for example **Windows 11**.
 * Look at the line that starts with **Version**, for example `Version 24H2 (OS Build 26100.xxxx)`.
 
-### STEP 1.5: Install VMulti if needed
+### STEP 1.5: Install VMulti
 
-If you have an older version of Windows (Windows 10, or Windows 11 before version 24H2), you must install VMulti. Follow the instructions here: [VMulti](vmulti.md).
-
-If you have Windows 11 version 24H2 or later, skip this step.
+Install VMulti, whatever your version of Windows. The Windows Ink output mode needs it. Follow the instructions here: [VMulti](vmulti.md).
 
 ### STEP 1.6: Install the .NET 10 Desktop Runtime
 
@@ -225,43 +228,23 @@ To keep things simple for now, I suggest that you always click **Apply** and the
 **If you close OTD without clicking Save, you lose your changes.**
 {% endhint %}
 
-### STEP 3.3: Install the plugin and set the output mode
-
-Follow **only** the instructions for your version of Windows.
-
-#### If you have Windows 11 version 24H2 or later
-
-1. In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
-2. Click the **Windows Pen Pointer** plugin, then click **Install**.
-3. Close the **Plugin Manager** window.
-4. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Pen Pointer**.
-5. Click **Apply**, then click **Save**.
-
-#### If you have an older version of Windows
+### STEP 3.3: Install both plugins and set the output mode to Windows Ink
 
 You should have already installed VMulti in STEP 1.5.
 
 1. In the OTD app, navigate to **Plugins** > **Open Plugin Manager**.
 2. Click the **Windows Ink** plugin, then click **Install**.
-3. Close the **Plugin Manager** window.
-4. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Ink Absolute Mode**.
-5. Click **Apply**, then click **Save**.
+3. Click the **Windows Pen Pointer** plugin, then click **Install**.
+4. Close the **Plugin Manager** window.
+5. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Ink Absolute Mode**.
+6. Click **Apply**, then click **Save**.
 
+Installing Windows Pen Pointer now does not change anything yet. It lets you try it later without going back to the Plugin Manager. See [PHASE 4](#phase-4-try-windows-pen-pointer-optional).
 {% hint style="danger" %}
 **Did you click Apply, and then Save?** If not, do it now. Your pen pressure will not work without **Apply**, and you will lose your changes without **Save**.
 {% endhint %}
 
-### STEP 3.4: Your pointer will look different when you use the pen
-
-If you are using the **Windows Pen Pointer** plugin, you will see the **Windows Ink hover cursor**, a small diamond, when you use the pen. This is normal.
-
-When you use your mouse, you will still see the normal mouse pointer.
-
-<figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
-
-If you do not like it, see [how to switch back to the normal mouse pointer](windows-ink-hover-cursor.md#switch-back-to-the-normal-mouse-pointer).
-
-### STEP 3.5: Configure the pen
+### STEP 3.4: Configure the pen
 
 Navigate to the **Pen Settings** tab and take a look. By default, the pen will be configured as shown below. Notice that the tip settings, eraser settings, and buttons use `Adaptive Binding`. For now, leave these unchanged.
 
@@ -271,7 +254,7 @@ Click **Apply**, then click **Save**.
 
 To change what the pen buttons do, see [Customize pen buttons](pen-buttons.md).
 
-### STEP 3.6: Configure your drawing application to use Windows Ink
+### STEP 3.5: Configure your drawing application to use Windows Ink
 
 * The specific instructions vary by app.
 * See [Configure Windows Ink for apps](https://docs.sevenpens.com/drawtab/guides/platforms/windows/winink/winink-config-apps).
@@ -280,7 +263,7 @@ If pressure does not work in a particular app, check that app's own tablet or pr
 
 This step is the same for all versions of Windows.
 
-### STEP 3.7: Checkpoint
+### STEP 3.6: Checkpoint
 
 To test, I suggest that you install Krita and configure it to use Windows Ink. Then try some basic drawing.
 
@@ -292,9 +275,46 @@ At this point, everything should work:
 * [x] Pressure
 * [x] Tilt
 
-If you are using Windows Pen Pointer and something does not work, see [Troubleshoot Windows Pen Pointer](windows-pen-pointer-troubleshooting.md).
+## PHASE 4: Try Windows Pen Pointer (optional)
 
-## PHASE 4: Optional customization
+**Windows Pen Pointer** is a new output mode for OTD. It sends your pen's position, pressure, tilt, and rotation to Windows using a feature built into Windows itself, instead of going through VMulti. Many apps work well with it. But some apps have problems with it, so these instructions keep **Windows Ink** as the default. Try Windows Pen Pointer, and keep using it only if all of your apps work well with it.
+
+{% hint style="info" %}
+Windows Pen Pointer needs **Windows 11 version 24H2 or later**, with all Windows updates installed. You checked your version in STEP 1.4. If you have an older version of Windows, skip this phase and keep using Windows Ink.
+{% endhint %}
+
+### STEP 4.1: Switch to Windows Pen Pointer
+
+You installed the Windows Pen Pointer plugin in STEP 3.3.
+
+1. At the bottom of the OTD app, change the **Mode** dropdown from **Windows Ink Absolute Mode** to **Windows Pen Pointer**.
+2. Click **Apply**, then click **Save**.
+
+### STEP 4.2: Your pointer will look different when you use the pen
+
+With Windows Pen Pointer, you will see the **Windows Ink hover cursor**, a small diamond, when you use the pen. This is normal.
+
+When you use your mouse, you will still see the normal mouse pointer.
+
+<figure><img src=".gitbook/assets/windows-ink-hover-cursor.png" alt="The normal mouse pointer, a white arrow, next to the Windows Ink hover cursor, a small diamond" width="563"><figcaption><p>The normal mouse pointer (left) and the pointer you see when you use the pen (right), both enlarged</p></figcaption></figure>
+
+If you do not like it, see [how to switch back to the normal mouse pointer](windows-ink-hover-cursor.md#switch-back-to-the-normal-mouse-pointer).
+
+### STEP 4.3: Test your apps
+
+Draw in each app you use, not just one. Check pressure, tilt, and that the pen goes where you expect. A problem may show up in one app and not in others.
+
+* If the pen does not move at all, or pressure does not work in any app, see [Troubleshoot Windows Pen Pointer](windows-pen-pointer-troubleshooting.md).
+* If an app misbehaves with Windows Pen Pointer but worked with Windows Ink, switch back (STEP 4.4).
+
+### STEP 4.4: Switch back to Windows Ink
+
+1. At the bottom of the OTD app, change the **Mode** dropdown back to **Windows Ink Absolute Mode**.
+2. Click **Apply**, then click **Save**.
+
+You do not need to uninstall either plugin. Keep both installed, so you can switch whenever you like.
+
+## PHASE 5: Optional customization
 
 * **Pressure curves** - By default, OTD does not use a pressure curve to modify how the pressure data is interpreted. However, you can edit the pressure curve by following these instructions: [Customize pressure curves](pressure-curves.md)
 * **Smoothing** - [Customize smoothing](smoothing.md)

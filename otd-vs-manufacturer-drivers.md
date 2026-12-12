@@ -28,9 +28,9 @@ In comparison to manufacturer drivers:
 
 * OTD is more difficult to install.
 * OTD binaries are not signed. This means macOS and Windows will warn you when you first try to run them, and you have to take a special action to run them.
-* OTD on Windows needs a plug-in for pressure and tilt (integrated download and install in the OTD UI). On Windows 11 version 24H2 or later, that is the "Windows Pen Pointer" plug-in, which does not need VMulti. On older versions of Windows, it is the "Windows Ink" plug-in plus a separate driver called VMulti (separate download and install). Either way, OTD also needs the .NET 10 Desktop Runtime, and some tablet models also need Zadig WinUSB.
+* OTD on Windows needs a plug-in for pressure and tilt (integrated download and install in the OTD UI). The recommended setup is the "Windows Ink" plug-in plus a separate driver called VMulti (separate download and install). The install instructions also have you install the newer "Windows Pen Pointer" plug-in, which does not need VMulti and works on Windows 11 version 24H2 or later. It is something to try, not the default, because some apps have problems with it. OTD also needs the .NET 10 Desktop Runtime, and some tablet models also need Zadig WinUSB.
 * OTD on Windows requires your drawing app to use Windows Ink. WinTab will not work. See [Windows Ink versus WinTab](windows-ink-vs-wintab.md).
-* If you use VMulti, OTD uninstall is more difficult on Windows because you have to manually uninstall VMulti
+* OTD uninstall is more difficult on Windows because you have to manually uninstall VMulti
 * OTD is simple to install on MacOS - but will require some additional Mac security configuration just as a manufacturer driver does
 
 ## Tablet mapping to displays

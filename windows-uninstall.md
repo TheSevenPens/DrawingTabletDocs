@@ -37,7 +37,7 @@ stop-process -name OpenTabletDriver.Daemon
 
 ## STEP 3: Uninstall VMulti
 
-* You only need to do this step if you installed VMulti. If you used the **Windows Pen Pointer** setup, there is no VMulti to uninstall.
+* The install instructions have you install VMulti, so you need this step. If you skipped VMulti when you installed OTD, skip this step too.
 * Navigate to the folder that contains VMulti.
 * Run **uninstall\_hiddriver.bat** as an administrator.
 

@@ -2,9 +2,9 @@
 
 ## Overview
 
-VMulti is a driver that OpenTabletDriver (OTD) needs on older versions of Windows (Windows 10, or Windows 11 before version 24H2). This page explains how to download and install it.
+VMulti is a driver that OpenTabletDriver (OTD) needs for the **Windows Ink** output mode, which is the recommended setup on all versions of Windows. This page explains how to download and install it.
 
-If you have Windows 11 version 24H2 or later, you do not need VMulti.
+Install VMulti even if you have Windows 11 version 24H2 or later. The newer **Windows Pen Pointer** mode does not need VMulti, but these instructions keep Windows Ink as the default, and Windows Ink needs VMulti.
 
 {% hint style="info" %}
 This is STEP 1.5 of [Install OpenTabletDriver on Windows](windows-install.md). The instructions below use the `C:\OpenTabletDriver` folder you created there. When you finish, go back and continue with STEP 1.6.

@@ -6,7 +6,7 @@ This document explains how to change what the pen's buttons do when you use OTD 
 
 ### MacOS and Windows have different options for buttons
 
-On Windows, we need a plug-in: either or **Windows Pen Pointer** plugin or the **Windows Ink**. These plugins limit what you can do with the pen buttons. This document will point out any differences with these plugins are they relate to the buttons.
+On Windows, we need a plug-in: the **Windows Ink** plugin, which is the default, or the newer **Windows Pen Pointer** plugin if you chose to try it. These plugins limit what you can do with the pen buttons. This document will point out any differences between these plugins as they relate to the buttons.
 
 On macOS, no plugin is needed and there there are more options for configuration of buttons.
 

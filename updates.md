@@ -25,7 +25,7 @@ If you only read one part of this page, read this.
 * **Apple Silicon Macs (M1 and later) get their own download** starting with `v0.6.8`. You no longer need Rosetta.
 * **Wheels and dials on many tablets now work**, starting with `v0.6.7`.
 * **OTD no longer updates itself.** Since `v0.6.5.1`, you download each new version yourself.
-* **On Windows 11, you may no longer need VMulti.** The **Windows Pen Pointer** plugin (see below) gives pressure and tilt without installing the VMulti driver.
+* **Windows has a new output mode to try.** The **Windows Pen Pointer** plugin (see below) gives pressure and tilt without the VMulti driver, on Windows 11 version 24H2 or later. The recommended setup is still **Windows Ink** with VMulti, because some apps have problems with Windows Pen Pointer.
 
 ## Plugin news: Windows Pen Pointer
 
@@ -35,9 +35,10 @@ Plugins are add-ons you install from inside OTD. They get updated separately fro
 
 * **What it does:** It sends your pen's position, pressure, tilt, and rotation to Windows using a feature built into Windows itself. Before, you had to install a separate driver called VMulti to get pressure and tilt on Windows.
 * **What changed in November 2026:** On Windows 11, it now sends the pen's position more precisely than a single screen pixel, which keeps lines smooth. Before this, VMulti was the only way to get that precision.
-* **What this means for you:** On Windows 11 version 24H2 or later, with recent Windows updates, Windows Pen Pointer is now the recommended setup. On older versions of Windows, keep using VMulti.
+* **What this means for you:** Keep **Windows Ink** (with VMulti) as your default. The Windows install instructions have you install both plugins, so on Windows 11 version 24H2 or later, with recent Windows updates, you can try Windows Pen Pointer and switch back if an app has problems with it.
+* **Why it is not the default (December 2026):** Earlier versions of these docs recommended Windows Pen Pointer on Windows 11 version 24H2 or later. Some apps turned out to have problems with it, so the recommendation changed back to Windows Ink.
 
-See [Install OpenTabletDriver on Windows](windows-install.md) for which setup to use and how to set it up.
+See [Install OpenTabletDriver on Windows](windows-install.md) for how to set up both, and how to switch.
 
 ## Updates by version
 
