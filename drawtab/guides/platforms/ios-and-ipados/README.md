@@ -1,2 +1,0 @@
-# iOS and iPadOS
-
