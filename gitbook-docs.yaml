@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: OpenTabletDriver
+  structure:
+    - type: space
+      key: space-1
+      title: OpenTabletDriver
+      path: opentabletdriver
+      default: true
+      content:
+        directory: ./opentabletdriver
