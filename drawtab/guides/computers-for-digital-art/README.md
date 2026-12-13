@@ -1,2 +1,0 @@
-# Computers for digital art
-
