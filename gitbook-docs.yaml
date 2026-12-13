@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Drawing tablets
+  structure:
+    - type: space
+      key: space-1
+      title: 7P Drawing tablets
+      path: drawtab
+      default: true
+      content:
+        directory: ./drawtab
