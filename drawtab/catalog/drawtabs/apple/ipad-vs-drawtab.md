@@ -1,0 +1,142 @@
+# Apple iPad vs drawing tablets
+
+{% hint style="info" %}
+For more information:
+
+* [Apple iPad notes](apple-ipad-notes.md)
+* [Apple iPad vs drawing tablets](ipad-vs-drawtab.md)
+* [Apple Pencil notes](../../pens/apple-pencil/apple-pencil-notes.md)
+* [Apple pens](../../pens/apple-pencil/)
+* [Apple iPad versus Samsung Galaxy Tab S](apple-ipad-vs-samsung-tab-s.md)
+{% endhint %}
+
+## Overview
+
+Even though an Apple iPad is not technically a drawing tablet, it can serve the same function as a standalone drawing tablet in many ways.
+
+And many people find that their iPad, when combined with the Apple Pencil, serves that need well enough that they do not need a separate drawing tablet.
+
+There are several types of drawing tablets: [Types of drawing tablets](../../../basics/drawtab-types/)
+
+* pen tablets - no screen, not standalone
+* pen displays - have screen, not standalone
+* standalone - have screen, are standalone - iPads are closest to this type
+
+In this document, I compare iPads to these two kinds of non-standalone drawing tablets:
+
+* pen displays (drawing tablets that have a screen)
+* pen tablets (drawing tablets that do NOT have a screen)
+
+## What do people prefer?
+
+Some people prefer using Apple iPads.
+
+Some people prefer using drawing tablets.
+
+And some people prefer using both. For example, they might use a non-standalone drawing tablet for most of their art, but use their iPad when they are on the go because it is much more convenient.
+
+## Standalone use
+
+* **iPads** are standalone devices. You can use them without being attached (wired or wireless) to a computer.
+* **Pen tablets** - Cannot be used standalone. They require being connected to a computer. Some require a wired connection. Some require a wireless connection.
+* **Pen displays** - Cannot be used standalone. All pen displays require a wired connection to a computer.
+
+## Pens
+
+A big amount of the drawing experience is due to how the pens work. See this comparison: [Apple Pencil notes](../../pens/apple-pencil/apple-pencil-notes.md)
+
+## Pen hover
+
+Pen hover support is the ability for the pen to move the pointer without touching the surface of a device. For some people, this is convenient but not critical. For some artists, this is very important. More here: [Apple iPad vs drawing tablets](ipad-vs-drawtab.md#pen-hover).
+
+* Hover support for an iPad is dependent on the specific combination of iPad model and Apple Pencil model
+  * Older iPad Pro models do not support pen hover regardless of which Apple Pencil is used.
+  * Some newer iPad Pro models do support pen hover
+* All drawing tablets support hover with their pens.
+
+## Pointer lag
+
+Pointer lag is how far behind the operating system pointer is from the physical tip of the pen. It is always better to have less pointer lag. See: [Pointer lag](../../../core/pointer-lag.md)
+
+This is very hard to objectively measure, but based on my investigation here is my current thinking:
+
+* The iPad software and hardware stack is certainly no worse than a traditional EMR drawing tablet in terms of pointer lag. I suspect they may be optimized for this input in ways that a normal Windows or MacOS computer is not.
+* I suspect iPadOS itself may be doing some kind of position "prediction" so that the pointer seems even more responsive than the raw hardware itself allows.
+* Some apps (such as Procreate) seem to either use or implement this kind of "prediction" to make their brushes seem even more responsive.
+
+So a typical user will find that:
+
+* An iPad seems to have less lag and be more responsive than a pen display (screen tablet).
+* An iPad seems to be about as responsive as a pen tablet.
+
+## **Parallax**
+
+iPads and pen displays are subject to parallax. An apparent visual inaccuracy due to the display panel being a small distance away from the surface the pen touches. The smaller this distance the smaller the parallax effect. Less parallax is better. More here: [Parallax](../../../guides/pen-displays/parallax.md)
+
+In 2023, most pen displays have good or very good (meaning low) parallax. But the iPads have even less parallax than even the most expensive pen displays.
+
+In my opinion, even though the iPad is better at having less parallax, the improvement is not so great compared to most modern pen displays that I would make a purchase decision based on it. You will mostly see the difference with older, less premium pen displays.
+
+## **Anti-glare sparkle**
+
+Anti-glare sparkle (AG sparkle) is a kind of colorful rainbow noise that occurs due to an anti-glare treatment. More here: [Apple iPad vs drawing tablets](ipad-vs-drawtab.md#anti-glare-sparkle).
+
+* iPads have very little / undetectable amount of AG sparkle.
+* Pen displays have AG sparkle to various degrees. But none have as little as Apple iPad.
+
+## Anti-glare treatment
+
+Pen displays have two ways of reducing glare: etched glass and AG film.
+
+Apple iPads by default do not use etched glass. But in recent years, Apple has offered some iPads with an optional Nano Texture treatment. I've never used or worked with this surface.
+
+## Slippery screens
+
+On normal glass, the pen will feel a bit slippery while drawing.
+
+For pen displays, the etched glass or AG film adds some texture and grip to the surface, and then the pen will not slide as much.
+
+Apple iPads without the Nano Texture do feel a bit slippery. Some people use 3rd party screen protectors on their iPads which also add a bit of grip.
+
+## Size & Active Area
+
+The active area of a drawing tablet is the region on the tablet that detects the pen. For a pen tablet, the active area is identified by markings on the surface. For pen displays and iPads, the active area is exactly the same size as the screen.
+
+Measuring diagonally, the different devices vary in size:
+
+* Pen tablets - from 7" (small) to 11" (medium) to 15" (large).
+* Pen displays - from 13" (small) to 16" (medium) to 24" (large). And there are many other sizes such as 22" and 27" and some are even 32".
+* iPads are only available in smaller sizes: usually only 11" to 13"
+
+Some people really prefer drawing on a big screen on their desk so they use pen displays for this reason. For example at my desk I prefer drawing on a 22" pen display.
+
+When drawing on the go, the iPad size is quite convenient.
+
+## Apps
+
+The application ecosystem is quite different between drawing tablets and iPads. With a drawing tablet, you use applications that run on desktop operating systems such as Windows or macOS. But with an iPad, you only use applications that can run on iOS.
+
+So if you're trying to pick between an iPad and a drawing tablet you should first identify which applications are critical for you.
+
+* Some apps are available on iOS and desktop OSes (macOS, Windows)
+  * Examples:
+    * Clip Studio Paint: Windows, MacOS, iOS
+    * Infinite Painter: Windows, iOS
+* Some applications are not available on the iPad at all.
+  * Example: Rebelle, FireAlpaca
+* Some applications only have a "lite" version on iPad.
+  * Example: Photoshop only has a "lite" version available on iOS
+* Some applications are of course only available on the iPad.
+  * Example: Procreate
+
+## Notes
+
+* Not all iPads support the use of the Apple Pencil. See: [https://support.apple.com/en-us/HT211029](https://support.apple.com/en-us/HT211029)
+
+## Resources
+
+* [Xencelabs - iPad vs Drawing Tablet: Which One Should You Choose in 2025?](https://www.xencelabs.com/community/creative-corner/ipad-vs-drawing-tablet) 2025-09-11
+* [Mac Address - Is the Apple Pencil Pro good enough for professionals?](https://www.youtube.com/watch?v=7oA7zyIxBkk) 2024-09-07
+* [Anastasia Berry - iPad or Display Tablet | What's Better for Drawing?](https://youtu.be/VOyQbBBuRrc) Feb 9, 2022
+* [Tim Mcburnie - iPad vs. Wacom](https://youtu.be/hBnEE367878) Feb 19, 2022
+* [Teoh on Tech - iPad vs Pen Displays: Which to get for Digital Art](https://youtu.be/GJ6fVe3p-ec) Jun 10, 2021
