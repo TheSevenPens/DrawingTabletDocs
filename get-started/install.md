@@ -9,7 +9,7 @@
 
 OTA and the OpenTabletDriver daemon it ships both need the **.NET 10 runtime**, and neither includes it. Install it once, before you run OTA.
 
-1. [Open Microsoft's download page for the .NET 10 runtime](https://aka.ms/dotnet-core-applaunch?missing_runtime=true\&arch=x64\&rid=win-x64\&os=win10\&apphost_version=10.0.0). It takes you to the **x64** installer.
+1. [Open Microsoft's download page for the .NET 10 runtime](https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=win-x64&os=win10&apphost_version=10.0.0). It takes you to the **x64** installer.
 2. Run the installer.
 
 You can skip this step if you already have .NET 10. Having only .NET 8 or .NET 9 is not enough.
@@ -24,7 +24,7 @@ If Windows says "You must install .NET to run this application" instead of openi
 
 ## Step 3 Follow OTA's guidance
 
-Check the **health** section on the **Home** page, or the **health** tab. If anything is listed, follow its directions. OTA will:
+Check the **health** tab. If anything is listed, follow its directions. OTA will:
 
 * Detect conflicting tablet drivers and guide you through removing them.
 * Help you install the **VMulti** driver, which is required for pressure sensitivity and tilt.

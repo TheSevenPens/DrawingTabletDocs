@@ -30,4 +30,6 @@ Testing out the pressure
 
 And then on the right, you can draw in two boxes. If you draw in one box, that same stroke will be reflected in the other box. But the difference between the boxes is that the left box will show you what a stroke will look like with the unprocessed pressure, in other words, the raw pressure. But the box on the right will show you the effects of the pressure curve and smoothing.
 
+
+
 *

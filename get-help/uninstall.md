@@ -1,6 +1,6 @@
 # Uninstall OpenTabletArtist
 
-1. In OpenTabletArtist, open **Settings → Drivers** and use the VMulti card’s **Uninstall** (one UAC prompt; it
+1. In OpenTabletArtist, open **Advanced → Drivers** and use the VMulti card’s **Uninstall** (one UAC prompt; it
    also cleans up leftover VMulti device nodes). Restart if prompted.
 2. Quit OpenTabletArtist from the tray.
 3. Delete the folder containing OpenTabletArtist.

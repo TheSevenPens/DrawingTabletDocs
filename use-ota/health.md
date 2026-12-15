@@ -13,4 +13,4 @@ Each finding is a card. A small label above its title says how serious it is:
 * **SUGGESTION**: it works, but it isn't the recommended setup.
 * **INFORMATION**: nothing is wrong. It is a heads-up about a choice you made that changes how things behave.
 
-Most cards have a button, such as **Review** or **Review and fix**. It either takes you to where the problem can be fixed or fixes it for you. [Home](home.md) shows the same findings in its **health** section.
+Most cards have a button, such as **Review** or **Review and fix**. It either takes you to where the problem can be fixed or fixes it for you.

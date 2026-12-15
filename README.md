@@ -18,11 +18,12 @@ OTA was built with Claude and Codex.
 * Integrated health check system lets you know if anything is misconfigured or not installed. If something is wrong, it usually takes a single click to fix it.
 * Calibration for pen displays
 * Pressure curve and pressure smoothing with a drawing test area
-* A live view of your pen's tilt
+* A live 3D view of how you're holding your pen, with its tilt and rotation
 * Scribble - a mini drawing app to try out the settings
 * Much simpler UX to configure the pen buttons
 * Presets you can load from the tray menu, from Home, or with a hotkey
-* Configurable hotkeys to switch the mapped display or load a preset
+* A display toggle: one shortcut moves your tablet through the displays you choose, in your order
+* Configurable hotkeys, including one for each preset
 * Theming: Light, Dark, Sakura, and Custom (experimental)
 
 ## Limitations

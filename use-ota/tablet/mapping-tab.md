@@ -10,6 +10,8 @@ On the left a small mini map of your displays and tablet shows you your displays
 
 Click on one of the number displays and your tablet's active area will be mapped to that display.
 
+To switch between displays with a keyboard shortcut instead, use the [Display toggle tab](display-toggle-tab.md).
+
 ## Reconfiguring your displays
 
 you might need to reposition your displays relative to each other or change their settings like resolution and refresh ratio. To do that you'll need to go to your operating systems display settings. And you can get to your operating systems display settings by clicking the display settings button.
