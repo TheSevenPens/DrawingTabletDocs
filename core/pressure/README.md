@@ -6,7 +6,7 @@
 
 ## Key concepts
 
-* **The pen senses pressure**, not the tablet. The pen communicates the pressure it detects to the tablet.
+* **The pen senses force at the tip.** The tablet and driver can affect the reported pressure. See [Why the same pen can feel different on another tablet](pressure-varies-by-tablet.md).
 * **Physical Logical** - The tablet and pen work with two systems for describing pressure
   * physical pressure - the actual force a tthe tip of the pen in an absolute unit like gram-force (gf).
   * logical pressure - an abstract number representing the relative amount of pressure that does not have a unit. This could be considered to be a number between 0.0 and 1.0 or equivalently a number between 0% and 100% or even a pressure level number.

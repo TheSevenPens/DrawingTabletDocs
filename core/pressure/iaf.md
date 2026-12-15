@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **initial activation force** (IAF) is the smallest amount of pressure an EMR pen detects.
+The **initial activation force** (IAF) is the smallest force at the pen tip that gives a nonzero pressure reading on a particular setup.
 
 In simpler terms, IAF is how hard you need to press to draw. High IAF means you need to press harder. Low IAF means you can draw with lighter pressure.
 
@@ -11,7 +11,7 @@ In general, people want lower IAF.
 ## Details
 
 * IAF is measured in gram-force units (`gf`). You will often see it described as grams.
-* IAF is determined by the pen hardware, not the tablet.
+* IAF can vary between units of the same pen model. Even the same physical pen can give a different result on another tablet. See [Why the same pen can feel different on another tablet](pressure-varies-by-tablet.md).
 * More info: [Pen pressure](./)
 
 ## Video
@@ -59,7 +59,7 @@ As the pressure sensing mechanism in a pen becomes more sensitive to enable very
 
 ## Effectively increasing IAF with pressure curves
 
-The IAF of a pen cannot be lowered, but it can be effectively increased with a pressure curve. See [Increasing IAF](../../guides/customizing/raising-iaf.md).
+A pressure curve cannot make the setup report pressure below its native activation threshold, but it can raise the force required to start a stroke. See [Increasing IAF](../../guides/customizing/raising-iaf.md).
 
 Sometimes tablets are preconfigured to raise the IAF artificially. If that is the case, you can remove the artificial increase to get back to the native IAF. More here: [Pressure curve dead zones](pressure-curves/pressure-curve-deadzone.md)
 
