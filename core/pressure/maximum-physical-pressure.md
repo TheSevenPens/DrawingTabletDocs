@@ -2,7 +2,7 @@
 
 ## Overview
 
-Maximum physical pressure is the maximum amount of physical force a pen can uniquely detect.
+Maximum physical pressure is the force at which a pen–tablet setup first reports 100% pressure.
 
 ## Video
 
@@ -54,7 +54,7 @@ When a pen has a maximum physical pressure of 200gf or less, it is easy to accid
 
 ## Variability in pens
 
-The maximum physical pressure will vary between pen models.
+The maximum physical pressure varies between pen models. The same physical pen can also reach 100% at different forces on different tablets. See [Why the same pen can feel different on another tablet](pressure-varies-by-tablet.md).
 
 However, be aware that even units of the same pen model can vary substantially in their maximum physical pressure.
 

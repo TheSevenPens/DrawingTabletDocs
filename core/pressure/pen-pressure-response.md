@@ -14,7 +14,7 @@ This is a chart for a **specific unit** of a Wacom Pro Pen 2.
 
 One thing that is generally true for EMR pens is that the shape of the pressure response is often bowed upward quite a bit.
 
-All pens come out of the box with a specific pressure response. Keep in mind that the response is unique to each pen. Even pens of the same model will differ at least a little.
+Two units of the same pen model can have different pressure responses. The response you measure can also change when you move the same pen to another tablet. See [Why the same pen can feel different on another tablet](pressure-varies-by-tablet.md).
 
 Where are my measurements for multiple units of the Wacom Pro Pen 2.
 
