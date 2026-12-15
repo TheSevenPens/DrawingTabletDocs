@@ -228,6 +228,7 @@
     * [Using a drawing tablet without installing drivers](guides/drivers/drawtab-without-installing-drivers.md)
     * [Tablet Driver Cleanup tool](guides/drivers/tablet-driver-cleanup-tool.md)
     * [Using older tablet drivers](guides/drivers/older-tablet-drivers.md "Using older drivers")
+    * [Community tablet drivers that appeared in 2026](guides/drivers/community-tablet-drivers-2026.md)
     * [Importing and Exporting tablet driver configurations](guides/drivers/import-export-tablet-driver-config.md "Importing/Exporting configurations")
     * [Finding the driver settings UI](guides/drivers/finding-the-driver-settings-ui.md)
     * [Using multiple tablet drivers on the same computer](guides/drivers/multiple-tablet-drivers.md "Using multiple tablet drivers")
