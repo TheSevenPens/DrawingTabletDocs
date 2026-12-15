@@ -16,7 +16,7 @@ Each picture in the strip is one stop. The lit part is the area your tablet will
 
 To begin with, the toggle visits each of your displays in turn. To change that:
 
-* **Add a stop**: drag a display up from **DISPLAYS** into the strip, or press it to add it at the end. **All displays** is a stop where the tablet covers every display at once.
+* **Add a stop**: drag a display up from **DISPLAYS** into the strip, or press it to add it at the end.
 * **Change the order**: drag a stop along the strip.
 * **Take a stop out**: drag it back down, or press its card under **DISPLAYS**. Cards that are already in the cycle are dimmed.
 * **Clear** takes every stop out. **Reset** goes back to each display in turn.
