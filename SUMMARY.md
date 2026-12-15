@@ -92,6 +92,7 @@
     * [Pen pressure response](core/pressure/pen-pressure-response.md "Pressure response curve")
     * [Initial Activation Force (IAF)](core/pressure/iaf.md "Initial Activation Force (IAF)")
     * [Maximum physical pressure](core/pressure/maximum-physical-pressure.md)
+    * [Why the same pen can feel different on another tablet](core/pressure/pressure-varies-by-tablet.md)
     * [Pressure curves](core/pressure/pressure-curves/README.md "Pressure curves")
       * [Pressure curve dead zones](core/pressure/pressure-curves/pressure-curve-deadzone.md "Dead zones")
       * [Constraining pressure curve output](core/pressure/pressure-curves/pressure-curve-constrain-output.md "Constraining output")
