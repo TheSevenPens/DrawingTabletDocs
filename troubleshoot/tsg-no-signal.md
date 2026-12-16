@@ -374,6 +374,15 @@ If your computer recognizes an attached display but you still get no signal, try
 
 If it only works at lower settings, it often points to a cabling or adapter bandwidth issue. For example, an older HDMI cable may support 1920 × 1080 at 60 Hz but show no signal at 2560 × 1440 at 60 Hz. This is another reason to test with the cables provided by the manufacturer.
 
+### Turn off HDR, 10-bit color, and Variable Refresh Rate (VRR)
+
+If your computer **does** detect the pen display in Display Settings, yet the screen still shows NO SIGNAL or keeps flashing black, your GPU may be sending a signal feature the pen display (or cable/adapter) rejects:
+
+* **HDR (High Dynamic Range):** Turn **Use HDR** off for the pen display in Windows Display Settings or macOS Displays.
+* **Color depth (10-bit / 12-bit):** Drop output color depth to **8 bpc (8-bit)** in NVIDIA Control Panel or AMD Software: Adrenalin Edition — 10-bit color requires extra bandwidth that can push a cable or adapter over its limit.
+* **VRR (Variable Refresh Rate) / FreeSync / G-Sync:** Some pen displays reject variable refresh rate signals. Disable Variable Refresh Rate (Windows) or FreeSync / G-Sync / Auto Refresh in your GPU control panel and lock the display to **60 Hz**.
+* **HDCP (High-bandwidth Digital Content Protection):** Occasionally an older pen display or adapter fails copy-protection negotiation (especially when streaming DRM video). If your GPU control panel allows disabling HDCP for testing, or if you can switch from HDMI to DisplayPort, try that to isolate it.
+
 ### macOS accessory permissions
 
 On Apple Silicon Macs, macOS can prompt you to allow USB-C or Thunderbolt accessories to connect. If a prompt was accidentally dismissed or denied, check **System Settings → Privacy & Security → Allow accessories to connect** and try setting it to **Ask for New Accessories** or **Always**, then reconnect the tablet.
