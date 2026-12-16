@@ -6,7 +6,7 @@
 * Most of the time, when you plug your tablet into your computer, this happens automatically.
 * Unfortunately, sometimes your operating system or GPU needs help detecting the screen.
 
-Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
+Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide—and a quick overview of the [3 steps required for a picture to appear](tsg-no-signal.md#what-has-to-happen-for-a-picture-to-appear-3-steps)—see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
 
 <figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
 

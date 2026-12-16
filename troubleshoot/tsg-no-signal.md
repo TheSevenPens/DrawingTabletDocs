@@ -64,6 +64,19 @@ The "no signal" message indicates a problem with the video signal. Because you c
 
 People are often surprised when the pen still works with a "no signal" message. The pen display can still function as a screenless tablet. It can send pen data to the computer even when it cannot receive a video signal.
 
+### What has to happen for a picture to appear (3 steps)
+
+When you plug a pen display into your computer, three things have to happen in order before you see an image:
+
+1. **Your computer notices a screen is plugged in (physical detection).** The cable and port tell your computer, *"A monitor is attached here."*
+2. **Your computer asks what the screen can handle (identity check).** The pen display replies with its name and supported resolutions and refresh rates (this info is called EDID — Extended Display Identification Data).
+3. **Your computer sends a video signal the tablet can display.** Your graphics card (GPU) starts streaming the picture at a resolution and refresh rate the pen display supports.
+
+**Why this helps you troubleshoot:**
+
+* **Computer does NOT see the display + tablet shows NO SIGNAL:** Something failed in **Step 1 or Step 2** — usually the wrong port, a cable or adapter that doesn't carry video, a disabled laptop GPU port, or a stuck OS/GPU detection state.
+* **Computer DOES see the display in Display Settings + tablet still shows NO SIGNAL:** Steps 1 and 2 worked, and **Step 3** failed — usually an unsupported resolution or refresh rate, a cable/adapter that can't handle the bandwidth, or a GPU display-output limit.
+
 ## Fundamentals of connecting a pen display
 
 To troubleshoot a no-signal problem, understand how to connect a pen display correctly. This knowledge helps you identify, test, and solve connection problems.
