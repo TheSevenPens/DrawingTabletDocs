@@ -46,6 +46,7 @@ To check that it's not the cable, here are some things you can try:
   * **Pen tablets** - any good USB data cable with the right connector will do. See: [Using 3rd-party cables with your drawing tablet](../guides/connecting/3rd-party-cables-for-drawtab/)
   * **Pen displays** - ask the manufacturer's customer support which cable to get. See: [TSG: Replacing a lost tablet cable](tsg-replace-lost-tablet-cable.md)
 * If you're already using a 3rd-party cable, try the manufacturer's cable. Some USB-C ports expect a slightly longer connector than a 3rd-party cable has. The connection works, but it feels loose and disconnects if the cable moves.
+* On a 3-in-1 cable, repeated bending near the tablet plug can break the thin internal HDMI video wires while power and pen data still work—resulting in flickering or a NO SIGNAL message even when the port itself is fine.
 
 ## Dealing with a port problem
 

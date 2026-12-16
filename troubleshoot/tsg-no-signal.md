@@ -231,6 +231,14 @@ HDMI splitters can also be a bit "flaky" and can cause a NO SIGNAL problem. More
 
 If you already have a working external monitor, try swapping its connection with your pen display. For example, if the monitor works through an HDMI port, connect the pen display to that port. Changing which ports you use can resolve the problem.
 
+### Check for a worn 3-in-1 cable or loose tablet port
+
+If your pen display used to work with a 3-in-1 cable and suddenly shows NO SIGNAL—even though the screen powers on and the pen still moves the cursor—there may be physical wear where the cable meets the tablet.
+
+Repeated bending where the cable exits the pen display (or hangs over the edge of a desk) can break the thin internal HDMI video wires inside a 3-in-1 cable while leaving the thicker USB data and power wires intact—or it can loosen and damage the tablet's USB-C port itself.
+
+**Quick check:** While everything is plugged in, gently support or slightly move the cable near the tablet's plug (without forcing it). If the image briefly flickers or your computer plays a device connect/disconnect chime, see [TSG: Tablet is sensitive to how the USB-C cable is plugged in](tsg-usbc-cable-jiggle.md) to determine whether the cable or the tablet's port is at fault.
+
 ## USB-C connection options
 
 For the full setup walkthrough (one-, two-, and three-cable options), see [Connecting a pen display with USB-C](../guides/connecting/connecting-pen-display/connecting-pen-display-usbc.md).
