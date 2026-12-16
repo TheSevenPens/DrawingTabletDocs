@@ -25,5 +25,7 @@ Instead of a single USB-C-to-HDMI adapter, you can use a **Thunderbolt dock**. T
 A few things to know:
 
 * Docks have rules about which USB-C ports they work with. They generally work well when plugged into **Thunderbolt 4, Thunderbolt 3, and USB4** ports, but some docks may not work with plain **USB 3.x** USB-C ports.
-* Not every dock has an HDMI port. I personally use a [CalDigit TS4](../../../catalog/accessories/docks-and-hubs/caldigit/caldigit-ts4-thunderbolt-dock.md), which has DisplayPort but no HDMI - so I pair it with a DisplayPort-to-HDMI adapter.
+* Not every dock has an HDMI port. I personally use a [CalDigit TS4](../../../catalog/accessories/docks-and-hubs/caldigit/caldigit-ts4-thunderbolt-dock.md), which has DisplayPort but no HDMI - so I pair it with a [DisplayPort-to-HDMI adapter](dp-to-hdmi-adapters.md).
 * Thunderbolt dock compatibility can be finicky, so do your research before you buy.
+
+See also: [Using HDMI adapters with pen displays](./)

@@ -34,6 +34,10 @@ If you don't have an HDMI port you should try alternative ports in the order bel
 
 You need to make sure your adapter supports the **resolution** and **refresh rate** that you want from your pen display. For example, some adapters can do full HD at 60 Hz but only 4K at 30 Hz, so an adapter that works for one display may not be enough for another.
 
+## Watch out for one-way (unidirectional) adapters
+
+Many HDMI adapters only convert video in **one direction**. Make sure you buy an adapter designed for your **computer's output port → the tablet's HDMI cable** (for example, *DisplayPort to HDMI* or *VGA to HDMI*, **not** *HDMI to DisplayPort* or *HDMI to VGA*). Buying an adapter that works in the wrong direction is a very common cause of NO SIGNAL.
+
 ## Prefer digital-to-digital adapters
 
 Some of these ports are digital (DisplayPort, DVI-D, USB-C) and some are analog (VGA). When you have a choice, prefer an adapter that goes **digital to digital**. Adapters that convert an analog signal (like VGA) to digital HDMI can introduce quality issues.
@@ -45,3 +49,8 @@ An adapter is one more component that can introduce a problem. If you have a nat
 ## General flakiness
 
 Generally, these adapters "just work." But some computers have odd quirks, and the adapter may not work correctly.
+
+## Related
+
+* [Connecting with HDMI](../../connecting/connecting-pen-display/connecting-pen-display-hdmi.md)
+* [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md)
