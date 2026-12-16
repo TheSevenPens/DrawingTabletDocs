@@ -163,6 +163,11 @@ I recommend using the USB-C cable provided by the manufacturer for three reasons
 
 More here: [Using 3rd-party cables with your drawing tablet](../3rd-party-cables-for-drawtab/)
 
+### Cable length limits and E-Marker chips
+
+* **Keep passive USB-C video cables at 2 meters (6.6 feet) or shorter:** Standard (passive) full-featured USB-C video cables lose signal strength quickly over distance—beyond about 2 m (and 0.8–1 m for passive 40 Gbps Thunderbolt/USB4 cables), you are likely to see NO SIGNAL or intermittent blackouts. If you need a longer run, you need an **active** or **active optical (AOC)** USB-C cable (or switch to an HDMI setup).
+* **Avoid uncertified bargain cables (E-Marker chips):** Full-featured high-speed / 100W+ USB-C cables contain a small **E-Marker** (electronically marked) chip that tells your computer and pen display what video and power speeds the cable supports. Very cheap, uncertified cables sometimes lack a proper E-Marker chip and fail video negotiation even when their product listing claims "4K" or "100W."
+
 ### The specific Thunderbolt cables I use
 
 I use a CableMatters Thunderbolt 3 cable. The exact cable and my testing results are here: [CableMatters Thunderbolt 3 cable](../../../catalog/accessories/cables/cablematters-thunderbolt-3-cable.md).
