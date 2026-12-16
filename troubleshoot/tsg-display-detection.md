@@ -82,6 +82,10 @@ If you have an AMD GPU, open **AMD Software: Adrenalin Edition → Gaming → Di
 * **Force Detect Displays:** Open **System Settings → Displays**, then press and hold the **`Option`** key on your keyboard. A **Detect Displays** button will appear in the lower-right corner—click it.
 * **Allow USB-C / Thunderbolt accessories:** On Apple Silicon Macs, check **System Settings → Privacy & Security → Allow accessories to connect**. If a connection prompt was previously dismissed, set it to **Ask for New Accessories** or **Always** and reconnect the tablet.
 * **Check external display limits:** Base M1 and M2 MacBooks natively support only one external display (and base M3 models support a second only with the lid closed). Disconnect any other external monitor to test.
+* **Check macOS System Information:** Hold **`Option`**, click the **Apple menu**, and choose **System Information…**
+  * Under **Hardware → Graphics/Displays**, check whether macOS detects the pen display at the hardware level even if it is blank or missing from *System Settings*.
+  * Under **Hardware → Thunderbolt/USB4** and **USB**, check whether the Mac sees *anything* plugged into that port. If the tablet appears under USB (pen digitizer) but nothing appears under Graphics/Displays, the video path (cable, port, or adapter) is failing.
+* **Test in Safe Mode:** Starting your Mac in Safe Mode helps rule out third-party display utilities, virtual display drivers, or login items interfering with external monitors.
 * Apple's official guide: [Apple Support - If your external display isn't detected or appears blurry on Mac](https://support.apple.com/en-us/guide/mac-help/mchla25b377d/mac)
 
 ## Still not detected? Check the physical connection
