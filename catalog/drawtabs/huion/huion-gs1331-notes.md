@@ -52,4 +52,4 @@ Exhibits moderate [Anti-glare sparkle](../../../guides/pen-displays/ag-sparkle.m
 
 Very low
 
-![](<../../../.gitbook/assets/huion-gs1331-1 (1).png>)
+![](../../../.gitbook/assets/huion-gs1331-1.png)

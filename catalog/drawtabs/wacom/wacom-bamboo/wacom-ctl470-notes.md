@@ -14,10 +14,10 @@ This tablet was sold under different names and with different packaging and artw
 
 ## Photos
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-3.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctl470-notes-4.jpg" alt=""><figcaption></figcaption></figure>

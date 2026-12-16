@@ -4,7 +4,7 @@
 
 This usually occurs with pen displays (screen tablets) which may have one or more recessed USB-C ports. It is unusual on pen tablets. See: [Recessed USB-C ports](../guides/connecting/recessed-usbc-ports.md)
 
-<figure><img src="../.gitbook/assets/Slide_20261014_141258 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Slide_20261014_141258.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Manufacturer cables
 
@@ -20,7 +20,7 @@ However if you do want to use a third party cable and you want to make it fit it
 
 It depends the material used at the ends of the cable. Some materials cannot be cut. But sometimes they use plastic that can be cut even if it does take some effort. Carefully using a knife you can trim away some of the plastic and make it fit. As the picture below shows I have done this with a third party cable - specifically a CableMatters Thunderbolt 3 cable.
 
-<figure><img src="../.gitbook/assets/Slide_20261014_140809 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Slide_20261014_140809.jpg" alt=""><figcaption></figcaption></figure>
 
 It is not a very attractive solution. And you have to be careful not to cut away too much plastic. And I've made that mistake I've actually cut away too much and left a hole in that end of the cable where you can see the exposed wires underneath. And although that cable still works it looks dangerous and I could have easily ruined the cable.
 

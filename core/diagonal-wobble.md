@@ -4,7 +4,7 @@
 
 Diagonal wobble is a regular displacement of the tablet's interpretation of the pen's position.
 
-<figure><img src="../.gitbook/assets/image (24) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
 
 You might also see this referred to as "jitter" - but "jitter" can mean other effects on the pen's interpeted position that look different from diagonal wobble.
 

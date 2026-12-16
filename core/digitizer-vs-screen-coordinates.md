@@ -9,7 +9,7 @@ Drawing tablets use two coordinate systems.
 
 In simple terms, the tablet’s digitizer senses many points for every screen pixel.
 
-<figure><img src="../.gitbook/assets/image (66) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
 
 ## Quality strokes need digitizer coordinates
 
@@ -22,11 +22,11 @@ The example below shows two groups of strokes drawn with a one-pixel brush.
 
 The strokes on the left have sharp stair-stepping. They are not as smooth as the strokes on the right, which use digitizer coordinates. This tight stair-stepping is a hallmark of drawing with screen coordinates.
 
-<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption><p>Brush width is constant (one pixel).</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>Brush width is constant (one pixel).</p></figcaption></figure>
 
 The examples below use a pressure-sensitive brush. The varying width makes the difference harder to see. Look closely at the left strokes, which use screen coordinates. Their edges are rough and stair-stepped. The strokes on the right use digitizer coordinates and look much smoother.
 
-<figure><img src="../.gitbook/assets/image (15) (1).png" alt=""><figcaption><p>Brush width varies with pressure.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption><p>Brush width varies with pressure.</p></figcaption></figure>
 
 ## Which coordinates do apps use?
 
@@ -62,9 +62,9 @@ Draw a spiral, not just a straight diagonal. A spiral passes through every direc
 
 When drawing at 25% zoom you will not see the quantization with your eyes. But after you draw and zoom to 100% then any quantization should be obvious. Here are some examples of strokes draw at 25% zoom in CSP. One example illustrates the quantization, the other does not.
 
-<figure><img src="../.gitbook/assets/zoom25_aaon_1monitor (1).png" alt="" width="352"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/zoom25_aaon_1monitor.png" alt="" width="352"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/zoom25_aaon_2monitors (1).png" alt="" width="328"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/zoom25_aaon_2monitors.png" alt="" width="328"><figcaption></figcaption></figure>
 
 Drawing zoomed out makes the effect larger. At 25% zoom, one screen pixel covers four document pixels, so any steps the size of a screen pixel become several pixels wide when you zoom back in.
 
@@ -87,7 +87,7 @@ Screen-coordinate artifacts can look similar to diagonal wobble. However, they h
 
 Strokes using screen coordinates look different from diagonal wobble. Wobble is smoother, more wave-like, and spread across the stroke.
 
-<figure><img src="../.gitbook/assets/image (13) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
 |            | Use of screen coordinates                                      | Diagonal wobble                                           |
 | ---------- | -------------------------------------------------------------- | --------------------------------------------------------- |

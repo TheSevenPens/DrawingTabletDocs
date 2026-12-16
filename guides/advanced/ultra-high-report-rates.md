@@ -6,11 +6,11 @@ A typical modern tablet has a report rate of 200Hz to 250Hz for pen reports. Mor
 
 As of November 2026, the highest pen report rate seen in drawing tablets is 300 Hz. This specific report rate is achieved with a Wacom Intuos Pro 2025 pen tablet (PTK-x70 series).
 
-<figure><img src="../../.gitbook/assets/image (73) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
 
 The diagram below will help you visualize and compare these rates.
 
-<figure><img src="../../.gitbook/assets/image (75) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
 
 ### The motivation for higher report rates
 
@@ -21,7 +21,7 @@ For artists the motivation is simple: much higher report rates are expected to:
 
 For example "shoelacing" appears as a stroke ends and the pen is moving fast and moves through a wide pressure range. This should be improved with a much higher refresh rate.
 
-<figure><img src="../../.gitbook/assets/image (74) (1).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (74).png" alt="" width="188"><figcaption></figcaption></figure>
 
 Gamers who use mice have been used to mice that have a report rate on the order of 500, 1000, 4000, or 8000 Hertz. So for those players that like to use a drawing tablet to play a game like **osu!**, you can understand there's a natural motivation to have their drawing tablets perform as well as a mouse.
 

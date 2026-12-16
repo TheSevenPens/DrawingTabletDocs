@@ -6,7 +6,7 @@ Most current pen tablets connect over USB. Some also connect wirelessly, usually
 
 The original [Wacom Graphire Bluetooth (CTE-630BT)](https://101.wacom.com/productsupport/manual/BTManual.pdf) sends pen data over Bluetooth only. Its separate power jack is for the power adapter, not a USB data connection.
 
-<figure><img src="../../../.gitbook/assets/image (102) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
 
 ## Wired vs wireless
 

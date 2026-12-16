@@ -51,10 +51,10 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 A moderate-to-low amount of wobble in slow strokes that reduces as strokes get faster.
 
-<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_CTC6110WL (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_CTC6110WL.png" alt=""><figcaption></figcaption></figure>
 
 ### **Stroke quality**
 
 At launch, you could clearly see how bad the strokes looked with this tablet and the new CP-923 pen. For my current view of the pen: [Wacom One 2023 Standard Pen (CP-923) notes](../../../pens/wacom-pens/wacom-cp923-notes.md)
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctcx110wl-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctcx110wl-notes-1.png" alt=""><figcaption></figcaption></figure>

@@ -19,19 +19,19 @@ Wacom has 4 different ways to indicate which monitor the active area is mapped t
 
 #### Wacom Tablet Properties > Mapping tab
 
-<figure><img src="../../.gitbook/assets/map-active-area-to-display-1 (1).png" alt="" width="138"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/map-active-area-to-display-1.png" alt="" width="138"><figcaption></figcaption></figure>
 
 #### Wacom Tablet Properties > Calibration tab
 
-<figure><img src="../../.gitbook/assets/map-active-area-to-display-2 (1).png" alt="" width="188"><figcaption><p>Calibration tab.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/map-active-area-to-display-2.png" alt="" width="188"><figcaption><p>Calibration tab.</p></figcaption></figure>
 
 #### Wacom Center > Advanced
 
-<figure><img src="../../.gitbook/assets/map-active-area-to-display-3 (1).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/map-active-area-to-display-3.png" alt="" width="188"><figcaption></figcaption></figure>
 
 #### Wacom Center > Mapping tab
 
-<figure><img src="../../.gitbook/assets/map-active-area-to-display-4 (1).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/map-active-area-to-display-4.png" alt="" width="188"><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Huion" %}

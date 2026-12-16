@@ -65,7 +65,7 @@ In terms of paper sizes this is about the size of an A5 sheet of paper which has
 
 16:10 - which is common for drawing tablets.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-l610-notes-7 (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-l610-notes-7.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ### **Build quality and design** <a href="#build-quality-and-design" id="build-quality-and-design"></a>
 
@@ -118,7 +118,7 @@ Has a nice amount of surface texture.
 
 EXCELLENT - almost no perceptible diagonal wobble.
 
-<figure><img src="../../../.gitbook/assets/huion-l610-notes-8 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-l610-notes-8.png" alt=""><figcaption></figcaption></figure>
 
 ## Recommended pressure curve
 
@@ -165,7 +165,7 @@ All the devices listed below worked well with the Frego.
 
 The Frego M tablet should stay in its normal landscape orientation. The Android device can be in either landscape or portrait orientation. The tablet will adjust its active area as needed.
 
-<figure><img src="../../../.gitbook/assets/huion-l610-notes-9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-l610-notes-9.png" alt=""><figcaption></figcaption></figure>
 
 **Aspect ratio mapping**
 
@@ -177,7 +177,7 @@ NOTE: What I describe below is an interaction between Android and applications. 
 
 Android apps seem inconsistent with how they show cursors. I will contact the creators of these apps and suggest how they should work. Which in my opinion should be: (1) on hover, show the brush outline (2) while drawing show the brush outline.
 
-<figure><img src="../../../.gitbook/assets/huion-l610-notes-10 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-l610-notes-10.jpg" alt=""><figcaption></figcaption></figure>
 
 **Bluetooth pointer lag**
 
@@ -189,13 +189,13 @@ I paired it with Android device A. But to pair it with Android device B, I had t
 
 ## Photos
 
-![](<../../../.gitbook/assets/huion-l610-notes-1 (1).jpg>) ![](<../../../.gitbook/assets/huion-l610-notes-2 (1).jpg>)
+![](../../../.gitbook/assets/huion-l610-notes-1.jpg) ![](../../../.gitbook/assets/huion-l610-notes-2.jpg)
 
-![](<../../../.gitbook/assets/huion-l610-notes-3 (1).jpg>) ![](<../../../.gitbook/assets/huion-l610-notes-4 (1).jpg>)
+![](../../../.gitbook/assets/huion-l610-notes-3.jpg) ![](../../../.gitbook/assets/huion-l610-notes-4.jpg)
 
-![](<../../../.gitbook/assets/huion-l610-notes-5 (1).jpg>) ![](<../../../.gitbook/assets/huion-l610-notes-6 (1).jpg>)
+![](../../../.gitbook/assets/huion-l610-notes-5.jpg) ![](../../../.gitbook/assets/huion-l610-notes-6.jpg)
 
-<figure><img src="../../../.gitbook/assets/huion-l610-notes-11 (1).jpg" alt=""><figcaption><p>PW550S. I put red tape on the pen so I can track it in my inventory</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-l610-notes-11.jpg" alt=""><figcaption><p>PW550S. I put red tape on the pen so I can track it in my inventory</p></figcaption></figure>
 
 ## Known issues
 
@@ -203,7 +203,7 @@ I paired it with Android device A. But to pair it with Android device B, I had t
 
 Some users report that "air bubbles" appear under the tablet surface. Sometimes these bubbles have appeared after the first day of usage and sometimes only after some time.
 
-<figure><img src="../../../.gitbook/assets/huion-l610-notes-12 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-l610-notes-12.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 This problem is present, but does not appear super widespread. The vast majority of users don't mention any bubbles. I personally have not run into these bubbles.
 

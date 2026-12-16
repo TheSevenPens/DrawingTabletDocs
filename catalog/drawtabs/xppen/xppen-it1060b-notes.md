@@ -41,7 +41,7 @@ See this for more details about the pen: [XP-Pen X3 Elite](../../pens/xppen-pens
 
 ### Comparison to other pen tablets
 
-<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-1.png" alt=""><figcaption></figcaption></figure>
 
 ## Drawing experience
 
@@ -57,4 +57,4 @@ See this for more details about the pen: [XP-Pen X3 Elite](../../pens/xppen-pens
 
 Rating: GOOD (LOW amount of diagonal wobble)
 
-<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-2.png" alt=""><figcaption></figcaption></figure>

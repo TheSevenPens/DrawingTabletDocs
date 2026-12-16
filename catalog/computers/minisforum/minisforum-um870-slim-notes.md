@@ -84,12 +84,12 @@ Although I am very satisfied with this mini PC, I am looking forward to future m
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-3.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-4.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/minisforum-um870-slim-notes-5.jpg" alt=""><figcaption></figcaption></figure>

@@ -16,18 +16,18 @@ It does not run on and is not available on other platforms such as Windows, MacO
 
 ## Screenshots (ver 1.9.2)
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-1.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-3 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-3.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-4.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-5 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-5.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-6 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-6.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-7 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-7.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/wacom-canvas-8 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wacom-canvas-8.png" alt=""><figcaption></figcaption></figure>

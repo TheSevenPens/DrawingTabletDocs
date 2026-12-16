@@ -8,7 +8,7 @@ Cost - This is considered a premium nib, and is relatively expensive at $2 USD p
 
 Effect - The nib does not affect pressure (IAF, etc.), but some people find it very pleasant to draw with.
 
-<figure><img src="../../../.gitbook/assets/Wacom-ACK20002-store-photo (1) (1).webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Wacom-ACK20002-store-photo (1).webp" alt=""><figcaption></figcaption></figure>
 
 ## Basics
 

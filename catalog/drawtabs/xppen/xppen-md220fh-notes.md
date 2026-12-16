@@ -29,14 +29,14 @@ Rating: VERY GOOD. very low amount of AG sparkle visible. Your eyes would have t
 
 Rating: VERY GOOD.
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Connections
 
 Option 1: USB-C + power
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-2.png" alt=""><figcaption></figcaption></figure>
 
 Option 2: HDMI + USB + power
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-3.png" alt=""><figcaption></figcaption></figure>

@@ -29,7 +29,7 @@ Overall, there is nothing you can do to fix the problem directly. It is an issue
 
 ## Examples of high memory usage
 
-<figure><img src="../.gitbook/assets/wacom-macos-high-memory-1 (Large) (1).jpeg" alt="" width="375"><figcaption><p>MacOS / Wacom Center / 166.5GB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/wacom-macos-high-memory-1 (Large).jpeg" alt="" width="375"><figcaption><p>MacOS / Wacom Center / 166.5GB</p></figcaption></figure>
 
 Reddit threads:
 

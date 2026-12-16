@@ -33,7 +33,7 @@ On the internet - Reddit, eBay, and elsewhere - you can find plenty of people wh
 
 Below is a picture of a Wacom Cintiq 13 HD, which has an etched glass surface. It exhibits a lot of wear. I think this is a relatively uncommon and extreme amount.
 
-![](<../../.gitbook/assets/surface-wear-pen-displays-1 (1).jpg>)
+![](../../.gitbook/assets/surface-wear-pen-displays-1.jpg)
 
 From this Reddit post: [**r/wacom - Does cintiq 13hd have screen protection see coment**](https://www.reddit.com/r/wacom/comments/zv593v/does_cintiq_13hd_have_screen_protection_see_coment/) 2022-12-25
 

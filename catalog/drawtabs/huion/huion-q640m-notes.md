@@ -47,7 +47,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 ### Digitizer
 
 * Active area is comparable in total size to Wacom Intuos Pro 2025 medium (16x9). The Huion is slightly larger
-* ![](<../../../.gitbook/assets/image (10) (1).png>)
+* ![](<../../../.gitbook/assets/image (10).png>)
 * Active area size is on the slightly larger end for a medium-sized pen tablet
 *
 
@@ -60,7 +60,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 * About 6% larger (diagonal) than the XPPen Deco LW and Deco L.
 * Relatively large compared to a whole bunch of other medium tablets; the Frego M is a little smaller.
 
-<figure><img src="../../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 ### Pens
 
@@ -146,12 +146,12 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/20260914_121831 (Large) (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/20260914_121831 (Large).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/20260914_122557 (Large) (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/20260914_122557 (Large).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/20260914_122601 (Large) (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/20260914_122601 (Large).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/20260914_122727 (Large) (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/20260914_122727 (Large).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/20260914_122741 (Large) (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/20260914_122741 (Large).jpg" alt=""><figcaption></figcaption></figure>

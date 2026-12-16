@@ -6,7 +6,7 @@ USM is a technology created and patented by Wacom which combines a touch capacit
 
 Combining into one layer has the potential to deliver these improvements for drawing tablets that have screens: because the EMR digitizer layer is no longer needed - the device can become thinner, lighter, less complex to build.
 
-<figure><img src="../.gitbook/assets/image (118) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (118).png" alt=""><figcaption></figcaption></figure>
 
 ## What Wacom has shared
 
@@ -14,9 +14,9 @@ Wacom shared a few details about USM in this video: See 3:06 to 7:06 in the vide
 
 {% embed url="https://www.youtube.com/watch?v=c0U7n617DfI" %}
 
-<figure><img src="../.gitbook/assets/videoframe_367878 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/videoframe_367878.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/videoframe_423000 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/videoframe_423000.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## What we know
 
@@ -48,13 +48,13 @@ These are questions we have
 
 ## Layout of the USM layer
 
-<figure><img src="../.gitbook/assets/image (119) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (119).png" alt=""><figcaption></figcaption></figure>
 
 This is from the patent
 
-<figure><img src="../.gitbook/assets/image (115) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (115).png" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/usm-diagram-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/usm-diagram-1.png" alt="" width="375"><figcaption></figcaption></figure>
 
 Comments by tablet expert Kuuube: "T0-T4 (the outer diamond shapes) are shared with both touch and EMR. It both generates the magnetic field for the EMR pen and the electrostatic field for the capacitive touch sensor. ER0-ER5 jumpers are for the pen detection. TR0-TR5 jumpers are for the touch detection. The inside of the diamond is isolated from the outside of the diamond. The inside is what handles the touch and the outside is what handles the EMR."
 

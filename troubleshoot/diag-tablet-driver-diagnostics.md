@@ -14,7 +14,7 @@ This diagnostic information is very useful for troubleshooting common issues suc
 * The **Diagnostics** window will appear
 * As you move your mouse over the Diagnostics window, it will show you information about the pen position, pressure, tilt, etc.
 
-<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-1.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Wacom > Wacom Center
 
@@ -23,7 +23,7 @@ This diagnostic information is very useful for troubleshooting common issues suc
 * Click **Diagnostics** on the bottom right of the **Advanced settings** panel to show the diagnostics information
 * NOTE: Only a portion of the Diagnostics information can be seen at one time, so you will need to vertically scroll that section.
 
-<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-2 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-2.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## XP-Pen PenTablet (v4.x)
 
@@ -32,7 +32,7 @@ This diagnostic information is very useful for troubleshooting common issues suc
 * Under **Current device**, click **Diagnostic tool**
 * The **Diagnostic tool** will appear
 
-<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-3 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-3.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Huion HuionTablet app
 
@@ -44,4 +44,4 @@ As of May 27 2025, I have suggested to Huion that they incorporate some features
 
 To get the Huion QC tool, contact Huion customer support and they will send you a download link and instructions on how to use it.
 
-<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/diag-tablet-driver-diagnostics-4.png" alt=""><figcaption></figcaption></figure>

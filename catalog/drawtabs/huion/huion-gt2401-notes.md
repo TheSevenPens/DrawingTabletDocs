@@ -76,7 +76,7 @@ Rating: GOOD (LOW AMOUNT OF WOBBLE)
 
 Wobble is minor and only noticeable in very slow strokes.
 
-![](<../../../.gitbook/assets/huion-gt2401-notes-1 (1).png>)
+![](../../../.gitbook/assets/huion-gt2401-notes-1.png)
 
 ## Connections and cabling
 
@@ -84,7 +84,7 @@ Wobble is minor and only noticeable in very slow strokes.
 
 * The USB-A ports and the headphone jack are on the right side
 
-<figure><img src="../../../.gitbook/assets/huion-gt2401-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2401-notes-2.png" alt=""><figcaption></figcaption></figure>
 
 ## How I connect it
 

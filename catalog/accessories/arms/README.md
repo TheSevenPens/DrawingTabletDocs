@@ -56,7 +56,7 @@ I use this brand a lot. [Ergotron monitor arms](ergotron-monitor-arms.md)
 
 I've used this for a while with a 22" pen display and I really like it. [VIVO Pneumatic Arm Monitor Desk Stand (STAND-V100R)](../stands/vivo-v100r.md)
 
-<div align="left"><figure><img src="../../../.gitbook/assets/vivo-v100r-arm-1 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/vivo-v100r-arm-1.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
 ## XP-Pen ACS15 Ergo Stand
 
@@ -71,15 +71,15 @@ See this video
 For smaller pen displays that are about the size of a laptop, you can try an arm designed to hold a laptop.
 
 Here is an example: [https://twitter.com/eyekoodraws/status/1596064399109726209](https://twitter.com/eyekoodraws/status/1596064399109726209)\
-![](<../../../.gitbook/assets/arms-1 (1).jpg>)
+![](../../../.gitbook/assets/arms-1.jpg)
 
 If your pen display is larger, there are some larger brackets available as well.
 
 One example is VIVO VESA Adapter Bracket Kit (STAND-VAD1)
 
-<figure><img src="../../../.gitbook/assets/arms-3 (1).webp" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/arms-3.webp" alt="" width="188"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/arms-4 (1).webp" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/arms-4.webp" alt="" width="188"><figcaption></figcaption></figure>
 
 Some things to watch out for with these brackets before you buy them:
 

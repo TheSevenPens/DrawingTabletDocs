@@ -39,8 +39,8 @@ The X4 is GOOD: it handles pressure very much like the X3 Elite, and is a step b
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-3 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-3.jpg" alt="" width="375"><figcaption></figcaption></figure>

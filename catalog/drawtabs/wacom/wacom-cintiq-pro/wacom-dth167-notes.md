@@ -68,7 +68,7 @@ Very good. Low amount of parallax for a pen display. On par with other Cintiq Pr
 
 There are roughly 3 ways to connect to this tablet. All of them require a separate power cable and power adapter.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth167-notes-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth167-notes-1.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Using single USB-C cable
 
@@ -88,4 +88,4 @@ I use a VESA-compatible Huion stand to hold this tablet at an angle.
 
 Rating: VERY GOOD. Low wobble in all velocities tested.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth167-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth167-notes-2.png" alt=""><figcaption></figcaption></figure>

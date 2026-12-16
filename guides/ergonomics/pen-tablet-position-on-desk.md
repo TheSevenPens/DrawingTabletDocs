@@ -16,19 +16,19 @@ Here are some common dimensions to consider:
 
 Some people prefer the tablet directly in front of them and the monitor with the keyboard off to the side. For some people the placement of the table directly in front of the monitor is very important to their drawing experience.
 
-<figure><img src="../../.gitbook/assets/image (107) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (107).png" alt="" width="375"><figcaption></figcaption></figure>
 
 Some prefer the keyboard and tablet balanced on either side
 
-<figure><img src="../../.gitbook/assets/image (108) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (108).png" alt="" width="375"><figcaption></figcaption></figure>
 
 And some people prefer the keyboard in front of them with the tablet to the right side.
 
-<figure><img src="../../.gitbook/assets/image (109) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (109).png" alt="" width="375"><figcaption></figcaption></figure>
 
 Some like rotating the tablet a bit so that fits more naturally with their arm position.
 
-<figure><img src="../../.gitbook/assets/image (110) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (110).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## How I position my pen tablets
 
@@ -39,7 +39,7 @@ Some like rotating the tablet a bit so that fits more naturally with their arm p
 * the tablet directly in front of my monitor
 * no rotation on the tablet
 
-<figure><img src="../../.gitbook/assets/image (105) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (105).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## For a large-sized tablet
 
@@ -48,4 +48,4 @@ Some like rotating the tablet a bit so that fits more naturally with their arm p
 * the tablet slightly to the right of my monitor
 * no rotation on the tablet
 
-<figure><img src="../../.gitbook/assets/image (106) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (106).png" alt="" width="375"><figcaption></figcaption></figure>

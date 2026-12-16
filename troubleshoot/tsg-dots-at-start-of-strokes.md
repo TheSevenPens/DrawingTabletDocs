@@ -8,7 +8,7 @@ The cause is unclear.
 
 It can suddenly appear with a pen that otherwise was working correctly.
 
-![](<../.gitbook/assets/tsg-dots-at-start-of-strokes-1 (1).png>)
+![](../.gitbook/assets/tsg-dots-at-start-of-strokes-1.png)
 
 ## Potential solutions
 

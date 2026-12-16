@@ -86,11 +86,11 @@ This is a medium-sized tablet, and it is slightly larger than the Wacom Intuos P
 
 * Similar ISO paper: 17% larger than A5
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-1.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-3.png" alt=""><figcaption></figcaption></figure>
 
 ## Drawing experience
 
@@ -153,7 +153,7 @@ Like many non-Wacom pens, the buttons interrupt strokes slightly. Even if the bu
 * Very slight wobble at slow speeds, and even less at medium and fast strokes.
 * To compensate for the wobble, I only needed to add a little smoothing. In Krita, I used weighted smoothing with distance set to 100. For many tablets, I have to increase the smoothing to 200.
 
-<figure><img src="../../../.gitbook/assets/DigiDraw-Turing_Basic_Wobble_(T610)_2026_05_18 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/DigiDraw-Turing_Basic_Wobble_(T610)_2026_05_18.png" alt=""><figcaption></figcaption></figure>
 
 ## Connection and cabling
 

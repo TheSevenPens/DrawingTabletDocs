@@ -64,7 +64,7 @@ Again, I recommend all three. But specifically, I suggest looking at these model
 
 ## Active area sizes
 
-<figure><img src="../../../../.gitbook/assets/wacom-intuos-pro-active-area-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-intuos-pro-active-area-1.png" alt=""><figcaption></figcaption></figure>
 
 ## **Drawing experience**
 
@@ -82,7 +82,7 @@ EXCELLENT. These tablets have very little pointer lag. You can see that demonstr
 
 Rating: VERY GOOD. Low amounts of wobble.
 
-<figure><img src="../../../../.gitbook/assets/wacom-pthx60-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-pthx60-notes-1.png" alt=""><figcaption></figcaption></figure>
 
 ## Cables and connectivity
 
@@ -108,7 +108,7 @@ For those of us who have used previous Intuos professional models, most found th
 
 Over an extended period of time (months?), you'll notice that the texture erodes a bit. The texture never goes completely away but it has a more typical amount of texture for a tablet. And the surface can end up looking a little "smooth" or "polished" in those areas. If you move the tip of your pen across the surface of the tablet you will even hear the difference as you move into these eroded areas. Below is an example of the texture erosion in Wacom Intuos Large (PTH-860).
 
-<figure><img src="../../../../.gitbook/assets/wacom-pthx60-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-pthx60-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
 ### Texture sheets
 

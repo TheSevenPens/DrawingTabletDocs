@@ -25,7 +25,7 @@ There are several ways to get to these settings
 
 ## UX
 
-<figure><img src="../../../.gitbook/assets/image (5) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (5).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Usage notes
 

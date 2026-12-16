@@ -7,7 +7,7 @@ This guide helps you choose between a pen tablet and a pen display.
 * **Pen tablets** lack a screen and require a computer
 * **Pen displays** include a screen and require a computer
 
-<figure><img src="../.gitbook/assets/image (86) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
 
 ## Approach
 

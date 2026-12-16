@@ -34,9 +34,9 @@ There is NOT a modern Wacom tablet that is a direct successor to this tablet. Of
 
 ## **Photos**
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-1 (1).jpg" alt=""><figcaption><p>CTL-672 front</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-1.jpg" alt=""><figcaption><p>CTL-672 front</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-2 (1).jpg" alt=""><figcaption><p>CTL-672 back</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-2.jpg" alt=""><figcaption><p>CTL-672 back</p></figcaption></figure>
 
 ## Notes on specs
 
@@ -56,17 +56,17 @@ There is NOT a modern Wacom tablet that is a direct successor to this tablet. Of
   * Instead of this cable, I used my own USB-C to USB-A cable and used a Male Micro USB to Female USB-C adapter. This specific one: [https://www.amazon.com/gp/product/B0BDLB86RT/](https://www.amazon.com/gp/product/B0BDLB86RT/)
 * **Ports** - the port on the tablet is Micro USB. Micro USB is not reversible, unlike USB-C, so make sure you are connecting a cable in the right orientation.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-3 (1).jpg" alt=""><figcaption><p>Micro USB port on the left side of the tablet</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-3.jpg" alt=""><figcaption><p>Micro USB port on the left side of the tablet</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-4 (1).jpg" alt=""><figcaption><p>Tablet connected with a 3rd party cable and a Micro USB adapter</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-4.jpg" alt=""><figcaption><p>Tablet connected with a 3rd party cable and a Micro USB adapter</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-5 (1).jpg" alt=""><figcaption><p>Tablet connected with the cable that came with the tablet</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-5.jpg" alt=""><figcaption><p>Tablet connected with the cable that came with the tablet</p></figcaption></figure>
 
 ## **Pen holder**
 
 A small cloth loop on the right side of the tablet can be used to hold the pen.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-6 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-6.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Surface texture
 
@@ -80,6 +80,6 @@ The CTL-x72 series tablets are **highly recommended for playing osu!** More here
 
 ## **Box photos**
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-7 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-7.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-8 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ctlx72-notes-8.jpg" alt=""><figcaption></figcaption></figure>

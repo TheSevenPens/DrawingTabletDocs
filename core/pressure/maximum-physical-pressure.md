@@ -12,7 +12,7 @@ If you would prefer to watch, see this video:
 
 ## Ranking
 
-<figure><img src="../../.gitbook/assets/image (54) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (54).png" alt=""><figcaption></figcaption></figure>
 
 ## Relationship to pressure range
 

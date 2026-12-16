@@ -53,9 +53,9 @@ These are the results of a small survey I conducted in August 2026.
 
 One of the questions posed in the survey was for users to identify the ideal resolution across different sizes of **Pen tablets**. Here are the initial results for 29respondents.
 
-<figure><img src="../.gitbook/assets/image (130) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (130).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (131) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (131).png" alt=""><figcaption></figcaption></figure>
 
 **13"** - Most are happy with a 2K resolution and some prefer 2.5K resolution. There's little preference for 4K. My take: 2K works well enough at this size. I can understand why some people prefer 2.5K. 4K at this size is unnecessary and can be difficult to work with.
 
@@ -81,8 +81,8 @@ Especially at the 13" and 16" sizes, a 2.5K display delivers a massive increase 
 
 This video illustrates some differences: [Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!](https://www.youtube.com/watch?v=0C2DnfPTcmE) 2018-04-05
 
-<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-24_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For (1).png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-24_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For.png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-27_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For (1) (1).png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/0C2DnfPTcmE_00-03-27_Nicolas11x12_English_1440p_vs_4K_2160p_Monitor_--_What_To_Look_Out_For (1).png" alt=""><figcaption><p>From: <a href="https://www.youtube.com/watch?v=0C2DnfPTcmE">Nicolas11x12 English - 1440p vs 4K (2160p) Monitor -- What To Look Out For!</a></p></figcaption></figure>
 
 Here's another resouce from tablet enthusiast Koyo to help you decide between 2.5K and 4K: [https://koyodraw.gitbook.io/drawtab/tablet-basics/24-inch-pen-display-1440p-or-4k](https://koyodraw.gitbook.io/drawtab/tablet-basics/24-inch-pen-display-1440p-or-4k)

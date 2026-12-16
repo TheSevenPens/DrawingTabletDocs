@@ -27,9 +27,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Photos
 
-<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Connections and cabling
 

@@ -4,7 +4,7 @@
 
 If your pen is working on your tablet but it is moving the pointer on the wrong display, it is an easy problem to fix. Usually this is a problem with pen tablets (screenless tablets) but it can also occur with pen displays.
 
-<figure><img src="../.gitbook/assets/image (50) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
 
 ## Summary of fix
 

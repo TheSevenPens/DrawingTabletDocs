@@ -8,15 +8,15 @@ More here on the different ways a pen display can connect to a computer: [Connec
 
 A 3-in-1 cable typically looks and connects like this:
 
-<figure><img src="../../../.gitbook/assets/image (97) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
 
 Here's a typical picture of the three ends non-USB-C ends of a 3-in-1 cable.
 
-<figure><img src="../../../.gitbook/assets/3-in-1-cable-power-lead-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/3-in-1-cable-power-lead-1.jpg" alt=""><figcaption></figcaption></figure>
 
 The power end can work in different ways - may have an separate extension to connect to a power adapter.
 
-<figure><img src="../../../.gitbook/assets/image (100) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
 
 The power connection may vary in terms of the port it uses to connect to a power adapter. It may be:
 

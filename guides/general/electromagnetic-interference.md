@@ -14,21 +14,21 @@ EMI can make the pen have jerky movements - making the pen unresponsive for a fe
 
 Sometimes the EMI takes the form of a region that warps straight lines. The warping can also fully interrupt the stroke. The effect looks like this:
 
-<figure><img src="../../.gitbook/assets/image (34) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (34).png" alt="" width="563"><figcaption></figcaption></figure>
 
 The warping effect can also be more subtle:
 
-<figure><img src="../../.gitbook/assets/image (37) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (37).png" alt="" width="563"><figcaption></figcaption></figure>
 
 Here are real world-examples:
 
 In this case below, it was a magnet attached to a stand underneath the tablet. ([See this reddit thread](https://www.reddit.com/r/huion/comments/13yef7f/kamvas_13_digitizer_problem/))
 
-<div align="left"><figure><img src="../../.gitbook/assets/electromagnetic-interference-1 (1).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/electromagnetic-interference-1.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 In this case, the cause was that the tablet was resting on a laptop keyboard. Note that there is also some warping of the pen position. ([See this reddit thread](https://www.reddit.com/r/XPpen/comments/14joyq5/pen_skips_across_the_screen_in_certain_spots_help/))
 
-<div align="left"><figure><img src="../../.gitbook/assets/electromagnetic-interference-2 (1).jpg" alt="" width="312"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/electromagnetic-interference-2.jpg" alt="" width="312"><figcaption></figcaption></figure></div>
 
 ## Tablets interfering with other devices
 

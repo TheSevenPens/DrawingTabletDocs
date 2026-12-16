@@ -11,9 +11,9 @@ The display shows vertical lines.
 
 ## Examples
 
-<figure><img src="../.gitbook/assets/display-vertical-lines-example-1 (1).webp" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/display-vertical-lines-example-1.webp" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/display-vertical-lines-example-2 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/display-vertical-lines-example-2.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Causes
 

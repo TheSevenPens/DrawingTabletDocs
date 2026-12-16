@@ -94,7 +94,7 @@ RATING: OK
 * Slow Strokes: Exhibits a very minor amount of diagonal line wobble. It is completely acceptable, but slightly more noticeable than on the Kamvas 13 Gen 3 or Kamvas Pro 19.
 * Normal/Fast Strokes: a little wobble present. The line quality remains straight during real-world drawing speeds.
 
-<figure><img src="../../../.gitbook/assets/Diag Wobble Huion Kamvas 16 GEN3 (GS1563) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Diag Wobble Huion Kamvas 16 GEN3 (GS1563).png" alt=""><figcaption></figcaption></figure>
 
 ### Parallax
 
@@ -149,12 +149,12 @@ These are both very good tablets. Between the two, the Kamvas 16 GEN3 is the win
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-3.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-4.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-5.jpg" alt=""><figcaption></figcaption></figure>

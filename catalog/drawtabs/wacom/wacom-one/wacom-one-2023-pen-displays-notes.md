@@ -52,9 +52,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 The CP-923 is OK-ish for drawing, like the older CP-913 - I don't typically recommend either for artists. You may need to employ the use of pressure curves to get the strokes that you want. More here: [Wacom One 2023 Standard Pen (CP-923) notes](../../../pens/wacom-pens/wacom-cp923-notes.md)
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-3.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-4.png" alt=""><figcaption></figcaption></figure>
 
 ## Diagonal wobble
 
@@ -64,7 +64,7 @@ Very good. Almost no wobble visible at all speeds.
 
 A moderate amount of wobble visisble in slow and fast strokes.
 
-<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_DTH134 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_DTH134.png" alt=""><figcaption></figcaption></figure>
 
 ## Display experience
 
@@ -78,7 +78,7 @@ Good
 
 ## Pen display > OSD
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-5 (1).jpg" alt="" width="358"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-5.jpg" alt="" width="358"><figcaption></figcaption></figure></div>
 
 Picture above from this video: ([https://youtu.be/-vwMZf1nbVU](https://youtu.be/-vwMZf1nbVU))
 
@@ -100,7 +100,7 @@ The old Wacom One (DTC-133) pen display has legs on the back. You can lay the di
 
 Wacom is offering a very unique design for their stand.
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-6 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-6.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ### VESA mounting
 

@@ -49,15 +49,15 @@ Wacom has not produced the PTK 1240 for many years, and it is no longer listed o
 
 ## Active area size
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
 Looking at the sizes of other tablets that Wacom has made, which go from small, medium, large, to extra-large, you can see that, in general, the size of the active area roughly doubles as the size category increases.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-3.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-4.png" alt=""><figcaption></figcaption></figure>
 
 ## Device
 
@@ -65,19 +65,19 @@ The PTK 1240 reflects a lot of design decisions that were common for tablets of 
 
 It is **extremely thick.** At its thickest, the Pen tablet is over three times the thickness of modern professional tablets, which tend to be around 8 mm.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-5.jpg" alt=""><figcaption></figcaption></figure>
 
 The **tablet is relatively heavy.**
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-6 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-6.png" alt=""><figcaption></figcaption></figure>
 
 Modern pen tablets have a USB-C port and a cable that plugs into that port, which makes it easy to replace a cable if it gets damaged. But the PTK 1240 has a p**ermanently affixed cable** that ends in a USB-A connection. There are benefits to this approach because the connection to the tablet is highly protected, but if there is ever any damage to the cable, you will need to seek expert help in repairing it.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-7 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-7.jpg" alt=""><figcaption></figcaption></figure>
 
 In pro pen tablets of this era, Wacom had a **clear sheet of plastic** that you could lift up and put paper underneath, which helped if you wanted to do something like tracing a drawing. The PTK 1240 has this feature, and the Intuos 4 series are the last of Wacom's professional tablets to feature this plastic sheet. This plastic sheet is quite durable, though I am not sure if Wacom ever sold a replacement for it in case you scratch it up.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-8 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-8.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Digitizer
 
@@ -101,11 +101,11 @@ The way to mitigate this problem is to put the tablet on a stand of some kind, w
 
 I bought a drafting stand on Amazon for about $60. I then used a screwdriver to remove the sliding metal rule meant to hold paper to the board, which gave me a flat surface. To keep the Pen tablet from sliding off the smooth surface when it's angled, I cut a length of Cat5 networking cable to the width of the tablet and taped it to the bottom edge of the board's surface. This created a ledge that easily supports the weight of this 7.7 lb device and brings the far corners within easy reach of my arms.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-9 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-9.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-10 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-10.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-11 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptk1240-notes-11.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Setting up my desktop
 

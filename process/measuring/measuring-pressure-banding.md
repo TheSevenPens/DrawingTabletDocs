@@ -23,8 +23,8 @@ Perform some contrast enhancement on the image to help see the banding
 
 There is no banding here.
 
-<figure><img src="../../.gitbook/assets/measuring-pressure-banding-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/measuring-pressure-banding-1.png" alt=""><figcaption></figcaption></figure>
 
 ## A bad result - banding visible
 
-<figure><img src="../../.gitbook/assets/pressure-banding-sample-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-sample-1.png" alt=""><figcaption></figcaption></figure>

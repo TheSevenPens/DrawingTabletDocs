@@ -13,7 +13,9 @@ For more general help on picking the right size: [Choosing the right size for a 
 
 ## Example
 
-<figure><img src="../.gitbook/assets/simulating-size-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (134).png" alt=""><figcaption></figcaption></figure>
 
 ## Things to test
 

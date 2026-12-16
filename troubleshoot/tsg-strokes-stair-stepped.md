@@ -11,9 +11,9 @@ Your strokes come out looking tightly stair-stepped, as if the pen position were
 
 This effect is called **coordinate quantization**. For a full explanation of what it is and why it happens, see: [Digitizer vs screen coordinates](../core/digitizer-vs-screen-coordinates.md)
 
-<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (15) (1).png" alt=""><figcaption><p>brush width varies by pressure</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption><p>brush width varies by pressure</p></figcaption></figure>
 
 ## First, confirm it is quantization
 
@@ -30,7 +30,7 @@ Diagonal wobble can look similar similar to quantization. But there are few key 
 
 More here: [Diagonal wobble](../core/diagonal-wobble.md)
 
-<figure><img src="../.gitbook/assets/image (13) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
 ## Options for fixing stroke quantization
 

@@ -18,10 +18,10 @@ Surface pen compatibility: [https://support.microsoft.com/en-us/surface/pen/surf
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-3 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-3.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-4 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-4.jpg" alt="" width="375"><figcaption></figcaption></figure>

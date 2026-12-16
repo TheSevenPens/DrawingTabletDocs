@@ -114,11 +114,11 @@ WINNER: DEPENDS
 
 From 2009 to 2025, there were 4 editions of professional pen tablets from Wacom, and all kept a consistent layout with ExpressKeys on the left. The 2025 edition moved the ExpressKeys and dials to the top, which surprised many of us.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
 
 With the Intuos Pro 2017, the non-drawing hand can stay near or on the ExpressKeys without covering the active area.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-21 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-21.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 With the Intuos Pro 2025, the non-drawing hand will cover some part of the active area. Some people find that this interferes with their experience since they have to move the non-drawing hand out of the way much more often.
 
@@ -138,7 +138,7 @@ WINNER: INTUOS PRO 2025
 
 Physically, the new devices are smaller than their 2017 counterparts, but their active areas have grown in size. So, you have more room than ever for drawing despite the devices shrinking.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-23 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-23.png" alt=""><figcaption></figcaption></figure>
 
 #### Device size
 
@@ -148,19 +148,19 @@ Physically, the new devices are smaller than their 2017 counterparts, but their 
 
 <table data-search="false"><thead><tr><th width="140.20001220703125">Size category</th><th width="183.39996337890625">Intuos Pro 2017</th><th width="186.800048828125">Intuos Pro 2025</th></tr></thead><tbody><tr><td>LARGE</td><td><p>PTH-860</p><p>311 x 216 mm<br>671.76 cm2</p></td><td><p>PTK-870</p><p>349 x 195 mm<br>680.55 cm2</p></td></tr><tr><td>MEDIUM</td><td><p>PTH-660</p><p>224 x 148 mm<br>331.52 cm2</p></td><td><p>PTK-670</p><p>263 x 148 mm<br>389.24 cm2</p></td></tr><tr><td>SMALL</td><td><p>PTH-460</p><p>160 x 100 mm<br>160.0 cm2</p></td><td><p>PTK-470</p><p>187 x 105 mm<br>196.35 cm2</p></td></tr></tbody></table>
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-25 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-25.png" alt=""><figcaption></figcaption></figure>
 
 As you can see, the 2025 models are clearly a little larger than their 2017 counterparts.
 
-<figure><img src="../../../.gitbook/assets/wacom-intuos-pro-active-area-1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-intuos-pro-active-area-1.png" alt=""><figcaption></figcaption></figure>
 
 #### Intuos Pro 2025 Large vs Intuos Pro 2017 Medium
 
 The new Intuos Pro 2025 Large is physically very close in size to the Intuos Pro 2017 Medium. This may make the 2025 Large a bit easier to place on the desktop for those of you interested in a large pen tablet.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-26 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-26.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-27 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-27.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Aspect ratio and Force Proportions
 
@@ -168,7 +168,7 @@ WINNER: INTUOS PRO 2025
 
 The 2017 models had unusual aspect ratios, while the new devices all have 16:9 aspect ratios, or something incredibly close to that. This has a nice consequence. If you use a 16:9 monitor, you have to turn on Force Proportions to draw normally with the 2017 models. But Force Proportions is not needed and has no effect on the new models with a 16:9 monitor. Because a mismatch in aspect ratios between the pen tablet's active area and the monitor causes Force Proportions to stop using some amount of active area, the new tablets give you much more active area in practice than the 2017 models.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-24 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-24.jpg" alt=""><figcaption></figcaption></figure>
 
 #### Aspect ratio
 
@@ -196,11 +196,11 @@ WINNER: INTUOS PRO 2025 (SLIGHTLY)
 
 The 2025 edition is slightly thinner than the 2017 edition and has a slight wedge shape that is thinner at the bottom and thicker at the top.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-32 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-32.jpg" alt=""><figcaption></figcaption></figure>
 
 Because the Intuos Pro 2025 series is thinner, a wrist should need to flex a little less when drawing. Wacom says this should make it a little more comfortable to work on the tablet and let you work longer. I don't doubt them but I didn't find the effect especially noticeable.
 
-<figure><img src="../../../.gitbook/assets/vlcsnap-2026-09-24-17h30m25s194 (1).png" alt=""><figcaption><p>Wacom CEO Nobu Ide speaking about the Intuos Pro 2025 tablets.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/vlcsnap-2026-09-24-17h30m25s194.png" alt=""><figcaption><p>Wacom CEO Nobu Ide speaking about the Intuos Pro 2025 tablets.</p></figcaption></figure>
 
 ### Bezels
 
@@ -216,7 +216,7 @@ With the device sizes shrinking but the active area increasing, the bezels have 
 
 Numbers don't capture the difference. Here's a photo with purple tape over the right bezel of the Intuos Pro 2017 Medium and the Intuos Pro 2025 Medium.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-28 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-28.jpg" alt=""><figcaption></figcaption></figure>
 
 #### Bezels and resting your hand on the tablet
 
@@ -230,11 +230,11 @@ Bezels provide a place for your hand to rest as you draw. This is a fact I don't
 
 There is a slight bump at the edge of the tablet. In photos, it is hard to tell the difference between the Intuos Pro 2025 Medium and the Intuos Pro 2017 Medium.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-30 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-30.jpg" alt=""><figcaption></figcaption></figure>
 
 But you can feel the difference. The diagram below exaggerates the feeling, but with the 2025 Medium you can definitely feel the edge of the tablet more. While it is not painful and does not "dig into" the hand, I do notice it, and other users might be disturbed by it.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-31 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-31.png" alt=""><figcaption></figcaption></figure>
 
 #### Are the bezels a problem?
 

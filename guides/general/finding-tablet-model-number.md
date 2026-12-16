@@ -16,7 +16,7 @@ Occasionally, you may find that the model number has been worn off the tablet. I
 
 Here's an example from the packaging of the XP-Pen Deco LW
 
-<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-1 (1).jpg" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-1.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
 ## Model number is shown in the driver
 
@@ -30,13 +30,13 @@ Here are some examples:
 
 Click **About > Diagnose**
 
-<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-2 (1).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-2.png" alt="" width="188"><figcaption></figcaption></figure></div>
 
 ### Model number in the Wacom Center app
 
 When you select a tablet you will see it right on the home page for that tablet.
 
-<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-3 (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-3.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ### Model number in the Huion driver (HuionTablet app)
 
@@ -52,7 +52,7 @@ If you got your tablet inside its original packaging, the model number may be pr
 
 Here's an example from the packaging of the Huion Inspiroy 2 L.
 
-<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-4 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/finding-tablet-model-number-4.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Find the model number in the documentation
 

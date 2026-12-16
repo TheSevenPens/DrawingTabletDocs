@@ -31,6 +31,6 @@ description: PTZ-x30 series
 
 ## Photos
 
-<figure><img src="../../../../.gitbook/assets/wacom-intuos3-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-intuos3-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-intuos3-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-intuos3-2.jpg" alt=""><figcaption></figcaption></figure>

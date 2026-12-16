@@ -17,4 +17,4 @@ Run the following command in a CMD shell or via the Windows+R Run menu
 
 ## UI
 
-<div align="left"><figure><img src="../../../.gitbook/assets/windows-pen-and-touch-control-panel-1 (1).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/windows-pen-and-touch-control-panel-1.png" alt="" width="563"><figcaption></figcaption></figure></div>

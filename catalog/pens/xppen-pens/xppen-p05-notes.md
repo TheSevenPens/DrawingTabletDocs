@@ -53,8 +53,8 @@ The P05 is OK: fine for a starter tablet or for note-taking and whiteboarding, b
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-3.jpg" alt=""><figcaption></figcaption></figure>

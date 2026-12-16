@@ -38,11 +38,11 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Diagonal wobble
 
-<figure><img src="../../../.gitbook/assets/xppen-cd120fh-notes-1 (1).png" alt="" width="375"><figcaption><p>Diag Wobble XP-Pen Artist 12 GEN2 (CD120FH)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-cd120fh-notes-1.png" alt="" width="375"><figcaption><p>Diag Wobble XP-Pen Artist 12 GEN2 (CD120FH)</p></figcaption></figure>
 
 Compare to the Artist 13 GEN2
 
-<figure><img src="../../../.gitbook/assets/xppen-cd120fh-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-cd120fh-1.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Pen pressure range <a href="#pressure-range" id="pressure-range"></a>
 

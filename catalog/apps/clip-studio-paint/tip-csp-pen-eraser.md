@@ -22,6 +22,6 @@ The steps below configure CSP to erase when you use the pen eraser. The active t
 * Choose **Eraser**
 * Click **OK**.
 
-<figure><img src="../../../.gitbook/assets/image (6) (1).png" alt="" width="375"><figcaption><p>Configuration of the tail switch action in Modifier Key Settings</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (6).png" alt="" width="375"><figcaption><p>Configuration of the tail switch action in Modifier Key Settings</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (7) (1).png" alt="" width="375"><figcaption><p>Actions to pick from when you select <strong>Change tool temporarily</strong></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7).png" alt="" width="375"><figcaption><p>Actions to pick from when you select <strong>Change tool temporarily</strong></p></figcaption></figure>

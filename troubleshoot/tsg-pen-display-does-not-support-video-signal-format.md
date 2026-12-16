@@ -13,9 +13,9 @@ This condition arises when your pen display is receiving a video signal from you
 
 Examples of what you might see:
 
-<figure><img src="../.gitbook/assets/unsupported-video-format (Large) (1).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/unsupported-video-format (Large).jpeg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/no-support-message (1).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/no-support-message.jpeg" alt=""><figcaption></figcaption></figure>
 
 ## What it means
 
