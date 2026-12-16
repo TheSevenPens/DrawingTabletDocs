@@ -6,7 +6,7 @@
 * Most of the time, when you plug your tablet into your computer, this happens automatically.
 * Unfortunately, sometimes your operating system or GPU needs help detecting the screen.
 
-Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
+Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide—and a quick overview of the [3 steps required for a picture to appear](tsg-no-signal.md#what-has-to-happen-for-a-picture-to-appear-3-steps)—see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
 
 <figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -23,7 +23,7 @@ Reinstalling the tablet driver will not make the operating system detect the mon
 
 ## Restart the computer
 
-Before digging into settings, restart your computer once. A clean reboot often triggers display detection.
+Before digging into settings, restart your computer once. A clean reboot often triggers display detection. On Windows, choose **Restart** rather than **Shut down** (Windows Fast Startup partially hibernates drivers on Shut down instead of resetting them).
 
 ## Windows display detection tools
 
@@ -80,6 +80,8 @@ If you have an AMD GPU, open **AMD Software: Adrenalin Edition → Gaming → Di
 If the OS and GPU tools above still cannot see the pen display, the issue is usually a cable, port, adapter, or hardware problem rather than an OS detection glitch:
 
 * Work through the physical connection, HDMI, USB-C, adapter, and depowering checks in [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).
+* **Using a gaming or creator laptop?** Make sure it isn't in an Eco / integrated-GPU-only mode that disables dedicated-GPU video ports: see [Gaming and creator laptops: check GPU / "Eco Mode" settings](tsg-no-signal.md#gaming-and-creator-laptops-check-gpu-eco-mode-settings).
+* **USB-C video suddenly stopped working on a laptop?** Try a full [laptop hard power reset (Embedded Controller / EC reset)](tsg-no-signal.md#hard-power-reset-your-laptop-embedded-controller-ec-reset) to unstick the USB-C controller.
 * Test the pen display on another computer or HDMI source (like a game console) to confirm the tablet's display hardware works: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
 
 ## If all else fails

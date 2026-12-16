@@ -123,6 +123,10 @@ Similar to the cable, you need a USB-C port on your computer described as **full
 
 Whether your computer has a suitable USB-C port depends heavily on the type of computer: **modern laptops and mini PCs** usually have them, while **desktop PCs rarely do** (see [Desktop computers are the hard case](#desktop-computers-are-the-hard-case) below).
 
+### Avoid plain USB-C hubs
+
+Standard USB-C hubs (inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports—those extra USB-C ports are usually data-only or power-only. Plug your pen display's USB-C video cable directly into a video-capable port on your computer, or use a true Thunderbolt 4 / USB4 dock that explicitly lists downstream USB-C video support.
+
 ## USB-C cables
 
 ### Cables that meet the power, video, and data requirements
@@ -158,6 +162,11 @@ I recommend using the USB-C cable provided by the manufacturer for three reasons
 * **Connector length and secure fit:** Manufacturer cables can have slightly longer metal plugs so they seat firmly. For example, on the Huion Kamvas Pro 19, the metal tip on Huion's own full-featured USB-C cable is about 1 mm longer than a CableMatters Thunderbolt 3 cable — Huion's cable stays locked in securely, while the third-party cable fits loosely and disconnects easily.
 
 More here: [Using 3rd-party cables with your drawing tablet](../3rd-party-cables-for-drawtab/)
+
+### Cable length limits and E-Marker chips
+
+* **Keep passive USB-C video cables at 2 meters (6.6 feet) or shorter:** Standard (passive) full-featured USB-C video cables lose signal strength quickly over distance—beyond about 2 m (and 0.8–1 m for passive 40 Gbps Thunderbolt/USB4 cables), you are likely to see NO SIGNAL or intermittent blackouts. If you need a longer run, you need an **active** or **active optical (AOC)** USB-C cable (or switch to an HDMI setup).
+* **Avoid uncertified bargain cables (E-Marker chips):** Full-featured high-speed / 100W+ USB-C cables contain a small **E-Marker** (electronically marked) chip that tells your computer and pen display what video and power speeds the cable supports. Very cheap, uncertified cables sometimes lack a proper E-Marker chip and fail video negotiation even when their product listing claims "4K" or "100W."
 
 ### The specific Thunderbolt cables I use
 
