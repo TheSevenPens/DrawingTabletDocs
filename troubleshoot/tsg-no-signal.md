@@ -232,6 +232,17 @@ If you already have a working external monitor, try swapping its connection with
 
 For the full setup walkthrough (one-, two-, and three-cable options), see [Connecting a pen display with USB-C](../guides/connecting/connecting-pen-display/connecting-pen-display-usbc.md).
 
+### Windows says "Display connection might be limited"
+
+If Windows pops up a notification saying **"Display connection might be limited"** when you plug in your pen display, it means Windows detected a device trying to send video over USB-C (DisplayPort Alt Mode), **and the video connection failed**.
+
+The most common reasons:
+
+* **Your computer's USB-C port does not support video** (it only handles data/charging).
+* **Your USB-C cable cannot carry video** (charging or data-only cable, or not full-featured).
+* **You are plugged into a plain USB-C hub** rather than directly into the computer (standard USB-C hubs almost never pass video through their downstream USB-C ports).
+* **Your laptop's USB-C controller is stuck** and needs a full power reset.
+
 ### Verify you are using the right USB-C port on the pen display
 
 Many modern pen displays (including Huion Kamvas, XPPen Artist Gen 2 / Pro Gen 2, and Wacom models) have **two USB-C ports** that are not interchangeable. Typically, one port is **full-featured** (video + data) and the other is **power-only** (or dedicated to the 3-in-1 cable).
