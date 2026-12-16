@@ -426,6 +426,10 @@ These events can trigger it:
     * **USB settings → USB selective suspend setting:** Set to **Disabled** (stops Windows from powering down USB-C/Thunderbolt links during sleep).
     * **PCI Express → Link State Power Management:** Set to **Off** (prevents GPU/Thunderbolt wake drops).
 
+## Advanced troubleshooting
+
+If you are comfortable editing system files, booting into Safe Mode, or using a terminal—and want to try clearing a corrupted Windows/macOS display cache, performing a clean GPU driver reinstall with Display Driver Uninstaller (DDU), or running Linux `drm`/`dmesg` diagnostics—see [TSG: Advanced NO SIGNAL and display detection fixes](tsg-no-signal-advanced.md).
+
 ## Contacting customer support
 
 If the steps above did not solve the issue—or if you want help before spending more time troubleshooting—reach out to your tablet manufacturer's support team. Including these details in your first message will save several rounds of back-and-forth:
