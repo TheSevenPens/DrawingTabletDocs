@@ -329,11 +329,19 @@ In theory, any USB-C cable that carries a video signal will work. However, start
 * If your computer has other displays connected, disconnect them. Then connect **only** your pen display. Sometimes computers have problems when multiple displays are in use, so this can force the system to use the pen display.
 * If that works, start reconnecting the other displays until they are all plugged back in and working.
 
+### Desktop PCs: watch for the boot logo (BIOS / POST test)
+
+When testing with **only** your pen display connected directly to your desktop GPU (HDMI is most reliable for this test), restart your computer and watch the pen display closely as the PC powers on:
+
+* **You see the motherboard logo, BIOS screen, or Windows spinning logo, and *then* it switches to NO SIGNAL once Windows loads:** This proves your pen display, cable, and GPU port hardware are all working. The problem is strictly an **operating system setting, unsupported resolution/refresh rate, or GPU driver**.
+* **You see NO SIGNAL even during startup:** This points toward a **cable, wrong port, adapter, or hardware** problem. *(Note: many laptops and USB-C video ports do not show startup logos on external displays, so this test is mainly reliable on desktop PCs using HDMI or DisplayPort.)*
+
 ### Maximum number of display outputs (desktop GPUs and MacBooks)
 
 Your computer may have more physical video ports than active displays it can drive at once:
 
-* **Desktop GPUs:** A graphics card with four physical video outputs may only support three active displays at the same time (or fewer when using high-resolution/high-refresh monitors). Check your GPU's documentation to verify how many active outputs it supports.
+* **Desktop GPUs and high-refresh gaming monitors (DSC limit):** Many modern GPUs (including NVIDIA RTX 30/40/50 series) have **4 internal display outputs ("heads")**, which people assume means 4 monitors. However, a high-resolution, high-refresh monitor that uses **DSC (Display Stream Compression)** — such as a 4K 144Hz/240Hz or super-ultrawide gaming monitor — can silently use **2 internal heads** instead of 1. That means two high-refresh gaming monitors can use up all 4 internal outputs, leaving an open physical port on the GPU with NO SIGNAL when you plug in a pen display.
+  * **10-second test:** Temporarily drop your main gaming monitor(s) to **60 Hz**. If the pen display suddenly appears in Display Settings, DSC output limits were the cause. You can lower one monitor's refresh rate, disable DSC in that monitor's on-screen display (OSD), or plug a secondary non-drawing monitor into your motherboard's integrated graphics (if available).
 * **Apple Silicon MacBooks:** Base **M1 and M2** MacBook Air and MacBook Pro models natively support only **one** external display (and base **M3** models support a second external display only with the laptop lid closed). If you already have an external monitor connected, plugging in a pen display will result in NO SIGNAL. Disconnect the other external monitor to test.
 
 ### Gaming and creator laptops: check GPU / "Eco Mode" settings
@@ -365,6 +373,15 @@ If your computer recognizes an attached display but you still get no signal, try
 3. If it works at lower settings, step back up to what the tablet supports.
 
 If it only works at lower settings, it often points to a cabling or adapter bandwidth issue. For example, an older HDMI cable may support 1920 × 1080 at 60 Hz but show no signal at 2560 × 1440 at 60 Hz. This is another reason to test with the cables provided by the manufacturer.
+
+### Turn off HDR, 10-bit color, and Variable Refresh Rate (VRR)
+
+If your computer **does** detect the pen display in Display Settings, yet the screen still shows NO SIGNAL or keeps flashing black, your GPU may be sending a signal feature the pen display (or cable/adapter) rejects:
+
+* **HDR (High Dynamic Range):** Turn **Use HDR** off for the pen display in Windows Display Settings or macOS Displays.
+* **Color depth (10-bit / 12-bit):** Drop output color depth to **8 bpc (8-bit)** in NVIDIA Control Panel or AMD Software: Adrenalin Edition — 10-bit color requires extra bandwidth that can push a cable or adapter over its limit.
+* **VRR (Variable Refresh Rate) / FreeSync / G-Sync:** Some pen displays reject variable refresh rate signals. Disable Variable Refresh Rate (Windows) or FreeSync / G-Sync / Auto Refresh in your GPU control panel and lock the display to **60 Hz**.
+* **HDCP (High-bandwidth Digital Content Protection):** Occasionally an older pen display or adapter fails copy-protection negotiation (especially when streaming DRM video). If your GPU control panel allows disabling HDCP for testing, or if you can switch from HDMI to DisplayPort, try that to isolate it.
 
 ### macOS accessory permissions
 
@@ -405,6 +422,9 @@ These events can trigger it:
 * A GPU driver update
 * An operating system update
 * Your computer was sleeping or hibernating
+  * **Windows sleep/wake fix:** If your pen display works after a restart but shows NO SIGNAL every time Windows wakes from sleep, check two Windows power-saving settings (*Control Panel → Power Options → Change plan settings → Change advanced power settings*):
+    * **USB settings → USB selective suspend setting:** Set to **Disabled** (stops Windows from powering down USB-C/Thunderbolt links during sleep).
+    * **PCI Express → Link State Power Management:** Set to **Off** (prevents GPU/Thunderbolt wake drops).
 
 ## Contacting customer support
 
