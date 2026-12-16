@@ -4,9 +4,19 @@
 
 Connecting a pen display to a computer can be challenging. This guide explains the fundamentals you need to make it work.
 
+## The biggest mistake: not checking before you buy
+
+The most common mistake people make with pen displays is buying one without verifying how it will physically connect to their computer first. People often open the box only to discover their computer lacks the right ports, needs adapters or extra cables not included in the box, or cannot drive another monitor at all.
+
+Before you buy (or before you start plugging things in):
+
+1. **Download and read the user manual.** Manuals are available on the manufacturer's website and include connection diagrams showing which ports and cables are required and which cables come in the box.
+2. **Verify your computer's ports and monitor limits.** A pen display counts as an extra monitor—make sure your computer has compatible video ports and can drive that many displays at once.
+3. **Contact customer support before buying** if you are unsure whether your computer and tablet are compatible.
+
 ## The fundamentals
 
-A pen display has three requirements to work: **power**, **data**, and a **video signal**. And each one of this must be carried by a cable.
+A pen display has three requirements to work: **power**, **data**, and a **video signal**. Each one of these must be carried by a cable.
 
 They could be carried by three separate cables, a single cable, or specialty cables. It depends on the specific tablet and your computer.
 
@@ -20,7 +30,7 @@ We know there are three fundamental requirements. Now the challenge is making su
 
 You can categorize the connections by **which cable carries the video signal**.
 
-Almost always, that cable is either HDMI or USB-C. Instructions for each case are below. I recommend that you <mark style="color:red;">**WATCH BOTH VIDEOS BELOW**</mark>.
+Almost always, that cable is either HDMI or USB-C. Each guide below includes a full walkthrough video—I recommend that you <mark style="color:red;">**WATCH BOTH VIDEOS**</mark>:
 
 * HDMI for video: [Connecting with HDMI](connecting-pen-display-hdmi.md)
 * USB-C for video: [Connecting a pen display with USB-C](connecting-pen-display-usbc.md)
@@ -29,37 +39,37 @@ Almost always, that cable is either HDMI or USB-C. Instructions for each case ar
 
 ## What happens if the requirements are not met
 
-### No Video Signal (aka NO SIGNAL)
+### No video signal (NO SIGNAL / POWER SAVING)
 
-If there is no video signal, the tablet screen will show a message such as **NO SIGNAL**. It may then show **POWER SAVING** and turn off. **NO SIGNAL** explicitly identifies the fundamental problem: the tablet is not receiving a video signal. This message can result from issues in multiple places. It can be complex to troubleshoot. For more information, see [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md).
+If there is no video signal, the tablet screen will show a message such as **NO SIGNAL**. It may also tell you which port it is looking for a signal on, then show **POWER SAVING** and turn the screen off.
+
+* **NO SIGNAL** explicitly identifies the fundamental problem: the tablet is not receiving a video signal.
+* **POWER SAVING** does **not** mean the tablet lacks power—if it lacked power, it could not show the message. It simply means the tablet has no video to display and is turning off the screen to save energy.
+
+Because NO SIGNAL can result from issues in multiple places, it can be complex to troubleshoot. For a full guide, see [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md).
 
 <figure><img src="../../../.gitbook/assets/connecting-pen-display-4.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-If the **NO SIGNAL** message occurs and your tablet stays on, you might be able to continue using the pen, even if you see nothing. In other words, it will behave like a pen tablet. Although not ideal, it may be useful in an emergency.
+If the **NO SIGNAL** message occurs and your tablet stays on, you can often still use the pen even though the screen is dark—it behaves like a screenless pen tablet. Some brands even advertise this as a feature, and some artists intentionally disconnect the video cable to use a pen display this way. At minimum, it lets you keep working while troubleshooting.
 
-### No data
+### No data (device disconnected)
 
-If the tablet cannot send data to the computer, the tablet driver will show a message that the tablet is not detected or connected. This message can occur even when the tablet is correctly connected. If you have this problem, see [TSG: Tablet driver does not detect the tablet](../../../troubleshoot/tsg-tablet-driver-does-not-detect-tablet.md).
+If the tablet cannot send pen data to the computer, you may still see an image on the screen (like a normal monitor), but moving the pen will not move the pointer. The tablet driver will show a message such as "No device connected" or "Device disconnected."
+
+Although the wording sounds like a cable is unplugged, this message can appear even when the cables are connected properly—a more accurate reading is that **the driver cannot communicate with or receive data from the tablet**. If you have this problem, see [TSG: Tablet driver does not detect the tablet](../../../troubleshoot/tsg-tablet-driver-does-not-detect-tablet.md).
 
 <figure><img src="../../../.gitbook/assets/connecting-pen-display-5.png" alt="" width="563"><figcaption></figcaption></figure>
 
-If there is no power or not enough power, you might see these symptoms:
-
-* The pen display will not turn on.
-* The pen display screen turns on briefly, then goes dark for a few seconds. This may repeat.
-* The display will not get as bright.
-* The screen shows nothing, but the pen works.
-
-## No power or not enough power
+### No power or not enough power
 
 Insufficient power shows up in a few characteristic ways:
 
-* The pen display simply won't turn on.
-* It turns on for a second or two, then off, then on again - cycling repeatedly. See: [TSG: Pen display turns on and off constantly](../../../troubleshoot/tsg-pen-display-turns-on-and-off.md)
+* The pen display simply won't turn on (black screen, power LED stays off).
+* It turns on for a second or two, then goes black for a few seconds—cycling repeatedly. See: [TSG: Pen display turns on and off constantly](../../../troubleshoot/tsg-pen-display-turns-on-and-off.md)
 * It turns on, but the screen is dimmer than expected.
-* The screen stays black, but the pen still works (so it behaves like a screenless tablet).
+* The screen stays black, but the pen still works (behaving like a screenless tablet).
 
-Larger pen displays need more power. If your computer's port can't supply enough, power the display from a wall adapter instead. See [Connecting a pen display with USB-C](connecting-pen-display-usbc.md) and [Connecting with a 3-in-1 cable](connecting-with-a-3-in-1-cable.md).
+Most of a pen display's power goes to the screen, so larger pen displays need more power. If your computer's port can't supply enough, power the display from a wall adapter instead. See [Connecting a pen display with USB-C](connecting-pen-display-usbc.md) and [Connecting with HDMI](connecting-pen-display-hdmi.md).
 
 ## Connector types
 
@@ -67,7 +77,7 @@ This guide talks about connectors a lot, so you should know what they look like 
 
 ## Connection diagrams
 
-Your tablet user manual should contain diagrams that show you exactly how to connect the tablet to your computer. Check those diagrams before you start. Ideally, check them before you buy a pen display.
+Your tablet user manual contains diagrams that show you exactly how to connect the tablet to your computer. Check those diagrams before you buy—and again before you connect anything.
 
 ## Other topics
 

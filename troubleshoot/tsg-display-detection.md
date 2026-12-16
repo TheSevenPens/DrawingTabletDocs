@@ -2,11 +2,11 @@
 
 ## Overview
 
-* To use your pen display, your computer must be able to detect the display panel inside it.
-* Most of the time, when you plug your tablet into your computer, this will work automatically.
-* Unfortunately, sometimes your computer can have difficulty.
+* To use your pen display, your computer must detect the display panel inside it as an additional monitor.
+* Most of the time, when you plug your tablet into your computer, this happens automatically.
+* Unfortunately, sometimes your operating system or GPU needs help detecting the screen.
 
-When you plug in your pen display, your computer should detect it as an additional display/monitor in Display Settings. If you don't see another monitor in Display Settings, then for whatever reason it does not think the display part of your pen display is attached.
+Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
 
 <figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -14,101 +14,74 @@ When you plug in your pen display, your computer should detect it as an addition
 
 ## Don't bother reinstalling the tablet drivers
 
-Your computer thinks of your pen display as two devices:
+Your computer treats your pen display as two separate devices:
 
-* a pen tablet (aka a screenless tablet) without a display
-* a monitor
+* A pen tablet (input device) — talked to by the **tablet driver**.
+* A monitor (display device) — talked to by your **operating system and GPU**.
 
-The tablet driver is talking to the pen tablet. So reinstalling the driver is likely not going to do anything about this problem.
-
-Your computer's operating system is talking to the display. You need to focus your efforts on why the operating system doesn't think the display in the tablet exists.
-
-Also, while reinstalling tablet drivers can't hurt, reinstalling them multiple times is not going to change anything.
+Reinstalling the tablet driver will not make the operating system detect the monitor. Focus on the OS, GPU, and physical video connection instead.
 
 ## Restart the computer
 
-Sometimes this can trigger detection.
+Before digging into settings, restart your computer once. A clean reboot often triggers display detection.
 
-## Check that the cables are plugged in all the way
+## Windows display detection tools
 
-This is a very common mistake.
+### Use Windows built-in display detection
 
-## Ensure the ports are clear of obstruction
-
-Check the ports to ensure that there isn't some lint or other material preventing a secure connection. Material like lint in the port can prevent the cable from working.
-
-## Windows > Windows + P
-
-Pressing Windows+P will bring up this menu below.
-
-If multiple displays are detected you should see options like **Duplicate** or **Extend**.
-
-Try both Duplicate and Extend to see it it makes a difference.
-
-<figure><img src="../.gitbook/assets/image (16).png" alt="" width="375"><figcaption></figcaption></figure>
-
-## Windows > built-in display detection
-
-In Display Settings, there is an option to detect a display. Try it.
+In **Settings → System → Display → Multiple displays**, click **Detect** to force Windows to scan for attached screens.
 
 <div align="left"><figure><img src="../.gitbook/assets/tsg-display-detection-5.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-## Windows > Windows + B to reset the graphics driver
+### Check `Win + P`
 
-Press WINDOWS+B to reset the graphics driver.
+Press **`Win + P`** to open the Project menu. Try switching to **Extend** or **Duplicate** to see if it makes a difference.
 
-* [PugetSystems - How Ctrl+Win+Shift+B Changed My Life](https://www.pugetsystems.com/support/guides/how-ctrlwinshiftb-changed-my-life/)
+<figure><img src="../.gitbook/assets/image (16).png" alt="" width="375"><figcaption></figcaption></figure>
 
-## MacOS
+### Reset the graphics driver (`Win + Ctrl + Shift + B`)
 
-See: [https://support.apple.com/en-tm/guide/mac-help/mchla25b377d/mac](https://support.apple.com/en-tm/guide/mac-help/mchla25b377d/mac)
+Press **`Win + Ctrl + Shift + B`** to restart the Windows graphics driver without rebooting. Your screen will flash black briefly and you may hear a beep.
 
-## Using NVIDIA Rigorous Display Detection
+* [Puget Systems - How Ctrl+Win+Shift+B Changed My Life](https://www.pugetsystems.com/support/guides/how-ctrlwinshiftb-changed-my-life/)
 
-If your computer is not even detecting the existence of the display, and it has an NVIDIA GPU, the NVIDIA Control Panel has a feature called **Rigorous Display Detection** which can help.
+## GPU-specific detection tools (Windows)
 
-* Open the **NVIDIA Control Panel**
-* Navigate to **Display > Set up multiple displays > Select the displays you want to use**
-* Click on **My display is not shown**
-* This will launch the **Detect Missing Display** dialog
-* Click **Rigorous Display Detection**
+### NVIDIA Rigorous Display Detection
+
+If you have an NVIDIA GPU, the NVIDIA Control Panel has a **Rigorous Display Detection** option that can find displays Windows misses:
+
+* Open the **NVIDIA Control Panel** (or check *System → Display* in the **NVIDIA App** to verify the display isn't unchecked).
+* Navigate to **Display → Set up multiple displays → Select the displays you want to use**.
+* Click **My display is not shown...** to launch the **Detect Missing Display** dialog.
+* Click **Rigorous Display Detection**.
 
 ![](../.gitbook/assets/tsg-display-detection-1.png)
 
 ![](../.gitbook/assets/tsg-display-detection-2.png)
 
-## Use Intel Graphics Command Center to detect your display
+### Intel Graphics Command Center
 
-If your computer is a laptop or similar device that has an embedded Intel GPU, on Windows you can use the Intel Graphics Command Center app to potentially detect additional displays.
+If your computer (such as a laptop or mini PC) uses an integrated Intel GPU on Windows, install and open the **Intel Graphics Command Center** from the Microsoft Store to scan for and enable additional displays.
 
-You can download the Intel Graphics Command Center from the Microsoft Store.
+### AMD Software: Adrenalin Edition
 
-## Use another port of the same type
+If you have an AMD GPU, open **AMD Software: Adrenalin Edition → Gaming → Display** (or the Display settings panel) to verify the pen display is recognized and enabled.
 
-Suppose you are using an HDMI port, there may be multiple HDMI ports on your computer. Try the other ones.
+## macOS display detection tools
 
-## Use another port of a different type
+* **Force Detect Displays:** Open **System Settings → Displays**, then press and hold the **`Option`** key on your keyboard. A **Detect Displays** button will appear in the lower-right corner—click it.
+* **Allow USB-C / Thunderbolt accessories:** On Apple Silicon Macs, check **System Settings → Privacy & Security → Allow accessories to connect**. If a connection prompt was previously dismissed, set it to **Ask for New Accessories** or **Always** and reconnect the tablet.
+* **Check external display limits:** Base M1 and M2 MacBooks natively support only one external display (and base M3 models support a second only with the lid closed). Disconnect any other external monitor to test.
+* Apple's official guide: [Apple Support - If your external display isn't detected or appears blurry on Mac](https://support.apple.com/en-us/guide/mac-help/mchla25b377d/mac)
 
-For example, if you are using HDMI, try DisplayPort instead.
+## Still not detected? Check the physical connection
 
-## Check if the pen display can get a signal from another device
+If the OS and GPU tools above still cannot see the pen display, the issue is usually a cable, port, adapter, or hardware problem rather than an OS detection glitch:
 
-See if the display can be detected by another computer or even any device that can send a display signal such as a DVD player or an XBOX.
-
-If this works, it tells you that the pen display and cables work correctly and the problem has something to do with your computer.
-
-## Depowering the device
-
-Some people suggest doing this:
-
-* UNPLUG the pen display from POWER
-* hold the power button down
-* while continuing to hold the power button down, attach the pen display to power, and continue holding down the power for a few seconds.
-
-## Firmware updates
-
-Check with your manufacturer if there are any firmware updates.
+* Work through the physical connection, HDMI, USB-C, adapter, and depowering checks in [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).
+* Test the pen display on another computer or HDMI source (like a game console) to confirm the tablet's display hardware works: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
 
 ## If all else fails
 
-Contact support!
+Contact your tablet manufacturer's customer support team. See [Contacting customer support](tsg-no-signal.md#contacting-customer-support) for the details to include in your ticket.

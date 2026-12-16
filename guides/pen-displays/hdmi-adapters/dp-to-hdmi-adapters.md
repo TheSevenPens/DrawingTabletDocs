@@ -18,12 +18,15 @@ DisplayPort comes in more than one shape, and they all do the same job:
 
 Just make sure the adapter's connector matches the port shape you have.
 
-**Tip**
+**Tips**
 
 * Make sure any adapter you buy meets your needs for your drawing tablet's resolution and refresh rate.
+* Most DisplayPort-to-HDMI adapters are **one-way**: make sure it converts **DisplayPort (computer) → HDMI (tablet)**, not HDMI → DisplayPort.
 
 **What I use**
 
-* DisplayPort - for a 4K display up to 240Hz - [https://www.amazon.com/Cable-Matters-102101-BLK-Computer-Adapter/dp/B08XFSLWQF/](https://www.amazon.com/Cable-Matters-102101-BLK-Computer-Adapter/dp/B08XFSLWQF/)
-* Display Port - For a 1980x1080 display at 60Hz: [https://www.amazon.com/gp/product/B00K2E4T88/](https://www.amazon.com/gp/product/B00K2E4T88/)
-* Mini DisplayPort - for 1980x1080 display at 60Hz: [https://www.amazon.com/gp/product/B00K0UDJFI](https://www.amazon.com/gp/product/B00K0UDJFI)
+* DisplayPort - for a 4K display up to 240Hz: [https://www.amazon.com/Cable-Matters-102101-BLK-Computer-Adapter/dp/B08XFSLWQF/](https://www.amazon.com/Cable-Matters-102101-BLK-Computer-Adapter/dp/B08XFSLWQF/)
+* DisplayPort - for a 1920x1080 display at 60Hz: [https://www.amazon.com/gp/product/B00K2E4T88/](https://www.amazon.com/gp/product/B00K2E4T88/)
+* Mini DisplayPort - for a 1920x1080 display at 60Hz: [https://www.amazon.com/gp/product/B00K0UDJFI](https://www.amazon.com/gp/product/B00K0UDJFI)
+
+See also: [Using HDMI adapters with pen displays](./)
