@@ -49,7 +49,19 @@ This is when you want a general-purpose mobile device, but also want decent pen 
   * Apple iPads can play the role of a drawing tablet very well. Do keep in mind, the Apple Pencil does not come with an iPad so you will have to purchase the pencil separately.
 * Samsung Galaxy Tab S devices - [Samsung Galaxy Tab S series notes](../catalog/drawtabs/samsung/samsung-galaxy-tab-s-series/samsung-tab-s-notes.md)
   * As an alternative to the Apple ecosystem, the Samsung Galaxy Tab S series of tablets is compelling. One great advantage of the Galaxy Tab S series is that they come with the Samsung S pen. So that keeps the cost down.
-  * There are lots of models and they vary in size and cost.
+  * There are lots of models and they vary in size and cost, from budget **Lite** models and mid-range **FE (Fan Edition)** tablets up to flagship Tab S and Ultra models.
+
+### Samsung Galaxy Tab S: Lite and FE models
+
+If you do not need flagship Tab S Ultra hardware, Samsung's **Lite** and **FE** tiers cover most budgets while still including the S Pen in the box and keeping the same core EMR drawing experience:
+
+* **Samsung Galaxy Tab S10 Lite** - The 2025 successor to the S6 Lite and the most sensible entry-level pick. It moves up to a 10.9-inch 90Hz display, an Exynos 1380 processor, at least 6GB of RAM, long battery life, and seven years of Android updates. To hit a lower price point, it skips FE extras like IP68 water resistance and a fingerprint reader.
+* **Samsung Galaxy Tab S6 Lite** - [Samsung Galaxy Tab S6 lite notes](../catalog/drawtabs/samsung/samsung-galaxy-tab-s-series/samsung-tab-s6lite-notes.md). Refreshed in 2022 and 2024 with updated processors inside the same lightweight 10.4-inch 60Hz chassis. It works fine for basic sketching and note-taking, but its 4GB of RAM feels sluggish under heavier multitasking. Only pick it over the S10 Lite if it is priced noticeably lower.
+* **Samsung Galaxy Tab S10 FE** - The main value step-up above the Lite line. It pairs the 10.9-inch 90Hz form factor with a brighter display, a faster chip, 8GB or 12GB of RAM, IP68 water resistance, and a fingerprint reader - giving drawing apps much more headroom for layers and everyday multitasking.
+* **Samsung Galaxy Tab S10 FE+** - Scales the S10 FE up to a 13.1-inch 90Hz screen with 8GB or 12GB of RAM and strong battery life. It is a strong choice if you want a noticeably larger canvas for drawing and split-screen work without paying flagship Ultra prices.
+* **Samsung Galaxy Tab S9 FE** - [Samsung Galaxy Tab S9 FE notes](../catalog/drawtabs/samsung/samsung-galaxy-tab-s-series/samsung-tab-s9fe-notes.md). The previous-generation FE model. It shares the same 10.9-inch 90Hz screen size and Exynos 1380 processor as the newer Tab S10 Lite, while adding IP68 durability and a fingerprint sensor. Worth considering when clearance pricing brings it down near Lite prices.
+
+**Quick way to choose:** Pick the **Tab S10 Lite** to keep costs down while still getting a 90Hz screen and long update support; step up to the **Tab S10 FE** for extra RAM, a brighter screen, and water resistance; or go with the **Tab S10 FE+** if you want a 13.1-inch workspace on a mid-range budget.
 
 ## Pay attention to support lifetime and android updates
 
@@ -104,6 +116,7 @@ More here: [Wacom MovinkPad 11 (DTH-A116) notes](../catalog/drawtabs/wacom/wacom
 
 * The fastest of the four in CPU and GPU benchmarks.
 * The S Pen has a high initial activation force, so drawing is basic. It is better suited to note-taking, whiteboarding and general tablet use.
+* If you are shopping now, also check the newer **Galaxy Tab S10 FE** (more RAM and a brighter screen) or the lower-cost **Galaxy Tab S10 Lite** listed under [Samsung Galaxy Tab S: Lite and FE models](#samsung-galaxy-tab-s-lite-and-fe-models) above.
 
 More here: [Samsung Galaxy Tab S9 FE notes](../catalog/drawtabs/samsung/samsung-galaxy-tab-s-series/samsung-tab-s9fe-notes.md)
 
