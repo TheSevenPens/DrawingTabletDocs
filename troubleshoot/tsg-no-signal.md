@@ -190,6 +190,17 @@ These three quick swap tests pinpoint which component is at fault:
   * Some people recommend disconnecting power, then holding the tablet's power button for a long time, such as 30 seconds, before reconnecting.
   * Some people recommend leaving the tablet disconnected for an extended period, such as 30 minutes, before reconnecting.
 
+### Hard power reset your laptop (Embedded Controller / EC reset)
+
+Just like a pen display can get stuck and need depowering, a laptop's internal power and USB-C controller—called the **Embedded Controller (EC)**—can lock up after static discharge, a sleep/wake glitch, or a flaky dock. When that happens, USB-C video can stop working completely (even if charging or USB data still works), and a normal Windows restart does **not** reset it because the battery keeps the controller powered.
+
+To do a full hardware power reset on a laptop:
+
+1. Shut down the laptop completely (not Sleep, not Restart).
+2. Unplug **everything**—the laptop's wall charger, the pen display, and all other USB devices.
+3. Press and hold the laptop's **power button for 30 to 60 seconds** (keep holding even if lights blink).
+4. Wait 1 to 5 minutes, plug the charger back in, turn the laptop on, and reconnect the pen display.
+
 ## HDMI connection options
 
 For the full setup walkthrough (including 3-in-1 cables), see [Connecting with HDMI](../guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md).
@@ -252,7 +263,7 @@ The most common reasons:
 * **Your computer's USB-C port does not support video** (it only handles data/charging).
 * **Your USB-C cable cannot carry video** (charging or data-only cable, or not full-featured).
 * **You are plugged into a plain USB-C hub** rather than directly into the computer (standard USB-C hubs almost never pass video through their downstream USB-C ports).
-* **Your laptop's USB-C controller is stuck** and needs a full power reset.
+* **Your laptop's USB-C controller is stuck** and needs a [full laptop power reset](#hard-power-reset-your-laptop-embedded-controller-ec-reset).
 
 ### Verify you are using the right USB-C port on the pen display
 
