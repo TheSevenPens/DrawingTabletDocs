@@ -4,7 +4,7 @@
 
 If your pen display is showing flashing colors every few seconds, it ultimately means that it is not getting a video signal. This is a different visual effect from the "NO SIGNAL" problem. See: [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md)
 
-<figure><img src="../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
 
 ## Symptoms
 
