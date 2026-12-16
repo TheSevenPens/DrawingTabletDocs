@@ -2,11 +2,11 @@
 
 ## Summary
 
-An improvement over previous Surface pens with reduced but not eliminated diagonal wobble.&#x20;
+An improvement over previous Surface pens with reduced but not eliminated diagonal wobble.
 
 * I find the shape awkward
 * I still prefer EMR pens
-* Works fine for note taking, whiteboarding, etc.&#x20;
+* Works fine for note taking, whiteboarding, etc.
 
 Surface pen compatibility: [https://support.microsoft.com/en-us/surface/pen/surface-pen-compatibility-and-features](https://support.microsoft.com/en-us/surface/pen/surface-pen-compatibility-and-features)
 
@@ -18,10 +18,10 @@ Surface pen compatibility: [https://support.microsoft.com/en-us/surface/pen/surf
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-3.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-3 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-4.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/surface-slim-pen-2-notes-4 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>

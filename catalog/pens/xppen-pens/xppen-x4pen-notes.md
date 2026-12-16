@@ -37,10 +37,10 @@ My impressions from the XP-Pen Artist 12 GEN3 (CD121FH) livestream, before I too
 
 The X4 is GOOD: it handles pressure very much like the X3 Elite, and is a step below the X3 Pro series. See: [2026 XP-Pen pens compared](../../../recs/comparisons/2026-xppen-pens-compared.md)
 
-## Photos&#x20;
+## Photos
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-3.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-x4pen-notes-3 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>

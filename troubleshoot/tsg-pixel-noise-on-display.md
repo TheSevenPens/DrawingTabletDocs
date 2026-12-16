@@ -2,9 +2,9 @@
 
 ## Photo Examples
 
-![](../.gitbook/assets/tsg-pixel-noise-on-display-1.jpg) ![](../.gitbook/assets/tsg-pixel-noise-on-display-2.jpg)
+![](<../.gitbook/assets/tsg-pixel-noise-on-display-1 (1).jpg>) ![](<../.gitbook/assets/tsg-pixel-noise-on-display-2 (1).jpg>)
 
-![](../.gitbook/assets/tsg-pixel-noise-on-display-3.jpg)
+![](<../.gitbook/assets/tsg-pixel-noise-on-display-3 (1).jpg>)
 
 ## Video examples
 

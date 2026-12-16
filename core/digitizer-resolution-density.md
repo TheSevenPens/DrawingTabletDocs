@@ -39,9 +39,9 @@ So, 5080 LPI = 200 LPmm.
 It is very common to see density labeled as resolution.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/digitizer-resolution-density-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/digitizer-resolution-density-1 (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/digitizer-resolution-density-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/digitizer-resolution-density-2 (1).png" alt=""><figcaption></figcaption></figure>
 
 * Densities <100 LPmm were for very tablets.
 * Modern tablets have been at >=100 LPmm for a long time now.
@@ -88,9 +88,9 @@ My advice: Do not consider digitizer density when making a purchase decision. Yo
 
 The diagrams below show how 5080LPI and 2540 LPI compare to a high resolution screen (300 PPI). As you can see there really is no effective difference.
 
-<figure><img src="../.gitbook/assets/image (65).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (65) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (64) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Somewhat related but very important: Force proportions
 

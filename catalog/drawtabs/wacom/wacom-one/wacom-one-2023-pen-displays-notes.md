@@ -20,15 +20,15 @@ This is an OK pen display that provides a consumer-level drawing experience in t
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_ondpendisplaygen2). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| EyekooDrawsStuff | [Wacom One 13 Touch – a digital painter's review](https://drawyourweapon.com/tablet-review-wacom-one-13-touch/) (DTH-134) | 2024-01-19 |
-| Gartzia Artz | [Muy Buena PEEERO... La tableta gráfica TÁCTIL más BARATA \| Review Wacom One 13 Touch](https://www.youtube.com/watch?v=8GdVv-XHxto) (DTH-134) | 2023-10-14 |
-| Brad Colbow | [Wacom One 13 Touch Review](https://www.youtube.com/watch?v=VXtQvhrV6WY) (DTH-134) | 2023-09-25 |
-| Aaron Rutten | [Wacom One 13 Touch - 1st Gen. VS 2nd Gen. (2023) - Comparison](https://www.youtube.com/watch?v=lQGeqT6YA7Y) (DTH-134) | 2023-09-19 |
-| Aaron Rutten | [Wacom One 12 & 13 Touch (2023) - Review](https://www.youtube.com/watch?v=X_FrZGl0lYM) | 2023-09-18 |
-| Brad Colbow | [Wacom One 12" Pen Display Review](https://www.youtube.com/watch?v=SBlliNcRKNw) (DTC-121) | 2023-08-18 |
-| Tom's Guide | [Wacom One 13 touch review](https://www.tomsguide.com/reviews/wacom-one-13-touch) (DTH-134) | 2023-08-10 |
+| Source           | Link                                                                                                                                           | Date       |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| EyekooDrawsStuff | [Wacom One 13 Touch – a digital painter's review](https://drawyourweapon.com/tablet-review-wacom-one-13-touch/) (DTH-134)                      | 2024-01-19 |
+| Gartzia Artz     | [Muy Buena PEEERO... La tableta gráfica TÁCTIL más BARATA \| Review Wacom One 13 Touch](https://www.youtube.com/watch?v=8GdVv-XHxto) (DTH-134) | 2023-10-14 |
+| Brad Colbow      | [Wacom One 13 Touch Review](https://www.youtube.com/watch?v=VXtQvhrV6WY) (DTH-134)                                                             | 2023-09-25 |
+| Aaron Rutten     | [Wacom One 13 Touch - 1st Gen. VS 2nd Gen. (2023) - Comparison](https://www.youtube.com/watch?v=lQGeqT6YA7Y) (DTH-134)                         | 2023-09-19 |
+| Aaron Rutten     | [Wacom One 12 & 13 Touch (2023) - Review](https://www.youtube.com/watch?v=X_FrZGl0lYM)                                                         | 2023-09-18 |
+| Brad Colbow      | [Wacom One 12" Pen Display Review](https://www.youtube.com/watch?v=SBlliNcRKNw) (DTC-121)                                                      | 2023-08-18 |
+| Tom's Guide      | [Wacom One 13 touch review](https://www.tomsguide.com/reviews/wacom-one-13-touch) (DTH-134)                                                    | 2023-08-10 |
 
 * [Android Police review of Wacom One](https://www.androidpolice.com/wacom-one-m-review/) 2024-04-26
 * [Aaron Rutten review of Wacom One Small & Medium](https://www.youtube.com/watch?v=w7QLQFOK_eU) 2023-09-15
@@ -52,9 +52,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 The CP-923 is OK-ish for drawing, like the older CP-913 - I don't typically recommend either for artists. You may need to employ the use of pressure curves to get the strokes that you want. More here: [Wacom One 2023 Standard Pen (CP-923) notes](../../../pens/wacom-pens/wacom-cp923-notes.md)
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-4 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Diagonal wobble
 
@@ -64,7 +64,7 @@ Very good. Almost no wobble visible at all speeds.
 
 A moderate amount of wobble visisble in slow and fast strokes.
 
-<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_DTH134.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Diag_Wobble_Wacom_DTH134 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Display experience
 
@@ -78,7 +78,7 @@ Good
 
 ## Pen display > OSD
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-5.jpg" alt="" width="358"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-5 (1).jpg" alt="" width="358"><figcaption></figcaption></figure></div>
 
 Picture above from this video: ([https://youtu.be/-vwMZf1nbVU](https://youtu.be/-vwMZf1nbVU))
 
@@ -100,7 +100,7 @@ The old Wacom One (DTC-133) pen display has legs on the back. You can lay the di
 
 Wacom is offering a very unique design for their stand.
 
-<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-6.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-6 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ### VESA mounting
 

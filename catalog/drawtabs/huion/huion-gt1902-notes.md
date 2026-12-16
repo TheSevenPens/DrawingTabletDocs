@@ -23,21 +23,21 @@ This companion video covers many but not all of the topics described in these no
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| EyekooDrawsStuff | [Huion goes for gold - Kamvas Pro 19 Drawing Tablet Review](https://www.youtube.com/watch?v=Hf01mwaGtdI) | 2025-09-13 |
-| Trent Kaniuga | [The HUION KAMVAS PRO 19 is...  VERY IMPRESSIVE!](https://www.youtube.com/watch?v=znKvWJON_k8) | 2024-12-16 |
-| David Revoy | [Huion Kamvas Pro 19 - review](https://www.youtube.com/watch?v=M9VbiVJX-J4) | 2024-11-21 |
-| Gartzia Artz | [¡LA HUION KAMVAS PRO 19 ES INCREIBLE!](https://www.youtube.com/watch?v=5zoTQu0S0us) | 2024-11-21 |
-| Teoh on Tech | [Huion Kamvas Pro 19 vs XPPen Artist Pro 19 (gen 2) pen displays](https://www.youtube.com/watch?v=LfGWH_p7MB4) | 2024-10-30 |
-| Create Now Sleep Later | [Huion Kamvas Pro 19 Review: Can It beat the Wacom Cintiq? 🎨🖊️](https://www.youtube.com/watch?v=5AWpKgv8jdY) | 2024-09-15 |
-| Teoh on Tech | [Huion Kamvas Pro 19 review: 4K touchscreen pen display](https://www.youtube.com/watch?v=oSdZYmkOGKE) | 2024-06-21 |
-| Seven Pens | [Notes on Huion Kamvas Pro 19 (GT1902)](https://www.youtube.com/watch?v=CnTBrhUhciM) | 2024-03-05 |
-| Brad Colbow | [Wacom Cintiq Pro 17 -VS- Huion Kamvas Pro 19](https://www.youtube.com/watch?v=6kh07G_L_qU) | 2024-03-04 |
-| Yanick Paquette | [Yanick's Huion Kamvas Pro 19 Review.](https://www.youtube.com/watch?v=t-Qo1jTVibY) | 2024-02-21 |
-| Brad Colbow | [Huion Kamvas Pro 19 Review](https://www.youtube.com/watch?v=WxdFXfuPvN4) | 2024-02-14 |
-| claybrush | [4K Display Pen Tablet for Digital Art \| @HuionTablet  Kamvas Pro 19](https://www.youtube.com/watch?v=hvrPw6mlrlQ) | 2024-01-09 |
-| Parka Blogs | [Review: Huion Kamvas Pro 19 pen display (2024) with touch support](https://www.parkablogs.com/content/review-huion-kamvas-pro-19-pen-display-2024-touch-support) |  |
+| Source                 | Link                                                                                                                                                              | Date       |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| EyekooDrawsStuff       | [Huion goes for gold - Kamvas Pro 19 Drawing Tablet Review](https://www.youtube.com/watch?v=Hf01mwaGtdI)                                                          | 2025-09-13 |
+| Trent Kaniuga          | [The HUION KAMVAS PRO 19 is... VERY IMPRESSIVE!](https://www.youtube.com/watch?v=znKvWJON_k8)                                                                     | 2024-12-16 |
+| David Revoy            | [Huion Kamvas Pro 19 - review](https://www.youtube.com/watch?v=M9VbiVJX-J4)                                                                                       | 2024-11-21 |
+| Gartzia Artz           | [¡LA HUION KAMVAS PRO 19 ES INCREIBLE!](https://www.youtube.com/watch?v=5zoTQu0S0us)                                                                              | 2024-11-21 |
+| Teoh on Tech           | [Huion Kamvas Pro 19 vs XPPen Artist Pro 19 (gen 2) pen displays](https://www.youtube.com/watch?v=LfGWH_p7MB4)                                                    | 2024-10-30 |
+| Create Now Sleep Later | [Huion Kamvas Pro 19 Review: Can It beat the Wacom Cintiq? 🎨🖊️](https://www.youtube.com/watch?v=5AWpKgv8jdY)                                                    | 2024-09-15 |
+| Teoh on Tech           | [Huion Kamvas Pro 19 review: 4K touchscreen pen display](https://www.youtube.com/watch?v=oSdZYmkOGKE)                                                             | 2024-06-21 |
+| Seven Pens             | [Notes on Huion Kamvas Pro 19 (GT1902)](https://www.youtube.com/watch?v=CnTBrhUhciM)                                                                              | 2024-03-05 |
+| Brad Colbow            | [Wacom Cintiq Pro 17 -VS- Huion Kamvas Pro 19](https://www.youtube.com/watch?v=6kh07G_L_qU)                                                                       | 2024-03-04 |
+| Yanick Paquette        | [Yanick's Huion Kamvas Pro 19 Review.](https://www.youtube.com/watch?v=t-Qo1jTVibY)                                                                               | 2024-02-21 |
+| Brad Colbow            | [Huion Kamvas Pro 19 Review](https://www.youtube.com/watch?v=WxdFXfuPvN4)                                                                                         | 2024-02-14 |
+| claybrush              | [4K Display Pen Tablet for Digital Art \| @HuionTablet Kamvas Pro 19](https://www.youtube.com/watch?v=hvrPw6mlrlQ)                                                | 2024-01-09 |
+| Parka Blogs            | [Review: Huion Kamvas Pro 19 pen display (2024) with touch support](https://www.parkablogs.com/content/review-huion-kamvas-pro-19-pen-display-2024-touch-support) |            |
 
 ## Notes on specs
 
@@ -118,7 +118,7 @@ These pens are very good in terms of pressure. Much more here: [Huion PW600 seri
 
 GOOD. LOW amounts of wobble in stroke.
 
-<figure><img src="../../../.gitbook/assets/huion-gt1902-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt1902-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## **Display experience**
 
@@ -145,7 +145,7 @@ How the AG sparkle of this tablet compares to other tablets
 
 OK. the anti-glare treatment diffuses the light coming from the display. The result is that the pixels on the display are "soft" and not as crisp as on comparable 16" or 22" displays. Several other people with this tablet have commented on the same thing. For me this is not a problem. In comparison, even the Wacom Cintiq Pro 16 (DTK-167) and Cintiq Pro 22 have a slightly soft experience, this Huion has a little more softness than that.
 
-<figure><img src="../../../.gitbook/assets/huion-gt1902-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt1902-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### **Brightness**
 

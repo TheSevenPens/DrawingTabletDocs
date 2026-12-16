@@ -16,10 +16,10 @@
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
+| Source       | Link                                                                                                                          | Date       |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Gartzia Artz | [¿Una Cintiq 22 por 500€? Review XP Pen Artist 22 Plus \| Grande Buena y Barata](https://www.youtube.com/watch?v=9kVPptiRZYI) | 2023-12-08 |
-| Brad Colbow | [XP Pen Artist 22 Plus 2023 Review](https://www.youtube.com/watch?v=YfEfGOJOQJs) | 2023-11-20 |
+| Brad Colbow  | [XP Pen Artist 22 Plus 2023 Review](https://www.youtube.com/watch?v=YfEfGOJOQJs)                                              | 2023-11-20 |
 
 ## Anti-glare sparkle
 
@@ -29,14 +29,14 @@ Rating: VERY GOOD. very low amount of AG sparkle visible. Your eyes would have t
 
 Rating: VERY GOOD.
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Connections
 
 Option 1: USB-C + power
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
 
 Option 2: HDMI + USB + power
 
-<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md220fh-notes-3 (1).png" alt=""><figcaption></figcaption></figure>

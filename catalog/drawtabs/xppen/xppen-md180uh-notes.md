@@ -11,16 +11,16 @@
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistprogen2_2023). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| David Revoy | [XPpen Artist Pro 19 (Gen 2) - review](https://www.youtube.com/watch?v=d8Ft3b002LM) | 2024-11-20 |
-| David Revoy | [XPPen Artist Pro 19 (Gen 2) - review on GNU/Linux](https://www.davidrevoy.com/article1053/xppen-artist-pro-19-gen-2-review-on-gnulinux) | 2024-11-14 |
-| Seven Pens | [Notes on XP-Pen Artist Pro 19 GEN2 (MD180UH)](https://www.youtube.com/watch?v=y2nDFHThC3A) | 2024-11-03 |
-| Parka Blogs | [XPPen Artist Pro 19 (gen 2)](https://www.parkablogs.com/content/review-xppen-artist-pro-19-gen-2) | 2024-10-24 |
-| Teoh on Tech | [Xppen Artist Pro 19 (gen 2) review: The era of 4K pen displays approaches](https://www.youtube.com/watch?v=d51hmYgfz5E) | 2024-10-22 |
-| Gartzia Artz | [¡MI NUEVO TAMAÑO FAVORITO! XP Pen Artist Pro 19 Gen 2](https://www.youtube.com/watch?v=pAUAEPB_P5k) | 2024-08-28 |
-| Brad Colbow | [XP Pen Artist Pro 19 (Gen 2) Review](https://www.youtube.com/watch?v=eByrnaa0vf8) | 2024-08-27 |
-| Gartzia Artz | [Unboxing y Primeras impresiones de la XP Pen Artist Pro 19 Gen 2 ¡DIBUJANDO!](https://www.youtube.com/watch?v=Cm-ukaV3opM) | 2024-08-26 |
+| Source       | Link                                                                                                                                     | Date       |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| David Revoy  | [XPpen Artist Pro 19 (Gen 2) - review](https://www.youtube.com/watch?v=d8Ft3b002LM)                                                      | 2024-11-20 |
+| David Revoy  | [XPPen Artist Pro 19 (Gen 2) - review on GNU/Linux](https://www.davidrevoy.com/article1053/xppen-artist-pro-19-gen-2-review-on-gnulinux) | 2024-11-14 |
+| Seven Pens   | [Notes on XP-Pen Artist Pro 19 GEN2 (MD180UH)](https://www.youtube.com/watch?v=y2nDFHThC3A)                                              | 2024-11-03 |
+| Parka Blogs  | [XPPen Artist Pro 19 (gen 2)](https://www.parkablogs.com/content/review-xppen-artist-pro-19-gen-2)                                       | 2024-10-24 |
+| Teoh on Tech | [Xppen Artist Pro 19 (gen 2) review: The era of 4K pen displays approaches](https://www.youtube.com/watch?v=d51hmYgfz5E)                 | 2024-10-22 |
+| Gartzia Artz | [¡MI NUEVO TAMAÑO FAVORITO! XP Pen Artist Pro 19 Gen 2](https://www.youtube.com/watch?v=pAUAEPB_P5k)                                     | 2024-08-28 |
+| Brad Colbow  | [XP Pen Artist Pro 19 (Gen 2) Review](https://www.youtube.com/watch?v=eByrnaa0vf8)                                                       | 2024-08-27 |
+| Gartzia Artz | [Unboxing y Primeras impresiones de la XP Pen Artist Pro 19 Gen 2 ¡DIBUJANDO!](https://www.youtube.com/watch?v=Cm-ukaV3opM)              | 2024-08-26 |
 
 ## Notes on specs
 
@@ -52,7 +52,7 @@ Pixels are relatively clear and well delineated.
 
 The look is clearly sharper than the Huion Kamvas Pro 19 which has a soft look that some people don't like.
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Design
 
@@ -96,7 +96,7 @@ OK. Minor displacement at 45deg
 * Pen vertical -> \~1 mm displacement
 * Pen tilted right -> \~0 mm displacement
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### Pressure scan rate testing
 
@@ -114,7 +114,7 @@ Rating: GOOD low amounts of diagonal wobble.
 * About the same as the Huion Kamvas 13 GEN3
 * About the same as the XP-Pen Artist 22 Plus
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Surface texture
 
@@ -138,17 +138,17 @@ The XP-Pen Artist Pro 19 GEN2 has an amount of surface texture that is
 
 ### USB-C connection options
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-4 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### HDMI connection options
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-5 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### How I connected it
 
 I tested both the configurations below with my M3 MacBook Pro and a Surface Pro 8
 
-<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-6.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md180uh-notes-6 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Ergonomics
 

@@ -30,10 +30,10 @@ Summary: The Cintiq 16 2025 is a significant upgrade in many ways
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_cintiq). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Seven Pens | [Wacom Cintiq 16 (2025) Unboxing and Testing](https://www.youtube.com/watch?v=en2RYaJoms4) | 2025-07-05 |
-| Brad Colbow | [2025 Wacom Cintiq 16 Review](https://www.youtube.com/watch?v=QQsKS17j0BQ) | 2025-07-02 |
+| Source      | Link                                                                                       | Date       |
+| ----------- | ------------------------------------------------------------------------------------------ | ---------- |
+| Seven Pens  | [Wacom Cintiq 16 (2025) Unboxing and Testing](https://www.youtube.com/watch?v=en2RYaJoms4) | 2025-07-05 |
+| Brad Colbow | [2025 Wacom Cintiq 16 Review](https://www.youtube.com/watch?v=QQsKS17j0BQ)                 | 2025-07-02 |
 
 Koyo's notes on the DTK-168:
 
@@ -161,6 +161,6 @@ No noise. Completely silent.
   * MAX: 33.0C (91.4F)
 * NOTE: My IR reflection is visible in the IR photo
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dtk168-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dtk168-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 *

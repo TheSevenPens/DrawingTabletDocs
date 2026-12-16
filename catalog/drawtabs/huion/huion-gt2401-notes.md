@@ -10,19 +10,19 @@ I've been very satisfied with this tablet.
 * [Product page](https://www.huion.com/products/kamvas-pro-24-4k)
 * [Store page](https://store.huion.com/products/kamvas-pro-24-4k)
 * [User manual](https://www.huion.com/manual/kamvas-pro-24-4k)
-* [User manual](https://www.huion.com/manaul_pdf/de/Kamvas%20Pro%2024(4K).pdf)
+* [User manual](https://www.huion.com/manaul_pdf/de/Kamvas%20Pro%2024\(4K\).pdf)
 
 ## Other links
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvaspro_2021). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| MossCharmly presents | [2 Year Review of Huion Kamvas Pro 24 (4K)!](https://www.youtube.com/watch?v=XwD_7x2S-7g) | 2023-12-09 |
-| Brad Colbow | [Huion Kamvas 24 Pro 4k Review (2021)](https://www.youtube.com/watch?v=HvQxDrzgbOo) | 2021-09-02 |
-| Teoh on Tech | [Review: Huion Kamvas Pro 24 (4K)](https://www.youtube.com/watch?v=r8k5qsgJXlM) | 2021-08-17 |
-| Teoh on Tech | [Huion Kamvas Pro 24 (4K) Unboxing + First Impression](https://www.youtube.com/watch?v=f200vERwcms) | 2021-07-30 |
-| Parka Blogs | [Artist Review: Huion Kamvas Pro 24 (4K) pen display](https://www.parkablogs.com/content/artist-review-huion-kamvas-pro-24-4k-pen-display) |  |
+| Source               | Link                                                                                                                                       | Date       |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| MossCharmly presents | [2 Year Review of Huion Kamvas Pro 24 (4K)!](https://www.youtube.com/watch?v=XwD_7x2S-7g)                                                  | 2023-12-09 |
+| Brad Colbow          | [Huion Kamvas 24 Pro 4k Review (2021)](https://www.youtube.com/watch?v=HvQxDrzgbOo)                                                        | 2021-09-02 |
+| Teoh on Tech         | [Review: Huion Kamvas Pro 24 (4K)](https://www.youtube.com/watch?v=r8k5qsgJXlM)                                                            | 2021-08-17 |
+| Teoh on Tech         | [Huion Kamvas Pro 24 (4K) Unboxing + First Impression](https://www.youtube.com/watch?v=f200vERwcms)                                        | 2021-07-30 |
+| Parka Blogs          | [Artist Review: Huion Kamvas Pro 24 (4K) pen display](https://www.parkablogs.com/content/artist-review-huion-kamvas-pro-24-4k-pen-display) |            |
 
 ## Basics
 
@@ -76,7 +76,7 @@ Rating: GOOD (LOW AMOUNT OF WOBBLE)
 
 Wobble is minor and only noticeable in very slow strokes.
 
-![](../../../.gitbook/assets/huion-gt2401-notes-1.png)
+![](<../../../.gitbook/assets/huion-gt2401-notes-1 (1).png>)
 
 ## Connections and cabling
 
@@ -84,7 +84,7 @@ Wobble is minor and only noticeable in very slow strokes.
 
 * The USB-A ports and the headphone jack are on the right side
 
-<figure><img src="../../../.gitbook/assets/huion-gt2401-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2401-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## How I connect it
 

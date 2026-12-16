@@ -18,8 +18,8 @@ NO
 
 ## Included with these tablets (partial list)
 
-* XP-Pen Deco 01 V2 &#x20;
-* XP-Pen Deco 01 V3 -  [XP-Pen Deco 01 V3 notes](../../drawtabs/xppen/xppen-deco01v3-notes.md)&#x20;
+* XP-Pen Deco 01 V2
+* XP-Pen Deco 01 V3 - [XP-Pen Deco 01 V3 notes](../../drawtabs/xppen/xppen-deco01v3-notes.md)
 
 ## IAF
 
@@ -53,8 +53,8 @@ The P05 is OK: fine for a starter tablet or for note-taking and whiteboarding, b
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-p05-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-p05-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>

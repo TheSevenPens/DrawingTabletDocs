@@ -9,9 +9,9 @@ Tilt is described by two angles: tilt elevation and tilt azimuth.
 * elevation = "how much the pen leans over"
 * azimuth = "the direction of the lean — like north, west, or northwest"
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (2).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tilt-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/tilt-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 This video demonstrates tilt. I highly recommend that you watch it.
 
@@ -27,7 +27,7 @@ A common use it to let tilt altitude control the width of the stroke. So leaning
 
 For example, below is a stroke I drew with Krita. I configured the brush to ignore pressure entirely, but to let the tilt altitude control the width of the brush. As I drew from left to right, I started with the pen very perpendicular and gradually started tilting the pen.
 
-<figure><img src="../../.gitbook/assets/pen-tilt-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pen-tilt-3 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Tilt azimuth to size
 

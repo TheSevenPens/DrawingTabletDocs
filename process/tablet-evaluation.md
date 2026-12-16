@@ -71,15 +71,9 @@ These are my notes on the things to look at when I evaluate a tablet. This is a 
 * Surface protection
   * Does it come with screen protector
   * Is a first party screen protector available
-*   Sharpness
-
-    * Looking for clearly defined pixels
-    * Looking for lack of "softness"
-    *
-
-    ```
-    <div align="left"><figure><img src="../.gitbook/assets/tablet-evaluation-1.png" alt="" width="96"><figcaption></figcaption></figure></div>
-    ```
+* Sharpness
+  * Looking for clearly defined pixels
+  * Looking for lack of "softness"
 * Display OSD
   * how to activate
   * menus

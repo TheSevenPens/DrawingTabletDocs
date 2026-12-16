@@ -14,7 +14,7 @@ See:
 
 ### Availability
 
-* Tablets - MAY perform some light pressure smoothing.&#x20;
+* Tablets - MAY perform some light pressure smoothing.
 * Drivers - MAY perform some light pressure smoothing. No drivers offer any direct control over pressure smoothing.
 * Applications - MAY support performing some pressure smoothing. If it is done, it might be directly exposed as something users have control over (see Rebelle) or it may be a part of other smoothing/stabilization features (Krita and Clip Studio Paint). Overall it is very rare for an application to explicitly mention pressure smoothing to the user.
 
@@ -22,10 +22,10 @@ See:
 
 In Krita, in **Tools Options**, when **Brush Smoothing** is set to Weighted, there is a **Smooth Pressure** checkbox. Note that this pressure smoothing is NOT independent of the position smoothing. You can't have pressure smoothing without position smoothing.
 
-<figure><img src="../../.gitbook/assets/pressure-smoothing-1.png" alt="" width="351"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-smoothing-1 (1).png" alt="" width="351"><figcaption></figcaption></figure>
 
 ### Pressure smoothing in Rebelle
 
 In Rebelle 8, You can open the **Line Smoothing** UI to configure pressure smoothing. Note that pressure smoothing is independent of position smoothing.
 
-<figure><img src="../../.gitbook/assets/pressure-smoothing-2.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-smoothing-2 (1).png" alt="" width="375"><figcaption></figcaption></figure>

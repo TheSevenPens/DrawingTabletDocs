@@ -17,14 +17,14 @@ Another budget alternative is the XP-Pen Artist 13 GEN2.
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvas_2020). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Teoh on Tech | [Huion Kamvas 13 Drawing Performance](https://www.youtube.com/watch?v=LZqJ6snjWTc) | 2020-07-07 |
-| Teoh on Tech | [Review: Huion Kamvas 13 Pen Display (Just $239)](https://www.youtube.com/watch?v=yn1eJFsrFnY) | 2020-05-01 |
-| Create Now Sleep Later | [Huion Kamvas 13 Review: Huion beats Wacom?](https://youtu.be/rgaqRLhct0A) | 2020-04-17 |
-| Brad Colbow | [Wacom One - VS -  Huion Kamvas 13 - Smackdown!](https://www.youtube.com/watch?v=vP_-kE0b8WE) | 2020-04-06 |
-| Brad Colbow | [Huion Kamvas 13 Review (2020 version)](https://www.youtube.com/watch?v=ku8x1q_nhFQ) | 2020-03-26 |
-| Parka Blogs | [Huion KAMVAS 13](https://www.parkablogs.com/content/review-huion-kamvas-13-pen-display-just-us-239) |  |
+| Source                 | Link                                                                                                 | Date       |
+| ---------------------- | ---------------------------------------------------------------------------------------------------- | ---------- |
+| Teoh on Tech           | [Huion Kamvas 13 Drawing Performance](https://www.youtube.com/watch?v=LZqJ6snjWTc)                   | 2020-07-07 |
+| Teoh on Tech           | [Review: Huion Kamvas 13 Pen Display (Just $239)](https://www.youtube.com/watch?v=yn1eJFsrFnY)       | 2020-05-01 |
+| Create Now Sleep Later | [Huion Kamvas 13 Review: Huion beats Wacom?](https://youtu.be/rgaqRLhct0A)                           | 2020-04-17 |
+| Brad Colbow            | [Wacom One - VS - Huion Kamvas 13 - Smackdown!](https://www.youtube.com/watch?v=vP_-kE0b8WE)         | 2020-04-06 |
+| Brad Colbow            | [Huion Kamvas 13 Review (2020 version)](https://www.youtube.com/watch?v=ku8x1q_nhFQ)                 | 2020-03-26 |
+| Parka Blogs            | [Huion KAMVAS 13](https://www.parkablogs.com/content/review-huion-kamvas-13-pen-display-just-us-239) |            |
 
 * [2023 13" pen displays compared](../../../recs/comparisons/2023-13inch-pen-displays-compared.md)
 
@@ -52,4 +52,4 @@ Exhibits moderate [Anti-glare sparkle](../../../guides/pen-displays/ag-sparkle.m
 
 Very low
 
-![](../../../.gitbook/assets/huion-gs1331-1.png)
+![](<../../../.gitbook/assets/huion-gs1331-1 (1).png>)

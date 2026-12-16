@@ -74,7 +74,7 @@ You can mount this on a basic stand, but it requires a special adapter. I did no
 
 ### Heat
 
-<figure><img src="../../../../.gitbook/assets/DTH-3220-IR-FLUKE-20260802170722681.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/DTH-3220-IR-FLUKE-20260802170722681 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Connections and Cabling
 
@@ -95,7 +95,7 @@ RATING: VERY GOOD (VERY LOW)
 
 Diagonal wobble was very good. I observed only tiny amounts of wobble at different stroke speeds. The amount of wobble was lower than on most pen displays. In fact, I think it was slightly better than on the Cintiq Pro 27.
 
-<figure><img src="../../../../.gitbook/assets/Diag-Wobble-DTH-3220-20260804.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Diag-Wobble-DTH-3220-20260804 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Lag
 

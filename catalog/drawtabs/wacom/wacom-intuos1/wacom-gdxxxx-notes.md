@@ -19,17 +19,17 @@ At this time, the name “Intuos” indicated that a tablet was part of Wacom's 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos1_1998). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
+| Source           | Link                                                                                               | Date       |
+| ---------------- | -------------------------------------------------------------------------------------------------- | ---------- |
 | EyekooDrawsStuff | [This 23 year old tablet is still going!](https://www.youtube.com/watch?v=eXgcuOzg1-M) (GD-1212-U) | 2021-10-27 |
 
 * [S-Config - Original Wacom GD-0912-R on Windows 7 x64 ](https://www.s-config.com/original-wacom-gd-0912-r-on-windows-7-x64/)([archive](https://archive.is/oeUFc))
 
 ## Photos
 
-<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-gdxxxx-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Connections and cabling
 

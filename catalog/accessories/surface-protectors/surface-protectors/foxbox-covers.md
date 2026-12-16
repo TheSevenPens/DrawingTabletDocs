@@ -14,7 +14,7 @@ NO. FoxBox only sells opaque covers that are useful for pen tablets.
 
 ## **Can it be used for drawing?**
 
-These covers are WAY MORE TEXTURED than any pen tablet surface. Honestly, they are probably too textured if you want to draw. I think many people would not drawing on them because of the intense texture. &#x20;
+These covers are WAY MORE TEXTURED than any pen tablet surface. Honestly, they are probably too textured if you want to draw. I think many people would not drawing on them because of the intense texture.
 
 ## **Thickness**
 
@@ -34,4 +34,4 @@ However, you should be a little careful with an Intuos Pro medium or Large which
 
 Here's the foxbox cover I ordered for my Wacom Intuos Pro (PTH-860). The image is one I designed myself. I wanted some bright colors contrast with the boring black plastic of my many
 
-<figure><img src="../../../../.gitbook/assets/foxbox-covers-1.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/foxbox-covers-1 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>

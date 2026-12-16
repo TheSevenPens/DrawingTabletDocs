@@ -36,15 +36,15 @@ When looking at pen displays, it is often unclear which measurement is used by m
 
 See the chart below. Across the 10 years ending in 2026, pen displays show a wide distribution of reported response times. Some are much higher than you would expect from a typical monitor.
 
-<figure><img src="../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (127) (1).png" alt=""><figcaption></figcaption></figure>
 
 Looking at the last five years, there is still a wide distribution. Some response times are again much higher than you might expect.
 
-<figure><img src="../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (126) (1).png" alt=""><figcaption></figcaption></figure>
 
 The chart below lits the pen displays released in the past 10 uyears with the lowest stated reponse time.
 
-<figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (123) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Guidance for buyers
 
@@ -78,7 +78,7 @@ Most of the time, I use a pen display for drawing in Clip Studio Paint, watching
 
 Below, you can see the pen displays in my inventory and their response times. I enjoy using all of them. For example, the Huion Kamvas 22 Gen 3 is one of my favorite pen displays, but it has a 14 ms response time. My firsthand experience is that cannot virually tell the difference between it and the Cintiq Pro 32, which has an 8 ms response time.
 
-<figure><img src="../../.gitbook/assets/image (125).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (125) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Links
 

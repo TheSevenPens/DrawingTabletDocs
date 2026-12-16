@@ -20,15 +20,15 @@
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_cintiqpro). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Adam Duff | [WACOM CINTIQ PRO 27 (vs Cintiq Pro 22, Cintiq 24, Xencelabs 24 & Huion Kamvas Pro 24 (gen 3)](https://www.youtube.com/watch?v=gmISfMqr8Rg) | 2026-01-28 |
-| Gartzia Artz | [REVIEW CINTIQ PRO 27 \| La mejor (y más cara) tableta gráfica que ha existido \| Review en Español](https://www.youtube.com/watch?v=IzBZx3LBclk) | 2022-12-09 |
-| Create Now Sleep Later | [Is the Wacom Cintiq Pro 27 Worth The Upgrade?](https://www.youtube.com/watch?v=biol42fF0a0) | 2022-11-05 |
-| Bara AlMakadma | [Wacom Cintiq Pro 27 Review - Buyers Remorse and Frustration. Potentially the Greatest Pen Display.](https://youtu.be/gKRxy3Yjjoo) | 2022-10-28 |
-| Aaron Rutten | [Ultimate Wacom CINTIQ PRO 27 Review + Ergo Stand & Pro Pen 3](https://youtu.be/LybW8WZBrrg) | 2022-10-14 |
-| Brad Colbow | [Wacom Cintiq Pro 27 Review](https://youtu.be/x59b4nR3Y3E) | 2022-10-14 |
-| Aaron Rutten | [My First Impression of the Wacom CINTIQ PRO 27](https://www.youtube.com/watch?v=6S5pXLsThj0) | 2022-09-27 |
+| Source                 | Link                                                                                                                                              | Date       |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Adam Duff              | [WACOM CINTIQ PRO 27 (vs Cintiq Pro 22, Cintiq 24, Xencelabs 24 & Huion Kamvas Pro 24 (gen 3)](https://www.youtube.com/watch?v=gmISfMqr8Rg)       | 2026-01-28 |
+| Gartzia Artz           | [REVIEW CINTIQ PRO 27 \| La mejor (y más cara) tableta gráfica que ha existido \| Review en Español](https://www.youtube.com/watch?v=IzBZx3LBclk) | 2022-12-09 |
+| Create Now Sleep Later | [Is the Wacom Cintiq Pro 27 Worth The Upgrade?](https://www.youtube.com/watch?v=biol42fF0a0)                                                      | 2022-11-05 |
+| Bara AlMakadma         | [Wacom Cintiq Pro 27 Review - Buyers Remorse and Frustration. Potentially the Greatest Pen Display.](https://youtu.be/gKRxy3Yjjoo)                | 2022-10-28 |
+| Aaron Rutten           | [Ultimate Wacom CINTIQ PRO 27 Review + Ergo Stand & Pro Pen 3](https://youtu.be/LybW8WZBrrg)                                                      | 2022-10-14 |
+| Brad Colbow            | [Wacom Cintiq Pro 27 Review](https://youtu.be/x59b4nR3Y3E)                                                                                        | 2022-10-14 |
+| Aaron Rutten           | [My First Impression of the Wacom CINTIQ PRO 27](https://www.youtube.com/watch?v=6S5pXLsThj0)                                                     | 2022-09-27 |
 
 * [Reddit /u/DreamStitcher review of Cintiq Pro 27](https://www.reddit.com/r/wacom/comments/ytzpgr/cintiq_pro_27_honest_review/) 2022-11
 
@@ -145,7 +145,7 @@ See my [Wacom Pro Pen 3 (ACP-500) notes](../../../pens/wacom-pens/wacom-acp500-n
 
 Rating: OK
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-2.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-2 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 Compare to some other diagonal samples linked from here: [Diagonal wobble](../../../../core/diagonal-wobble.md)
 
@@ -267,7 +267,7 @@ My usage: I left it at **Native**.
 * You CAN angle it so that the surface is **perpendicular to the floor**.
   * However, then essentially the bottom edge is directly touching your desk. So it isn't very useful in that position if you just want to use it as a monitor with this stand.
 * You can angle it so that the surface is facing completely upwards and **parallel to the floor**.
-  * ![](../../../../.gitbook/assets/wacom-dth271-notes-1.png)
+  * ![](<../../../../.gitbook/assets/wacom-dth271-notes-1 (1).png>)
 
 ### Height adjustability
 
@@ -283,7 +283,7 @@ My usage: I left it at **Native**.
 * It is still unclear to me why the Cintiq Pro 27 needs fans when many other devices do not. For example, the Huion Pro 24 4K is silent and only slightly warm to the touch. There are many other examples.
 *   The fans are located on the top edge of the display
 
-    <figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### Fan noise
 
@@ -328,7 +328,7 @@ My usage: I left it at **Native**.
 
 There are three buttons on the tablet (top right if you are facing the tablet)
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-4.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth271-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 These buttons are the
 

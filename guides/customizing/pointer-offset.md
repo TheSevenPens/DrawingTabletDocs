@@ -18,13 +18,10 @@ If you want to configure this on a Wacom display, you can find the settings dire
 * Horizontal offset: Controls the left-to-right shift.
 * Vertical offset: Controls the up-and-down shift.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2026-09-28 113949.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-09-28 113949 (1).png" alt=""><figcaption></figcaption></figure>
 
-Both of these fields use pixels as their unit of measurement. By default, the values are set to 0 and 0, which means the cursor is perfectly centered with no offset applied.&#x20;
+Both of these fields use pixels as their unit of measurement. By default, the values are set to 0 and 0, which means the cursor is perfectly centered with no offset applied.
 
-<figure><img src="../../.gitbook/assets/Slide_20260928_123520.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Slide_20260928_123520 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-
-
-<figure><img src="../../.gitbook/assets/Slide_20260928_123549.jpg" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../.gitbook/assets/Slide_20260928_123549 (1).jpg" alt=""><figcaption></figcaption></figure>

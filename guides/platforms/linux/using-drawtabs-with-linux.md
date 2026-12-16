@@ -87,7 +87,7 @@ Tablet settings are part of the desktop environment, not a separate driver app.
 
 Open **Settings** > **Wacom Tablet** (called **Graphics Tablets** starting with GNOME 48). Even though the old name says "Wacom", this panel works for other brands too.
 
-<div><figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption><p>GNOME Settings on Fedora 43</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (2).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (3).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (4).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (5).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (1) (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption><p>GNOME Settings on Fedora 43</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (2) (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (3) (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (4) (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/fedora-drawtab-ui (5) (1).png" alt="GNOME Settings tablet panel on Fedora 43"><figcaption></figcaption></figure></div>
 
 Features:
 
@@ -130,7 +130,7 @@ I tested several Wacom devices with the built-in support of Linux Mint 22.2 Cinn
 * Wacom Movink 13 - was not recognized
 * Wacom Intuos Pro Medium 2025 (PTK-670) - was not recognized
 
-Linux Mint 22.2 is based on Ubuntu 24.04, so the two newest tablets are probably not recognized because its packages are older than these tablets (see [Newer tablets need a newer distribution](#newer-tablets-need-a-newer-distribution)).
+Linux Mint 22.2 is based on Ubuntu 24.04, so the two newest tablets are probably not recognized because its packages are older than these tablets (see [Newer tablets need a newer distribution](using-drawtabs-with-linux.md#newer-tablets-need-a-newer-distribution)).
 
 {% hint style="warning" %}
 **TODO (Seven):** Did the Movink 13 and PTK-670 work on Fedora 43? If so, say so here; it confirms the explanation above.
@@ -206,7 +206,7 @@ For brand-specific steps, see [Uninstalling tablet drivers](../../drivers/uninst
 * [Brodie Robertson - Easily Setup Your Wacom Tablet Under Linux](https://www.youtube.com/watch?v=dzplf-0RJDE) - 2021-09-12
 * [Switched to Linux - Wacom Tablets on Linux Mint](https://www.youtube.com/watch?v=stDM3T4Fu5A) - 2018-02-27
 
-Note: the older videos may use `xsetwacom`, which only works on X11 (see [X11 versus Wayland](#x11-versus-wayland)).
+Note: the older videos may use `xsetwacom`, which only works on X11 (see [X11 versus Wayland](using-drawtabs-with-linux.md#x11-versus-wayland)).
 
 ### Do you use Arch, btw?
 

@@ -57,7 +57,7 @@ Summary: All of these are good pens. I have used each extensively and am happy w
 
 ## Pressure response charts
 
-<figure><img src="../../.gitbook/assets/2025-pro-pens-compared-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/2025-pro-pens-compared-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Tilt
 
@@ -70,6 +70,3 @@ All of these pens have at least 8K pressure levels. As I have said many times, y
 ## Pressure curves
 
 I recommend you use all drawing tablet pens with a pressure level that works for you. Do not assume that any pen works perfectly "out-of-the-box"
-
-
-

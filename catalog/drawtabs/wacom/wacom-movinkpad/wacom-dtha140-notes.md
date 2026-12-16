@@ -171,7 +171,7 @@ Certainly you can use it in portrait, but the aspect ratio makes it awkward to h
 
 Initial setup is quick. It leaves you with in a very simple and sparse desktop.
 
-<figure><img src="../../../../.gitbook/assets/mvpp14-initial-screen.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/mvpp14-initial-screen (1).png" alt=""><figcaption></figcaption></figure>
 
 ### App compatibility
 
@@ -291,7 +291,7 @@ Below is a set of diagonal lines drawn WITH A RULER qt the corners. There is som
 
 I think this kind of distortion may be common to standalone mobile device so I don't have any particular concern, but for some people this may be irritating. Though remember it is easy to avoid - move the corner of you canvas a bit further toward the middle of the screen.
 
-<figure><img src="../../../../.gitbook/assets/DTHA140_position_distortion_in_corners.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/DTHA140_position_distortion_in_corners (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Tilt compensation
 
@@ -386,7 +386,7 @@ Along the bottom edge are four sets of magents - presumably for the cover to con
 
 The photo below shows one of the four sets that is located in the bottom right corner.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtha140-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtha140-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### Securing the Pen
 

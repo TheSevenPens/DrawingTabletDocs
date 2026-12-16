@@ -26,14 +26,14 @@ To better understand the requirements for connecting a pen display, see [Connect
 
 For more info on 3-in-1 cables, see: [Connecting with a 3-in-1 cable](../../guides/connecting/connecting-pen-display/connecting-with-a-3-in-1-cable.md)
 
-You have two choices:&#x20;
+You have two choices:
 
 * Extend the USB-C end that connects to the pen display
 * Extended the cables that connect to the computer
 
-<figure><img src="../../.gitbook/assets/image (88).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (88) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (94) (1).png" alt=""><figcaption></figcaption></figure>
 
 Notes
 
@@ -53,7 +53,7 @@ I used it in these scenarios:
 
 [https://www.amazon.com/dp/B0BB13ZNPQ](https://www.amazon.com/dp/B0BB13ZNPQ)
 
-### ![](../../.gitbook/assets/extension-cables-1.png)
+### ![](<../../.gitbook/assets/extension-cables-1 (1).png>)
 
 ### Recessed ports for USB-C connections
 

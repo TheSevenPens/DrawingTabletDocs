@@ -29,14 +29,14 @@ The Kamvas 13 GEN3 (GS1333) is a very good 13-inch tablet. I recommend it. It is
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvasgen3). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| EyekooDrawsStuff | [Kamvas 13 Gen 3 review - HUION's best beginner display tablet](https://www.youtube.com/watch?v=Ie39Mbsvc8s) | 2025-01-21 |
-| Gartzia Artz | [¡LA MEJOR TABLETA GRÁFICA BARATA de 2024! Review Kamvas 13 Gen3](https://www.youtube.com/watch?v=F0E7Ttq79n4) | 2024-11-28 |
-| Seven Pens | [Notes on Huion Kamvas 13 GEN3 (GS1333)](https://www.youtube.com/watch?v=5QG6NfIFSjU) | 2024-11-08 |
-| Brad Colbow | [Huion Kamvas 13 (Gen 3) Review](https://www.youtube.com/watch?v=2cJB3h8qbhY) | 2024-09-23 |
-| Teoh on Tech | [Huion Kamvas 13 (gen 3) pen display REVIEW: This is a good one](https://www.youtube.com/watch?v=8btDW6eV_HY) | 2024-09-02 |
-| Parka Blogs | [Huion Kamvas 13 gen 3](https://www.parkablogs.com/content/huion-kamvas-13-gen-3-pen-display-2024) |  |
+| Source           | Link                                                                                                           | Date       |
+| ---------------- | -------------------------------------------------------------------------------------------------------------- | ---------- |
+| EyekooDrawsStuff | [Kamvas 13 Gen 3 review - HUION's best beginner display tablet](https://www.youtube.com/watch?v=Ie39Mbsvc8s)   | 2025-01-21 |
+| Gartzia Artz     | [¡LA MEJOR TABLETA GRÁFICA BARATA de 2024! Review Kamvas 13 Gen3](https://www.youtube.com/watch?v=F0E7Ttq79n4) | 2024-11-28 |
+| Seven Pens       | [Notes on Huion Kamvas 13 GEN3 (GS1333)](https://www.youtube.com/watch?v=5QG6NfIFSjU)                          | 2024-11-08 |
+| Brad Colbow      | [Huion Kamvas 13 (Gen 3) Review](https://www.youtube.com/watch?v=2cJB3h8qbhY)                                  | 2024-09-23 |
+| Teoh on Tech     | [Huion Kamvas 13 (gen 3) pen display REVIEW: This is a good one](https://www.youtube.com/watch?v=8btDW6eV_HY)  | 2024-09-02 |
+| Parka Blogs      | [Huion Kamvas 13 gen 3](https://www.parkablogs.com/content/huion-kamvas-13-gen-3-pen-display-2024)             |            |
 
 * [Huion - Tutorial | How to connect Kamvas 13 GEN3 (GS1333) to your Android Phone](https://www.youtube.com/watch?v=Oq6KeACQo68) 2024-10-29
 
@@ -92,7 +92,7 @@ Typical for a pen display. The pointer lag did not interfere with my drawing in 
 
 RATING: GOOD. Low amount of diagonal wobble.
 
-<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Display experience
 
@@ -129,13 +129,13 @@ The tablet can connect to your computer with a single USB-C cable. If more power
 
 However, the tablet does not come with these cables. You have to order them separately.
 
-<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### 3-in-1 cable connection
 
 The tablet comes with a 3-in-1 cable if you need to use an HDMI port with your computer.
 
-<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1333-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Ergonomics
 

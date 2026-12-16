@@ -25,9 +25,9 @@ This is a professional pen tablet series from 2001.
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/wacom-intuos2-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-intuos2-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-intuos2-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-intuos2-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Reviews
 

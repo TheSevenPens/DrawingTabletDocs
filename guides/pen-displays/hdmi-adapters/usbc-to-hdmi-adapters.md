@@ -1,8 +1,6 @@
 # USB-C to HDMI adapters
 
-
-
-<figure><img src="../../../.gitbook/assets/image (128).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (128) (1).png" alt=""><figcaption></figcaption></figure>
 
 **Requirements on USB-C port**
 

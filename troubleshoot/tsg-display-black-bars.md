@@ -4,7 +4,7 @@
 
 When using a pen display or a monitor you may experience black bars on the display. They may appear on the sides, on the top & bottom, or on all sides.
 
-<figure><img src="../.gitbook/assets/tsg-display-black-bars-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/tsg-display-black-bars-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Causes
 
@@ -14,13 +14,13 @@ If there is a mismatch in the resolution your computer sends the to the display 
 
 **Duplicated/Mirrored displays**
 
-If you are mirroring two displays, and they have different resolutions, black bars is very common result.&#x20;
+If you are mirroring two displays, and they have different resolutions, black bars is very common result.
 
 ## Things to try
 
 * Verify the resolution being used for the video signal being sent to the display
 * Disable display duplication/mirroring
-* Try a different video port&#x20;
+* Try a different video port
 
 ## Links
 

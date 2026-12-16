@@ -14,14 +14,14 @@ A worthy successor to the Kamvas 22 (GS2201) and Kamvas 22 Plus (GS2202) models 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvasgen3). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Seven Pens | [Unboxing & Testing: Huion Kamvas 22 GEN3 (GS2203)](https://www.youtube.com/watch?v=r70dDzgDd8U) | 2026-03-08 |
-| Brad Colbow | [Huion Kamvas 22 (Gen 3) Review](https://www.youtube.com/watch?v=OkoLPFYgiRU) | 2026-03-05 |
-| Gartzia Artz | [HUION HA VUELTO \| Kamvas 22 gen 3 La nueva Reina Calidad / Precio grande](https://www.youtube.com/watch?v=2mSJLNawCO4) | 2026-03-03 |
-| Adam Duff LUCIDPIXUL | [HUION Kamvas 22 (Gen 3) - A Turning Point For Huion!](https://www.youtube.com/watch?v=IDvACjevj2A) | 2026-03-03 |
-| Teoh on Tech | [Huion Kamvas 22 (Gen 3) review: It's been 6 years](https://www.youtube.com/watch?v=Mbijan2Gm9U) | 2026-03-03 |
-| Parka Blogs | [Huion Kamvas 22 (Gen 3)](https://www.parkablogs.com/content/huion-kamvas-22-gen-3-pen-display-review) |  |
+| Source               | Link                                                                                                                     | Date       |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Seven Pens           | [Unboxing & Testing: Huion Kamvas 22 GEN3 (GS2203)](https://www.youtube.com/watch?v=r70dDzgDd8U)                         | 2026-03-08 |
+| Brad Colbow          | [Huion Kamvas 22 (Gen 3) Review](https://www.youtube.com/watch?v=OkoLPFYgiRU)                                            | 2026-03-05 |
+| Gartzia Artz         | [HUION HA VUELTO \| Kamvas 22 gen 3 La nueva Reina Calidad / Precio grande](https://www.youtube.com/watch?v=2mSJLNawCO4) | 2026-03-03 |
+| Adam Duff LUCIDPIXUL | [HUION Kamvas 22 (Gen 3) - A Turning Point For Huion!](https://www.youtube.com/watch?v=IDvACjevj2A)                      | 2026-03-03 |
+| Teoh on Tech         | [Huion Kamvas 22 (Gen 3) review: It's been 6 years](https://www.youtube.com/watch?v=Mbijan2Gm9U)                         | 2026-03-03 |
+| Parka Blogs          | [Huion Kamvas 22 (Gen 3)](https://www.parkablogs.com/content/huion-kamvas-22-gen-3-pen-display-review)                   |            |
 
 ## Notes on specs
 
@@ -101,7 +101,7 @@ This requires 3 cables:
 * USB-C to USB-A
 * Power
 
-<figure><img src="../../../.gitbook/assets/huion-gs2203-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs2203-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### USB-C connection option
 
@@ -110,7 +110,7 @@ This requires 2 cables:
 * Power
 * Full-featured USB-C - your computer needs a USB-C port that meets all the requirements.
 
-<figure><img src="../../../.gitbook/assets/huion-gs2203-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs2203-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Misc
 

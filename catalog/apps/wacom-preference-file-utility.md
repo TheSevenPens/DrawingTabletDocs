@@ -2,20 +2,18 @@
 
 ## Links
 
-* [Wacom - How to delete Wacom User Preferences?](https://support.wacom.com/hc/en-us/articles/1500006265721-How-to-delete-Wacom-User-Preferences)&#x20;
+* [Wacom - How to delete Wacom User Preferences?](https://support.wacom.com/hc/en-us/articles/1500006265721-How-to-delete-Wacom-User-Preferences)
 
 ## On Windows
 
 Finding and launching
 
-* Open Explorer to this path: `C:\Program Files\Tablet\Wacom`&#x20;
-* Launch `PrefUtil.exe`&#x20;
+* Open Explorer to this path: `C:\Program Files\Tablet\Wacom`
+* Launch `PrefUtil.exe`
 
 User experience
 
-<figure><img src="../../.gitbook/assets/wacom-preference-file-utility-1.png" alt="" width="375"><figcaption></figcaption></figure>
-
-
+<figure><img src="../../.gitbook/assets/wacom-preference-file-utility-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## On Mac
 

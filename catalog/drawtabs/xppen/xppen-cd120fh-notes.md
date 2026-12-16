@@ -19,12 +19,12 @@ I have this tablet but haven't used it extensively. Overall seemed like a decent
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistgen2). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
+| Source           | Link                                                                                                                   | Date       |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
 | EyekooDrawsStuff | [A cheap drawing tablet with a screen - XPPEN's Artist 12 2nd Gen Review](https://www.youtube.com/watch?v=CJuDEe3qyl8) | 2022-11-18 |
-| Brad Colbow | [XP-Pen Artist 12 (2nd Gen) review](https://www.youtube.com/watch?v=O6OzBT7BLsA) | 2021-12-13 |
-| Teoh on Tech | [XP-Pen Artist 12 (2nd gen) review: HUGE improvement over 1st gen](https://www.youtube.com/watch?v=M0ULxV-oOf0) | 2021-11-19 |
-| Parka Blogs | [XP-Pen Artist 12 (2nd gen)](https://www.parkablogs.com/content/review-xp-pen-artist-12-2nd-gen-gift-edition) |  |
+| Brad Colbow      | [XP-Pen Artist 12 (2nd Gen) review](https://www.youtube.com/watch?v=O6OzBT7BLsA)                                       | 2021-12-13 |
+| Teoh on Tech     | [XP-Pen Artist 12 (2nd gen) review: HUGE improvement over 1st gen](https://www.youtube.com/watch?v=M0ULxV-oOf0)        | 2021-11-19 |
+| Parka Blogs      | [XP-Pen Artist 12 (2nd gen)](https://www.parkablogs.com/content/review-xp-pen-artist-12-2nd-gen-gift-edition)          |            |
 
 ## Notes on specs
 
@@ -38,11 +38,11 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Diagonal wobble
 
-<figure><img src="../../../.gitbook/assets/xppen-cd120fh-notes-1.png" alt="" width="375"><figcaption><p>Diag Wobble XP-Pen Artist 12 GEN2 (CD120FH)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-cd120fh-notes-1 (1).png" alt="" width="375"><figcaption><p>Diag Wobble XP-Pen Artist 12 GEN2 (CD120FH)</p></figcaption></figure>
 
 Compare to the Artist 13 GEN2
 
-<figure><img src="../../../.gitbook/assets/xppen-cd120fh-1.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-cd120fh-1 (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Pen pressure range <a href="#pressure-range" id="pressure-range"></a>
 

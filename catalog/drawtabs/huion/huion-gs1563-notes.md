@@ -24,14 +24,14 @@ My full notes are not available yet, but I did livestream my unboxing and basic 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvasgen3). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Adam Duff | [I Don't Know What Huion's Been Up To Lately, But I Like It! -  Huion Kamvas 16 (gen 3)](https://www.youtube.com/watch?v=EA4A5B4GcUY) | 2025-01-13 |
-| Seven Pens | [Live unboxing of Huion Kamvas 16 GEN3 (PART 1)](https://www.youtube.com/watch?v=-qmdAHY4f40) | 2025-01-10 |
-| Seven Pens | [Live unboxing of Huion Kamvas 16 GEN3 (PART 2)](https://www.youtube.com/watch?v=KSmhwa6MUjM) | 2025-01-10 |
-| Teoh on Tech | [Huion Kamvas 16 (Gen 3) Pen Display FULL REVIEW: Many upgrades](https://www.youtube.com/watch?v=-Xq7oHPpUHQ) | 2025-01-09 |
-| Brad Colbow | [Huion Kamvas 16 (Gen 3) Review](https://www.youtube.com/watch?v=t2gEAky5ns8) | 2025-01-07 |
-| Ryan Allan | [Huion Kamvas 16 Gen 3 Review](https://magma.com/blog/huion-kamvas-16-gen-3-review) | 2025-01-07 |
+| Source       | Link                                                                                                                                 | Date       |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Adam Duff    | [I Don't Know What Huion's Been Up To Lately, But I Like It! - Huion Kamvas 16 (gen 3)](https://www.youtube.com/watch?v=EA4A5B4GcUY) | 2025-01-13 |
+| Seven Pens   | [Live unboxing of Huion Kamvas 16 GEN3 (PART 1)](https://www.youtube.com/watch?v=-qmdAHY4f40)                                        | 2025-01-10 |
+| Seven Pens   | [Live unboxing of Huion Kamvas 16 GEN3 (PART 2)](https://www.youtube.com/watch?v=KSmhwa6MUjM)                                        | 2025-01-10 |
+| Teoh on Tech | [Huion Kamvas 16 (Gen 3) Pen Display FULL REVIEW: Many upgrades](https://www.youtube.com/watch?v=-Xq7oHPpUHQ)                        | 2025-01-09 |
+| Brad Colbow  | [Huion Kamvas 16 (Gen 3) Review](https://www.youtube.com/watch?v=t2gEAky5ns8)                                                        | 2025-01-07 |
+| Ryan Allan   | [Huion Kamvas 16 Gen 3 Review](https://magma.com/blog/huion-kamvas-16-gen-3-review)                                                  | 2025-01-07 |
 
 ## Notes on specs
 
@@ -94,7 +94,7 @@ RATING: OK
 * Slow Strokes: Exhibits a very minor amount of diagonal line wobble. It is completely acceptable, but slightly more noticeable than on the Kamvas 13 Gen 3 or Kamvas Pro 19.
 * Normal/Fast Strokes: a little wobble present. The line quality remains straight during real-world drawing speeds.
 
-<figure><img src="../../../.gitbook/assets/Diag Wobble Huion Kamvas 16 GEN3 (GS1563).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Diag Wobble Huion Kamvas 16 GEN3 (GS1563) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Parallax
 
@@ -149,12 +149,12 @@ These are both very good tablets. Between the two, the Kamvas 16 GEN3 is the win
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-4.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-5.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs1563-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>

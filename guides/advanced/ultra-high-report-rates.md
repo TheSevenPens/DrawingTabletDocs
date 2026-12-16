@@ -4,13 +4,13 @@
 
 A typical modern tablet has a report rate of 200Hz to 250Hz for pen reports. More here: [Tablet reports](tablet-reports.md)
 
-As of November 2026, the highest pen report rate seen in drawing tablets is 300 Hz. This specific report rate is achieved with a Wacom Intuos Pro 2025 pen tablet (PTK-x70 series).&#x20;
+As of November 2026, the highest pen report rate seen in drawing tablets is 300 Hz. This specific report rate is achieved with a Wacom Intuos Pro 2025 pen tablet (PTK-x70 series).
 
-<figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (73) (1).png" alt=""><figcaption></figcaption></figure>
 
 The diagram below will help you visualize and compare these rates.
 
-<figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (75) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### The motivation for higher report rates
 
@@ -21,7 +21,7 @@ For artists the motivation is simple: much higher report rates are expected to:
 
 For example "shoelacing" appears as a stroke ends and the pen is moving fast and moves through a wide pressure range. This should be improved with a much higher refresh rate.
 
-<figure><img src="../../.gitbook/assets/image (74).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (74) (1).png" alt="" width="188"><figcaption></figcaption></figure>
 
 Gamers who use mice have been used to mice that have a report rate on the order of 500, 1000, 4000, or 8000 Hertz. So for those players that like to use a drawing tablet to play a game like **osu!**, you can understand there's a natural motivation to have their drawing tablets perform as well as a mouse.
 
@@ -29,7 +29,7 @@ A higher report rate should also provide an improvement to pointer lag and make 
 
 ### Are higher report rates possible?
 
-Yes.&#x20;
+Yes.
 
 People have wanted higher report rates for a very long time but no one's ever been able to achieve these higher report rates beyond what a manufacturer provides.
 
@@ -48,7 +48,7 @@ It depends on what you want to do.
 
 The firmware-hacking community initially explored high report rates to play a game called osu!. Players often use drawing tablets for osu! and an ultra-high report rate can benefit serious players.
 
-However, you must keep in mind that playing this game has different priorities than drawing. For example, an osu! player does not need pressure or tilt sensitivity. The game does not use those pen capabilities.&#x20;
+However, you must keep in mind that playing this game has different priorities than drawing. For example, an osu! player does not need pressure or tilt sensitivity. The game does not use those pen capabilities.
 
 {% hint style="info" %}
 Some osu! players do use the pen tip - but they are not interested in pressure sensitivity - just detection that ANY pressure is used - i.e. that they "clicked"
@@ -56,7 +56,7 @@ Some osu! players do use the pen tip - but they are not interested in pressure s
 
 ## Limiting factors for artists
 
-There is a practical limit to the data a pen can send to the tablet. I think of this limit as a "budget" that depends on the energy the tablet can deliver to the pen and the data the pen can reliably transmit.&#x20;
+There is a practical limit to the data a pen can send to the tablet. I think of this limit as a "budget" that depends on the energy the tablet can deliver to the pen and the data the pen can reliably transmit.
 
 So far, it seems that getting pressure to reported at these higher refresh rates is still difficult. While the report rate can be 1000Hz, the pressure is not being updated with every report.
 
@@ -66,9 +66,9 @@ Based on current testing, these higher report rates are not yet helpful for arti
 
 ## Upper limit to artistic improvement
 
-Even if the pen supplies all desired data at very high report rates, strokes may not improve based on what an artist sees.&#x20;
+Even if the pen supplies all desired data at very high report rates, strokes may not improve based on what an artist sees.
 
-**Any improvements may not be obvious**&#x20;
+**Any improvements may not be obvious**
 
 Modern creative applications perform substantial work to render good-looking smooth strokes. Increasing the report rate might not make strokes look better in practice. This area needs further investigation.
 
@@ -78,9 +78,9 @@ Drawing tablets are incredibly precise. They are capable of sensing very very ti
 
 Drawing tablet EMR pens are capable of distinguishing between many pressure levels. Modern EMR pens support at least 8000 levels of pressure - which is well above what I think artists need or are capable of noticing.
 
-However, tilt is NOT as sensitive as pressure. Drawing tablets can (as far as I have seen) only sense tilt in whole degrees. So instead of thousands of levels of tilt altitude - we have about 128 (roughly +/- 60 whole degrees). And for tilt azimuth only 360 whole degrees.&#x20;
+However, tilt is NOT as sensitive as pressure. Drawing tablets can (as far as I have seen) only sense tilt in whole degrees. So instead of thousands of levels of tilt altitude - we have about 128 (roughly +/- 60 whole degrees). And for tilt azimuth only 360 whole degrees.
 
-Ultra-high report rates will not make tilt work better.&#x20;
+Ultra-high report rates will not make tilt work better.
 
 ## Dangers
 
@@ -95,6 +95,6 @@ Doing so has several potential problems and risks:
 * Creating or using modified firmware may infringe the manufacturer's intellectual property rights.
 * Installing modified firmware may temporarily or permanently brick your drawing tablet.
 
-For these reasons, I do not recommend that a non-technical user modify their drawing tablet's firmware.&#x20;
+For these reasons, I do not recommend that a non-technical user modify their drawing tablet's firmware.
 
 Perhaps, in the future, enough experience will make modified firmware safer to try. For now, I do not recommend using modified firmware on your drawing tablet.

@@ -8,7 +8,7 @@ For many devices such as phones and TVs, people make a big deal about having the
 
 Do people like bezels? There is no clear pattern. Some like wider bezels. Some like smaller bezels
 
-<figure><img src="../.gitbook/assets/image (111).png" alt="" width="563"><figcaption><p>This 24" pen display has a 2" bezel that causes the overall size of the pen display to be close to 30"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (111) (1).png" alt="" width="563"><figcaption><p>This 24" pen display has a 2" bezel that causes the overall size of the pen display to be close to 30"</p></figcaption></figure>
 
 ## Benefits
 

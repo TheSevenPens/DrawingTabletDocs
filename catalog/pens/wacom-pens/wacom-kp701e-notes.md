@@ -10,7 +10,7 @@ See: [Wacom Art Pen 2 (ACP-700) vs Art Pen 1 (KP-701E)](wacom-acp700-vs-kp701e.m
 
 ## Naming
 
-This pen is often called the "Intuos 4 Art Pen".&#x20;
+This pen is often called the "Intuos 4 Art Pen".
 
 ## Eraser
 
@@ -27,8 +27,6 @@ This model has 2 buttons in a rocker configuration.
 | Min       | 1.5      |
 | Median    | 1.5      |
 | Max       | 1.5      |
-
-
 
 | Pen           | Inventory ID | IAF (gf) | Source   |
 | ------------- | ------------ | -------- | -------- |
@@ -52,10 +50,10 @@ This model has 2 buttons in a rocker configuration.
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-4.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-kp701e-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>

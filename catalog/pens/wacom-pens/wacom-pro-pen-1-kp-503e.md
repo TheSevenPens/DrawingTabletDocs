@@ -24,33 +24,14 @@ Not tested yet
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-4 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-5 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-
-
-
-
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-4.jpg" alt=""><figcaption></figcaption></figure>
-
-
-
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-5.jpg" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-6.jpg" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
+<figure><img src="../../../.gitbook/assets/wacom-pro-pen-1-kp-503e-6 (1).jpg" alt=""><figcaption></figcaption></figure>

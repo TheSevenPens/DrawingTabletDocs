@@ -13,7 +13,7 @@ Comparing the two:
 * Many people I talk to slightly prefer the CP-913.
 * In its favor, the CP-923 adds tilt and a second button.
 
-<figure><img src="../../../.gitbook/assets/wacom-cp923-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-cp923-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 Officially the name of the CP-923 pen is "Wacom One Standard Pen" but that name is confusing so I will call it one of the following names:
 
@@ -25,7 +25,7 @@ Officially the name of the CP-923 pen is "Wacom One Standard Pen" but that name 
 
 Below is the old Wacom One Pen (CP-913). It only has one button and no tilt, but it has a higher maximum pressure. More here: [Wacom One Pen (CP-913) notes](wacom-cp913-notes.md)
 
-<figure><img src="../../../.gitbook/assets/wacom-one-pens-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-one-pens-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### **Pen support**
 
@@ -87,15 +87,15 @@ I tested three units of the CP-923, and it works with the DTC-133.
 
 ## IAF
 
-In my testing across 4 pens I found the IAF to vary between about 7.5gf to 10.5gf.&#x20;
+In my testing across 4 pens I found the IAF to vary between about 7.5gf to 10.5gf.
 
-<figure><img src="../../../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (67) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Max pressure
 
 Max pressure also varied quite a bit - between 200gf to about 500gf depending on the unit and when it was measured.
 
-<figure><img src="../../../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (72) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Versus other Wacom pens
 

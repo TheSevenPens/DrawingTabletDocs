@@ -1,4 +1,4 @@
-# Wacom One 2019 (DTC-133) notes
+# Wacom One 13 2019 (DTC-133) notes
 
 ## Overview
 
@@ -15,15 +15,15 @@ This solid but dated beginner tablet - and it is somewhat overpriced for what it
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_ondpendisplaygen1). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Aaron Rutten | [Wacom One 13 Touch - 1st Gen. VS 2nd Gen. (2023) - Comparison](https://www.youtube.com/watch?v=lQGeqT6YA7Y) | 2023-09-19 |
-| Teoh on Tech | [Wacom One vs iPad](https://www.youtube.com/watch?v=FLHf2G8CxEQ) | 2020-02-14 |
-| Teoh on Tech | [Review: Wacom One 13.3" Pen Display](https://www.youtube.com/watch?v=Hv2dpHkLAOE) | 2020-02-13 |
-| Parka Blogs | [Review: Wacom One 13.3-inch pen display](https://www.parkablogs.com/content/review-wacom-one-133-inch-pen-display) | 2020-02-11 |
-| Brad Colbow | [REVIEW: The Wacom One](https://www.youtube.com/watch?v=EFvpOWZDGUU) | 2020-01-27 |
-| Create Now Sleep Later | [Wacom One Pen Display \| Good as Cintiq?](https://youtu.be/VPbAUF7AZhA) | 2020-01-20 |
-| Aaron Rutten | [WACOM ONE 1st Gen. - Review](https://www.youtube.com/watch?v=D4DFFH-hPr8) | 2020-01-16 |
+| Source                 | Link                                                                                                                | Date       |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Aaron Rutten           | [Wacom One 13 Touch - 1st Gen. VS 2nd Gen. (2023) - Comparison](https://www.youtube.com/watch?v=lQGeqT6YA7Y)        | 2023-09-19 |
+| Teoh on Tech           | [Wacom One vs iPad](https://www.youtube.com/watch?v=FLHf2G8CxEQ)                                                    | 2020-02-14 |
+| Teoh on Tech           | [Review: Wacom One 13.3" Pen Display](https://www.youtube.com/watch?v=Hv2dpHkLAOE)                                  | 2020-02-13 |
+| Parka Blogs            | [Review: Wacom One 13.3-inch pen display](https://www.parkablogs.com/content/review-wacom-one-133-inch-pen-display) | 2020-02-11 |
+| Brad Colbow            | [REVIEW: The Wacom One](https://www.youtube.com/watch?v=EFvpOWZDGUU)                                                | 2020-01-27 |
+| Create Now Sleep Later | [Wacom One Pen Display \| Good as Cintiq?](https://youtu.be/VPbAUF7AZhA)                                            | 2020-01-20 |
+| Aaron Rutten           | [WACOM ONE 1st Gen. - Review](https://www.youtube.com/watch?v=D4DFFH-hPr8)                                          | 2020-01-16 |
 
 ### Newer versions
 
@@ -61,7 +61,7 @@ Taking the screen and the pen into consideration, this tablet provides a DECENT 
 
 GOOD. has low amount of wobble.
 
-<img src="../../../../.gitbook/assets/wacom-dtc133-notes-1.png" alt="" width="375">
+<img src="../../../../.gitbook/assets/wacom-dtc133-notes-1 (1).png" alt="" width="375">
 
 ##
 
@@ -75,11 +75,11 @@ You can purchase it from the Wacom store: [https://estore.wacom.com/en-us/wacom-
 
 You MUST use this cable to connect the DTC-133 tablet. No other cable can be used.
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## HDMI connection
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-3.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-3 (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### **Cable attachment direction**
 
@@ -87,7 +87,7 @@ You MUST use this cable to connect the DTC-133 tablet. No other cable can be use
 
 When you plug in the 3-in-1 cable to the top of the tablet, the cord from should go to the left. If the cord goes to the right the tablet won't work. See the diagram below from Wacom's user manual for this tablet.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-4.png" alt="" width="306"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtc133-notes-4 (1).png" alt="" width="306"><figcaption></figcaption></figure>
 
 ### **USB-C connection**
 

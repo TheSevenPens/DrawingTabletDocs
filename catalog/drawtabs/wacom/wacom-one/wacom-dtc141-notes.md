@@ -119,14 +119,14 @@ I did not notice the difference in practice.
 
 ### Overall
 
-OK.&#x20;
+OK.
 
 It's not bad. However, it does not match the excellent experience you would see with a Wacom Cintiq or Wacom Cintiq Pro with their professional pens such as the Pro Pen 2 (KP-504E) or Pro Pen 3 (ACP-500).
 
 * The Cintiq 2025 models and the Movink 13 are better to draw on - largely because of the pen. The difference with the Pro Pen 2 or Pro Pen 3 from the incldued CP-923 pen is astounding.
 * If you are used to a Pro Pen, when you use the CP-923 pen with this tablet:
   * you will definitely notice the high IAF of the CP-923
-  * you'll hit the max pressure easily.&#x20;
+  * you'll hit the max pressure easily.
   * because fo the low amx pressure, pressure is harder to control. It's not bad - it's just OK.
 
 ### **Static tracking accuracy**
@@ -145,7 +145,7 @@ It's not bad. However, it does not match the excellent experience you would see 
 * In Krita, weighted smoothing at level 30 removed the wobble
 * In comparison, Wacom Movink 13 has less notably diagonal wobble
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Pointer lag
 
@@ -233,7 +233,7 @@ This does not work correctly.
 
 ### USB-C connection
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-2.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-2 (1).jpeg" alt=""><figcaption></figcaption></figure>
 
 The tabet comes with a USB-C cable to achieve a single cable connection to your computer.
 
@@ -247,7 +247,7 @@ You computer's USB-C port needs to meet the requirements for this to work. See: 
 
 Instead of USB-C, the tablet CAN connect via HDMI. However it DOES NOT include the cables you need for this. AND it requires very a specific accessory for this to work.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-3.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dtc141-notes-3 (1).jpeg" alt=""><figcaption></figcaption></figure>
 
 You need to purchase:
 

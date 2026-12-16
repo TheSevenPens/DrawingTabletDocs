@@ -9,7 +9,7 @@ This brand is very new so this is a very good start for them. As always with new
 ### Verdict
 
 * Overall, it works quite fine. It would make a really good beginner tablet, and about $60 is a decent price for a beginner wired tablet. Honestly "beginner" isn't really the right word either - this is a fine tablet. If you needed to draw something and it needed to be drawn well, you could do it with this tablet. I would have zero problems drawing with it.
-* If you use Android, there are issues. See [Usage with Android](#usage-with-android) below.
+* If you use Android, there are issues. See [Usage with Android](digidraw-t610-notes.md#usage-with-android) below.
 * If you're looking for a different experience from the Huion Frego, this is not going to be a different experience.
 * The real con is that it's a new tablet: almost no one has one yet. If you need help, you won't be able to get one of your artist buddies or someone on Reddit to help you, because no one has the tablet. You'll have to contact customer support, and since the brand just started we don't know what that's like yet.
   * If you don't want to take any risk, get the [Huion Frego M](../huion/huion-l610-notes.md), because lots of people have that tablet.
@@ -28,11 +28,11 @@ This brand is very new so this is a very good start for them. As always with new
 
 ### My feedback for DigiDraw
 
-* The Windows driver should be signed. See [Driver](#driver).
-* Investigate the monitor mapping bug I saw. See [Driver](#driver).
+* The Windows driver should be signed. See [Driver](digidraw-t610-notes.md#driver).
+* Investigate the monitor mapping bug I saw. See [Driver](digidraw-t610-notes.md#driver).
 * Make Screen Ratio the default workspace mapping.
 * The model numbers and driver UI show their lineage. There's nothing wrong with that, but in the future consider differentiating them so the product more clearly marks itself out as a new and distinct brand. It's too late to change the model numbers on this tablet.
-* Fix Android support. See [Usage with Android](#usage-with-android).
+* Fix Android support. See [Usage with Android](digidraw-t610-notes.md#usage-with-android).
 
 ## Core links
 
@@ -52,7 +52,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ### Pens
 
-* Officially only the DigiDraw M3 pen is compatible.&#x20;
+* Officially only the DigiDraw M3 pen is compatible.
 * In my testing I was able to fully use a Huion PW517 and PW550 pen with this tablet.
 * Likewise I was able to use the DigiDraw M3 pen with Huion tablets that support the PW515/PW550 pens.
 * DigiDraw calls the pen technology "Magic Pen 3.0". M3 is the pen model number.
@@ -86,11 +86,11 @@ This is a medium-sized tablet, and it is slightly larger than the Wacom Intuos P
 
 * Similar ISO paper: 17% larger than A5
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/digidraw-t610-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Drawing experience
 
@@ -153,7 +153,7 @@ Like many non-Wacom pens, the buttons interrupt strokes slightly. Even if the bu
 * Very slight wobble at slow speeds, and even less at medium and fast strokes.
 * To compensate for the wobble, I only needed to add a little smoothing. In Krita, I used weighted smoothing with distance set to 100. For many tablets, I have to increase the smoothing to 200.
 
-<figure><img src="../../../.gitbook/assets/DigiDraw-Turing_Basic_Wobble_(T610)_2026_05_18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/DigiDraw-Turing_Basic_Wobble_(T610)_2026_05_18 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Connection and cabling
 
@@ -200,7 +200,6 @@ Driver issues I discovered:
 
 * DRIVER NOT SIGNED
   * The Windows driver installer triggers a Windows Defender SmartScreen warning ("Windows protected your PC" - an unrecognized app). Most likely the driver is not signed. I typically tell people not to install software when this message comes up, and it creates panic for any normal Windows user. To get past it, click More info - it shows the publisher as Turing Creative Technology (Shenzhen) - and then Run anyway.
-
 * MINOR ANNOYANCE
   * The driver UI got confused on the identities of the monitors. I have two monitors - let's call them A and B. If I wanted to map the tablet to monitor A, I had to pick monitor B. You can see this occur in my livestream video.
   * I tested on my standard testing machine and have never experienced this before. It is unclear what is causing it, but since I have never seen this with any other driver I lean towards this being a driver issue.

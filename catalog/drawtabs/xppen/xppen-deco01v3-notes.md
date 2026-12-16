@@ -17,10 +17,10 @@ There similar tablets and some have better pens with lower IAF: [Pen tablet reco
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Brad Colbow | [The Cheapest Drawing Tablet That I Recommend - XP Pen Deco 1 v3](https://www.youtube.com/watch?v=2-TKwccrvuE) | 2026-04-30 |
-| David Revoy | [XpPen Deco 01V3 - review on GNU/Linux](https://www.youtube.com/watch?v=trXxX3ZY5FM) | 2025-03-05 |
+| Source      | Link                                                                                                               | Date       |
+| ----------- | ------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Brad Colbow | [The Cheapest Drawing Tablet That I Recommend - XP Pen Deco 1 v3](https://www.youtube.com/watch?v=2-TKwccrvuE)     | 2026-04-30 |
+| David Revoy | [XpPen Deco 01V3 - review on GNU/Linux](https://www.youtube.com/watch?v=trXxX3ZY5FM)                               | 2025-03-05 |
 | David Revoy | [XpPen Deco 01V3 - review on GNU/Linux](https://www.davidrevoy.com/article1066/xppen-deco-01v3-review-on-gnulinux) | 2025-03-04 |
 
 ## Notes on specs
@@ -46,14 +46,14 @@ A better choice in 2025 would be these tablets: [Pen tablet recommendations (MED
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-4.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-5.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-6.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-deco01v3-notes-6 (1).jpg" alt=""><figcaption></figcaption></figure>

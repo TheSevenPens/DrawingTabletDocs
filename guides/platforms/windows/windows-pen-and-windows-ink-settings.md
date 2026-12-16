@@ -11,21 +11,21 @@ There are several ways to get to these settings
 
 ### Method 2: Go to Windows **Settings** then navigate down
 
-* Windows 11&#x20;
+* Windows 11
   * Press `Win + I` to open settings
-  * Click on **Bluetooth & devices**&#x20;
+  * Click on **Bluetooth & devices**
   * Scroll down to find **Pen & Windows Ink**
-  * Expand **Additional Pen settings**&#x20;
+  * Expand **Additional Pen settings**
   *
 * Windows 10:
   * Press `Win + I` to open settings
-  * Click on **Devices**&#x20;
+  * Click on **Devices**
   * Scroll down to find **Pen & Windows Ink**
-  * Expand **Additional Pen settings**&#x20;
+  * Expand **Additional Pen settings**
 
 ## UX
 
-<figure><img src="../../../.gitbook/assets/image (5).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (5) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Usage notes
 

@@ -17,4 +17,4 @@ Even if your tablet is sending tilt data to your computer, your application may 
 
 The brush's Rotation setting uses the Drawing Angle, but it could use tilt instead.
 
-* ![](../../.gitbook/assets/pen-tilt-1.png)
+* ![](<../../.gitbook/assets/pen-tilt-1 (1).png>)

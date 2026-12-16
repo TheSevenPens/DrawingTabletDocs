@@ -8,9 +8,9 @@
 
 When you plug in your pen display, your computer should detect it as an additional display/monitor in Display Settings. If you don't see another monitor in Display Settings, then for whatever reason it does not think the display part of your pen display is attached.
 
-<figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/tsg-display-detection-3 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/tsg-display-detection-4.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/tsg-display-detection-4 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Don't bother reinstalling the tablet drivers
 
@@ -45,23 +45,19 @@ If multiple displays are detected you should see options like **Duplicate** or *
 
 Try both Duplicate and Extend to see it it makes a difference.
 
-
-
-<figure><img src="../.gitbook/assets/image (16).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (16) (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Windows > built-in display detection
 
 In Display Settings, there is an option to detect a display. Try it.
 
-<div align="left"><figure><img src="../.gitbook/assets/tsg-display-detection-5.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/tsg-display-detection-5 (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Windows > Windows + B to reset the graphics driver
 
 Press WINDOWS+B to reset the graphics driver.
 
-* [PugetSystems - How Ctrl+Win+Shift+B Changed My Life](https://www.pugetsystems.com/support/guides/how-ctrlwinshiftb-changed-my-life/)   &#x20;
-
-
+* [PugetSystems - How Ctrl+Win+Shift+B Changed My Life](https://www.pugetsystems.com/support/guides/how-ctrlwinshiftb-changed-my-life/)
 
 ## MacOS
 
@@ -77,9 +73,9 @@ If your computer is not even detecting the existence of the display, and it has 
 * This will launch the **Detect Missing Display** dialog
 * Click **Rigorous Display Detection**
 
-![](../.gitbook/assets/tsg-display-detection-1.png)
+![](<../.gitbook/assets/tsg-display-detection-1 (1).png>)
 
-![](../.gitbook/assets/tsg-display-detection-2.png)
+![](<../.gitbook/assets/tsg-display-detection-2 (1).png>)
 
 ## Use Intel Graphics Command Center to detect your display
 

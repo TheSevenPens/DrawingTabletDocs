@@ -4,7 +4,7 @@
 
 Sometimes you may want to see the same canvas on two displays.
 
-<figure><img src="../../.gitbook/assets/canvas-on-another-display-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/canvas-on-another-display-1 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 This is useful in a couple of cases:
 
@@ -72,6 +72,5 @@ Unknown. We haven't confirmed whether FireAlpaca can show a second live view of 
 
 #### Resources
 
-* CSP:   [How to Create a Split Screen or Mirrored Window in Clip Studio Paint](https://www.youtube.com/watch?v=aXNbPsyFEhs)&#x20;
+* CSP: [How to Create a Split Screen or Mirrored Window in Clip Studio Paint](https://www.youtube.com/watch?v=aXNbPsyFEhs)
 * Photoshop: [Multiple windows with different magnifications, same file](https://community.adobe.com/t5/photoshop-ecosystem-discussions/multiple-windows-with-different-magnifications-same-file/td-p/10557096) (Adobe Community)
-

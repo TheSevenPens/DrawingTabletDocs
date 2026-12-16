@@ -27,7 +27,7 @@ For some of the compatible tablets, a firmware update will be needed. See: [Waco
 
 The exact firmware installed at the time of testing is shown below:
 
-<div align="left"><figure><img src="../../../.gitbook/assets/wacom-acp700-notes-1.png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/wacom-acp700-notes-1 (1).png" alt="" width="188"><figcaption></figcaption></figure></div>
 
 ## Links
 
@@ -171,23 +171,23 @@ Wirth thee units the median max pressure I found was \~570gf.
 
 ## Photos
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-4.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-4 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-5.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-5 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-6.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-6 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-7.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-7 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-8.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-8 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-9.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-9 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-10.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-10 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-11.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-11 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-12.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-acp700-notes-12 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Versus other Wacom pens
 

@@ -1,10 +1,8 @@
 # VGA to HDMI adapters
 
-
-
 VGA is a very old display technology. You should use it as a last resort.
 
-<figure><img src="../../../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (124) (1).png" alt=""><figcaption></figcaption></figure>
 
 **Quality:** Because VGA is analog and must be converted to a digital signal for HDMI, it is possible you might see some degradation in quality.
 

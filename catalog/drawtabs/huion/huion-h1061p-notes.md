@@ -17,13 +17,13 @@ I think it is a decent choice, but as of 2025 I hope Huion ships an upgrade that
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_inspiroy2). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Create Now Sleep Later | [Huion Inspiroy 2 Series Pen Tablet Review: Is it Worth it?](https://youtu.be/L6mgOluUApE) | 2023-04-24 |
-| Gartzia Artz | [¡HUION INSPIROY 2 L y M Las tabletas gráficas BARATAS más PREMIUM!! SE HAN SUPERADO](https://www.youtube.com/watch?v=55bgWDoC-Ks) | 2023-02-24 |
-| Teoh on Tech | [Review: Huion Inspiroy 2 pen tablet - Works great. Good price.](https://youtu.be/mgDDBJf96U8) | 2023-02-15 |
-| SweetMonia | [Huion Inspiroy 2 L Review, a great elegant tablet (with a comparison to Huion Inspiroy 2 Dial)](https://sweetmonia.com/Sweet-Drawing-Blog/huion-inspiroy-2-l-review-a-great-elegant-tablet-with-a-comparison-to-huion-inspiroy-2-dial/) | 2023-02-14 |
-| Parka Blogs | [Review: Huion Inspiroy 2 pen tablet](https://www.parkablogs.com/content/review-huion-inspiroy-2-pen-tablet) | 2023-02-11 |
+| Source                 | Link                                                                                                                                                                                                                                     | Date       |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Create Now Sleep Later | [Huion Inspiroy 2 Series Pen Tablet Review: Is it Worth it?](https://youtu.be/L6mgOluUApE)                                                                                                                                               | 2023-04-24 |
+| Gartzia Artz           | [¡HUION INSPIROY 2 L y M Las tabletas gráficas BARATAS más PREMIUM!! SE HAN SUPERADO](https://www.youtube.com/watch?v=55bgWDoC-Ks)                                                                                                       | 2023-02-24 |
+| Teoh on Tech           | [Review: Huion Inspiroy 2 pen tablet - Works great. Good price.](https://youtu.be/mgDDBJf96U8)                                                                                                                                           | 2023-02-15 |
+| SweetMonia             | [Huion Inspiroy 2 L Review, a great elegant tablet (with a comparison to Huion Inspiroy 2 Dial)](https://sweetmonia.com/Sweet-Drawing-Blog/huion-inspiroy-2-l-review-a-great-elegant-tablet-with-a-comparison-to-huion-inspiroy-2-dial/) | 2023-02-14 |
+| Parka Blogs            | [Review: Huion Inspiroy 2 pen tablet](https://www.parkablogs.com/content/review-huion-inspiroy-2-pen-tablet)                                                                                                                             | 2023-02-11 |
 
 ## Notes on specs
 
@@ -35,9 +35,9 @@ As with all PenTech 3.x devices, I recommend purchasing the PW550 pen to use wit
 
 ## **Photos**
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-2.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-2 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## **Size**
 
@@ -51,13 +51,13 @@ It is nowhere close to the true large size of something like the Wacom Intuos Pr
 
 I really enjoyed the flexibility of how the buttons work with the group keys. Even though there are 8 buttons, with the three group keys, you get effectively 8x3 = 24 buttons.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-3.jpg" alt="" width="375"><figcaption><p>3 group keys on left and 4 of 8 buttons shown.</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-3 (1).jpg" alt="" width="375"><figcaption><p>3 group keys on left and 4 of 8 buttons shown.</p></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-4.jpg" alt="" width="375"><figcaption><p>The scroller</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-4 (1).jpg" alt="" width="375"><figcaption><p>The scroller</p></figcaption></figure></div>
 
 ## **Ports**
 
-<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-5.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/huion-h1061p-notes-5 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## **Pressure handling**
 

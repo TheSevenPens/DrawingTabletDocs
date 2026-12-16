@@ -16,13 +16,13 @@ NOTE: In 2023, with the arrival of the XP-Pen Artist 22 Plus (MD220FH), I think 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvas_2020). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Nemanja Sekulic | [Huion Kamvas 22 Plus - Display Tablet Review](https://youtu.be/mlYTRD2KmeY) | 2022-03-04 |
-| Teoh on Tech | [XP Pen Artist 22 vs Huion Kamvas 22 Plus](https://www.youtube.com/watch?v=OdWsAKd4EoI) | 2021-02-09 |
-| Brad Colbow | [Huion Kamvas 22 Plus Review](https://youtu.be/GJxGzJgfYGA) | 2020-09-08 |
-| Teoh on Tech | [Huion Kamvas 22 Plus laminated display is better than iPad Pro's](https://www.youtube.com/watch?v=s41Svr_7HWg) | 2020-08-06 |
-| Parka Blogs | [Huion KAMVAS 22 Plus](https://www.parkablogs.com/content/review-huion-kamvas-22-plus-pen-display) |  |
+| Source          | Link                                                                                                            | Date       |
+| --------------- | --------------------------------------------------------------------------------------------------------------- | ---------- |
+| Nemanja Sekulic | [Huion Kamvas 22 Plus - Display Tablet Review](https://youtu.be/mlYTRD2KmeY)                                    | 2022-03-04 |
+| Teoh on Tech    | [XP Pen Artist 22 vs Huion Kamvas 22 Plus](https://www.youtube.com/watch?v=OdWsAKd4EoI)                         | 2021-02-09 |
+| Brad Colbow     | [Huion Kamvas 22 Plus Review](https://youtu.be/GJxGzJgfYGA)                                                     | 2020-09-08 |
+| Teoh on Tech    | [Huion Kamvas 22 Plus laminated display is better than iPad Pro's](https://www.youtube.com/watch?v=s41Svr_7HWg) | 2020-08-06 |
+| Parka Blogs     | [Huion KAMVAS 22 Plus](https://www.parkablogs.com/content/review-huion-kamvas-22-plus-pen-display)              |            |
 
 ## Notes on specs
 
@@ -88,7 +88,7 @@ TYPICAL. Normal for a pen display.
 
 GOOD. Pointer has only very minor displacement when pen tilted at 45 degrees.
 
-<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### **Parallax**
 
@@ -102,7 +102,7 @@ GOOD - low.
 
 very good. has extremely low wobble.
 
-![](../../../.gitbook/assets/huion-gs2202-notes-1.png)
+![](<../../../.gitbook/assets/huion-gs2202-notes-1 (1).png>)
 
 ## Ergonomics
 
@@ -134,10 +134,10 @@ Over time I have it setup on my work desk on an arm. I use it as an external dis
 
 For this case you use the included proprietary 3-in-1 cable.
 
-<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-3.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-3 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### **Connecting with USB-C for video signal**
 
 For this case you must use the 3-in-1 cable to provide power AND and a USB-C cable for video signal and data.
 
-<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-4.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gs2202-notes-4 (1).png" alt="" width="563"><figcaption></figcaption></figure>

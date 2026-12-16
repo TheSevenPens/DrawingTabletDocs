@@ -15,17 +15,17 @@ In summary this is a very nice tablet. Wacom Cintiq Pro models are still better 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistprogen2_2023). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Seven Pens | [Notes on XP-Pen Artist Pro 16 GEN2 (MD160QH)](https://www.youtube.com/watch?v=kqX05ld4oDY) | 2024-10-27 |
-| David Revoy | [XPPen Artist Pro 16 (Gen 2) - review on GNU/Linux](https://www.youtube.com/watch?v=gmmIwkvZagU) | 2023-11-17 |
-| David Revoy | [XPPen Artist Pro 16 (Gen 2) - review on GNU/Linux](https://www.davidrevoy.com/article1004/xppen-artist-pro-16-gen-2-review-on-gnulinux) | 2023-11-17 |
+| Source       | Link                                                                                                                                               | Date       |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Seven Pens   | [Notes on XP-Pen Artist Pro 16 GEN2 (MD160QH)](https://www.youtube.com/watch?v=kqX05ld4oDY)                                                        | 2024-10-27 |
+| David Revoy  | [XPPen Artist Pro 16 (Gen 2) - review on GNU/Linux](https://www.youtube.com/watch?v=gmmIwkvZagU)                                                   | 2023-11-17 |
+| David Revoy  | [XPPen Artist Pro 16 (Gen 2) - review on GNU/Linux](https://www.davidrevoy.com/article1004/xppen-artist-pro-16-gen-2-review-on-gnulinux)           | 2023-11-17 |
 | Gartzia Artz | [¡SE HAN PASADO EL JUEGO! La mejor tableta gráfica \| Review tras 4 meses XP Pen Artist Pro 16 Gen 2](https://www.youtube.com/watch?v=3UpKDJgppcA) | 2023-10-10 |
-| Brad Colbow | [XP-Pen Artist Pro 16 (Gen 2) Review](https://www.youtube.com/watch?v=NF-zDMfmgY8) | 2023-09-18 |
-| Teoh on Tech | [XPPen Artist Pro 16 (gen 2) review: Huge upgrade over older model](https://youtu.be/sc4tebm4TTw?si=Y18_c25g6BUvzwk3) | 2023-09-09 |
-| Grant Abbitt | [My favourite Display Tablet - XPPen Artist Pro 2nd Gen](https://youtu.be/d3Th_HD0tbE?si=5tIvFmxSM2nvS1jh) | 2023-08-20 |
-| Parka Blogs | [XPPen Artist Pro 16 (gen 2)](https://www.parkablogs.com/content/review-xppen-artist-pro-16-gen-2-pen-display) |  |
-| MossCharmly | [Huion Kamvas pro16 2.5K vs. XP-pen Artist pro16 GEN2](https://www.youtube.com/watch?v=41pv6STOBhY) |  |
+| Brad Colbow  | [XP-Pen Artist Pro 16 (Gen 2) Review](https://www.youtube.com/watch?v=NF-zDMfmgY8)                                                                 | 2023-09-18 |
+| Teoh on Tech | [XPPen Artist Pro 16 (gen 2) review: Huge upgrade over older model](https://youtu.be/sc4tebm4TTw?si=Y18_c25g6BUvzwk3)                              | 2023-09-09 |
+| Grant Abbitt | [My favourite Display Tablet - XPPen Artist Pro 2nd Gen](https://youtu.be/d3Th_HD0tbE?si=5tIvFmxSM2nvS1jh)                                         | 2023-08-20 |
+| Parka Blogs  | [XPPen Artist Pro 16 (gen 2)](https://www.parkablogs.com/content/review-xppen-artist-pro-16-gen-2-pen-display)                                     |            |
+| MossCharmly  | [Huion Kamvas pro16 2.5K vs. XP-pen Artist pro16 GEN2](https://www.youtube.com/watch?v=41pv6STOBhY)                                                |            |
 
 ## Notes on specs
 
@@ -52,7 +52,7 @@ RATING: EXCELLENT
 
 **Aspect Ratio** - It is a little more squarish than the much more common 16:9 aspect ratio. After using it for a few days, I actually like the 16:10 aspect ratio. To me it makes the tablet feel a little larger than it is.
 
-<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 **MacOS** - Some people tell me MacOS has more challenges running at resolutions like the one this tablet uses. I'm not a MacOS expert so I suggest you research this more.
 
@@ -97,7 +97,7 @@ Diagonal wobble is not uncommon in pen displays - but usually when it is seen it
 
 Overall - totally acceptable and addding a little brush smoothing eliminates it..
 
-<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-2 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Legs
 
@@ -137,7 +137,7 @@ Tilting the pen within the supported tilt range did not significantly alter the 
 
 In one of the photos you may notice a slight separation between pointer and tip, I think this is mostly due to the position calibration of the pen and not so much the tilt.
 
-<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-md160qh-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 I have heard a few comments on my YouTube channel indicating that some people found very bad tilt compensation. So far I believe if there is an issue it is only with a small number of defective units.
 

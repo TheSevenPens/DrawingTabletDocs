@@ -16,4 +16,4 @@ Overpriced and underdelivering.
 <figure><img src="../../../../.gitbook/assets/wacom-ack45633z-notes-1.jpg" alt="" width="375"><figcaption><p>dark room - 100% brightness</p></figcaption></figure>
 ```
 
-<figure><img src="../../../../.gitbook/assets/wacom-ack45633z-notes-2.jpg" alt="" width="375"><figcaption><p>dark room - 50% brightness</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ack45633z-notes-2 (1).jpg" alt="" width="375"><figcaption><p>dark room - 50% brightness</p></figcaption></figure>

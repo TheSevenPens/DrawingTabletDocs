@@ -20,12 +20,12 @@ Decent tablet. Not the ultimate drawing experience but I think it will server a 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistgen2). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
+| Source       | Link                                                                                                                                            | Date       |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Gartzia Artz | [XP PEN Artist 13 2ª Gen Review en Español \| Una tableta gráfica perfecta para empezar a dibujar](https://www.youtube.com/watch?v=8_5yF-jx8D4) | 2022-10-28 |
-| Teoh on Tech | [XP-Pen Artist 13 (2nd gen) review](https://www.youtube.com/watch?v=-q_eFIuibnc) | 2022-09-27 |
-| Teoh on Tech | [XP-Pen Artist 10 & 13 (2nd gen) Unboxing and Impression](https://www.youtube.com/watch?v=Exj2PZu4MHM) | 2022-08-18 |
-| Parka Blogs | [Review: XP-Pen Artist 13 (2nd gen)](https://www.parkablogs.com/content/review-xp-pen-artist-13-2nd-gen) |  |
+| Teoh on Tech | [XP-Pen Artist 13 (2nd gen) review](https://www.youtube.com/watch?v=-q_eFIuibnc)                                                                | 2022-09-27 |
+| Teoh on Tech | [XP-Pen Artist 10 & 13 (2nd gen) Unboxing and Impression](https://www.youtube.com/watch?v=Exj2PZu4MHM)                                          | 2022-08-18 |
+| Parka Blogs  | [Review: XP-Pen Artist 13 (2nd gen)](https://www.parkablogs.com/content/review-xp-pen-artist-13-2nd-gen)                                        |            |
 
 ## Notes on specs
 
@@ -51,7 +51,7 @@ EXCELLENT. very little wobble. at all stroke speeds.
 
 These are 10cm lines - each drawn over 4 seconds. V
 
-<figure><img src="../../../.gitbook/assets/xppen-cd130fh-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-cd130fh-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Anti-glare sparkle <a href="#anti-glare-sparkle" id="anti-glare-sparkle"></a>
 

@@ -9,12 +9,12 @@
 * Select **Press and Hold**
 * Click **Settings**
 
-![](../../../.gitbook/assets/disable-press-hold-ring-2.png)
+![](<../../../.gitbook/assets/disable-press-hold-ring-2 (1).png>)
 
 * The **Press and Hold Settings** dialog will launch
 * Disable **Enable press and hold for right-clicking**
 
-![](../../../.gitbook/assets/disable-press-hold-ring-3.png)
+![](<../../../.gitbook/assets/disable-press-hold-ring-3 (1).png>)
 
 * Click **OK** to close the **Press and Hold Settings** dialog
 * Click **OK** to close the **Pen and Touch** dialog

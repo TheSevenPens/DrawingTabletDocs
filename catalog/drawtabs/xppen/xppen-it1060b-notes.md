@@ -21,11 +21,11 @@ There are two versions of this tablet. They are exactly the same tablet but diff
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_deco_2021). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Teoh on Tech | [Review: XP-Pen Deco LW pen tablet (Bluetooth)](https://www.youtube.com/watch?v=ohKeCxLL2a0) (IT1060B) | 2022-02-19 |
-| Brad Colbow | [Testing the XP-Pen Deco LW Drawing Tablet](https://www.youtube.com/watch?v=0VaH-UTRL7A) (IT1060B) | 2022-02-16 |
-| Parka Blogs | [Review: XP-Pen Deco LW pen tablet (Bluetooth)](https://www.parkablogs.com/content/review-xp-pen-deco-lw-pen-tablet-bluetooth) |  |
+| Source       | Link                                                                                                                           | Date       |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Teoh on Tech | [Review: XP-Pen Deco LW pen tablet (Bluetooth)](https://www.youtube.com/watch?v=ohKeCxLL2a0) (IT1060B)                         | 2022-02-19 |
+| Brad Colbow  | [Testing the XP-Pen Deco LW Drawing Tablet](https://www.youtube.com/watch?v=0VaH-UTRL7A) (IT1060B)                             | 2022-02-16 |
+| Parka Blogs  | [Review: XP-Pen Deco LW pen tablet (Bluetooth)](https://www.parkablogs.com/content/review-xp-pen-deco-lw-pen-tablet-bluetooth) |            |
 
 ## Notes on specs
 
@@ -41,7 +41,7 @@ See this for more details about the pen: [XP-Pen X3 Elite](../../pens/xppen-pens
 
 ### Comparison to other pen tablets
 
-<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Drawing experience
 
@@ -57,4 +57,4 @@ See this for more details about the pen: [XP-Pen X3 Elite](../../pens/xppen-pens
 
 Rating: GOOD (LOW amount of diagonal wobble)
 
-<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/xppen-it1060b-notes-2 (1).png" alt=""><figcaption></figcaption></figure>

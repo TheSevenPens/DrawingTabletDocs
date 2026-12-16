@@ -48,12 +48,12 @@ It weighs less than any of the these Intuos Pro pen tablets:
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_movink_2024). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Seven Pens | [Wacom Movink (DTH-135) testing and Q&A stream](https://www.youtube.com/watch?v=tB3LvEDvqaE) | 2025-03-17 |
-| Teoh on Tech | [Wacom Movink 13.3-inch OLED pen display FULL REVIEW](https://www.youtube.com/watch?v=ifWwffBQ8VQ) | 2024-11-15 |
-| Parka Blogs | [Review: Wacom Movink 13.3-inch OLED touchscreen pen display](https://www.parkablogs.com/content/wacom-movink-oled-touchscreen-pen-display) | 2024-11-12 |
-| Brad Colbow | [Wacom Movink 13 Review](https://www.youtube.com/watch?v=Y3ASJNcFinI) | 2024-05-16 |
+| Source       | Link                                                                                                                                        | Date       |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Seven Pens   | [Wacom Movink (DTH-135) testing and Q\&A stream](https://www.youtube.com/watch?v=tB3LvEDvqaE)                                               | 2025-03-17 |
+| Teoh on Tech | [Wacom Movink 13.3-inch OLED pen display FULL REVIEW](https://www.youtube.com/watch?v=ifWwffBQ8VQ)                                          | 2024-11-15 |
+| Parka Blogs  | [Review: Wacom Movink 13.3-inch OLED touchscreen pen display](https://www.parkablogs.com/content/wacom-movink-oled-touchscreen-pen-display) | 2024-11-12 |
+| Brad Colbow  | [Wacom Movink 13 Review](https://www.youtube.com/watch?v=Y3ASJNcFinI)                                                                       | 2024-05-16 |
 
 * [Wacom - Wacom Movink OLED pen display unboxing and setup Android ](https://www.youtube.com/watch?v=c_NEKl4MXX0)2024-04-24
 
@@ -75,7 +75,7 @@ First, the standard Wacom Pro Pen 3 comes with a metal rod you can use to change
 
 Instead inside the pen, there is storage for 3 nibs.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-1.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-1 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 Also this variant pen does not come with any grips or any button strips.
 
@@ -144,9 +144,9 @@ none observed.
 
 ### Pixel layout
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-2 (1).jpg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-3 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### Blacks
 
@@ -170,15 +170,15 @@ These 4 OSD options lead to sub menus: Input Source, Display settings, Tablet bu
 
 These 2 OSD buttons toggle on/off: Display saving, Touch on/off
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-4.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-4 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-5.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-5 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-6.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-6 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-7.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-7 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-8.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-8 (1).jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
 ## Drawing experience
 
@@ -204,7 +204,7 @@ Not quite as good as an iPad.
 
 EXCELLENT. Changing the tilt of the pen did not significantly change the location of the pointer.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-9.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-9 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### Pen tracking accuracy
 
@@ -215,29 +215,29 @@ EXCELLENT.
 
 ### Diagonal wobble
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-10.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-10 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Pressure banding artifacts with consumer pro pens
 
 At the low end of pressure, there is a difference with how pressure is handled between the pro pens and other pens. With the pro pens - the lines are low pressure change in pressure simply due to my hand. And the strokes below are what I would expect. Don't let the appearance deceive you, they are good. The pen is responding to my inputs as expected.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-11.png" alt="" width="375"><figcaption><p>Movink 13 + Wacom Pro Pen 3 + Krtia brush at 100px</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-11 (1).png" alt="" width="375"><figcaption><p>Movink 13 + Wacom Pro Pen 3 + Krtia brush at 100px</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-12.png" alt="" width="375"><figcaption><p>Movink 13 + Wacom Pro Pen 3 + Krtia brush at 300px</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-12 (1).png" alt="" width="375"><figcaption><p>Movink 13 + Wacom Pro Pen 3 + Krtia brush at 300px</p></figcaption></figure>
 
 Now see what happened with the Samsung S Pen creator edition. This also happened with the other consumer pens such as the Wacom CP-913, Wacom CP-923 and the other Samsung S pens I tried.
 
 Notice the "pulsing".
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-13.png" alt="" width="375"><figcaption><p>Movink 13 + Samsung S pen creator edition + Krtia brush at 100px</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-13 (1).png" alt="" width="375"><figcaption><p>Movink 13 + Samsung S pen creator edition + Krtia brush at 100px</p></figcaption></figure>
 
 The Wacom One GEN2 pen (CP-923) also exhibits some of this pulsing
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-14.png" alt="" width="287"><figcaption><p>Movink 13 + Wacom CP-923 + Krita brush at 200px</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-14 (1).png" alt="" width="287"><figcaption><p>Movink 13 + Wacom CP-923 + Krita brush at 200px</p></figcaption></figure>
 
 The same pulsing is evident with the Wacom One GEN1 pen (CP-913)
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-15.png" alt="" width="336"><figcaption><p>Movink 13 + Wacom CP-913 + Krita brush at 200px</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth135-notes-15 (1).png" alt="" width="336"><figcaption><p>Movink 13 + Wacom CP-913 + Krita brush at 200px</p></figcaption></figure>
 
 ## Connectivity and Cabling
 

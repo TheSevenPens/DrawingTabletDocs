@@ -21,11 +21,11 @@ While not inexpensive it is a fantastic value for getting something with such a 
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_cintiq). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Brad Colbow | [Wacom Cintiq 24 Touch Review](https://www.youtube.com/watch?v=0mXPOLiSNv0) | 2025-07-28 |
-| Aaron Rutten | [2025 Wacom Cintiq 24 Touch (Review)](https://www.youtube.com/watch?v=Oo4m5EgCSWE) | 2025-07-01 |
-| Seven Pens | [New Wacom Cintiq 24 Touch (2025) unboxing and testing](https://www.youtube.com/watch?v=Lm-5X-gFtuw) | 2025-06-25 |
+| Source       | Link                                                                                                 | Date       |
+| ------------ | ---------------------------------------------------------------------------------------------------- | ---------- |
+| Brad Colbow  | [Wacom Cintiq 24 Touch Review](https://www.youtube.com/watch?v=0mXPOLiSNv0)                          | 2025-07-28 |
+| Aaron Rutten | [2025 Wacom Cintiq 24 Touch (Review)](https://www.youtube.com/watch?v=Oo4m5EgCSWE)                   | 2025-07-01 |
+| Seven Pens   | [New Wacom Cintiq 24 Touch (2025) unboxing and testing](https://www.youtube.com/watch?v=Lm-5X-gFtuw) | 2025-06-25 |
 
 ## Notes on specs
 
@@ -50,7 +50,7 @@ Sometime in 2026 I will make a full "review" video soon.
 
 Pay attention to the direction you attach the stand. It should be attached as shown below.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 It's easy to accidentally install the stand upside down if you aren't paying attention - and the stand is much less stable that way.
 
@@ -84,11 +84,11 @@ On the back of the tablet there are three ports.
 
 First, this tablet requires you to always use the power adapter as shown below.
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-2.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-2 (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 For video signal and data, you have multiple options
 
-<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-3.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-dth246-notes-3 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Power delivery FROM tablet
 

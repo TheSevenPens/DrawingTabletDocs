@@ -23,7 +23,6 @@ Both are the best pen tablets ever made, and the drawing experience is the same.
 
 Depending on your background you might prefer one over the other.
 
-
 ## Which one should you buy: 2025 or 2017?
 
 * **Buying your first pro tablet?** → Intuos Pro 2025.
@@ -38,7 +37,6 @@ Overall I recommend the Intuos Pro 2025 because in a few years (between 2027 and
 
 You can certainly still use the Intuos Pro 2017 but you should be aware of those consequences. See [Buying an Intuos Pro 2017 in 2026](wacom-intuos-pro-2017/buying-pthx60-in-2026.md).
 
-
 ## Models
 
 Each 2025 model replaces the 2017 model of the same size category.
@@ -51,24 +49,23 @@ Each 2025 model replaces the 2017 model of the same size category.
 
 The full specs for each model are in the DrawTabData Explorer. Click a model ID above to see them.
 
-
 ## Key differences at a glance
 
-|                          | Intuos Pro 2017 (PTH-x60)                                  | Intuos Pro 2025 (PTK-x70)                                              |
-| ------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Drawing performance      | EXCELLENT                                                  | EXCELLENT (same)                                                       |
-| Included pen             | Pro Pen 2 (KP-504E). In my opinion slightly better feel.   | Pro Pen 3 (ACP-500). Very customizable. Pro Pen 2 also works.          |
-| UD EMR pens              | No                                                         | Yes (specific pens)                                                    |
-| Barrel rotation          | Art Pen (KP-701E) only. Rare and expensive now.            | Art Pen 2 (ACP-700, ~$100) or Art Pen (KP-701E)                        |
-| Wired report rate        | 200 Hz                                                     | 300 Hz (with Pro Pen 3)                                                |
-| ExpressKeys              | Left side, with a Touch Ring                               | Along the top edge, with dials                                         |
-| Multitouch               | Yes (with a hardware switch)                               | No                                                                     |
-| Footprint and weight     | Larger and heavier                                         | Smaller and about 40% lighter                                          |
-| Active area              | Smaller                                                    | Slightly larger                                                        |
-| Active area aspect ratio | Varies by model, not 16:9                                  | 16:9                                                                   |
-| Bezels                   | Wide and sloped                                            | Very narrow on 3 sides. The edge is more noticeable.                   |
-| Surface                  | More texture. Eats nibs quickly.                           | Smoother and softer. Much less nib wear.                               |
-| Driver support           | Expected to end between 2027 and 2029 (2030 at the latest) | Current model                                                          |
+|                          | Intuos Pro 2017 (PTH-x60)                                  | Intuos Pro 2025 (PTK-x70)                                     |
+| ------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------- |
+| Drawing performance      | EXCELLENT                                                  | EXCELLENT (same)                                              |
+| Included pen             | Pro Pen 2 (KP-504E). In my opinion slightly better feel.   | Pro Pen 3 (ACP-500). Very customizable. Pro Pen 2 also works. |
+| UD EMR pens              | No                                                         | Yes (specific pens)                                           |
+| Barrel rotation          | Art Pen (KP-701E) only. Rare and expensive now.            | Art Pen 2 (ACP-700, \~$100) or Art Pen (KP-701E)              |
+| Wired report rate        | 200 Hz                                                     | 300 Hz (with Pro Pen 3)                                       |
+| ExpressKeys              | Left side, with a Touch Ring                               | Along the top edge, with dials                                |
+| Multitouch               | Yes (with a hardware switch)                               | No                                                            |
+| Footprint and weight     | Larger and heavier                                         | Smaller and about 40% lighter                                 |
+| Active area              | Smaller                                                    | Slightly larger                                               |
+| Active area aspect ratio | Varies by model, not 16:9                                  | 16:9                                                          |
+| Bezels                   | Wide and sloped                                            | Very narrow on 3 sides. The edge is more noticeable.          |
+| Surface                  | More texture. Eats nibs quickly.                           | Smoother and softer. Much less nib wear.                      |
+| Driver support           | Expected to end between 2027 and 2029 (2030 at the latest) | Current model                                                 |
 
 ## Key differences
 
@@ -77,7 +74,6 @@ The full specs for each model are in the DrawTabData Explorer. Click a model ID 
 WINNER: TIED
 
 There is no improvement to drawing performance. Pressure handling, diagonal wobble and pointer lag are all about the same. Most of the drawing experience comes from the pen; see [Wacom Pro Pen 3 (ACP-500) vs Wacom Pro Pen 2 (KP-504E)](../../pens/wacom-pens/wacom-acp500-vs-kp504e.md).
-
 
 ### Included pen
 
@@ -118,11 +114,11 @@ WINNER: DEPENDS
 
 From 2009 to 2025, there were 4 editions of professional pen tablets from Wacom, and all kept a consistent layout with ExpressKeys on the left. The 2025 edition moved the ExpressKeys and dials to the top, which surprised many of us.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 With the Intuos Pro 2017, the non-drawing hand can stay near or on the ExpressKeys without covering the active area.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-21.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-21 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 With the Intuos Pro 2025, the non-drawing hand will cover some part of the active area. Some people find that this interferes with their experience since they have to move the non-drawing hand out of the way much more often.
 
@@ -136,14 +132,13 @@ The Intuos Pro 2025 does **NOT** support multitouch. Many people did not use the
 
 If you rely on touch gestures, that alone may decide it for you. In my opinion the touch support on the 2017 edition is not great. See [Touch](wacom-intuos-pro-2017/wacom-pthx60-notes.md#touch).
 
-
 ### Device size and active area
 
 WINNER: INTUOS PRO 2025
 
 Physically, the new devices are smaller than their 2017 counterparts, but their active areas have grown in size. So, you have more room than ever for drawing despite the devices shrinking.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-23.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-23 (1).png" alt=""><figcaption></figcaption></figure>
 
 #### Device size
 
@@ -153,19 +148,19 @@ Physically, the new devices are smaller than their 2017 counterparts, but their 
 
 <table data-search="false"><thead><tr><th width="140.20001220703125">Size category</th><th width="183.39996337890625">Intuos Pro 2017</th><th width="186.800048828125">Intuos Pro 2025</th></tr></thead><tbody><tr><td>LARGE</td><td><p>PTH-860</p><p>311 x 216 mm<br>671.76 cm2</p></td><td><p>PTK-870</p><p>349 x 195 mm<br>680.55 cm2</p></td></tr><tr><td>MEDIUM</td><td><p>PTH-660</p><p>224 x 148 mm<br>331.52 cm2</p></td><td><p>PTK-670</p><p>263 x 148 mm<br>389.24 cm2</p></td></tr><tr><td>SMALL</td><td><p>PTH-460</p><p>160 x 100 mm<br>160.0 cm2</p></td><td><p>PTK-470</p><p>187 x 105 mm<br>196.35 cm2</p></td></tr></tbody></table>
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-25.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-25 (1).png" alt=""><figcaption></figcaption></figure>
 
 As you can see, the 2025 models are clearly a little larger than their 2017 counterparts.
 
-<figure><img src="../../../.gitbook/assets/wacom-intuos-pro-active-area-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-intuos-pro-active-area-1 (1).png" alt=""><figcaption></figcaption></figure>
 
 #### Intuos Pro 2025 Large vs Intuos Pro 2017 Medium
 
 The new Intuos Pro 2025 Large is physically very close in size to the Intuos Pro 2017 Medium. This may make the 2025 Large a bit easier to place on the desktop for those of you interested in a large pen tablet.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-26.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-26 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-27.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-27 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Aspect ratio and Force Proportions
 
@@ -173,7 +168,7 @@ WINNER: INTUOS PRO 2025
 
 The 2017 models had unusual aspect ratios, while the new devices all have 16:9 aspect ratios, or something incredibly close to that. This has a nice consequence. If you use a 16:9 monitor, you have to turn on Force Proportions to draw normally with the 2017 models. But Force Proportions is not needed and has no effect on the new models with a 16:9 monitor. Because a mismatch in aspect ratios between the pen tablet's active area and the monitor causes Force Proportions to stop using some amount of active area, the new tablets give you much more active area in practice than the 2017 models.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-24.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-24 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 #### Aspect ratio
 
@@ -201,11 +196,11 @@ WINNER: INTUOS PRO 2025 (SLIGHTLY)
 
 The 2025 edition is slightly thinner than the 2017 edition and has a slight wedge shape that is thinner at the bottom and thicker at the top.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-32.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-32 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 Because the Intuos Pro 2025 series is thinner, a wrist should need to flex a little less when drawing. Wacom says this should make it a little more comfortable to work on the tablet and let you work longer. I don't doubt them but I didn't find the effect especially noticeable.
 
-<figure><img src="../../../.gitbook/assets/vlcsnap-2026-09-24-17h30m25s194.png" alt=""><figcaption><p>Wacom CEO Nobu Ide speaking about the Intuos Pro 2025 tablets.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/vlcsnap-2026-09-24-17h30m25s194 (1).png" alt=""><figcaption><p>Wacom CEO Nobu Ide speaking about the Intuos Pro 2025 tablets.</p></figcaption></figure>
 
 ### Bezels
 
@@ -221,7 +216,7 @@ With the device sizes shrinking but the active area increasing, the bezels have 
 
 Numbers don't capture the difference. Here's a photo with purple tape over the right bezel of the Intuos Pro 2017 Medium and the Intuos Pro 2025 Medium.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-28.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-28 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 #### Bezels and resting your hand on the tablet
 
@@ -235,11 +230,11 @@ Bezels provide a place for your hand to rest as you draw. This is a fact I don't
 
 There is a slight bump at the edge of the tablet. In photos, it is hard to tell the difference between the Intuos Pro 2025 Medium and the Intuos Pro 2017 Medium.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-30.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-30 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 But you can feel the difference. The diagram below exaggerates the feeling, but with the 2025 Medium you can definitely feel the edge of the tablet more. While it is not painful and does not "dig into" the hand, I do notice it, and other users might be disturbed by it.
 
-<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/wacom-ptkx70-notes-31 (1).png" alt=""><figcaption></figcaption></figure>
 
 #### Are the bezels a problem?
 
@@ -279,7 +274,6 @@ Compared to the Intuos Pro 2017 (PTH-660), the Intuos Pro 2025:
 Over time, I would EXPECT nibs to wear down less on the 2025 edition. Only time will tell.
 
 For texture sheets, the 2017 edition had Standard, Smooth and Rough sheets for the MEDIUM and LARGE models (often sold out). The 2025 edition has sheets for all three sizes, but only in Standard texture.
-
 
 ### Driver support lifetime
 

@@ -15,14 +15,14 @@
 
 The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvasgen3). To add or fix a link, change it in DrawTabData.
 
-| Source | Link | Date |
-| --- | --- | --- |
-| Trent Kaniuga | [Huion Kamvas Pro 24 Gen 3 Review  Is This Drawing Tablet Screen TOO Big?](https://www.youtube.com/watch?v=XgOq3xCci20) | 2026-07-02 |
-| Teoh on Tech | [Huion Kamvas Pro 24 (gen 3) now with TOUCH (full review)](https://www.youtube.com/watch?v=6E7fCBuXQlA) | 2026-02-01 |
-| Seven Pens | [Unboxing & Testing: Huion Kamvas Pro 24 GEN3](https://www.youtube.com/watch?v=nqrwEZj3SgA) | 2025-12-13 |
-| Brad Colbow | [Huion Kamvas 24 Pro (Gen 3) Review](https://www.youtube.com/watch?v=QXNex8UZZi8) | 2025-10-24 |
-| Gartzia Artz | [Enorme 4K y Táctil! Huion Kamvas 24 Pro Gen 3](https://www.youtube.com/watch?v=pGm87_lK7gM) | 2025-10-22 |
-| Parka Blogs | [Huion Kamvas Pro 24 (gen 3)](https://www.parkablogs.com/content/huion-kamvas-pro-24-gen-3-2025-review) |  |
+| Source        | Link                                                                                                                   | Date       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Trent Kaniuga | [Huion Kamvas Pro 24 Gen 3 Review Is This Drawing Tablet Screen TOO Big?](https://www.youtube.com/watch?v=XgOq3xCci20) | 2026-07-02 |
+| Teoh on Tech  | [Huion Kamvas Pro 24 (gen 3) now with TOUCH (full review)](https://www.youtube.com/watch?v=6E7fCBuXQlA)                | 2026-02-01 |
+| Seven Pens    | [Unboxing & Testing: Huion Kamvas Pro 24 GEN3](https://www.youtube.com/watch?v=nqrwEZj3SgA)                            | 2025-12-13 |
+| Brad Colbow   | [Huion Kamvas 24 Pro (Gen 3) Review](https://www.youtube.com/watch?v=QXNex8UZZi8)                                      | 2025-10-24 |
+| Gartzia Artz  | [Enorme 4K y Táctil! Huion Kamvas 24 Pro Gen 3](https://www.youtube.com/watch?v=pGm87_lK7gM)                           | 2025-10-22 |
+| Parka Blogs   | [Huion Kamvas Pro 24 (gen 3)](https://www.parkablogs.com/content/huion-kamvas-pro-24-gen-3-2025-review)                |            |
 
 ## Notes on specs
 
@@ -45,9 +45,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 * The older GT2401 is clearly sharper than the GT2402.
 * To me the GT2402 was a bit softer than the Huion Kamvas Pro 19 and this might be due to the lower pixel density of the GT2402.
 
-<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-1.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-1 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-2.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-2 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ### Anti-glare sparkle
 
@@ -64,7 +64,7 @@ For HDMI you connect with three separate cables for power, video, and data.
 
 There is no 3-in-1 cable for this tablet.
 
-<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-3 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### DisplayPort connecton
 
@@ -74,7 +74,7 @@ Connects the same way as shown with the HDMI connection, except with a DisplayPo
 
 You can connect this tablet with a single USB-C cable for video and data. The cable you need is provided in the box. Power will require using the separate cable.
 
-<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/huion-gt2402-notes-4 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Compatible USB-C cables
 

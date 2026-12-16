@@ -40,7 +40,7 @@ The driver has a special setting called mouse mode. It is designed for using a t
 
 You may have already purchased a pen tablet. Its size can affect how it feels to draw with. Here, size means the tablet's active area, not its physical size. Active area size is measured diagonally in inches.
 
-<figure><img src="../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (103) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Tablets that are too small (about 7" or less)
 
@@ -52,7 +52,7 @@ If this affects you, the only solution is to get a different-sized pen tablet.
 
 For most people, I recommend a medium-sized pen tablet.
 
-### Tablets that are too large (about  15")
+### Tablets that are too large (about 15")
 
 Your tablet might be too large. This can cause fatigue because you move your pen across a greater distance.
 
@@ -71,7 +71,7 @@ If your tablet does not have enough texture, try one of these options:
 
 Wacom used to recommend these exercises in its user manuals to help people adjust to a pen tablet. Try them out.
 
-<figure><img src="../../.gitbook/assets/Wacom-pen-tablet-excercises.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Wacom-pen-tablet-excercises (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Links
 

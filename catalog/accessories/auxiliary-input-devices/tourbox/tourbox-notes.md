@@ -63,5 +63,4 @@ There is also an interesting limitation on Windows. It affects apps like Concept
 
 ## How I configure my TourBox
 
-<figure><img src="../../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../../../.gitbook/assets/image (113) (1).png" alt=""><figcaption></figcaption></figure>

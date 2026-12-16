@@ -48,7 +48,7 @@ However, users pointed out these negatives and prefer the 2017 edition:
 
 It's always helpful to be clear on the model numbers so that you don't buy the wrong version of the tablet.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-2.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-2 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Other links
 
@@ -91,21 +91,21 @@ For example, as of April 2025, here is a **partial** list of tablets that come w
 
 Although not everyone shares this opinion, I find it a very beautiful and professional-looking tablet.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-3.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-3 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-4.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-4 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-5.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-5 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 One of the interesting design touches is a slight texture on the non-drawing surface of the tablet.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-6.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-6 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## What's in the box
 
 Nothing too surprising, you get the tablet, pen, pen stands, and nibs.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-7.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-7 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Drawing experience
 
@@ -115,13 +115,13 @@ The drawing performance is excellent and keeps the same quality as the previous 
 
 ### Moving between high and low pressure worked well
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-8.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-8 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Diagonal wobble
 
 EVALUATION: Very good. Low amount of diagonal wobble. Similar to Intuos Pro 2017 edition.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-9.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-9 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Tilt compensation
 
@@ -141,13 +141,13 @@ EVALUATION: TYPICAL. When using large brushes and drawing at very light pressure
 
 Keep in mind this is a very extreme test. Normally you should not notice these issues.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-10.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-10 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-11.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-11 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 These were the pressure curves and pressure smoothing amounts (in Krita) that controlled that behavior.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-12.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-12 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Non-pen inputs
 
@@ -159,11 +159,11 @@ Unlike the previous Intuos Pro 2017 (PTH-x60) series, the Intuos Pro 2025 (PTK-x
 
 The PTK-x70 series tablets come with pairs of ExpressKey rings and dials.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-13.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-13 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 Do be aware that the number of ExpressKeys and dials depends on which tablet size in the PTK-x70 series you get.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-14.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-14 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ### Accidentally pressing the ExpressKeys and dials
 
@@ -171,25 +171,25 @@ It is possible to accidentally hit the ExpressKeys and dials depending on how th
 
 **Tablet next to keyboard** - no accidental presses
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-15.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-15 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 **Tablet underneath the keyboard** - no accidental presses while drawing, but accidental presses did happen when reaching for keys toward the top of the keyboard.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-16.jpg" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-16 (1).jpg" alt="" width="188"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-17.jpg" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-17 (1).jpg" alt="" width="188"><figcaption></figcaption></figure>
 
 **Accidental presses were not possible in the way I draw** - I use a TourBox device. So my keyboard is not near the tablet at all. So accidental presses did not happen for me.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-18.jpg" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-18 (1).jpg" alt="" width="188"><figcaption></figcaption></figure>
 
 **Ultimately, I disabled all the ExpressKeys and dials** - I simply did not need them.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-19.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-19 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 **I did accidentally hit the ExpressKeys when I meant to hit the dial and vice versa**. They are very similar in size and shape, and they are close together. Often I reached and touched the wrong one. Over time I may have been able to train my brain a bit better.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-20.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-20 (1).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
 ## Usage notes on dials
 
@@ -201,7 +201,7 @@ It is possible to accidentally hit the ExpressKeys and dials depending on how th
 
 * It is not obvious in pictures, but the ExpressKey rings have 5 buttons. The fifth button in the middle is used to switch what the other 4 buttons do.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-22.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-22 (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Ergonomics
 
@@ -213,17 +213,17 @@ Physically, the 2025 models are smaller than their 2017 counterparts, but their 
 
 ### Bezel size visualized: Movink 13 vs Intuos Pro 2025 medium
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-29.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-29 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Thickness
 
 The tablet is slightly thinner than the previous 2017 edition and has a slight wedge shape that is thinner at the bottom and thicker at the top.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-32.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-32 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 The thickness and wedge shape are very similar to the Wacom Movink 13.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-33.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-33 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Weight
 
@@ -235,7 +235,7 @@ About 40% lighter than the Intuos Pro 2017 across all models. See [Weight](../wa
 
 The Intuos Pro 2025 pen tablets are slightly bowed up in the middle. The diagram below demonstrates it, but **greatly exaggerates** the amount of the bowing. In reality, it seems like the bowing is about 0.15mm in the middle.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-34 (1).png" alt=""><figcaption></figcaption></figure>
 
 This bowing seems widespread (I have seen it in a PTK-870 and PTK-670) and many other users have found it.
 
@@ -255,7 +255,7 @@ Summary: Great texture feeling across all nib types. Compared to the Intuos Pro 
 
 The port is located on the right side, close to the top.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-35.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-35 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 * USB-C port location: top right
 * Multiple wireless connections: TBD
@@ -273,7 +273,7 @@ The port is located on the right side, close to the top.
 
 The included USB cable no longer has an L-shaped connector like the cable that came with the 2017 Intuos Pro.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-36.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-36 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Wireless
 
@@ -286,19 +286,19 @@ Summary
   * I was easily able to switch between two paired devices using the switch
   * In my subjective evaluation, the wireless connection has a little bit more pointer lag than the wired connection. It may not bother many people, but if you want or need the lowest pointer lag, you should use wired connections.
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-37.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-37 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## Texture sheets
 
 Wacom sells texture sheets in case you scratch up the drawing surface and want to restore it to its original pristine state. The texture sheets are available in 3 sizes (Large, Medium, Small) and only one texture (Standard).
 
-<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-38.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-38 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Underneath the texture sheet
 
 There is a grid pattern underneath the texture sheet.
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-39.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/wacom-ptkx70-notes-39 (1).jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 We think this pattern has these benefits:
 
