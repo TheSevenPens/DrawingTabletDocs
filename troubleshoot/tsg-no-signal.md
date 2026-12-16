@@ -147,6 +147,7 @@ If the computer does not see the display from the tablet, try the OS and GPU det
 * Temporarily:
   * Remove everything "in the middle" of the video connection. Try a direct connection from your computer to the video cable to the pen display. Remove docks, hubs, KVM (keyboard-video-mouse) switches, HDMI switches, HDMI adapters, and extension cables.
   * Remove additional docks, dongles, adapters, and video capture devices. These devices can interfere with how your operating system sends a video signal.
+* **Using a laptop? Plug it into its wall charger while testing.** Some laptops reduce USB-C power/video output or power down their dedicated graphics card (GPU) when running on battery, which can cause NO SIGNAL on external video ports.
 
 ### Verify cable connections
 
