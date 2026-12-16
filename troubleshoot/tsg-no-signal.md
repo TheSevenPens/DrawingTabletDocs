@@ -329,6 +329,13 @@ In theory, any USB-C cable that carries a video signal will work. However, start
 * If your computer has other displays connected, disconnect them. Then connect **only** your pen display. Sometimes computers have problems when multiple displays are in use, so this can force the system to use the pen display.
 * If that works, start reconnecting the other displays until they are all plugged back in and working.
 
+### Desktop PCs: watch for the boot logo (BIOS / POST test)
+
+When testing with **only** your pen display connected directly to your desktop GPU (HDMI is most reliable for this test), restart your computer and watch the pen display closely as the PC powers on:
+
+* **You see the motherboard logo, BIOS screen, or Windows spinning logo, and *then* it switches to NO SIGNAL once Windows loads:** This proves your pen display, cable, and GPU port hardware are all working. The problem is strictly an **operating system setting, unsupported resolution/refresh rate, or GPU driver**.
+* **You see NO SIGNAL even during startup:** This points toward a **cable, wrong port, adapter, or hardware** problem. *(Note: many laptops and USB-C video ports do not show startup logos on external displays, so this test is mainly reliable on desktop PCs using HDMI or DisplayPort.)*
+
 ### Maximum number of display outputs (desktop GPUs and MacBooks)
 
 Your computer may have more physical video ports than active displays it can drive at once:
