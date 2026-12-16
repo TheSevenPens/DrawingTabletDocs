@@ -45,6 +45,15 @@ Press **`Win + Ctrl + Shift + B`** to restart the Windows graphics driver withou
 
 * [Puget Systems - How Ctrl+Win+Shift+B Changed My Life](https://www.pugetsystems.com/support/guides/how-ctrlwinshiftb-changed-my-life/)
 
+### Check Windows Device Manager
+
+Right-click the **Start** button → open **Device Manager** → click **View → Show hidden devices**. Look for four specific clues:
+
+* **Display adapters → "Microsoft Basic Display Adapter":** If Windows fell back to this generic driver (common after a Windows update or fresh install), **multi-monitor output is disabled** — only one screen will work until you install the actual NVIDIA, AMD, or Intel graphics driver.
+* **Display adapters → Yellow warning triangle (Code 43 / Code 10):** Your GPU driver failed to start and needs to be reinstalled or updated.
+* **USB Connector Managers → `UCM-UCSI ACPI Device` with a yellow warning triangle:** Common on Windows laptops — this means the laptop's USB-C controller crashed, which kills USB-C video even if charging or USB data still works. Try a [laptop hard power reset (Embedded Controller / EC reset)](tsg-no-signal.md#hard-power-reset-your-laptop-embedded-controller-ec-reset).
+* **Monitors → Greyed-out ("ghost") or duplicate Generic PnP Monitor entries:** Stale monitor entries can sometimes interfere with re-detection. Right-click any greyed-out monitor entries → **Uninstall device**, then click **Action → Scan for hardware changes** (or restart).
+
 ## GPU-specific detection tools (Windows)
 
 ### NVIDIA Rigorous Display Detection
