@@ -7,3 +7,4 @@ structure:
 redirects:
   catalog/pens/wacom-pens/wacom-acp500-vs-kp701e: catalog/pens/wacom-pens/wacom-acp700-vs-kp701e.md
   guides/connecting/connecting-pen-display/connecting-with-a-3-in-1-cable: guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md
+  troubleshoot/tsg-pen-display-doesnt-show-anything: troubleshoot/tsg-pen-display-shows-nothing.md

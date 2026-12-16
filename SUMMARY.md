@@ -345,7 +345,6 @@
   * [TSG: Computer does not detect the display](troubleshoot/tsg-display-detection.md)
   * [TSG: Driver no longer supports a drawing tablet](troubleshoot/tsg-driver-drops-drawtab-support.md)
   * [TSG: No sound after plugging in a drawing tablet](troubleshoot/tsg-no-sound.md)
-  * [TSG: Pen display screen is black](troubleshoot/tsg-pen-display-doesnt-show-anything.md)
   * [TSG: Not enough HDMI ports](troubleshoot/tsg-not-enough-hdmi-ports.md)
   * [TSG: Insects in a pen display](troubleshoot/tsg-pen-display-insects.md)
   * [TSG: Black bars on a display](troubleshoot/tsg-display-black-bars.md)
