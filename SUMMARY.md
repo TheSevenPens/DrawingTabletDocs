@@ -324,6 +324,7 @@
   * [TSG: Pointer stuck in corner of the screen](troubleshoot/tsg-pointer-stuck-in-corner.md)
   * [TSG: Drawing problems](troubleshoot/tsg-drawing-problems.md)
   * [TSG: Pen display shows NO SIGNAL message](troubleshoot/tsg-no-signal.md)
+    * [TSG: Advanced NO SIGNAL and display detection fixes](troubleshoot/tsg-no-signal-advanced.md)
   * [TSG: Pen display keeps flashing different colors every few seconds](troubleshoot/tsg-pen-display-flashing-colors.md)
   * [TSG: Pointer on wrong display](troubleshoot/tsg-pointer-on-wrong-display.md)
   * [TSG: Pixel noise on display](troubleshoot/tsg-pixel-noise-on-display.md)

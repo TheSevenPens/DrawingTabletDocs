@@ -96,6 +96,7 @@ If the OS and GPU tools above still cannot see the pen display, the issue is usu
 * **Using a gaming or creator laptop?** Make sure it isn't in an Eco / integrated-GPU-only mode that disables dedicated-GPU video ports: see [Gaming and creator laptops: check GPU / "Eco Mode" settings](tsg-no-signal.md#gaming-and-creator-laptops-check-gpu-eco-mode-settings).
 * **USB-C video suddenly stopped working on a laptop?** Try a full [laptop hard power reset (Embedded Controller / EC reset)](tsg-no-signal.md#hard-power-reset-your-laptop-embedded-controller-ec-reset) to unstick the USB-C controller.
 * Test the pen display on another computer or HDMI source (like a game console) to confirm the tablet's display hardware works: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
+* **Comfortable with advanced OS troubleshooting?** For Windows display-cache registry resets, macOS WindowServer `.plist` resets, clean GPU driver removal with DDU, or Linux `drm`/`dmesg` checks, see [TSG: Advanced NO SIGNAL and display detection fixes](tsg-no-signal-advanced.md).
 
 ## If all else fails
 
