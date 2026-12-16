@@ -413,6 +413,9 @@ These events can trigger it:
 * A GPU driver update
 * An operating system update
 * Your computer was sleeping or hibernating
+  * **Windows sleep/wake fix:** If your pen display works after a restart but shows NO SIGNAL every time Windows wakes from sleep, check two Windows power-saving settings (*Control Panel → Power Options → Change plan settings → Change advanced power settings*):
+    * **USB settings → USB selective suspend setting:** Set to **Disabled** (stops Windows from powering down USB-C/Thunderbolt links during sleep).
+    * **PCI Express → Link State Power Management:** Set to **Off** (prevents GPU/Thunderbolt wake drops).
 
 ## Contacting customer support
 
