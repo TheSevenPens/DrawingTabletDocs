@@ -39,5 +39,6 @@ I don't recommend doing this. See [Using multiple tablet drivers on the same com
 
 ## Alternatives to manufacturer tablet drivers
 
-* **OpenTabletDriver** supports 300+ tablets across Windows, MacOS, and Linux. Learn more about it here: [OpenTabletDriver](opentabletdriver/)
-* **MockTab** is a MacOS tabler driver for older Wacom tableta. Learn more here:  [https://mocktab.org/](https://mocktab.org/)
+For general use, I recommend your tablet manufacturer's driver or [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) if it supports your tablet and the features you need.
+
+See [Community tablet drivers that appeared in 2026](community-tablet-drivers-2026.md) for other projects, including MockTab, and what they actually use to read tablet input. That list is for reference, not an installation recommendation.
