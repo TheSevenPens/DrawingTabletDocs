@@ -26,6 +26,19 @@ However, it can also prevent a things from getting between the glass and display
 * dust and other particles
 * small insects (more here: [TSG: Insects in a pen display](../../troubleshoot/tsg-pen-display-insects.md))
 
+## Lamination is NOT the same as having a screen protector
+
+This is a persistent point of confusion for people.
+
+* **Lamination** is the removal of an air gap that us UNDER the glass.
+  * You CAN NOT remove the lamination
+  * You CAN NOT replace the lamination
+* **A screen protector** is a layer of plastic (or sometimes tempered glass) that may sit ON TOP OF the glass.
+  * You might be able to remove a screen protector. Some are easy to remove some are stuck on quite strongly.
+  * If you can remove a screen protector, you can buy a replacement either from the manufacturer if they sell one, or from third party manufacturer.
+
+
+
 ## Resources
 
 * XP-Pen: What does fully laminated screen mean? Fully laminated display vs non laminated display ([https://www.xp-pen.com/forum-2511.html](https://www.xp-pen.com/forum-2511.html))
