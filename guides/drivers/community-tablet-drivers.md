@@ -22,16 +22,16 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
 
 ## Projects that are UIs on top of existing drivers
 
-* **[OpenTabletArtist](https://github.com/TheSevenPens/OpenTabletArtist)** by TheSevenPens
+* [**OpenTabletArtist**](https://github.com/TheSevenPens/OpenTabletArtist) by TheSevenPens (that's me!)
   * **Date:** July 2026
   * **Platform:** Windows public release (OTD itself is cross-platform)
   * **OTD relationship:** Yes (daemon) — front-end UI for the upstream OpenTabletDriver daemon; not a separate tablet decoder
   * **Target tablets:** All OTD-supported tablets
   * **Tech stack:** C#
   * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
+  * **AI assistance:** Yes - I used Claude and ChatGPT Codex to build the entire thing
   * **Notes:** Artist-focused interface with visual tablet controls and a Scribble test and recording area.
-* **[TabletFlow](https://github.com/UnderWeek/TabletFlow)** by UnderWeek
+* [**TabletFlow**](https://github.com/UnderWeek/TabletFlow) by UnderWeek
   * **Date:** August 2026
   * **Platform:** macOS arm64 primary; other desktop builds marked beta
   * **OTD relationship:** Yes (daemon) — front-end UI powered by the upstream OpenTabletDriver daemon
@@ -40,7 +40,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** LGPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Highlights include a drag-to-edit tablet area with exact numeric fields and a preview before applying.
-* **[Tablet App for Mac](https://github.com/DigitalGroceries/tablet-app-for-mac)** by DigitalGroceries
+* [**Tablet App for Mac**](https://github.com/DigitalGroceries/tablet-app-for-mac) by DigitalGroceries
   * **Date:** October 2026
   * **Platform:** macOS 15+, Apple silicon
   * **OTD relationship:** Yes (fork / packaged) — derived from OpenTabletArtist and OpenTabletDriver; packages its own OTD-based driver
@@ -49,7 +49,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** GPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Wacom-style settings, separate pen and eraser feel, and a radial menu.
-* **[OpenTabletDriver for Windows 7 x86](https://github.com/The-Hassle/OpenTabletDriver)** by The-Hassle
+* [**OpenTabletDriver for Windows 7 x86**](https://github.com/The-Hassle/OpenTabletDriver) by The-Hassle
   * **Date:** November 2026
   * **Platform:** Windows 7 (32-bit x86)
   * **OTD relationship:** Yes (fork / port) — explicit OTD port, not a new engine and not an upstream OTD release
@@ -58,7 +58,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** LGPL-3.0
   * **AI assistance:** Disclosed (Claude — credited in the repository description)
   * **Notes:** Unofficial 32-bit Windows 7 build of OpenTabletDriver.
-* **[OpenTabletDriver UIoverhaul](https://github.com/Silvobi/OpenTabletDriver-UIoverhaul)** by Silvobi
+* [**OpenTabletDriver UIoverhaul**](https://github.com/Silvobi/OpenTabletDriver-UIoverhaul) by Silvobi
   * **Date:** December 2026
   * **Platform:** Windows x64
   * **OTD relationship:** Yes (fork / modified) — modified OTD 0.6.8.1 UI and daemon
@@ -67,7 +67,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** LGPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Adds live themes, draggable mapping-area corners, and multi-monitor snapping.
-* **[Trazo](https://github.com/jdswe/trazo)** by jdswe
+* [**Trazo**](https://github.com/jdswe/trazo) by jdswe
   * **Date:** October 2026
   * **Platform:** Linux (maintainer tested GNOME Wayland)
   * **OTD relationship:** No — uses the Linux `wacom` kernel driver with its own remapping helper and virtual input output
@@ -81,7 +81,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
 
 ### macOS
 
-* **[MockTab](https://github.com/Cyzor/tablet-driver)** by Cyzor
+* [**MockTab**](https://github.com/Cyzor/tablet-driver) by Cyzor
   * **Date:** May 2026
   * **Platform:** macOS
   * **OTD relationship:** Partial (device data) — native driver, not the OTD daemon; credits OTD device data, Linux Wacom HID descriptors, and libwacom
@@ -90,7 +90,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** GPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Per-app settings, legacy Wacom touch and hardware controls.
-* **[wacomd](https://github.com/yanickb/wacomd)** by yanickb
+* [**wacomd**](https://github.com/yanickb/wacomd) by yanickb
   * **Date:** May 2026
   * **Platform:** macOS (targets macOS 26 Tahoe; no kext, no DriverKit)
   * **OTD relationship:** Partial (architectural reference) — parser ported from the Linux Wacom kernel driver; OTD used as an architectural reference
@@ -99,7 +99,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Supports 2048-level pressure, eraser, and two-finger scrolling, but no ExpressKeys or Touch Ring. Distributed as an Apple-notarized `.pkg`.
-* **[Nib for Wacom](https://github.com/modfox/nib)** by modfox
+* [**Nib for Wacom**](https://github.com/modfox/nib) by modfox
   * **Date:** July 2026
   * **Platform:** macOS
   * **OTD relationship:** No — independent clean-room driver built from documented hardware captures and protocol work; no OTD runtime
@@ -108,7 +108,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** Custom / non-standard (`NOASSERTION`)
   * **AI assistance:** Disclosed (Claude / Claude Code — disclosed in README)
   * **Notes:** Supports pressure, tilt, pen position calibration, and multi-touch.
-* **[TabletDriver](https://github.com/itsjaspermilan/TabletDriver)** by itsjaspermilan
+* [**TabletDriver**](https://github.com/itsjaspermilan/TabletDriver) by itsjaspermilan
   * **Date:** September 2026
   * **Platform:** macOS
   * **OTD relationship:** Partial (ported data & techniques) — native Swift runtime that explicitly ports OTD device IDs, report layouts, and macOS pressure-event techniques
@@ -117,7 +117,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** Not specified
   * **AI assistance:** Not disclosed
   * **Notes:** Can map active area to the frontmost app window and customize buttons per app.
-* **[WacomDriver](https://github.com/cadenburleson/wacom-driver)** by Caden Burleson
+* [**WacomDriver**](https://github.com/cadenburleson/wacom-driver) by Caden Burleson
   * **Date:** October 2026
   * **Platform:** macOS (no kernel extension)
   * **OTD relationship:** No — report layout based on Linux Wacom kernel source
@@ -126,7 +126,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** GPL-2.0
   * **AI assistance:** Not disclosed
   * **Notes:** Supports pen pressure and eraser; does not promise touch support.
-* **[wdrive](https://github.com/kemuri/pen-driver)** by kemuri
+* [**wdrive**](https://github.com/kemuri/pen-driver) by kemuri
   * **Date:** October 2026
   * **Platform:** macOS
   * **OTD relationship:** No — reads each device's HID descriptor directly with a Linux-inspired Wacom usage mapping
@@ -135,7 +135,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** Not specified
   * **AI assistance:** Not disclosed
   * **Notes:** Minimal low-latency driver with a real-time input thread and a tap/click guard that prevents tiny drags on touchdown.
-* **[AI-Open_WacomDriver](https://github.com/ismaelfaro/AI-Open_WacomDriver)** by Ismael Faro Sertage
+* [**AI-Open\_WacomDriver**](https://github.com/ismaelfaro/AI-Open_WacomDriver) by Ismael Faro Sertage
   * **Date:** November 2026
   * **Platform:** macOS
   * **OTD relationship:** No — Linux Wacom report layout checked against captures; no OTD daemon
@@ -144,7 +144,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** Apache-2.0
   * **AI assistance:** Disclosed (Claude — credited in public commits and repo name)
   * **Notes:** Userspace driver supporting pressure, touch gestures, and four hardware keys.
-* **[Wacom Driver](https://github.com/carlosrberto/wacom-driver)** by carlosrberto
+* [**Wacom Driver**](https://github.com/carlosrberto/wacom-driver) by carlosrberto
   * **Date:** November 2026
   * **Platform:** macOS
   * **OTD relationship:** No (further code ancestry not established)
@@ -153,7 +153,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Standalone USB mouse substitute with pen-button scrolling and remappable keys; **no pressure, tilt, or eraser**.
-* **[OpenNib](https://github.com/infinition/OpenNib)** by infinition
+* [**OpenNib**](https://github.com/infinition/OpenNib) by infinition
   * **Date:** December 2026
   * **Platform:** macOS
   * **OTD relationship:** No — independent implementation (separate project from modfox's Nib)
@@ -165,7 +165,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
 
 Other macOS examples:
 
-* **[Hanvon macOS Driver](https://github.com/solmazmaabi-droid/hanvon-macos-driver)** by solmazmaabi-droid
+* [**Hanvon macOS Driver**](https://github.com/solmazmaabi-droid/hanvon-macos-driver) by solmazmaabi-droid
   * **Date:** May 2026
   * **Platform:** macOS
   * **OTD relationship:** No — reads raw HID reports directly
@@ -174,7 +174,7 @@ Other macOS examples:
   * **License:** Not specified
   * **AI assistance:** Not disclosed
   * **Notes:** Reverse-engineered driver with absolute pen mapping, pressure, and smoothing.
-* **[Lax Pen](https://github.com/laxmikanta415/lax-pen-xp-pen-mac-driver)** by laxmikanta415
+* [**Lax Pen**](https://github.com/laxmikanta415/lax-pen-xp-pen-mac-driver) by laxmikanta415
   * **Date:** November 2026
   * **Platform:** macOS 13+ (Intel + Apple silicon)
   * **OTD relationship:** No
@@ -183,7 +183,7 @@ Other macOS examples:
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Includes light-touch pressure, smoothing, express keys, screen annotation/whiteboard tools, and a notebook with PDF export.
-* **[T503 Driver](https://github.com/turistatistik/10moons-t503-mac-driver)** by turistatistik
+* [**T503 Driver**](https://github.com/turistatistik/10moons-t503-mac-driver) by turistatistik
   * **Date:** December 2026
   * **Platform:** macOS (Apple silicon, M1–M4)
   * **OTD relationship:** No
@@ -192,7 +192,7 @@ Other macOS examples:
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Supports pressure, orientation, button mapping, and Krita shortcut presets.
-* **[jayminwest/nib](https://github.com/jayminwest/nib)** by jayminwest
+* [**jayminwest/nib**](https://github.com/jayminwest/nib) by jayminwest
   * **Date:** December 2026
   * **Platform:** macOS
   * **OTD relationship:** No
@@ -201,7 +201,7 @@ Other macOS examples:
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Userspace replacement for vendor software, focused on keeping display mapping intact after reconnects.
-* **[alvaldes/nib](https://github.com/alvaldes/nib)** by alvaldes
+* [**alvaldes/nib**](https://github.com/alvaldes/nib) by alvaldes
   * **Date:** December 2026
   * **Platform:** macOS
   * **OTD relationship:** Partial (initialization & tablet data) — cites OTD's initialization approach and tablet data
@@ -213,7 +213,7 @@ Other macOS examples:
 
 ### Windows and Linux
 
-* **[AetherGUI](https://github.com/silentlag/AetherGUI)** by silentlag
+* [**AetherGUI**](https://github.com/silentlag/AetherGUI) by silentlag
   * **Date:** April 2026
   * **Platform:** Windows
   * **OTD relationship:** No — credits Devocub; service contains code matching the Devocub lineage of Hawku, not the OTD daemon
@@ -222,7 +222,7 @@ Other macOS examples:
   * **License:** Restrictive source-available (not a standard open-source license)
   * **AI assistance:** Not disclosed
   * **Notes:** Native control panel, 0.5 ms timer tick, smoothing filters, and optional VMulti output.
-* **[NextTabletDriver](https://github.com/Next-Tablet-Driver/NextTabletDriver)** by [iSweat](https://github.com/Next-Tablet-Driver/NextTabletDriver/blob/bfd21c6e35a85ebea33326d46c21cefcb5e95159/.github/CITATION.cff) and contributors
+* [**NextTabletDriver**](https://github.com/Next-Tablet-Driver/NextTabletDriver) by [iSweat](https://github.com/Next-Tablet-Driver/NextTabletDriver/blob/bfd21c6e35a85ebea33326d46c21cefcb5e95159/.github/CITATION.cff) and contributors
   * **Date:** May 2026
   * **Platform:** Windows and Linux (X11 / Wayland)
   * **OTD relationship:** Partial (configs & ported parsers) — independent Rust engine with OTD configurations and C# parsers ported to Rust
@@ -231,7 +231,7 @@ Other macOS examples:
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Plugins and a local data feed. Current project docs say **Linux sends pressure and tilt; Windows output is mouse-like**.
-* **[huion_driver](https://github.com/Caellian/huion_driver)** by Caellian
+* [**huion\_driver**](https://github.com/Caellian/huion_driver) by Caellian
   * **Date:** May 2026
   * **Platform:** Linux (X11 / Wayland)
   * **OTD relationship:** No — standalone userspace driver (raw HID in, virtual input out; no OTD runtime)
@@ -240,7 +240,7 @@ Other macOS examples:
   * **License:** GPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Minimal FOSS userspace driver.
-* **[OpenCTL 460](https://github.com/NullMagic2/OpenCTL-460)** by NullMagic2
+* [**OpenCTL 460**](https://github.com/NullMagic2/OpenCTL-460) by NullMagic2
   * **Date:** September 2026
   * **Platform:** Windows
   * **OTD relationship:** No — separate implementation with no bundled Linux or OTD driver
@@ -249,7 +249,7 @@ Other macOS examples:
   * **License:** MIT
   * **AI assistance:** Not disclosed
   * **Notes:** Per-app WinTab/Windows Ink and smoothing controls; virtual HID and handwriting assistance are experimental.
-* **[HuionHS64-Wayland](https://github.com/Nirusaki-Malaal/HuionHS64-Wayland)** by nirusaki
+* [**HuionHS64-Wayland**](https://github.com/Nirusaki-Malaal/HuionHS64-Wayland) by nirusaki
   * **Date:** October 2026
   * **Platform:** Linux (Wayland)
   * **OTD relationship:** No — reverse-engineered X11 driver ported to Wayland
@@ -258,7 +258,7 @@ Other macOS examples:
   * **License:** GPL-3.0
   * **AI assistance:** Disclosed (Gemini 3.8 Flash, Muse Spark 1.3, and GPT-6.1 Sol Light — disclosed in README)
   * **Notes:** Includes a GTK4 settings app focused on Wayland and matching the tablet's controls.
-* **[simple-wacom-driver](https://github.com/eriksimonic/simple-wacom-driver)** by Erik Simonič
+* [**simple-wacom-driver**](https://github.com/eriksimonic/simple-wacom-driver) by Erik Simonič
   * **Date:** October 2026
   * **Platform:** Windows
   * **OTD relationship:** No — small standalone WinUSB tool
@@ -267,7 +267,7 @@ Other macOS examples:
   * **License:** GPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Supports Windows Ink pressure and per-app curves; **no tilt, Bluetooth, or multi-monitor mapping**.
-* **[VEIKK S640 Linux Driver](https://github.com/arnb7/veikk-s640-linux)** by arnb7
+* [**VEIKK S640 Linux Driver**](https://github.com/arnb7/veikk-s640-linux) by arnb7
   * **Date:** November 2026
   * **Platform:** Linux (X11 / Wayland)
   * **OTD relationship:** No — standalone userspace daemon
@@ -276,7 +276,7 @@ Other macOS examples:
   * **License:** Not specified
   * **AI assistance:** Not disclosed
   * **Notes:** Exposes separate pen and button devices for remapping, plus different motion scaling in hover vs. contact.
-* **[Gotop T501 Linux driver](https://github.com/SawabS/gotop-t501-tablet-linux)** by SawabS
+* [**Gotop T501 Linux driver**](https://github.com/SawabS/gotop-t501-tablet-linux) by SawabS
   * **Date:** November 2026
   * **Platform:** Linux (X11 / Wayland)
   * **OTD relationship:** No — fork of **feveal's VINSA driver**, not OTD
@@ -285,7 +285,7 @@ Other macOS examples:
   * **License:** GPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** 8192-level pressure, express keys, and media strip.
-* **[Inkdeck](https://github.com/subhaan0804/huion-hs611-linux-driver)** by subhaan0804
+* [**Inkdeck**](https://github.com/subhaan0804/huion-hs611-linux-driver) by subhaan0804
   * **Date:** December 2026
   * **Platform:** Linux (X11 / Wayland)
   * **OTD relationship:** No — separate HID/virtual-input stack
@@ -297,7 +297,7 @@ Other macOS examples:
 
 Other Windows and Linux examples:
 
-* **[Huion Note X10 BLE](https://github.com/Reginleif86/huion-note-x10-ble)** by Reginleif86
+* [**Huion Note X10 BLE**](https://github.com/Reginleif86/huion-note-x10-ble) by Reginleif86
   * **Date:** April 2026
   * **Platform:** Linux
   * **OTD relationship:** No — reverse-engineered Bluetooth Low Energy protocol
@@ -306,7 +306,7 @@ Other Windows and Linux examples:
   * **License:** MIT
   * **AI assistance:** Disclosed (Claude Code — disclosed in README)
   * **Notes:** Supports live pen/pressure/tilt input and exporting stored pages.
-* **[Huion HS611 HID-BPF](https://github.com/DenpaBorisu/Driver_HS611)** by DenpaBorisu
+* [**Huion HS611 HID-BPF**](https://github.com/DenpaBorisu/Driver_HS611) by DenpaBorisu
   * **Date:** July 2026
   * **Platform:** Linux (KDE)
   * **OTD relationship:** No — works with existing Linux HID drivers via HID-BPF rather than replacing the input engine
@@ -315,7 +315,7 @@ Other Windows and Linux examples:
   * **License:** Custom / non-standard (`NOASSERTION`)
   * **AI assistance:** Not disclosed
   * **Notes:** Fixes pen button-3 eraser hijack and exposes the 10 frame buttons and touch strip in KDE System Settings.
-* **[Starcom GC-422 driver patch](https://github.com/sudoeren/starcom-gc422-driver)** by sudoeren
+* [**Starcom GC-422 driver patch**](https://github.com/sudoeren/starcom-gc422-driver) by sudoeren
   * **Date:** September 2026
   * **Platform:** Linux (including CachyOS / Arch)
   * **OTD relationship:** No — DKMS patch for the existing Linux `hid-letsketch` kernel driver
@@ -324,7 +324,7 @@ Other Windows and Linux examples:
   * **License:** GPL-2.0
   * **AI assistance:** Not disclosed
   * **Notes:** Extends the existing kernel HID driver rather than replacing the input engine.
-* **[osuKernel](https://github.com/Shxvi/osuKernel)** by Shxvi
+* [**osuKernel**](https://github.com/Shxvi/osuKernel) by Shxvi
   * **Date:** September 2026
   * **Platform:** Windows
   * **OTD relationship:** No — experimental kernel-level driver
