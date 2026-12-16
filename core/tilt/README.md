@@ -4,10 +4,10 @@
 
 Almost all drawing tablets can detect the tilt of the pen. Tilt support for drawing tablets usually ranges from 0 degrees to 60 degrees.
 
-Tilt is described by two angles: tilt elevation and tilt azimuth.
+Tilt is described by two angles: **tilt elevation** (also called **altitude**) and **tilt azimuth**.
 
-* elevation = "how much the pen leans over"
-* azimuth = "the direction of the lean — like north, west, or northwest"
+* **elevation** (also called altitude) = "how much the pen leans over"
+* **azimuth** = "the direction of the lean — like north, west, or northwest"
 
 <figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
@@ -19,19 +19,19 @@ This video demonstrates tilt. I highly recommend that you watch it.
 
 ## How tilt is used in drawing applications
 
-Using tilt in an application involves letting tilt azimuth or tilt altitude affect properties of a brush.
+Using tilt in an application involves letting tilt azimuth or tilt elevation affect properties of a brush.
 
-### Tilt altitude to size
+### Tilt elevation to size
 
-A common use it to let tilt altitude control the width of the stroke. So leaning the pen over increaese the width of the stroke.
+A common use is to let tilt elevation control the width of the stroke. So leaning the pen over increases the width of the stroke.
 
-For example, below is a stroke I drew with Krita. I configured the brush to ignore pressure entirely, but to let the tilt altitude control the width of the brush. As I drew from left to right, I started with the pen very perpendicular and gradually started tilting the pen.
+For example, below is a stroke I drew with Krita. I configured the brush to ignore pressure entirely, but to let the tilt elevation control the width of the brush. As I drew from left to right, I started with the pen very perpendicular and gradually started tilting the pen.
 
 <figure><img src="../../.gitbook/assets/pen-tilt-3.png" alt=""><figcaption></figcaption></figure>
 
-### Tilt azimuth to size
+### Tilt azimuth to rotation
 
-Typically this means the direction of the tilt controls the rotation of the brush.
+Typically this means the direction of the tilt controls the rotation of the brush tip (for example, turning a flat or calligraphic brush tip as you change which way the pen leans).
 
 ## Which tablets support tilt
 
@@ -61,15 +61,15 @@ For some people tilt is critical and for others, it is not useful at all. It str
 
 You don't need to know these details. If you are curious about how an EMR tablet detects pen tilt, see [EMR tilt detection](../../tech/emr/emr-tilt-detection.md).
 
-## Tilt altitude range
+## Tilt elevation range
 
-* The standard range for tile altitude is ±60 degrees in both the X and Y directions.
+* The standard range for tilt elevation is ±60 degrees in both the X and Y directions.
 * I don't know of any tablets that support a wider range.
 * Some very old tablets have a slightly narrower range.
 
 ## Tilt support in applications
 
-See: [Using tilt with your brush](../../guides/customizing/using-tilt.md)
+See: [Using tilt in apps](../../guides/customizing/using-tilt.md)
 
 ## Tilt effect on pen tracking accuracy (tilt compensation)
 
@@ -79,4 +79,4 @@ See [tilt compensation](tilt-compensation.md)
 
 ## Disabling tilt
 
-You may not always want to have tilt affect your drawing. It is possible in some cases to disable it. More here: [Disabling pen tilt](../../guides/customizing/disable-tilt.md)
+You may not always want to have tilt affect your drawing. It is possible in some cases to disable it. More here: [Turning tilt off](../../guides/customizing/using-tilt.md#turning-tilt-off)
