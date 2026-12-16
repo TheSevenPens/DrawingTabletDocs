@@ -123,6 +123,10 @@ Similar to the cable, you need a USB-C port on your computer described as **full
 
 Whether your computer has a suitable USB-C port depends heavily on the type of computer: **modern laptops and mini PCs** usually have them, while **desktop PCs rarely do** (see [Desktop computers are the hard case](#desktop-computers-are-the-hard-case) below).
 
+### Avoid plain USB-C hubs
+
+Standard USB-C hubs (inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports—those extra USB-C ports are usually data-only or power-only. Plug your pen display's USB-C video cable directly into a video-capable port on your computer, or use a true Thunderbolt 4 / USB4 dock that explicitly lists downstream USB-C video support.
+
 ## USB-C cables
 
 ### Cables that meet the power, video, and data requirements

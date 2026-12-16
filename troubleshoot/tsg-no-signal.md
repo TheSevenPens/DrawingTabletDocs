@@ -282,6 +282,12 @@ You might see indicators next to a port that it can carry a display signal. Thes
 
 If your computer has multiple USB-C ports, not all may support a video signal. It could be all, some, or none of them. Many working ports (like on MacBooks or mini PCs) have no label at all, so read your computer's documentation to be sure.
 
+### Avoid plugging into a plain USB-C hub
+
+Standard USB-C hubs (the inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports. Those extra USB-C ports on a hub are usually data-only or power-only.
+
+If you plug a pen display's USB-C video cable into a plain USB-C hub, you will get NO SIGNAL (or Windows' "Display connection might be limited" message). Plug directly into a video-capable USB-C port on your computer—or, if you must use a hub/dock, use a true Thunderbolt 4 / USB4 dock that explicitly supports downstream USB-C video.
+
 ### USB-C ports on your computer's motherboard
 
 Most desktop PCs do not support video over USB-C at all—switching to an HDMI / 3-in-1 cable is usually the easiest fix. If your desktop motherboard's I/O panel *does* have a Thunderbolt or video-capable USB-C port, it may still have no video signal until you route video from your GPU into it:
