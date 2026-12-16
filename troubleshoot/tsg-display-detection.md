@@ -23,7 +23,7 @@ Reinstalling the tablet driver will not make the operating system detect the mon
 
 ## Restart the computer
 
-Before digging into settings, restart your computer once. A clean reboot often triggers display detection.
+Before digging into settings, restart your computer once. A clean reboot often triggers display detection. On Windows, choose **Restart** rather than **Shut down** (Windows Fast Startup partially hibernates drivers on Shut down instead of resetting them).
 
 ## Windows display detection tools
 

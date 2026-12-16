@@ -128,6 +128,8 @@ As a general thought, you might want to prioritize different investigations depe
 
 One of the simplest ways to diagnose or resolve a "no signal" problem is to restart your computer. This can force the computer to redetect displays, and your pen display might start showing a video signal. It may not always work, but it is worth trying. If it does not work after one or two restarts, do not repeat it.
 
+**Windows users — choose Restart, not Shut down:** By default, Windows 10 and 11 use a feature called **Fast Startup** that turns **Shut down** into a partial hibernation, saving driver state instead of resetting it. Clicking **Restart** forces a full reset of your display drivers. If your pen display repeatedly shows NO SIGNAL after powering on, try disabling Fast Startup (*Control Panel → Power Options → Choose what the power buttons do*).
+
 ### Verify that the operating system detects the tablet's display
 
 If you plug in a pen display, the computer should detect it as another monitor. In your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**), you should see two displays. One should be your tablet's display.
