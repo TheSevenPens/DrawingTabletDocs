@@ -69,7 +69,7 @@ Insufficient power shows up in a few characteristic ways:
 * It turns on, but the screen is dimmer than expected.
 * The screen stays black, but the pen still works (behaving like a screenless tablet).
 
-Most of a pen display's power goes to the screen, so larger pen displays need more power. If your computer's port can't supply enough, power the display from a wall adapter instead. See [Connecting a pen display with USB-C](connecting-pen-display-usbc.md) and [Connecting with a 3-in-1 cable](connecting-with-a-3-in-1-cable.md).
+Most of a pen display's power goes to the screen, so larger pen displays need more power. If your computer's port can't supply enough, power the display from a wall adapter instead. See [Connecting a pen display with USB-C](connecting-pen-display-usbc.md) and [Connecting with HDMI](connecting-pen-display-hdmi.md).
 
 ## Connector types
 

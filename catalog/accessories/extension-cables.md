@@ -24,7 +24,7 @@ To better understand the requirements for connecting a pen display, see [Connect
 
 ## Extending a 3-in-1 cable
 
-For more info on 3-in-1 cables, see: [Connecting with a 3-in-1 cable](../../guides/connecting/connecting-pen-display/connecting-with-a-3-in-1-cable.md)
+For more info on 3-in-1 cables, see: [Connecting with HDMI](../../guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md)
 
 You have two choices:
 

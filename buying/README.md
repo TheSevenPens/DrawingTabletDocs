@@ -135,7 +135,7 @@ More here:
 
 * [Connecting a pen display](../guides/connecting/connecting-pen-display/)
 * [Connecting a pen display with USB-C](../guides/connecting/connecting-pen-display/connecting-pen-display-usbc.md)
-* [Connecting with a 3-in-1 cable](../guides/connecting/connecting-pen-display/connecting-with-a-3-in-1-cable.md)
+* [Connecting with HDMI](../guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md)
 
 ## Compatibility with operating systems
 

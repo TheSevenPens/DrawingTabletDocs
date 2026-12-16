@@ -14,19 +14,27 @@ There are two common ways to get a video signal to a pen display: an **HDMI** ca
 
 {% embed url="https://youtu.be/iKl_3NYjlsY" %}
 
-## Cabling when HDMI is used
+## Cabling when HDMI is used (including 3-in-1 cables)
 
-**HDMI** carries only the video signal, so power and data are handled by separate cables. Typically, this will be two separate cables (one for power and one for data) or a 3-in-1 cable (see [Connecting with a 3-in-1 cable](connecting-with-a-3-in-1-cable.md)). When a 3-in-1 cable is used, there will usually be two USB-C ports on the tablet.
+**HDMI** carries only the video signal, so power and data are handled by separate cables. Typically, this is either three separate cables (power, data, and HDMI) or a **3-in-1 cable** that combines them into a single connector on the tablet end (almost always USB-C, though a few older cables use a proprietary plug) and splits into three ends for the computer and power adapter.
 
 <figure><img src="../../../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../../../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
+
 <figure><img src="../../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
+
+**Why pen displays use a 3-in-1 cable:**
+
+* **Fewer ports on the tablet:** Instead of separate HDMI, power, and USB-A ports, the tablet only needs a USB-C port.
+* **Easier cable management:** One bundled cable instead of three loose ones.
+* **Works with older and desktop PCs:** Lets you connect using standard HDMI and USB-A ports when your computer lacks a video-capable USB-C port (DP Alt Mode) or can't supply enough power over USB-C.
 
 ## Getting power
 
 Most of a pen display's power goes to the screen, so the bigger the pen display gets, the more power it needs. Beyond smaller models, a computer's USB port cannot supply enough power on its own, so you need to plug the power cable into an external wall power adapter.
 
-The power cable will typically be marked with a red connector or a tag that is red or has a power symbol.
+The power cable will typically be marked with a red connector or a tag that is red or has a power symbol. Depending on the tablet, the power end connects to a power adapter via USB-A, USB-C, or a proprietary plug.
 
 <figure><img src="../../../.gitbook/assets/3-in-1-cable-power-lead-1.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -38,19 +46,23 @@ Some tablets also include a power extension cable to help reach a wall outlet wh
 
 <figure><img src="../../../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../../../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
+
+If your 3-in-1 cable is not long enough overall, see [Extension cables](../../../catalog/accessories/extension-cables.md).
+
 ## Important reminder
 
 ALL THREE CABLES/CONNECTIONS MUST BE USED.
 
 <figure><img src="../../../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
 
-**If the DATA cable is not connected,** the screen will show something, but the driver will not detect the tablet and the pen will not work.
+**If the DATA cable is not connected,** the screen will still show an image, but the tablet driver will report that the tablet is not detected and the pen will not work. Check the USB-A data cable first, or see [TSG: Tablet driver does not detect the tablet](../../../troubleshoot/tsg-tablet-driver-does-not-detect-tablet.md).
 
-**If the POWER cable is not connected,** a small tablet MIGHT get enough power from the DATA cable (depending on the computer's USB-A port). But even if it does, I highly recommend connecting the power cable to the supplied power adapter.
+**If the POWER cable is not connected,** a smaller tablet (typically 13 inches or smaller) MIGHT get enough power from the USB data cable alone, depending on your computer's USB port. At 16 inches and above, computer USB ports usually cannot supply enough power. Leaving the power cable unplugged won't damage the tablet, but even if it appears to work, I strongly recommend connecting the power cable to the supplied wall adapter so you aren't guessing.
 
 <figure><img src="../../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
 
-If the power cable is not connected, you might see a variety of problems:
+If the power cable is not connected (or not getting enough power), you might see a variety of problems:
 
 * The pen display will not turn on (the screen is black and the power button may not light up).
 * The pen display screen turns on briefly (around half a second), then goes dark for a few seconds, repeating over and over.

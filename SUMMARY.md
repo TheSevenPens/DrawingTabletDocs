@@ -185,7 +185,6 @@
     * [Connecting a pen display](guides/connecting/connecting-pen-display/README.md)
       * [Connecting a pen display with USB-C](guides/connecting/connecting-pen-display/connecting-pen-display-usbc.md "Connecting with USB-C")
       * [Connecting with HDMI](guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md)
-      * [Connecting with a 3-in-1 cable](guides/connecting/connecting-pen-display/connecting-with-a-3-in-1-cable.md "3-in-1 cable")
       * [Connecting a pen display to a USB-C port on a GPU](guides/connecting/connecting-pen-display/connecting-pen-display-gpu-usbc.md "GPU USB-C ports")
       * [Connecting a pen display to a mobile device](guides/connecting/connecting-pen-display/pen-display-with-mobile-device.md "Connecting to a mobile device")
       * [Motherboard HDMI vs GPU HDMI ports](guides/connecting/connecting-pen-display/motherboard-vs-gpu-hdmi.md "Motherboard vs GPU HDMI")
