@@ -80,6 +80,7 @@ If you have an AMD GPU, open **AMD Software: Adrenalin Edition → Gaming → Di
 If the OS and GPU tools above still cannot see the pen display, the issue is usually a cable, port, adapter, or hardware problem rather than an OS detection glitch:
 
 * Work through the physical connection, HDMI, USB-C, adapter, and depowering checks in [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).
+* **Using a gaming or creator laptop?** Make sure it isn't in an Eco / integrated-GPU-only mode that disables dedicated-GPU video ports: see [Gaming and creator laptops: check GPU / "Eco Mode" settings](tsg-no-signal.md#gaming-and-creator-laptops-check-gpu-eco-mode-settings).
 * Test the pen display on another computer or HDMI source (like a game console) to confirm the tablet's display hardware works: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
 
 ## If all else fails

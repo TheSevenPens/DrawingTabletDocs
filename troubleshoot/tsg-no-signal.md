@@ -325,6 +325,18 @@ Your computer may have more physical video ports than active displays it can dri
 * **Desktop GPUs:** A graphics card with four physical video outputs may only support three active displays at the same time (or fewer when using high-resolution/high-refresh monitors). Check your GPU's documentation to verify how many active outputs it supports.
 * **Apple Silicon MacBooks:** Base **M1 and M2** MacBook Air and MacBook Pro models natively support only **one** external display (and base **M3** models support a second external display only with the laptop lid closed). If you already have an external monitor connected, plugging in a pen display will result in NO SIGNAL. Disconnect the other external monitor to test.
 
+### Gaming and creator laptops: check GPU / "Eco Mode" settings
+
+Many gaming and creator laptops have **two graphics chips**: integrated graphics (built into the CPU for battery life) and a dedicated graphics card (GPU, such as NVIDIA GeForce or AMD Radeon). On these laptops, individual HDMI and USB-C ports are physically wired to *one* of those chips.
+
+If your laptop is set to an **Eco Mode** or **integrated-only (iGPU-only)** power profile to save battery—for example in **ASUS Armoury Crate**, **Lenovo Vantage**, **MSI Center**, or **HP OMEN Gaming Hub**—it shuts off the dedicated GPU, which makes any HDMI or USB-C port wired to that GPU go completely dead (NO SIGNAL and not detected by Windows).
+
+**What to try:**
+
+* Open your laptop's control utility and switch the GPU mode to **Standard** or **Hybrid** (not Eco / iGPU-only), then restart.
+* Plug the laptop into its wall charger while testing.
+* *(NVIDIA laptops)* Open **NVIDIA Control Panel → Configure Surround, PhysX** — the diagram shows which physical HDMI and USB-C ports belong to the NVIDIA GPU versus the built-in graphics.
+
 ### Test mirror vs extend for your desktop
 
 * Your PC will typically already have one monitor attached. The pen display will be the second screen.
