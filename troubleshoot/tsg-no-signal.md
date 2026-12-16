@@ -6,9 +6,23 @@ The "No Signal" message is common when using a pen display. It can be challengin
 
 ## Be prepared to contact customer support
 
-Even this guide may not be enough. <mark style="color:red;">**Be prepared to contact your tablet manufacturer's customer support team.**</mark>
+Even this guide may not be enough. <mark style="color:red;">**Be prepared to contact your tablet manufacturer's customer support team early.**</mark>
 
-## The NO SIGNAL message
+Do not spend hours guessing or buy expensive replacement cables before asking for help. Contacting support early can often get you to the right answer much faster, and it gives manufacturers the feedback they need to improve their setup instructions and hardware. If you reach that point, see [Contacting customer support](#contacting-customer-support) at the end of this page for what details to include in your ticket.
+
+## Quick start: check these 5 things first
+
+If you want to rule out the most common causes right away, check these first:
+
+1. **Check OS Display Settings:** Does your computer detect the pen display as a second monitor? On Windows, press `Win + P` and make sure it is set to **Extend** or **Duplicate** (not "PC screen only"). See [Verify that the operating system detects the tablet's display](#verify-that-the-operating-system-detects-the-tablets-display).
+2. **Desktop PC using HDMI?** Plug the HDMI cable into your **graphics card (GPU)**, not the motherboard—and never into another monitor. See [GPU HDMI vs motherboard HDMI](#gpu-hdmi-vs-motherboard-hdmi).
+3. **Using USB-C?** Make sure the computer port supports video (DP Alt Mode / Thunderbolt), the cable is a full-featured video cable, and it is plugged into the **video-capable USB-C port on the tablet** (not a power-only port). See [USB-C connection options](#usb-c-connection-options).
+4. **Remove anything in the middle:** Temporarily unplug docks, USB hubs, HDMI splitters, KVMs, and adapters, and test a direct connection. See [Simplify the connection options and environment](#simplify-the-connection-options-and-environment).
+5. **Restart or depower:** Restart your computer once, or fully unplug and depower the pen display for a minute. See [Restart your computer](#restart-your-computer) and [Depower your pen display](#depower-your-pen-display).
+
+## Understanding the NO SIGNAL message
+
+### The NO SIGNAL message
 
 The "No Signal" message takes several forms on a pen display. Most often, you see it when you turn on the pen display. A box appears with the words "no signal." This message might also indicate which port is not receiving a signal. In the example below, it is the USB-C port.
 
@@ -18,13 +32,13 @@ One confusing aspect of the "no signal" message is that it does not specify the 
 
 <figure><img src="../.gitbook/assets/image (99).png" alt=""><figcaption><p>In this case, the message indicates that the USB-C port on the tablet is where the pen display is looking for the signal.</p></figcaption></figure>
 
-## Flashing colors as a NO SIGNAL message
+### Flashing colors as a NO SIGNAL message
 
 Most of the time, when a pen display does not receive a video signal, it shows a "no signal" message. However, some pen displays flash colors instead. The screen cycles continuously through red, green, and blue. There may be no other message. These flashing colors indicate that the pen display is not receiving a video signal.
 
 <figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
 
-## The POWER SAVING message
+### The POWER SAVING message
 
 Sometimes you will see a single message. Other times, you will also see "power saving" in the same box or in a separate message. The pen display usually shuts down a few seconds later.
 
@@ -34,11 +48,23 @@ The power-saving message can be confusing. It has nothing to do with power reach
 
 If you see the power-saving message, do not investigate the display's power supply. The display is receiving enough power. Do not spend time solving power problems that do not exist.
 
-## A note about getting enough power
+### A note about getting enough power
 
-A NO SIGNAL message requires that the pen display receives some power. However, your pen display might not receive enough power. In that case, the pen display may keep turning on and off, or the screen may be too dim. Insufficient power does not cause a NO SIGNAL problem.
+A NO SIGNAL message requires that the pen display receives some power. If a pen display is not receiving enough power, it usually keeps turning on and off or looks too dim rather than showing NO SIGNAL. That said, make sure any required power cable (such as the red USB power lead on a 3-in-1 cable, or the dedicated wall power adapter) is connected as shown in the manual so the display hardware initializes properly.
 
-## The fundamentals of connecting a pen display
+### What you can tell from the NO SIGNAL message
+
+The "no signal" message indicates a problem with the video signal. Because you can see the message, it also rules out several other problems.
+
+* **The pen display is receiving power.** If the tablet were not receiving power, you would not see a NO SIGNAL message.
+* **The backlight inside the display panel is working.** If the tablet's backlight were not working, this message would not be visible, or it would be incredibly difficult to read.
+* **The display panel itself is working.** If the tablet is showing anything, the display panel can render pixels. Other components inside the tablet may still have problems, including the USB ports, HDMI circuitry, or internal cabling. These components can cause the NO SIGNAL problem.
+
+### The pen still works
+
+People are often surprised when the pen still works with a "no signal" message. The pen display can still function as a screenless tablet. It can send pen data to the computer even when it cannot receive a video signal.
+
+## Fundamentals of connecting a pen display
 
 To troubleshoot a no-signal problem, understand how to connect a pen display correctly. This knowledge helps you identify, test, and solve connection problems.
 
@@ -48,11 +74,11 @@ There are three fundamental requirements for a pen display to work correctly whe
 * Second, the pen display must be able to send data to the computer. This data includes the pen's position, pressure, and tilt. If it cannot send this data, the pen will not work.
 * Third, the pen display must receive a video signal from the computer. If it does not receive a video signal, you will see the "no signal" message.
 
-To stress this point: if you see a "no signal" message, it relates only to the video signal. It does not relate to data or power.
+To stress this point: if you see a "no signal" message, it relates to the video signal, not pen data.
 
 Next, understand how cabling works. Some pen displays require three separate cables. Others require two cables or a three-in-one cable. Some displays support several options. Consult your pen display's documentation or customer support to determine the correct option.
 
-## <mark style="color:$danger;">WATCH THESE VIDEOS!!!</mark>
+### <mark style="color:$danger;">WATCH THESE VIDEOS!!!</mark>
 
 Now that you know the fundamentals, watch these videos. They show how pen displays connect to computers with different cable types. Watch them before continuing with this guide. They may solve your problem directly.
 
@@ -60,19 +86,7 @@ Now that you know the fundamentals, watch these videos. They show how pen displa
 
 {% embed url="https://youtu.be/eyHkd3kcOZk" %}
 
-## What you can tell from the NO SIGNAL message
-
-The "no signal" message indicates a problem with the video signal. Because you can see the message, it also rules out several other problems.
-
-* **The pen display is receiving enough power.** If the tablet were not receiving enough power, you would not see a NO SIGNAL message.
-* **The backlight inside the display panel is working.** If the tablet's backlight were not working, this message would not be visible, or it would be incredibly difficult to read.
-* **The display panel itself is working.** If the tablet is showing anything, the display panel can render pixels. Other components inside the tablet may still have problems, including the USB ports, HDMI circuitry, or internal cabling. These components can cause the NO SIGNAL problem.
-
-## The pen still works
-
-People are often surprised when the pen still works with a "no signal" message. The pen display can still function as a screenless tablet. It can send data to the computer but cannot receive a video signal.
-
-## A map of the problem space
+### A map of the problem space
 
 To guide your investigation, understand the overall problem space and where to direct your attention. This will also help you understand the topics introduced later in this guide.
 
@@ -86,22 +100,24 @@ Here is a list of problem areas, roughly in order from the computer to your tabl
 
 The problem might exist in any of these components. Troubleshoot each component to find the root cause.
 
-## Is this a new problem?
+### Is this a new problem?
 
 You might have bought a new pen display that has never worked — you have always seen this NO SIGNAL message. Or you may have used your pen display successfully before and suddenly started seeing a NO SIGNAL message.
 
 As a general thought, you might want to prioritize different investigations depending on your situation:
 
-* **If it NEVER worked**: prioritize wrong cabling, unsupported USB-C video, wrong port, incompatible adapter, missing power, bad cable, unsupported topology.
+* **If it NEVER worked**: prioritize wrong cabling, unsupported USB-C video, wrong port (on the computer or on the tablet), incompatible or one-way adapter, incomplete 3-in-1 connections, bad cable, or unsupported multi-monitor limits.
 * **If it WORKED BEFORE**: prioritize loose/failing cable, port/dock/adapter failure, OS/GPU update, display configuration change, sleep/wake state, resolution/refresh changes, or hardware failure.
 
-## Restart your computer
+## First troubleshooting steps
+
+### Restart your computer
 
 One of the simplest ways to diagnose or resolve a "no signal" problem is to restart your computer. This can force the computer to redetect displays, and your pen display might start showing a video signal. It may not always work, but it is worth trying. If it does not work after one or two restarts, do not repeat it.
 
-## Verify that the operating system detects the tablet's display
+### Verify that the operating system detects the tablet's display
 
-If you plug in a pen display, the computer should detect it as another monitor. In your operating system's **Display Settings**, you should see two displays. One should be your tablet's display.
+If you plug in a pen display, the computer should detect it as another monitor. In your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**), you should see two displays. One should be your tablet's display.
 
 This is the MOST IMPORTANT early investigation step. If the computer cannot detect the pen display's screen, it will never send a video signal.
 
@@ -109,17 +125,17 @@ If the computer does not see the display from the tablet, it will not send a vid
 
 Solve this problem before you move on to the rest of the guide below.
 
-| Windows 11                                                                     | macOS (Ventura)                             |
+| Windows 11                                                                     | macOS (Ventura and later)                   |
 | ------------------------------------------------------------------------------ | ------------------------------------------- |
 | <img src="../.gitbook/assets/tsg-no-signal-3.png" alt="" data-size="original"> | ![](../.gitbook/assets/tsg-no-signal-1.png) |
 
-## Simplify the connection options and environment
+### Simplify the connection options and environment
 
 * Temporarily:
   * Remove everything "in the middle" of the video connection. Try a direct connection from your computer to the video cable to the pen display. Remove docks, hubs, KVMs, HDMI switches, HDMI adapters, and extension cables.
   * Remove additional docks, dongles, adapters, and video capture devices. These devices can interfere with how your operating system sends a video signal.
 
-## Verify cable connections
+### Verify cable connections
 
 * The user manual for your tablet includes connection diagrams that show which cable goes where. Make sure your connections are set up as shown in the manual.
 * Key things to check:
@@ -127,39 +143,40 @@ Solve this problem before you move on to the rest of the guide below.
   * Are the cables seated properly in ports? Some might not be in all the way.
   * Check for dust, lint, or any other foreign objects in the port. They can prevent the connection from working.
 
-## Verify that the operating system is trying to use the display
+### Check the input source on the pen display
+
+Larger and higher-end pen displays (such as Wacom Cintiq Pro, Huion Kamvas Pro, XPPen Artist Pro, and Xencelabs models) have multiple video inputs—for example, HDMI, DisplayPort, and USB-C.
+
+If the pen display's on-screen menu (OSD) is set to the wrong input, or if automatic input switching gets stuck, it will show NO SIGNAL even when your cables are fine. Open the tablet's OSD menu and manually select the port you actually plugged into.
+
+### Verify that the operating system is trying to use the display
 
 Even if your computer detects the display on your drawing tablet, your operating system might not be configured to use it. The operating system will not send a video signal to a display it is configured to ignore.
 
-For example, in Windows, the display in your tablet might be configured to "show desktop only on Display \<X>". Change it to one of the other options that uses the tablet display.
+* **Windows:** Press **`Win + P`** and choose **Extend** or **Duplicate** (not "PC screen only"). In **Display Settings**, make sure the tablet is not set to "Disconnect this display" or "Show only on Display \<X>".
+* **GPU control panel (Windows):** If Windows still will not enable the screen, open **NVIDIA Control Panel** (under *Set up multiple displays*), the **NVIDIA App** (*System → Display*), or **AMD Software: Adrenalin Edition**, and verify that the pen display is checked/enabled there.
 
-## Verify that the cable for video can send a video signal to another display
+### Isolate the cable, computer port, and pen display
 
-This rules out the video cable itself as the problem. Connect the HDMI or USB-C cable to a normal monitor or another device that can show a video signal.
+These three quick swap tests pinpoint which component is at fault:
 
-## Verify that your computer can send a video signal to a known-good display device
+* **Test the video cable on another display:** Connect the HDMI or USB-C cable to a normal monitor or TV to rule out a bad cable.
+* **Test the computer port with a known-good display:** Disconnect your pen display and plug a working monitor or TV into that same port on your computer. (This is easiest with HDMI; fewer regular monitors support USB-C video.)
+* **Test the pen display with another HDMI source:** Connect your pen display to another PC, laptop, game console (such as an Xbox or Switch), or camera that outputs HDMI. If it shows an image there, the pen display's screen and HDMI input are working.
 
-If your pen display uses HDMI, disconnect it. Then connect another known-good display device, such as a monitor or TV, to the same HDMI port on your computer. If the known-good device works, the computer is sending a video signal over the cable you are using.
-
-If you are trying to send video over USB-C, you can try the same process. However, there are usually fewer display devices available that support getting a video signal via USB-C.
-
-## Verify that the pen display can receive an HDMI signal from another device
-
-Try connecting your pen display to another HDMI source. This can be another PC, a laptop, an Xbox, a camera, or anything else that sends a signal through HDMI.
-
-## Depower your pen display
+### Depower your pen display
 
 * Follow these steps in order. Do not skip any.
-  * Turn off the tablet using the **power button**
+  * Turn off the tablet using the **power button**.
   * Disconnect all cables from the tablet. Do not disconnect only the power cable.
   * Wait 30 seconds to several minutes.
   * Reattach all cables.
   * Turn on the tablet.
-* Variations to try
+* Variations to try:
   * Some people recommend disconnecting power, then holding the tablet's power button for a long time, such as 30 seconds, before reconnecting.
   * Some people recommend leaving the tablet disconnected for an extended period, such as 30 minutes, before reconnecting.
 
-## Explore HDMI connection options
+## HDMI connection options
 
 ### The HDMI cable goes to your computer
 
@@ -179,9 +196,14 @@ Sometimes motherboard HDMI ports cannot send a video signal because of missing i
 
 More here: [Motherboard HDMI vs GPU HDMI ports](../guides/connecting/connecting-pen-display/motherboard-vs-gpu-hdmi.md).
 
-### Try not using an HDMI adapter
+### HDMI adapters
 
-If your PC has a DisplayPort or DVI output, or a USB-C port that supports DisplayPort Alt Mode, you may need an adapter. More here: [Using HDMI adapters with pen displays](../guides/pen-displays/hdmi-adapters/).
+If your PC has a DisplayPort or DVI output, or a USB-C port that supports DisplayPort Alt Mode, you may need an adapter. Test without an adapter first if possible, because adapters are a frequent source of NO SIGNAL problems.
+
+* **Watch out for unidirectional (one-way) adapters:** Many DisplayPort-to-HDMI and USB-C-to-HDMI adapters only send video in one direction. Make sure the adapter is designed for your **computer's output port → the tablet's input port** (for example, DisplayPort source to HDMI display, not HDMI source to DisplayPort display).
+* **Avoid cheap USB-A to HDMI adapters:** Standard USB-A ports do not output native video. Adapters that add HDMI over USB-A rely on DisplayLink drivers and often cause lag, color issues, or NO SIGNAL problems with pen displays.
+
+More here: [Using HDMI adapters with pen displays](../guides/pen-displays/hdmi-adapters/).
 
 ### Avoid HDMI splitters
 
@@ -195,9 +217,11 @@ If you already have a working external monitor, try swapping its connection with
 
 ## USB-C connection options
 
-### General thoughts about USB-C
+### Verify you are using the right USB-C port on the pen display
 
-If you already have a working external monitor, try swapping its connection with your pen display. For example, if the monitor works through an HDMI port, connect the pen display to that port. Changing which ports you use can resolve the problem.
+Many modern pen displays (including Huion Kamvas, XPPen Artist Gen 2 / Pro Gen 2, and Wacom models) have **two USB-C ports** that are not interchangeable. Typically, one port is **full-featured** (video + data) and the other is **power-only** (or dedicated to the 3-in-1 cable).
+
+If you plug your video cable into the power-only port, the tablet may turn on and show NO SIGNAL. Check the icons next to the ports or your tablet's manual and try the other USB-C port.
 
 ### Verify you are using a USB-C cable that can carry a video signal
 
@@ -242,26 +266,21 @@ These are rare. If you have a GPU with a USB-C port, it can almost always send a
 
 ### Manufacturer versus third-party cables
 
-In theory, any USB-C cable that carries a video signal will work. However, start by testing the USB-C cable provided by the manufacturer.
+In theory, any USB-C cable that carries a video signal will work. However, start by testing the USB-C cable provided by the manufacturer. Some pen displays also have recessed USB-C ports that physically prevent thicker third-party cable housings from seating all the way. More here: [Recessed USB-C ports](../guides/connecting/recessed-usbc-ports.md).
 
-## Other connection options
-
-### HDMI adapters
-
-If your PC has a DisplayPort or DVI output, or a USB-C port that supports DisplayPort Alt Mode, you may need an adapter. More here: [Using HDMI adapters with pen displays](../guides/pen-displays/hdmi-adapters/).
+## Display limits, settings, and edge cases
 
 ### Test with your pen display as your only display
 
 * If your computer has other displays connected, disconnect them. Then connect **only** your pen display. Sometimes computers have problems when multiple displays are in use, so this can force the system to use the pen display.
 * If that works, start reconnecting the other displays until they are all plugged back in and working.
 
-### Maximum number of display outputs on your graphics card
+### Maximum number of display outputs (desktop GPUs and MacBooks)
 
-GPUs usually have multiple ports for sending a display signal. However, sometimes not all of them can be used at the same time.
+Your computer may have more physical video ports than active displays it can drive at once:
 
-Suppose your graphics card has four physical HDMI outputs. The card may support only three at the same time. If you use the fourth port, you may encounter a no-signal issue.
-
-Read the documentation for your graphics card to verify how many active outputs it supports.
+* **Desktop GPUs:** A graphics card with four physical video outputs may only support three active displays at the same time (or fewer when using high-resolution/high-refresh monitors). Check your GPU's documentation to verify how many active outputs it supports.
+* **Apple Silicon MacBooks:** Base **M1 and M2** MacBook Air and MacBook Pro models natively support only **one** external display (and base **M3** models support a second external display only with the laptop lid closed). If you already have an external monitor connected, plugging in a pen display will result in NO SIGNAL. Disconnect the other external monitor to test.
 
 ### Test mirror vs extend for your desktop
 
@@ -273,21 +292,17 @@ Read the documentation for your graphics card to verify how many active outputs 
 
 ### Test video resolution and refresh rates
 
-If your computer recognizes an attached display but you still get no signal, try changing the refresh rate for that display. Sometimes a misconfigured refresh rate causes the computer to stop sending a signal. For example, a Windows update can reset the refresh rate to an unsupported value. Changing it back to 60 Hz can make the display work again.
+If your computer recognizes an attached display but you still get no signal, try changing the resolution and refresh rate for that display. Sometimes a misconfigured refresh rate or unsupported resolution causes the computer to stop sending a signal—for example, a Windows update can reset the refresh rate to an unsupported value. Changing it back to 60 Hz can make the display work again.
 
-As a baseline, set your computer to use your pen display's native resolution and 60 Hz.
+1. As a baseline, set your computer to your pen display's **native resolution and 60 Hz**.
+2. If that still gives no signal, lower the resolution (even down to a low fallback resolution) and refresh rate separately to see if an image appears.
+3. If it works at lower settings, step back up to what the tablet supports.
 
-Then explore lowering the resolution and refresh rate separately.
+If it only works at lower settings, it often points to a cabling or adapter bandwidth issue. For example, an older HDMI cable may support 1920 × 1080 at 60 Hz but show no signal at 2560 × 1440 at 60 Hz. This is another reason to test with the cables provided by the manufacturer.
 
-If it works on a lower resolution/refresh rate setting, then try moving it back up to what the tablet supports.
+### macOS accessory permissions
 
-If it works at lower settings, it might indicate a cabling problem. For example, you might be using an older HDMI cable that does not support modern resolutions and refresh rates. An older cable may support 1920 × 1080 at 60 Hz but show no signal at 2560 × 1440 at 60 Hz. This is another reason to use the cables provided by the manufacturer. They should support your pen display's resolution and refresh rate.
-
-### Test video resolution
-
-If your computer recognizes an attached display but you still get no signal, try changing the resolution for that display.
-
-Start with a very low resolution, then work up to higher resolutions.
+On Apple Silicon Macs, macOS can prompt you to allow USB-C or Thunderbolt accessories to connect. If a prompt was accidentally dismissed or denied, check **System Settings → Privacy & Security → Allow accessories to connect** and try setting it to **Ask for New Accessories** or **Always**, then reconnect the tablet.
 
 ### Get the tablet to work with another computer, then reattach it to your computer
 
@@ -297,13 +312,7 @@ See this Reddit comment: [**r/huion - No signal - imac**](https://www.reddit.com
 
 The reason this process might work is unclear. Fully depowering the pen display may help. The connection to another computer may also change something inside the pen display. Try this if the problem continues.
 
-## Drivers and firmware
-
-### Tablet firmware updates
-
-Some monitors require firmware updates before they can correctly receive a display signal. For example, [this ASUS monitor required a firmware update](https://www.asus.com/lk/support/FAQ/1045839/) to receive video over USB-C.
-
-**Important:** Do not install firmware updates in the general hope that they will improve things. Consult your manufacturer or support team to verify whether they recommend a firmware update.
+## Drivers, firmware, and triggers
 
 ### Reinstalling drawing tablet drivers is not going to be helpful
 
@@ -315,7 +324,13 @@ Do not reinstall your tablet driver repeatedly. It will not help.
 
 Sometimes your computer randomly fails to detect a display or stops sending it a video signal. This can result from a GPU driver issue, so reinstalling or updating the driver might help. Some sources also recommend testing an older GPU driver version.
 
-## Possible triggers
+### Tablet firmware updates
+
+Some monitors require firmware updates before they can correctly receive a display signal. For example, [this ASUS monitor required a firmware update](https://www.asus.com/lk/support/FAQ/1045839/) to receive video over USB-C.
+
+**Important:** Do not install firmware updates in the general hope that they will improve things. Consult your manufacturer or support team to verify whether they recommend a firmware update.
+
+### Possible triggers
 
 One surprising aspect of the NO SIGNAL problem is that it can occur on a previously working system.
 
@@ -325,21 +340,40 @@ These events can trigger it:
 * An operating system update
 * Your computer was sleeping or hibernating
 
+## Contacting customer support
+
+If the steps above did not solve the issue—or if you want help before spending more time troubleshooting—reach out to your tablet manufacturer's support team. Including these details in your first message will save several rounds of back-and-forth:
+
+* Your exact **tablet model number** and **operating system** (Windows/macOS version).
+* **How it is connected** (3-in-1 cable, single USB-C, HDMI + USB, and any adapters/docks).
+* Whether it **never worked** or **worked previously** and stopped.
+* Whether the **pen still moves the cursor** on your main monitor.
+* Whether the tablet appears in **OS Display Settings** as a second monitor.
+* Results of any swap tests (for example, whether the tablet worked on another computer or HDMI source).
+
 ## Other resources
 
 ### Reddit threads
 
 * [**r/XPpen - Tips when there is "No Signal" and/or tablet is recognized as a keyboard and not as a display monitor for PC + additional stuff**](https://www.reddit.com/r/XPpen/comments/z2h51j/tips_when_there_is_no_signal_andor_tablet_is/) 2022-11-22
 
-### Misc
+### OS troubleshooting guides
 
-* [https://www.windowscentral.com/how-fix-your-second-monitor-not-being-detected-windows-10](https://www.windowscentral.com/how-fix-your-second-monitor-not-being-detected-windows-10)
-* [https://support.microsoft.com/en-us/windows/troubleshoot-external-monitor-connections-in-windows-10-5b46f4a4-9634-06bb-7622-f960facdfd49](https://support.microsoft.com/en-us/windows/troubleshoot-external-monitor-connections-in-windows-10-5b46f4a4-9634-06bb-7622-f960facdfd49)
+* [Microsoft Support - Troubleshoot external monitor connections in Windows](https://support.microsoft.com/en-us/windows/troubleshoot-external-monitor-connections-in-windows-10-5b46f4a4-9634-06bb-7622-f960facdfd49)
+* [Windows Central - How to fix a second monitor not being detected on Windows](https://www.windowscentral.com/how-fix-your-second-monitor-not-being-detected-windows-10)
 * [TheHowToGuy123 - How To Enable Motherboard HDMI Port for Multiple Monitors - Use Graphics Card & Integrated Graphics](https://youtu.be/_Ftk8jQhsqE) Jul 3, 2020
 
 ### Manufacturer guidance
 
 #### Huion
 
-* General: [https://support.huion.com/en/support/solutions/articles/44001154156-what-to-do-if-your-huion-pen-display-shows-a-black-screen-or-no-signal](https://support.huion.com/en/support/solutions/articles/44001154156-what-to-do-if-your-huion-pen-display-shows-a-black-screen-or-no-signal)
-* Huion support for Kamvas 13: [https://support.huion.com/en/support/solutions/articles/44001949665-how-to-fix-my-kamvas-13-no-signal-black-screen-problem-](https://support.huion.com/en/support/solutions/articles/44001949665-how-to-fix-my-kamvas-13-no-signal-black-screen-problem-)
+* [Huion Support - What to do if your Huion pen display shows a black screen or No Signal](https://support.huion.com/en/support/solutions/articles/44001154156-what-to-do-if-your-huion-pen-display-shows-a-black-screen-or-no-signal)
+* [Huion Support - How to fix Kamvas 13 No Signal / black screen problem](https://support.huion.com/en/support/solutions/articles/44001949665-how-to-fix-my-kamvas-13-no-signal-black-screen-problem-)
+
+#### Wacom
+
+* [Wacom Support - My Wacom Pen Display has no image on the screen. What do I do?](https://support.wacom.com/hc/en-us/articles/1500006336902-My-Wacom-Pen-Display-has-no-image-on-the-screen-What-do-I-do)
+
+#### XPPen
+
+* [XPPen FAQ - Connecting Artist 2nd Gen displays using a USB-C to USB-C cable (No Signal / Power Saving)](https://www.xp-pen.com/faq/how-do-i-connect-artist-10-2nd-artist-12-2nd-artist-13-2nd-artist-16-2nd-to-my-computer-using-usb-c-to-usb-c-cable.html)
