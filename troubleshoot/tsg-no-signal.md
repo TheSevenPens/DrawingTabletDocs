@@ -17,7 +17,7 @@ If you want to rule out the most common causes right away, check these first:
 1. **Check OS Display Settings:** Does your computer detect the pen display as a second monitor? On Windows, press `Win + P` and make sure it is set to **Extend** or **Duplicate** (not "PC screen only"). See [Verify that the operating system detects the tablet's display](#verify-that-the-operating-system-detects-the-tablets-display).
 2. **Desktop PC using HDMI?** Plug the HDMI cable into your **graphics card (GPU)**, not the motherboard—and never into another monitor. See [GPU HDMI vs motherboard HDMI](#gpu-hdmi-vs-motherboard-hdmi).
 3. **Using USB-C?** Make sure the computer port supports video (DP Alt Mode / Thunderbolt), the cable is a full-featured video cable, and it is plugged into the **video-capable USB-C port on the tablet** (not a power-only port). See [USB-C connection options](#usb-c-connection-options).
-4. **Remove anything in the middle:** Temporarily unplug docks, USB hubs, HDMI splitters, KVMs, and adapters, and test a direct connection. See [Simplify the connection options and environment](#simplify-the-connection-options-and-environment).
+4. **Remove anything in the middle:** Temporarily unplug docks, USB hubs, HDMI splitters, KVM (keyboard-video-mouse) switches, and adapters, and test a direct connection. See [Simplify the connection options and environment](#simplify-the-connection-options-and-environment).
 5. **Restart or depower:** Restart your computer once, or fully unplug and depower the pen display for a minute. See [Restart your computer](#restart-your-computer) and [Depower your pen display](#depower-your-pen-display).
 
 ## Understanding the NO SIGNAL message
@@ -100,16 +100,16 @@ Here is a list of problem areas, roughly in order from the computer to your tabl
 
 The problem might exist in any of these components. Troubleshoot each component to find the root cause.
 
+## First troubleshooting steps
+
 ### Is this a new problem?
 
 You might have bought a new pen display that has never worked — you have always seen this NO SIGNAL message. Or you may have used your pen display successfully before and suddenly started seeing a NO SIGNAL message.
 
 As a general thought, you might want to prioritize different investigations depending on your situation:
 
-* **If it NEVER worked**: prioritize wrong cabling, unsupported USB-C video, wrong port (on the computer or on the tablet), incompatible or one-way adapter, incomplete 3-in-1 connections, bad cable, or unsupported multi-monitor limits.
+* **If it NEVER worked**: prioritize wrong cabling, unsupported USB-C video, wrong port (on the computer or on the tablet), incompatible or one-way adapter, incomplete 3-in-1 connections, bad cable, or your computer already hitting its maximum number of screens.
 * **If it WORKED BEFORE**: prioritize loose/failing cable, port/dock/adapter failure, OS/GPU update, display configuration change, sleep/wake state, resolution/refresh changes, or hardware failure.
-
-## First troubleshooting steps
 
 ### Restart your computer
 
@@ -121,9 +121,7 @@ If you plug in a pen display, the computer should detect it as another monitor. 
 
 This is the MOST IMPORTANT early investigation step. If the computer cannot detect the pen display's screen, it will never send a video signal.
 
-If the computer does not see the display from the tablet, it will not send a video signal to it. Follow these troubleshooting steps: [TSG: Computer does not detect the display](tsg-display-detection.md)
-
-Solve this problem before you move on to the rest of the guide below.
+If the computer does not see the display from the tablet, try the OS and GPU detection steps in [TSG: Computer does not detect the display](tsg-display-detection.md) first. If it still isn't detected, continue with the cable and port checks below.
 
 | Windows 11                                                                     | macOS (Ventura and later)                   |
 | ------------------------------------------------------------------------------ | ------------------------------------------- |
@@ -132,7 +130,7 @@ Solve this problem before you move on to the rest of the guide below.
 ### Simplify the connection options and environment
 
 * Temporarily:
-  * Remove everything "in the middle" of the video connection. Try a direct connection from your computer to the video cable to the pen display. Remove docks, hubs, KVMs, HDMI switches, HDMI adapters, and extension cables.
+  * Remove everything "in the middle" of the video connection. Try a direct connection from your computer to the video cable to the pen display. Remove docks, hubs, KVM (keyboard-video-mouse) switches, HDMI switches, HDMI adapters, and extension cables.
   * Remove additional docks, dongles, adapters, and video capture devices. These devices can interfere with how your operating system sends a video signal.
 
 ### Verify cable connections
@@ -147,7 +145,7 @@ Solve this problem before you move on to the rest of the guide below.
 
 Larger and higher-end pen displays (such as Wacom Cintiq Pro, Huion Kamvas Pro, XPPen Artist Pro, and Xencelabs models) have multiple video inputs—for example, HDMI, DisplayPort, and USB-C.
 
-If the pen display's on-screen menu (OSD) is set to the wrong input, or if automatic input switching gets stuck, it will show NO SIGNAL even when your cables are fine. Open the tablet's OSD menu and manually select the port you actually plugged into.
+If the pen display's built-in on-screen display (OSD) menu (opened with the physical buttons on the tablet) is set to the wrong input, or if automatic input switching gets stuck, it will show NO SIGNAL even when your cables are fine. Open the tablet's OSD menu and manually select the port you actually plugged into.
 
 ### Verify that the operating system is trying to use the display
 
@@ -192,7 +190,7 @@ Your computer may have multiple HDMI ports. Try different ones.
 
 ### GPU HDMI vs motherboard HDMI
 
-If you have a desktop computer, you may have HDMI ports on the GPU or motherboard. Always try the GPU's HDMI ports first. Use the motherboard's HDMI ports only as a last resort.
+If you have a desktop computer, you may have HDMI ports on the GPU or motherboard. Always try the GPU's HDMI ports first. Use the motherboard's HDMI ports only as a last resort. (Also check for small black plastic dust caps covering unused GPU ports—they pull right off.)
 
 Sometimes motherboard HDMI ports cannot send a video signal because of missing internal hardware. They may also be disabled in the computer's BIOS and difficult to enable. Do not spend time troubleshooting motherboard HDMI problems early in your investigation.
 
@@ -253,13 +251,13 @@ The **Wacom One 2019 (DTC-133) is very sensitive to the orientation** of the 3-i
 
 USB-C ports on your computer may or may not support a video signal.
 
-You might see indicators next to a port that it can carry a display signal. These include a Thunderbolt symbol or labels such as "VIDEO," "DP ALT MODE," "DP," or "USB4."
+You might see indicators next to a port that it can carry a display signal. These include a **Thunderbolt** symbol (which has an arrow at the bottom—do not confuse it with a plain lightning bolt, which only means charging/power), or labels such as "VIDEO," "DP ALT MODE," "DP," or "USB4."
 
-If your computer has multiple USB-C ports, not all may support a video signal. It could be all, some, or none of them. Read your computer's documentation to be sure. Many USB-C ports support only power and data.
+If your computer has multiple USB-C ports, not all may support a video signal. It could be all, some, or none of them. Many working ports (like on MacBooks or mini PCs) have no label at all, so read your computer's documentation to be sure.
 
 ### USB-C ports on your computer's motherboard
 
-If you have a desktop PC and use a USB-C port on the motherboard I/O panel, the port may support video. To enable it, you may need to:
+Most desktop PCs do not support video over USB-C at all—switching to an HDMI / 3-in-1 cable is usually the easiest fix. If your desktop motherboard's I/O panel *does* have a Thunderbolt or video-capable USB-C port, it may still have no video signal until you route video from your GPU into it:
 
 * Connect a DisplayPort cable from your GPU to a DP IN port on the motherboard I/O panel.
 * Restart the computer.
