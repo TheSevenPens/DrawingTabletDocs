@@ -45,3 +45,8 @@ Sometimes not all these conditions are met on PCs with motherboard HDMI ports.
 ## Is using a motherboard HDMI safe?
 
 Yes. You aren't going to hurt your computer by trying to use motherboard HDMI, but you should know why it might not work.
+
+## Related
+
+* [Connecting with HDMI](connecting-pen-display-hdmi.md)
+* [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md)

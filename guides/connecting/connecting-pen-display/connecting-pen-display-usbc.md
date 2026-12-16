@@ -108,13 +108,13 @@ Check the user manual to be sure which port to use.
 
 You should be aware that recessed USB-C ports on your pen display typically mean that only the manufacturer-provided USB-C cables will fit them.
 
-More here: [Recessed USB-C ports](../recessed-usbc-ports.md)
+More here: [Recessed USB-C ports](../recessed-usbc-ports.md) and [TSG: USB-C cable does not fit into USB-C port](../../../troubleshoot/tsg-usbc-port-too-small.md).
 
 <div align="left"><figure><img src="../../../.gitbook/assets/recessed-usbc-port-1.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Computer USB-C ports
 
-Similar to the cable, you need a USB-C port on your computer described as **full-featured**, **Thunderbolt**, or **USB4**. Look for these clues next to the port:
+Similar to the cable, you need a USB-C port on your computer described as **full-featured**, **Thunderbolt**, or **USB4**. For photos of these symbols and detailed verification steps, see [USB-C DisplayPort alt mode](../../pen-displays/usbc-dp-alt-mode.md). Look for these clues next to the port:
 
 * **Thunderbolt symbol** (has an arrow at the bottom) — supports DP Alt Mode. Do not confuse this with a **plain lightning bolt** symbol, which only indicates power delivery and has nothing to do with Thunderbolt or video.
 * **DisplayPort (DP) symbol** — indicates DP Alt Mode support (and usually data and some power).

@@ -54,3 +54,4 @@ If your cable or port does not clearly indicate DP alt mode, you still have seve
 
 * You have to verify DP support for the USB-C port AND the USB-C cable. Just having one support DP alt mode is not enough.
 * DP alt mode has nothing to do with whether the port or cable can carry power or carry enough power. That is a separate issue.
+* Once you've confirmed DP alt mode support, see [Connecting a pen display with USB-C](../connecting/connecting-pen-display/connecting-pen-display-usbc.md) (or [USB-C to HDMI adapters](hdmi-adapters/usbc-to-hdmi-adapters.md) if your tablet uses HDMI).

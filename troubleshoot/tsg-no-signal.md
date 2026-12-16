@@ -34,7 +34,7 @@ One confusing aspect of the "no signal" message is that it does not specify the 
 
 ### Flashing colors as a NO SIGNAL message
 
-Most of the time, when a pen display does not receive a video signal, it shows a "no signal" message. However, some pen displays flash colors instead. The screen cycles continuously through red, green, and blue. There may be no other message. These flashing colors indicate that the pen display is not receiving a video signal.
+Most of the time, when a pen display does not receive a video signal, it shows a "no signal" message. However, some pen displays flash colors instead. The screen cycles continuously through red, green, and blue. There may be no other message. These flashing colors indicate that the pen display is not receiving a video signal. More here: [TSG: Pen display keeps flashing different colors every few seconds](tsg-pen-display-flashing-colors.md).
 
 <figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
 
@@ -162,7 +162,7 @@ These three quick swap tests pinpoint which component is at fault:
 
 * **Test the video cable on another display:** Connect the HDMI or USB-C cable to a normal monitor or TV to rule out a bad cable.
 * **Test the computer port with a known-good display:** Disconnect your pen display and plug a working monitor or TV into that same port on your computer. (This is easiest with HDMI; fewer regular monitors support USB-C video.)
-* **Test the pen display with another HDMI source:** Connect your pen display to another PC, laptop, game console (such as an Xbox or Switch), or camera that outputs HDMI. If it shows an image there, the pen display's screen and HDMI input are working.
+* **Test the pen display with another HDMI source:** Connect your pen display to another PC, laptop, game console (such as an Xbox or Switch), or camera that outputs HDMI. If it shows an image there, the pen display's screen and HDMI input are working. More here: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
 
 ### Depower your pen display
 
@@ -177,6 +177,8 @@ These three quick swap tests pinpoint which component is at fault:
   * Some people recommend leaving the tablet disconnected for an extended period, such as 30 minutes, before reconnecting.
 
 ## HDMI connection options
+
+For the full setup walkthrough (including 3-in-1 cables), see [Connecting with HDMI](../guides/connecting/connecting-pen-display/connecting-pen-display-hdmi.md).
 
 ### The HDMI cable goes to your computer
 
@@ -216,6 +218,8 @@ HDMI splitters can also be a bit "flaky" and can cause a NO SIGNAL problem. More
 If you already have a working external monitor, try swapping its connection with your pen display. For example, if the monitor works through an HDMI port, connect the pen display to that port. Changing which ports you use can resolve the problem.
 
 ## USB-C connection options
+
+For the full setup walkthrough (one-, two-, and three-cable options), see [Connecting a pen display with USB-C](../guides/connecting/connecting-pen-display/connecting-pen-display-usbc.md).
 
 ### Verify you are using the right USB-C port on the pen display
 
@@ -262,11 +266,11 @@ If you have a desktop PC and use a USB-C port on the motherboard I/O panel, the 
 
 ### USB-C ports on a GPU
 
-These are rare. If you have a GPU with a USB-C port, it can almost always send a video signal. However, it usually sends only a video signal. USB-C ports on a GPU typically do not support data or power.
+These are rare. If you have a GPU with a USB-C port, it can almost always send a video signal. However, it usually sends only a video signal. USB-C ports on a GPU typically do not support data or power. More here: [Connecting a pen display to a USB-C port on a GPU](../guides/connecting/connecting-pen-display/connecting-pen-display-gpu-usbc.md).
 
 ### Manufacturer versus third-party cables
 
-In theory, any USB-C cable that carries a video signal will work. However, start by testing the USB-C cable provided by the manufacturer. Some pen displays also have recessed USB-C ports that physically prevent thicker third-party cable housings from seating all the way. More here: [Recessed USB-C ports](../guides/connecting/recessed-usbc-ports.md).
+In theory, any USB-C cable that carries a video signal will work. However, start by testing the USB-C cable provided by the manufacturer. Some pen displays also have recessed USB-C ports that physically prevent thicker third-party cable housings from seating all the way. More here: [Recessed USB-C ports](../guides/connecting/recessed-usbc-ports.md), [TSG: USB-C cable does not fit into USB-C port](tsg-usbc-port-too-small.md), and [Using 3rd-party cables with your drawing tablet](../guides/connecting/3rd-party-cables-for-drawtab/).
 
 ## Display limits, settings, and edge cases
 

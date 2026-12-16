@@ -65,10 +65,10 @@ ALL THREE CABLES/CONNECTIONS MUST BE USED.
 If the power cable is not connected (or not getting enough power), you might see a variety of problems:
 
 * The pen display will not turn on (the screen is black and the power button may not light up).
-* The pen display screen turns on briefly (around half a second), then goes dark for a few seconds, repeating over and over.
+* The pen display screen turns on briefly (around half a second), then goes dark for a few seconds, repeating over and over. See [TSG: Pen display turns on and off constantly](../../../troubleshoot/tsg-pen-display-turns-on-and-off.md).
 * The pen display's screen shows something but cannot reach maximum brightness.
 
-**If the HDMI cable is not connected,** the screen will turn on, but you will see a NO SIGNAL message (possibly followed by a POWER SAVING message). You might also see the screen cycle between RED, GREEN, and BLUE. Remember that **POWER SAVING does not mean a power problem**—it means there is no video signal so the screen is turning off to save energy, and the pen may still work like a screenless tablet. The NO SIGNAL problem can occur for many reasons even when the cable is plugged in. For a detailed troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md).
+**If the HDMI cable is not connected,** the screen will turn on, but you will see a NO SIGNAL message (possibly followed by a POWER SAVING message). You might also see the screen cycle between RED, GREEN, and BLUE (see [TSG: Pen display keeps flashing different colors every few seconds](../../../troubleshoot/tsg-pen-display-flashing-colors.md)). Remember that **POWER SAVING does not mean a power problem**—it means there is no video signal so the screen is turning off to save energy, and the pen may still work like a screenless tablet. The NO SIGNAL problem can occur for many reasons even when the cable is plugged in. For a detailed troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](../../../troubleshoot/tsg-no-signal.md).
 
 <figure><img src="../../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
 
@@ -165,10 +165,10 @@ Keep these general rules in mind:
 
 Your adapter options, roughly best to worst:
 
-* **DisplayPort to HDMI (most reliable):** Works with full-size DisplayPort, Mini DisplayPort, and older Thunderbolt 1 / Thunderbolt 2 ports (which share the Mini DisplayPort shape).
-* **USB-C to HDMI:** Works well *only* if the computer's USB-C port supports **DisplayPort Alt Mode** (look for a DP symbol, a Thunderbolt symbol with an arrow at the bottom—not a plain lightning bolt, which means power—or USB4, or check your computer's manual). See [USB-C DisplayPort alt mode](../../pen-displays/usbc-dp-alt-mode.md).
-* **DVI to HDMI:** Older digital option. DVI has multiple physically different connector subtypes, so make sure the adapter matches your port.
-* **VGA to HDMI (last resort):** VGA is analog, so converting it to digital HDMI can reduce signal quality.
+* **[DisplayPort to HDMI](../../pen-displays/hdmi-adapters/dp-to-hdmi-adapters.md) (most reliable):** Works with full-size DisplayPort, Mini DisplayPort, and older Thunderbolt 1 / Thunderbolt 2 ports (which share the Mini DisplayPort shape).
+* **[USB-C to HDMI](../../pen-displays/hdmi-adapters/usbc-to-hdmi-adapters.md):** Works well *only* if the computer's USB-C port supports **DisplayPort Alt Mode** (look for a DP symbol, a Thunderbolt symbol with an arrow at the bottom—not a plain lightning bolt, which means power—or USB4, or check your computer's manual). See [USB-C DisplayPort alt mode](../../pen-displays/usbc-dp-alt-mode.md).
+* **[DVI to HDMI](../../pen-displays/hdmi-adapters/dvi-to-hdmi-adapters.md):** Older digital option. DVI has multiple physically different connector subtypes, so make sure the adapter matches your port.
+* **[VGA to HDMI](../../pen-displays/hdmi-adapters/vga-to-hdmi-adapters.md) (last resort):** VGA is analog, so converting it to digital HDMI can reduce signal quality.
 
 Full details on every adapter type: [Using HDMI adapters with pen displays](../../pen-displays/hdmi-adapters/).
 

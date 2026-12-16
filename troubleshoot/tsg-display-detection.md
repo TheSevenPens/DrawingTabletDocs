@@ -6,7 +6,7 @@
 * Most of the time, when you plug your tablet into your computer, this will work automatically.
 * Unfortunately, sometimes your computer can have difficulty.
 
-When you plug in your pen display, your computer should detect it as an additional display/monitor in Display Settings. If you don't see another monitor in Display Settings, then for whatever reason it does not think the display part of your pen display is attached.
+When you plug in your pen display, your computer should detect it as an additional display/monitor in Display Settings. If you don't see another monitor in Display Settings, then for whatever reason it does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide, see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
 
 <figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -95,7 +95,7 @@ For example, if you are using HDMI, try DisplayPort instead.
 
 See if the display can be detected by another computer or even any device that can send a display signal such as a DVD player or an XBOX.
 
-If this works, it tells you that the pen display and cables work correctly and the problem has something to do with your computer.
+If this works, it tells you that the pen display and cables work correctly and the problem has something to do with your computer. More here: [DIAG: Checking if a pen display shows an HDMI video signal from other devices](diag-hdmi-from-other-sources.md).
 
 ## Depowering the device
 
