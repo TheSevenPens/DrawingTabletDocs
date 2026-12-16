@@ -4,6 +4,8 @@
 
 If your pen display is showing flashing colors every few seconds, it ultimately means that it is not getting a video signal. This is a different visual effect from the "NO SIGNAL" problem. See: [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md)
 
+<figure><img src="../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
+
 ## Symptoms
 
 The screen cycles between a small set of colors. Usually the colors shown are RED, GREEN, BLUE, BLACK, and WHITE. Each color is shown for a few seconds before it switches to the next.

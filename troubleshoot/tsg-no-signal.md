@@ -22,6 +22,8 @@ One confusing aspect of the "no signal" message is that it does not specify the 
 
 Most of the time, when a pen display does not receive a video signal, it shows a "no signal" message. However, some pen displays flash colors instead. The screen cycles continuously through red, green, and blue. There may be no other message. These flashing colors indicate that the pen display is not receiving a video signal.
 
+<figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
+
 ## The POWER SAVING message
 
 Sometimes you will see a single message. Other times, you will also see "power saving" in the same box or in a separate message. The pen display usually shuts down a few seconds later.
