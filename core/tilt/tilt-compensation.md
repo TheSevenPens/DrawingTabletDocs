@@ -6,7 +6,7 @@ To correctly represent the pen's position, the tablet must perform tilt compensa
 
 One point to stress: tilt compensation is performed by the tablet, not the pen.
 
-Before you continue, read the section on [tilt](./). It is important that you understand **tilt altitude** and **tilt azimuth** before exploring tilt compensation in depth.
+Before you continue, read the section on [tilt](./). It is important that you understand **tilt elevation** and **tilt azimuth** before exploring tilt compensation in depth.
 
 ## Baseline: Perfect tilt compensation
 
