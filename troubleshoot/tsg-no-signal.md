@@ -340,7 +340,8 @@ When testing with **only** your pen display connected directly to your desktop G
 
 Your computer may have more physical video ports than active displays it can drive at once:
 
-* **Desktop GPUs:** A graphics card with four physical video outputs may only support three active displays at the same time (or fewer when using high-resolution/high-refresh monitors). Check your GPU's documentation to verify how many active outputs it supports.
+* **Desktop GPUs and high-refresh gaming monitors (DSC limit):** Many modern GPUs (including NVIDIA RTX 30/40/50 series) have **4 internal display outputs ("heads")**, which people assume means 4 monitors. However, a high-resolution, high-refresh monitor that uses **DSC (Display Stream Compression)** — such as a 4K 144Hz/240Hz or super-ultrawide gaming monitor — can silently use **2 internal heads** instead of 1. That means two high-refresh gaming monitors can use up all 4 internal outputs, leaving an open physical port on the GPU with NO SIGNAL when you plug in a pen display.
+  * **10-second test:** Temporarily drop your main gaming monitor(s) to **60 Hz**. If the pen display suddenly appears in Display Settings, DSC output limits were the cause. You can lower one monitor's refresh rate, disable DSC in that monitor's on-screen display (OSD), or plug a secondary non-drawing monitor into your motherboard's integrated graphics (if available).
 * **Apple Silicon MacBooks:** Base **M1 and M2** MacBook Air and MacBook Pro models natively support only **one** external display (and base **M3** models support a second external display only with the laptop lid closed). If you already have an external monitor connected, plugging in a pen display will result in NO SIGNAL. Disconnect the other external monitor to test.
 
 ### Gaming and creator laptops: check GPU / "Eco Mode" settings
