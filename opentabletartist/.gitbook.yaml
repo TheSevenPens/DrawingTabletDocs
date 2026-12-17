@@ -1,3 +1,9 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
 # Old page addresses, kept working after pages moved (OTA v0.87.0).
 redirects:
   use-ota/tablet/about-tab: use-ota/tablet/basics-tab.md
