@@ -719,4 +719,3 @@
   * [IPS display tech](tech/ips-display-tech.md)
 * [Misc](misc/README.md)
   * [History of drawing tablets](https://docs.sevenpens.com/drawtabhistory)
-  * [Deprecated pages](misc/deprecated/README.md)
