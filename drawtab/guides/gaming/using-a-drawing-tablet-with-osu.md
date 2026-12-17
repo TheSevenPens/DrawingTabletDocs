@@ -112,7 +112,18 @@ These well-known players illustrate a realistic range of competitive setups (not
 | **WhiteCat** | Wacom Intuos Pen & Touch Small (`CTH-480`) | 152 × 95 mm | **89.8 × 60.75 mm** | ~38% |
 | **Mathi** | Wacom One by Wacom Small (`CTL-472`) | 152 × 95 mm | **110 × 61.88 mm** | ~47% |
 
-Another detail that surprises creative users: artists almost always enable [Force Proportions](../customizing/force-proportions.md) so the tablet's aspect ratio matches a 16:9 (`1.78:1`) monitor and circles don't stretch into ovals. Many osu! players intentionally ignore aspect ratio and use squarer areas (for example, `1.28:1` for mrekk or `1.51:1` for the `CTL-472` median) so vertical movements require less wrist or finger extension.
+### Aspect ratios (most players don't use Force Proportions)
+
+Another detail that surprises creative users: artists almost always enable [Force Proportions](../customizing/force-proportions.md) so the tablet's aspect ratio matches a standard 16:9 (`1.78:1`) monitor and circles don't stretch into ovals.
+
+Looking at the aspect ratios (`width ÷ height`) of the **206 Wacom CTL-472 players** with recorded areas, most osu! players do the opposite:
+
+* **Only 28.6% (59 players)** sit within ±3% of **16:9 (`1.78:1`)**—the sharp spike on the right of the chart below.
+* **69.9% (144 players)** use an area **squarer than 16:9** (`< 1.72:1`), with a **median of `1.52:1`** and a broad cluster between `1.25:1` and `1.65:1`. (A squarer area makes horizontal movement faster relative to vertical movement, which many players prefer for wide jumps.)
+* **13.6% (28 players)** sit near **16:10 (`1.60:1`, ±3%)**, which is the `CTL-472`'s own native active area ratio.
+* Only **1.5% (3 players)** use an area wider than 16:9 (`> 1.83:1`), while a few players even use exact `1:1` squares or portrait ratios (`< 1.0:1`).
+
+<figure><img src="../../.gitbook/assets/using-a-drawing-tablet-with-osu-ctl472-aspect-ratio.png" alt="Histogram showing the distribution of active area aspect ratios (width divided by height) across 206 Wacom CTL-472 osu! players"><figcaption><p>Distribution of active area aspect ratios (width ÷ height) across 206 Wacom CTL-472 players (0.05-wide bins; median 1.52:1 vs. 16:9 at 1.78:1).</p></figcaption></figure>
 
 ## Picking a drawing tablet for osu!
 
