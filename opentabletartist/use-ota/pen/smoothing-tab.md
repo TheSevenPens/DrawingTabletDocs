@@ -1,5 +1,7 @@
 # pen smoothing tab
 
+<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption><p>pen page > smoothing tab</p></figcaption></figure>
+
 **Position smoothing** steadies a wobbly line. It is there to remove the small jitter some tablets have in the pen's position, not for artistic effects. The more you use, the further the line trails behind the pen.
 
 It is separate from pressure smoothing, which is on the [pressure tab](pressure-tab.md).
