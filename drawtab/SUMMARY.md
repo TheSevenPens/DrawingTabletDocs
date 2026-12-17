@@ -247,6 +247,7 @@
     * [Tablets that support touch](guides/touch/drawtabs-with-touch.md)
   * [Gaming](guides/gaming/README.md)
     * [Using a drawing tablet with osu!](guides/gaming/using-a-drawing-tablet-with-osu.md)
+    * [Analysis of drawing tablet usage with osu!](guides/gaming/osu-tablet-usage-analysis.md)
     * [Using a drawing tablet with Roblox](guides/gaming/using-a-drawing-tablet-with-roblox.md)
     * [Using a drawing tablet with FPS games](guides/gaming/using-a-drawing-tablet-with-fps-games.md)
   * [General](guides/general/README.md)

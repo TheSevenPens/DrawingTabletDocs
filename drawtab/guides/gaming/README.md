@@ -5,6 +5,7 @@ These guides cover the technical details of setting up and using a drawing table
 ## Guides
 
 * [Using a drawing tablet with osu!](using-a-drawing-tablet-with-osu.md)
+* [Analysis of drawing tablet usage with osu!](osu-tablet-usage-analysis.md)
 * [Using a drawing tablet with Roblox](using-a-drawing-tablet-with-roblox.md)
 * [Using a drawing tablet with FPS games](using-a-drawing-tablet-with-fps-games.md)
 
