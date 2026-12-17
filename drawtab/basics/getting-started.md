@@ -147,3 +147,7 @@ Perform this configuration: [Disable the press-and-hold ring in Windows](../guid
 * [Procreate](../catalog/apps/procreate.md) - This is the drawing app to get if you are drawing on an iPad.
 * [Infinite Painter](../catalog/apps/infinite-painter.md) - This is the closest equivalent to Procreate on Android devices.
 * **Other applications -** Look here for many more apps to explore: [Apps](../apps/)
+
+## Next steps
+
+Once your tablet is set up, read [Learning to use drawing tablets](learning-drawtabs.md). It covers getting comfortable with the tablet: adjusting to a pen tablet, posture, drawing smoother strokes, and common beginner problems.
