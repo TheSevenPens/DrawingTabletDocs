@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: History of drawing tablets
+  structure:
+    - type: space
+      key: drawtabhistory
+      title: History of drawing tablets
+      path: drawtabhistory
+      default: true
+      content:
+        directory: ./
