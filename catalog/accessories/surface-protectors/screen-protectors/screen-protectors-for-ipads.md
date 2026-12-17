@@ -1,6 +1,6 @@
 # Screen protectors for iPads
 
-* If you are looking for protection for other kinds of devices go here: [Surface protection](../../../../misc/surface-protectors-obsolete.md)
+* If you are looking for protection for other kinds of devices go here: [Screen protectors](README.md)
 * [Paperlike for iPads](paperlike-for-ipads.md)
 * Bellemond
 * Benks

@@ -25,5 +25,5 @@ There are ways to help protect the surface:
 * Maintain your pen nibs so that they don't develop a flat edge
 * Use a felt nib which is softer than a plastic nib.
 * Don't press down so hard on the tablet
-* Use [Surface protection](../../misc/surface-protectors-obsolete.md)
+* Use [Surface protectors](../../catalog/accessories/surface-protectors/surface-protectors/README.md)
 * When traveling with the tablet, put it inside something that prevents the surface from being scratched

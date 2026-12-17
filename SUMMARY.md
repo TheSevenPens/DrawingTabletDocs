@@ -729,4 +729,3 @@
     * [Appendix: References](misc/drawtab-history/appendix-references.md)
     * [KoalaPad](misc/drawtab-history/koalapad.md)
   * [Deprecated pages](misc/deprecated/README.md)
-  * [Surface protection \[OBSOLETE\]](misc/surface-protectors-obsolete.md)

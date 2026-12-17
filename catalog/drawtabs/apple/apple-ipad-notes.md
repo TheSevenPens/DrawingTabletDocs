@@ -63,7 +63,7 @@ There are two built-in glass textures for iPads: **Smooth glass** and **Nano Tex
 * **Smooth glass** - Almost all iPads have standard smooth glass. When using the Apple Pencil with the iPad, most people will find that the glass feels "slippery." Some people do not like this slipperiness and purchase a protective sheet to put over it that provides more texture for the pen.
 * **Nano Texture** - Starting in 2024, some Apple iPad models can be ordered with "Nano Texture." I don't have any direct experience with this texture.
 
-You can also change the texture with protective sheets for iPads. There are some options here: [Surface protection](../../../misc/surface-protectors-obsolete.md). Some of these sheets can help provide more texture and improve traction with the Apple Pencil.
+You can also change the texture with protective sheets for iPads. There are some options here: [Screen protectors for iPads](../../accessories/surface-protectors/screen-protectors/screen-protectors-for-ipads.md). Some of these sheets can help provide more texture and improve traction with the Apple Pencil.
 
 ## Diagonal wobble
 

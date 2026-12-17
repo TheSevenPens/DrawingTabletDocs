@@ -21,7 +21,7 @@ Be aware:&#x20;
 
 ## Replacing the film
 
-Manufacturers may sell replacement films for their tablets. If they do not, you can find third-party films that are pre-cut for your tablet. You can also cut some films to a specific size. See [Surface protection](../../misc/surface-protectors-obsolete.md) for more options.
+Manufacturers may sell replacement films for their tablets. If they do not, you can find third-party films that are pre-cut for your tablet. You can also cut some films to a specific size. See [Screen protectors](../../catalog/accessories/surface-protectors/screen-protectors/README.md) for more options.
 
 **How much anti-glare sparkle do you want?**
 
