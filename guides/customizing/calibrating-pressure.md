@@ -2,17 +2,19 @@
 
 ## Overview
 
-For other calibration types, see [Calibrating a drawing tablet](calibrating-color.md).
+For other calibration types, see [Calibrating a drawing tablet](calibrating-color.md). Use a pressure curve to tune a pen's pressure response in three ways:
 
-Use a pressure curve to tune a pen's pressure response in three ways.
+* reduce the maximum pressure (if needed)
+* bend the curve more or less (per your preference)
+* raise the IAF (if needed)
 
 These adjustments work independently. Some may be unnecessary for your needs.
 
-## Which pressure curve
+## Which pressure curve to edit
 
-You can use these techniques with any pressure curve, including driver and app curves. Use the driver curve, because these adjustments affect the pen's overall behavior.
+You can use these techniques with any pressure curve, including driver and app curves. To keep it simple - use the driver curve, because these adjustments affect the pen's overall behavior.
 
-## Tuning maximum physical pressure
+## Step 1 - Lower maximum physical pressure
 
 Some pens just require too much force to hit 100% pressure. The solution is to adjust the upper right of the pressure curve and move it slightly to the left. See: [Lowering maximum physical pressure](lowering-max-physical-pressure.md)
 
@@ -20,16 +22,16 @@ If the maximum pressure already works for you, then there is nothing to do.
 
 Raising the maximum physical pressure is NOT POSSIBLE.
 
-## Adjusting the pressure response
+## Step 2 - Tune the pressure response by bending the curve
 
-First, adjust the maximum physical pressure if needed.
+## Get ready
 
-Understand these concepts:
+First, understand these concepts below. You will need to be clear on them to understand the step 2:
 
 * **Reported pressure** — the pressure percentage shown by the driver.
 * **Perceptual pressure** — the pressure percentage your hand and brain perceive.
 
-### STEP 1: Synchronize maximum reported and perceptual pressure
+### STEP 2.1: Synchronize maximum reported and perceptual pressure
 
 In the pressure curve editor, press down until the pressure reaches nearly 100%. Aim for at least 95%.
 
@@ -37,9 +39,9 @@ In the pressure curve editor, press down until the pressure reaches nearly 100%.
 
 Ideally, close your eyes and press down. When you open them, the driver should show the maximum reported pressure.
 
-At this point your perceptual pressure and the reported pressure are in close agreement.
+At this point your perceptual pressure and the reported pressure are in close agreement - that means you know what 100% feels like to your hand.
 
-### STEP 2: Train your hand and brain to recognize perceptual 50% pressure
+### STEP 2.2: Train your hand and brain to recognize perceptual 50% pressure
 
 Press down until your brain perceives half the pressure from step 1.
 
@@ -47,7 +49,7 @@ Now check the pressure reported by the driver. It may not correspond to 50%. It 
 
 At this stage perceptual 50% clearly does not match the reported pressure. We will fix that in the next step.
 
-### STEP 3: Match perceptual 50% with reported 50%
+### STEP 2.3: Match perceptual 50% with reported 50%
 
 Keep pressing at your perceptual 50%. Then adjust the pressure curve incrementally. The driver should eventually report 50% for perceptual 50%.
 
@@ -57,11 +59,11 @@ Here is the curve for one of my pens.
 
 <figure><img src="../../.gitbook/assets/image (3).png" alt="" width="375"><figcaption></figcaption></figure>
 
-### Tweaking the curve
+### Step 2.4 Tweaking the curve
 
 Treat this curve as a good starting point. It is not necessarily the definitive answer. Experiment from there.
 
-## Raising the IAF
+## Step 3 Raising the IAF
 
 Sometimes, a low IAF causes problems:
 
