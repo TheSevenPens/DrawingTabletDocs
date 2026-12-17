@@ -4,6 +4,12 @@ The mapping tab controls the active area of the drawing tablet who is mapped to 
 
 <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption><p>tablet page > mapping tab</p></figcaption></figure>
 
+## A new tablet
+
+When you plug in a tablet OTA has no settings for, OTA maps it to your main display, with its proportions kept. This also happens when you forget a tablet and plug it in again.
+
+If you have a pen display, pick its own screen here. OTA can't tell a pen display from other tablets yet.
+
 ## Choosing a display
 
 On the left a small mini map of your displays and tablet shows you your displays - with their corresponding display numbers and then below this displays you see a small version of your tablet's active area.

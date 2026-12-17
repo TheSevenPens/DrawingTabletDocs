@@ -1,6 +1,6 @@
 # Daemon tab
 
-<figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption><p>advanced page > daemon tab</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption><p>driver page > daemon tab</p></figcaption></figure>
 
 The daemon is the OpenTabletDriver program that actually drives your tablet. This tab shows its state and lets you start, stop or restart it.
 

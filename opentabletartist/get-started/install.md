@@ -24,7 +24,7 @@ If Windows says "You must install .NET to run this application" instead of openi
 
 ## Step 3 Follow OTA's guidance
 
-Check the **health** tab. If anything is listed, follow its directions. OTA will:
+Check the **health** page. If anything is listed, follow its directions. OTA will:
 
 * Detect conflicting tablet drivers and guide you through removing them.
 * Help you install the **VMulti** driver, which is required for pressure sensitivity and tilt.
@@ -33,6 +33,12 @@ Check the **health** tab. If anything is listed, follow its directions. OTA will
 ## Step 4 Configure your drawing apps
 
 Make sure your drawing apps use **Windows Ink**, not **Wintab**.
+
+## Step 5 Check which display your tablet uses
+
+OTA maps a new tablet to your main display, with its proportions kept, so you can start drawing. To use another display, pick it on the [Mapping tab](../use-ota/tablet/mapping-tab.md).
+
+**If you have a pen display, pick its own screen there.** OTA can't tell a pen display from other tablets yet.
 
 ## Stopping OTA or the OTD daemon
 

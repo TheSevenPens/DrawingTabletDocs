@@ -6,13 +6,13 @@ On this page, you can control whether apps receive the pen's tilt and its rotati
 
 ## Tilt
 
-Choose whether tilt is enabled or disabled. This choice is greyed out if the pen is set to press like a mouse on the [basics tab](basics-tab.md), because apps don't receive tilt then.
+Choose whether tilt is enabled or disabled. This choice is greyed out if the pen is set to press like a mouse on the Tablet page's [Basics tab](../tablet/basics-tab.md), because apps don't receive tilt then.
 
 ## Rotation
 
 Rotation is how far you've turned the pen around its own length. Only some pens report it, such as the Wacom Art Pen.
 
-Choose whether rotation is enabled or disabled. This choice only works when the output mode is Windows Pen Pointer. With any other output mode it is greyed out, and a note under it tells you which output mode is set. You can change the output mode under **output** on the Tablet page's [About tab](../tablet/about-tab.md).
+Choose whether rotation is enabled or disabled. This choice only works when the output mode is Windows Pen Pointer. With any other output mode it is greyed out, and a note under it tells you which output mode is set. You can change the output mode under **pen output** on the Tablet page's [Basics tab](../tablet/basics-tab.md).
 
 ## What the pen is doing
 

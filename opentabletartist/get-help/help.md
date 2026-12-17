@@ -19,5 +19,5 @@ A post with these answered usually gets sorted in one reply:
 - **Your OTA version** — on the **Home** page, in the paragraph that begins "OpenTabletArtist is an alternative".
 - **Your tablet** — the model as it appears in the tablet switcher, and whether OTA shows it as connected.
 - **What you expected, and what happened instead.** If it's about how the pen feels, say which app you were drawing in.
-- **Whether the daemon is connected** — the bar at the bottom of the window tells you, and **Advanced → Daemon** has the details.
+- **Whether the daemon is connected** — the bar at the bottom of the window tells you, and **Driver → Daemon** has the details.
 - **A screenshot**, if anything looks wrong on screen.
