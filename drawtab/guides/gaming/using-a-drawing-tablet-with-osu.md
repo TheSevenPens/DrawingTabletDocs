@@ -14,6 +14,7 @@ osu! players overwhelmingly use screenless **pen tablets** rather than pen displ
 
 * Players use tablets of various sizes: Small, Medium, and Large. Small is the most popular based on the videos I've seen.
 * Players often customize the active area to be surprisingly small - **much smaller** than even the default active area. In the video above, notice how the player moved the pen only in a tiny region of that tablet.
+* For actual median dimensions by tablet model and examples from top players, see [Examples of real osu! active areas](#examples-of-real-osu-active-areas) below.
 
 ## Drivers
 
@@ -58,6 +59,39 @@ Players do **advanced customization** through OpenTabletDriver plug-ins. Common 
 * Rotated tablet areas
 * Circular/elliptical tablet areas
 * Live active area randomization
+
+## Examples of real osu! active areas
+
+To give a concrete sense of how small osu! active areas really are, the data below comes from [osuconfigs.com](https://osuconfigs.com/tablets), which tracks sourced tablet setups across hundreds of osu! players.
+
+{% hint style="info" %}
+**Data collected: December 2026.** osu! players frequently tweak their tablet areas or switch models, so individual player settings and community medians may change over time. Check [osuconfigs.com](https://osuconfigs.com/tablets) for the latest figures.
+{% endhint %}
+
+### Typical (median) active areas by tablet model
+
+| Tablet model | Full active area | Recorded areas | Median osu! area | % of full active area |
+| --- | --- | --- | --- | --- |
+| **Wacom One by Wacom Small (`CTL-472`)** | 152 × 95 mm (6.0 × 3.7 in) | 204 players | **69 × 45.6 mm** (2.7 × 1.8 in) | ~22% |
+| **Wacom One by Wacom Medium (`CTL-672`)** | 216 × 135 mm (8.5 × 5.3 in) | 43 players | **83 × 51.1 mm** (3.3 × 2.0 in) | ~15% |
+| **Wacom Intuos Pro Small 2025 (`PTK-470`)** | 187 × 105 mm (7.4 × 4.1 in) | 22 players | **66.3 × 45.4 mm** (2.6 × 1.8 in) | ~15% |
+| **Wacom Intuos Pen & Touch Small (`CTH-480`)** | 152 × 95 mm (6.0 × 3.7 in) | — | **85 × 53.1 mm** (3.3 × 2.1 in) | ~31% |
+
+For comparison, a standard credit card is **85.6 × 54 mm**. The median `CTL-472` player uses an active area **smaller than a credit card**, covering barely one-fifth of a tablet that creative users already consider "Small."
+
+### Examples from top players
+
+These well-known players illustrate a realistic range of competitive setups (not extreme outliers):
+
+| Player | Tablet model | Full active area | Player's osu! area | % of full active area |
+| --- | --- | --- | --- | --- |
+| **mrekk** | Wacom Intuos Pro Small 2025 (`PTK-470`) | 187 × 105 mm | **58 × 45.24 mm** | ~13% |
+| **lifeline** | Wacom One by Wacom Small (`CTL-472`) | 152 × 95 mm | **67 × 50.8 mm** | ~24% |
+| **chocomint** (Cookiezi) | Wacom Intuos Pen Small (`CTL-480`) | 152 × 95 mm | **74.5 × 62.5 mm** | ~32% |
+| **WhiteCat** | Wacom Intuos Pen & Touch Small (`CTH-480`) | 152 × 95 mm | **89.8 × 60.75 mm** | ~38% |
+| **Mathi** | Wacom One by Wacom Small (`CTL-472`) | 152 × 95 mm | **110 × 61.88 mm** | ~47% |
+
+Another detail that surprises creative users: artists almost always enable [Force Proportions](../customizing/force-proportions.md) so the tablet's aspect ratio matches a 16:9 (`1.78:1`) monitor and circles don't stretch into ovals. Many osu! players intentionally ignore aspect ratio and use squarer areas (for example, `1.28:1` for mrekk or `1.51:1` for the `CTL-472` median) so vertical movements require less wrist or finger extension.
 
 ## Picking a drawing tablet for osu!
 
