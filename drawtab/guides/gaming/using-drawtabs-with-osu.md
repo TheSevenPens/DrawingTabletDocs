@@ -14,7 +14,7 @@ osu! players overwhelmingly use screenless **pen tablets** rather than pen displ
 
 * Players use tablets of various sizes: Small, Medium, and Large. Small is the most popular based on the videos I've seen.
 * Players often customize the active area to be surprisingly small - **much smaller** than even the default active area. In the video above, notice how the player moved the pen only in a tiny region of that tablet.
-* For real-world data on the most popular tablets, active area sizes, top-player examples, and aspect ratios, see [Analysis of drawing tablet usage with osu!](osu-tablet-usage-analysis.md).
+* For real-world data on the most popular tablets, active area sizes, top-player examples, and aspect ratios, see [Analysis of drawing tablet usage with osu!](osu-drawtab-usage-analysis.md).
 
 ## Drivers
 
@@ -66,5 +66,5 @@ More here: [osu! recommendations](../../recs/scenario-recs/osu-recs.md)
 
 ## Related
 
-* [Analysis of drawing tablet usage with osu!](osu-tablet-usage-analysis.md)
+* [Analysis of drawing tablet usage with osu!](osu-drawtab-usage-analysis.md)
 * [Gaming with a drawing tablet](../../basics/scenarios/gaming.md)

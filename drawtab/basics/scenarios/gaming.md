@@ -14,13 +14,13 @@ For technical setup details and common gotchas when gaming with a tablet, see th
 
 [**Example of someone playing osu! with a tablet**](https://youtu.be/j3wIf_kWmPM) - this video is relatively well known in the osu! community.
 
-More here: [Using a drawing tablet with osu!](../../guides/gaming/using-a-drawing-tablet-with-osu.md)
+More here: [Using a drawing tablet with osu!](../../guides/gaming/using-drawtabs-with-osu.md)
 
 ## Roblox (drawing games)
 
 A surprisingly large number of people try to use drawing tablets with **Roblox**—not for typical 3D action games, but for popular social drawing games inside Roblox such as **Free Draw**, **Spray Paint**, **Speed Draw**, **Draw Me**, **Drawspace**, and **Starving Artists**.
 
-However, many people struggle to get drawing tablets working well with Roblox on Windows, and it is often not very easy to set up cleanly. More here: [Using a drawing tablet with Roblox](../../guides/gaming/using-a-drawing-tablet-with-roblox.md)
+However, many people struggle to get drawing tablets working well with Roblox on Windows, and it is often not very easy to set up cleanly. More here: [Using a drawing tablet with Roblox](../../guides/gaming/using-drawtabs-with-roblox.md)
 
 ## FPS games
 
@@ -28,7 +28,7 @@ Players using drawing tablets for FPS games is less common than for rhythm games
 
 * Example: [video](https://youtu.be/9yVK859vZRs)
 
-More here: [Using a drawing tablet with FPS games](../../guides/gaming/using-a-drawing-tablet-with-fps-games.md)
+More here: [Using a drawing tablet with FPS games](../../guides/gaming/using-drawtabs-with-fps-games.md)
 
 ## Other games
 

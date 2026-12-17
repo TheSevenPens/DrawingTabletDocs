@@ -32,11 +32,11 @@ Out of the **646 players** with a tablet on record, just six models account for 
 
 For comparison, a standard credit card is **85.6 × 54 mm**. The median `CTL-472` player uses an active area **smaller than a credit card**, covering barely one-fifth of a tablet that creative users already consider "Small."
 
-<figure><img src="../../.gitbook/assets/using-a-drawing-tablet-with-osu-ctl472-median-area.png" alt="Wacom CTL-472 full active area (152 x 95 mm) compared to the median osu! active area (68 x 45 mm, 21.2%) drawn to scale"><figcaption><p>Wacom CTL-472 full active area (152 × 95 mm) vs. the median osu! active area (68 × 45 mm, 21.2%), drawn to scale.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-ctl472-median-area.png" alt="Wacom CTL-472 full active area (152 x 95 mm) compared to the median osu! active area (68 x 45 mm, 21.2%) drawn to scale"><figcaption><p>Wacom CTL-472 full active area (152 × 95 mm) vs. the median osu! active area (68 × 45 mm, 21.2%), drawn to scale.</p></figcaption></figure>
 
 Looking at the distribution across all **206 `CTL-472` players** with a recorded active area, **65.0%** (134 players) use 25% or less of the tablet, **95.6%** (197 players) use 50% or less, and only **3 players (1.5%)** use the full 100% area:
 
-<figure><img src="../../.gitbook/assets/using-a-drawing-tablet-with-osu-ctl472-histogram.png" alt="Histogram in 1% bins showing active area as a percentage of the full Wacom CTL-472 active area across 206 osu! players"><figcaption><p>Distribution of active area (% of full 152 × 95 mm tablet) across 206 Wacom CTL-472 players (1% bins; median 22.1%).</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-ctl472-histogram.png" alt="Histogram in 1% bins showing active area as a percentage of the full Wacom CTL-472 active area across 206 osu! players"><figcaption><p>Distribution of active area (% of full 152 × 95 mm tablet) across 206 Wacom CTL-472 players (1% bins; median 22.1%).</p></figcaption></figure>
 
 ## Examples from top players
 
@@ -61,10 +61,10 @@ Looking at the aspect ratios (`width ÷ height`) of the **206 Wacom CTL-472 play
 * **13.6% (28 players)** sit near **16:10 (`1.60:1`, ±3%)**, which is the `CTL-472`'s own native active area ratio.
 * Only **1.5% (3 players)** use an area wider than 16:9 (`> 1.83:1`), while a few players even use exact `1:1` squares or portrait ratios (`< 1.0:1`).
 
-<figure><img src="../../.gitbook/assets/using-a-drawing-tablet-with-osu-ctl472-aspect-ratio.png" alt="Histogram showing the distribution of active area aspect ratios (width divided by height) across 206 Wacom CTL-472 osu! players"><figcaption><p>Distribution of active area aspect ratios (width ÷ height) across 206 Wacom CTL-472 players (0.05-wide bins; median 1.52:1 vs. 16:9 at 1.78:1).</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-ctl472-aspect-ratio.png" alt="Histogram showing the distribution of active area aspect ratios (width divided by height) across 206 Wacom CTL-472 osu! players"><figcaption><p>Distribution of active area aspect ratios (width ÷ height) across 206 Wacom CTL-472 players (0.05-wide bins; median 1.52:1 vs. 16:9 at 1.78:1).</p></figcaption></figure>
 
 ## Related
 
-* [Using a drawing tablet with osu!](using-a-drawing-tablet-with-osu.md)
+* [Using a drawing tablet with osu!](using-drawtabs-with-osu.md)
 * [osu! recommendations](../../recs/scenario-recs/osu-recs.md)
 * [Gaming with a drawing tablet](../../basics/scenarios/gaming.md)
