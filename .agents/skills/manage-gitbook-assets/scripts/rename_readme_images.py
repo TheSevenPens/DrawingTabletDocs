@@ -8,7 +8,7 @@ import urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import assetrefs
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parents[4] / "drawtab"  # the Drawing tablets site's folder
 ASSETS_DIR = REPO_ROOT / ".gitbook" / "assets"
 
 # Dry run unless --apply is passed, matching the other scripts.
