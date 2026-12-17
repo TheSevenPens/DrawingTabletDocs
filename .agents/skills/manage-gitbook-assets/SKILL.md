@@ -5,7 +5,7 @@ description: Renames generically-named markdown images based on the referring do
 
 # Manage Gitbook Assets
 
-This skill contains tools to automatically organize, rename, and clean up images in the `.gitbook/assets` directory of this repository.
+This skill contains tools to automatically organize, rename, and clean up images in the `drawtab/.gitbook/assets` directory of this repository.
 
 ## Capabilities
 

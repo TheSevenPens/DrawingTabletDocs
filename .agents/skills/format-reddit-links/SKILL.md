@@ -17,7 +17,7 @@ becomes
 * [**r/wacom - Photoshop 2022 slider delay**](https://www.reddit.com/r/wacom/comments/sm7e3z/photoshop_2022_slider_delay/) 2022-02-06
 ```
 
-The canonical hand-written examples of this format live in `guides/touch/README.md`.
+The canonical hand-written examples of this format live in `drawtab/guides/touch/README.md`.
 
 ## The format
 

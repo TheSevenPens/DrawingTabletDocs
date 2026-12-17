@@ -72,7 +72,8 @@ def collect(tablets, types, page=''):
 
     Skips DEAD links and links to this same page on the published docs site.
     """
-    own = DOCS_SITE + page.replace('\\', '/').removesuffix('.md') if page else None
+    rel = page.replace('\\', '/').removeprefix('./').removeprefix('drawtab/')  # pages live in drawtab/
+    own = DOCS_SITE + rel.removesuffix('.md') if page else None
     out = {}
     for t in tablets:
         for link in t['Model'].get('Links', []):

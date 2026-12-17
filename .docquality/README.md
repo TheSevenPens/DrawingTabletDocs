@@ -22,12 +22,11 @@ everything under `.agents/`.
 
 ### Regenerating after adding docs
 
-Append new files without disturbing existing rows:
+Paths in the log are relative to `drawtab/`, the Drawing tablets site's folder. Append new files without disturbing existing rows (run from the repo root):
 
 ```bash
 comm -13 <(cut -f1 .docquality/doc-review-log.tsv | tail -n +2 | sort) \
-         <(find . -name '*.md' -not -path './.git/*' -not -path './.agents/*' \
-              -not -path './.docquality/*' -not -name 'SUMMARY.md' \
+         <(cd drawtab && find . -name '*.md' -not -name 'SUMMARY.md' \
             | sed 's|^\./||' | sort) \
   | awk -F/ '{sec = (NF>1 ? $1 : "(root)"); print $0 "\t" sec "\t0\t\t\t"}' \
   >> .docquality/doc-review-log.tsv

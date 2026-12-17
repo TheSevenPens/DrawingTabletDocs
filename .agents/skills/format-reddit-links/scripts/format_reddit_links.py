@@ -175,7 +175,7 @@ def main():
     apply_mode = "--apply" in args
     posts = load_cache()
 
-    os.chdir(os.path.join(HERE, "..", "..", "..", ".."))  # repo root
+    os.chdir(os.path.join(HERE, "..", "..", "..", "..", "drawtab"))  # the docs folder
 
     edits_by_file, skipped, missing = plan(posts)
     n_edits = sum(len(e) for _, e in edits_by_file.values())

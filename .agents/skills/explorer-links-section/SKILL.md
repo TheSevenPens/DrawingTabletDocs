@@ -14,7 +14,7 @@ The notes page holds usage notes: the author's own comments about specs (opinion
 From the repo root:
 
 ```bash
-python .agents/skills/explorer-links-section/scripts/links_section.py catalog/drawtabs/wacom/wacom-intuos-pro-2017/wacom-pthx60-notes.md wacom.tablet.pth460 wacom.tablet.pth660 wacom.tablet.pth860 --write
+python .agents/skills/explorer-links-section/scripts/links_section.py drawtab/catalog/drawtabs/wacom/wacom-intuos-pro-2017/wacom-pthx60-notes.md wacom.tablet.pth460 wacom.tablet.pth660 wacom.tablet.pth860 --write
 ```
 
 - Pass the page, then the Explorer entity IDs of the models the page covers, in order.
