@@ -1,6 +1,6 @@
 # Health page
 
-The **health** tab in the top bar lists anything that isn't set up the way it should be. When there is something to report, a number on the tab says how many findings there are, and its colour and icon show how serious the worst one is. When there is nothing, the tab is just the word.
+The **health** page, in the corner of the window, lists anything that isn't set up the way it should be. When there is something to report, a number beside its name says how many findings there are, and its colour and icon show how serious the worst one is. When there is nothing, there is just the word.
 
 <figure><img src="../.gitbook/assets/image (25).png" alt=""><figcaption><p>health page</p></figcaption></figure>
 

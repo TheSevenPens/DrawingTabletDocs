@@ -3,7 +3,7 @@
 ## "Not connected to daemon" on the Health page
 
 1. Click **Fix** on the "Not connected to daemon" card — it starts the daemon that comes with OTA and connects, morphing into a "Connecting to daemon…" state while it works.
-2. If that doesn't resolve it, click **Open daemon page** (Advanced → Daemon) for the full controls. Choose **Start the daemon** if it isn't running. If it is running, choose **...** at the top right, then **Reconnect**.
+2. If that doesn't resolve it, click **Open daemon page** (Driver → Daemon) for the full controls. Choose **Start the daemon** if it isn't running. If it is running, choose **...** at the top right, then **Reconnect**.
 3. The daemon auto-starts on app launch — if it didn't, check whether another OTD instance is already running.
 
 If the daemon page reports that **OpenTabletDriver.Daemon.exe wasn't found**, the daemon exe is missing from your install. The app checks for it before every connection attempt and says so plainly instead of silently timing out. Re-extract the release zip completely — the **`Daemon/`** subfolder must sit next to `OpenTabletArtist.exe`.
@@ -12,7 +12,7 @@ If the daemon page reports that **OpenTabletDriver.Daemon.exe wasn't found**, th
 
 OTA works with the OpenTabletDriver release it ships with, and it won't connect to a daemon from a different release. The message names the version that is running and the one OTA needs. A daemon is usually already running because OpenTabletDriver was started separately.
 
-Stop that daemon, then start the one that comes with OTA. OTA never stops another program without asking first. See the [Daemon tab](../use-ota/advanced/daemon-tab.md).
+Stop that daemon, then start the one that comes with OTA. OTA never stops another program without asking first. See the [Daemon tab](../use-ota/driver/daemon-tab.md).
 
 ## "OpenTabletDriver needs the .NET 10 runtime"
 
@@ -22,13 +22,13 @@ OTA and the OpenTabletDriver daemon that comes with it both need the **.NET 10 r
 
 **If OTA opens but can't connect**, the daemon quits as soon as it starts without .NET 10:
 
-1. Open **Advanced → Daemon**.
+1. Open **Driver → Daemon**.
 2. Choose **Get .NET 10 from Microsoft**. It opens Microsoft's download page for your PC in your browser.
 3. Run the installer, then come back to OTA and choose **Check again**.
 
 ## "No Tablet Detected" even though my tablet is plugged in
 
-1. Make sure the daemon is running (Advanced → Daemon).
+1. Make sure the daemon is running (Driver → Daemon).
 2. Wait a few seconds — the app reconciles with the daemon every 30 seconds (and immediately on connect).
 3. If it still doesn't appear, unplug the tablet and plug it in again.
 
@@ -50,7 +50,7 @@ OpenTabletArtist keeps a small diagnostics log of its own at:
 
 It records the background problems the app would otherwise handle quietly — daemon connection failures and retries, settings / preset / tablet-config read or save problems, plugin-repository lookups, and per-app profile switches that didn't apply. It only writes when something actually goes wrong, so a healthy run leaves little or nothing. If something isn't behaving and the reason isn't obvious, this file is the first place to look and the most useful thing to attach to a bug report.
 
-*(This is separate from **Advanced → Console**, which streams the OpenTabletDriver **daemon's** log live.)*
+*(This is separate from **Driver → Console**, which streams the OpenTabletDriver **daemon's** log live.)*
 
 ## "Your settings couldn't be read" on the Health page
 

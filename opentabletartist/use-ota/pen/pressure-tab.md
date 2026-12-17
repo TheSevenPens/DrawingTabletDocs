@@ -12,15 +12,15 @@ Curve amount
 
 You can control how much the curve bends. This is also called the softness, by directly moving the orange dot on the curve graph or by changing the softness slider.
 
-This is also called the softness, by directly moving the orange dot on the curve graph or by changing the softness slider. You can get the driver to ignore the lower end of pressure by setting the dead zone.
+You can get the driver to ignore the lower end of pressure by setting the dead zone.
 
 The deadzone
 
-You can do that by directly moving the dead zone slider or by dragging the red dot on the pressure curve graph. This is very useful if you have a pen that draws even while it's hovering. And also for some artistic cases, you might like to increase the dead zone to prevent certain weird artifacts when you're drawing at low pressure.
+You can do that by directly moving the dead zone slider or by dragging the pink dot on the pressure curve graph. This is very useful if you have a pen that draws even while it's hovering. And also for some artistic cases, you might like to increase the dead zone to prevent certain weird artifacts when you're drawing at low pressure.
 
 Pressure smoothing
 
-The pressure smoothing slider adds a little bit of EMA smoothing to the pressure. It's completely unrelated to the pressure curve. This will be especially useful when you have very sensitive EMR pens that might have slightly erratic pressure when you're getting very close to the initial activation force.
+The pressure smoothing slider adds a little bit of EMA smoothing to the pressure. It's completely unrelated to the pressure curve. This will be especially useful when you have very sensitive EMR pens that might have slightly erratic pressure when you're getting very close to the initial activation force. Smoothing the pen's position is on the [smoothing tab](smoothing-tab.md).
 
 What actually is happening to the pressure
 
@@ -29,7 +29,3 @@ To help you understand how pressure is working, this page allows you to see the 
 Testing out the pressure
 
 And then on the right, you can draw in two boxes. If you draw in one box, that same stroke will be reflected in the other box. But the difference between the boxes is that the left box will show you what a stroke will look like with the unprocessed pressure, in other words, the raw pressure. But the box on the right will show you the effects of the pressure curve and smoothing.
-
-
-
-*

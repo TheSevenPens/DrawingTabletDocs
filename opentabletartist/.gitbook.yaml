@@ -1,0 +1,16 @@
+# Old page addresses, kept working after pages moved (OTA v0.87.0).
+redirects:
+  use-ota/tablet/about-tab: use-ota/tablet/basics-tab.md
+  use-ota/pen/basics-tab: use-ota/pen/tip-and-eraser-tab.md
+  use-ota/settings: use-ota/app/README.md
+  use-ota/settings/presets-tab: use-ota/presets.md
+  use-ota/settings/hotkeys-tab: use-ota/app/hotkeys-tab.md
+  use-ota/settings/theme-tab: use-ota/app/theme-tab.md
+  use-ota/settings/system-tab: use-ota/app/startup-tab.md
+  use-ota/advanced: use-ota/driver/README.md
+  use-ota/advanced/daemon-tab: use-ota/driver/daemon-tab.md
+  use-ota/advanced/console-tab: use-ota/driver/console-tab.md
+  use-ota/advanced/drivers-tab: use-ota/driver/conflicts-tab.md
+  use-ota/advanced/configs-tab: use-ota/driver/configs-tab.md
+  use-ota/advanced/plugins-tab: use-ota/driver/plugins-tab.md
+  use-ota/advanced/filters-tab: use-ota/driver/README.md

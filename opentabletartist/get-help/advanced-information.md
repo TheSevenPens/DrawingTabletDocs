@@ -20,7 +20,7 @@ The paths below are for Windows. To open one, paste it into the File Explorer ad
 | --- | --- |
 | `settings.json` | All of your tablet settings, one profile per tablet, including the settings of every OTD plugin (OTA's plugin too; see [OTA's plugin](#otas-plugin)). OTD writes it once a tablet has been set up. |
 | `settings_bak-<number>.json` | A `settings.json` that OTD could not read. OTD moves the bad file aside under this name and starts again from its defaults. |
-| `Presets\` | Your saved presets, one `.json` file each. OTA's **Settings → Presets** tab uses this same folder. |
+| `Presets\` | Your saved presets, one `.json` file each. OTA's **Presets** page uses this same folder. |
 | `Plugins\` | Installed OTD plugins, one folder each. |
 | `Configurations\` | Tablet configurations you added, such as the ones OTA's **Configs** tab downloads. OTD's built-in configurations are not here; they are part of the daemon itself. |
 | `Logs\` | The daemon's log, as `*.log.json` files. OTD keeps the 20 most recent. |
@@ -63,19 +63,19 @@ To move OTA's folder (for testing), set `OTA_APPDATA` to another folder before s
 
 | Location | When |
 | --- | --- |
-| `%LOCALAPPDATA%\TabletDriverCleanup` | Only if you installed the TabletDriverCleanup tool from **Advanced → Drivers**. |
+| `%LOCALAPPDATA%\TabletDriverCleanup` | Only if you installed the TabletDriverCleanup tool from **Driver → Conflicts**. |
 | `Documents\OpenTabletArtist\Recordings` | Pen recordings you saved. |
 | `Pictures\OpenTabletArtist` | Page screenshots, a developer option. |
 | Start menu, `Programs\OpenTabletArtist.lnk` | Only if you created the Start menu shortcut. |
 | `%TEMP%` | Short-lived folders while installing or removing VMulti or the cleanup tool. |
 
-Installing the VMulti driver from **Advanced → Drivers** adds a device and a driver package to Windows.
-They are not files in either folder; remove them with the VMulti card's **Uninstall**.
+Installing the VMulti driver from **Driver → VMulti** adds a device and a driver package to Windows.
+They are not files in either folder; remove them with **Uninstall** in that tab's **…** menu.
 
 ### Registry
 
 - **OTA writes one value**, only while **Start OpenTabletArtist when Windows starts** is on
-  (**Settings → System**): `OpenTabletArtist` under
+  (**App → Startup**): `OpenTabletArtist` under
   `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run`. Turning the option off deletes it.
 - **OTA reads, but never writes**, a few keys under `HKEY_LOCAL_MACHINE` to check your Windows version
   and whether VMulti and its driver package are installed, for the **Health** page.
@@ -89,7 +89,7 @@ missing or older than OTA's copy. The plugin adds three filters to the daemon:
 
 | Filter | What it does |
 | --- | --- |
-| OpenTabletArtist - Pen Dynamics | The pressure settings on the [Pressure tab](../use-ota/pen/pressure-tab.md): the curve's softness, the input and output range, and smoothing. |
+| OpenTabletArtist - Pen Dynamics | The pressure settings on the [Pressure tab](../use-ota/pen/pressure-tab.md): the curve's softness, the input and output range, and smoothing. Also the position smoothing on the [Smoothing tab](../use-ota/pen/smoothing-tab.md). |
 | OpenTabletArtist - Calibration | The correction measured on the [Calibration tab](../use-ota/tablet/calibration-tab.md). |
 | OpenTabletArtist - Hover Limit | A hover-distance limit. It is switched off in this version and has no effect. |
 
