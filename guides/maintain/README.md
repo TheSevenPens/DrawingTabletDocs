@@ -52,7 +52,7 @@ Your tablet surface stays in contact with the pen. That contact, and the frictio
 * [Surface wear on pen tablets](surface-wear-pen-tablets.md)
 * [Surface wear on pen displays](surface-wear-pen-displays.md)
 
-There are also ways to protect the surface from damage. See [Surface protection](../../misc/surface-protectors-obsolete.md).
+There are also ways to protect the surface from damage. See [Surface protectors](../../catalog/accessories/surface-protectors/surface-protectors/README.md) (pen tablets) and [Screen protectors](../../catalog/accessories/surface-protectors/screen-protectors/README.md) (pen displays).
 
 ## Safely transporting tablets
 
