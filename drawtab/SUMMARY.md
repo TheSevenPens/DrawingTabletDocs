@@ -286,7 +286,7 @@
       * [Windows Tablet PC settings](guides/platforms/windows/windows-tablet-pc-settings.md)
       * [Windows Pen & Windows Ink settings](guides/platforms/windows/windows-pen-and-windows-ink-settings.md)
     * [ChromeOS](guides/platforms/chromeos/README.md)
-      * [Connecting a drawing tablet to a ChromeOS device](guides/platforms/chromeos/drawtabs-with-chromeos.md "Connecting to a ChromeOS device")
+      * [Using drawing tablets with ChromeOS devices](guides/platforms/chromeos/drawtabs-with-chromeos.md)
       * [ChromeOS testing results](guides/platforms/chromeos/chromebook-testing-results.md "Compatibility testing")
     * [Android](guides/platforms/android/README.md)
       * [Testing Drawing Tablet Compatibility with Android devices](guides/platforms/android/drawtab-android-compat-testing.md "Compatibility testing")
