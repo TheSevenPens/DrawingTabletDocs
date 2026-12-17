@@ -7,108 +7,97 @@ TLDR: **ONLY SPECIFIC COMBINATIONS** of drawing tablets and Android devices work
 A given drawing tablet connected to an Android device might result in one of several outcomes:
 
 * The tablet does not work at all
-* The tablet works - but in an incomplete or dissatisfying way
-* The core tablet features work in a good way - this is rare
+* The tablet works, but in an incomplete or dissatisfying way
+* The core tablet features work well — this is relatively rare
 
 ## Feature availability: Android versus desktop computer
 
-Connecting your tablet to your PC with the tablet drivers installed gives you ALL the capabilities of your tablet.
+Connecting your tablet to a desktop computer (Windows or macOS) with the manufacturer's tablet driver installed gives you **all** the capabilities of your tablet.
 
-Connecting your tablet to an Android device - even if everything works well - will only give you SOME of the capabilities of your tablet. This is because tablet drivers DO NOT EXIST for Android devices. Though occasionally some tablets feature "helper apps".
+Connecting your tablet to an Android device — even when everything works well — only gives you **some** of those capabilities, because manufacturer tablet drivers do not exist for Android (though a few tablets offer basic companion "helper apps" with limited options).
 
-| Feature                                    | Status on desktop OS with driver installed | Status on Android                                                 |
-| ------------------------------------------ | ------------------------------------------ | ----------------------------------------------------------------- |
-| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED. Need to rely on application pressure curve support |
-| Display Toggle for multi-monitor scenarios | AVAILABLE                                  | NOT SUPPORTED                                                     |
-| Configuring Tablet Buttons                 | AVAILABLE                                  | NOT SUPPORTED                                                     |
-| Configuring Pen Buttons                    | AVAILABLE                                  | Limited configuring might be available in applications            |
-| On screen shortcut menus                   | AVAILABLE                                  | NOT SUPPORTED                                                     |
-| Force Proportions                          | AVAILABLE                                  | May or may not be implemented                                     |
+| Feature                                    | Status on desktop OS with driver installed | Status on Android                                                              |
+| ------------------------------------------ | ------------------------------------------ | ------------------------------------------------------------------------------ |
+| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED — rely on pressure curve settings inside your drawing app        |
+| Display Toggle for multi-monitor scenarios | AVAILABLE                                  | NOT SUPPORTED                                                                  |
+| Configuring tablet buttons and dials       | AVAILABLE                                  | NOT SUPPORTED (some users try third-party key-mapping workarounds)             |
+| Configuring pen buttons                    | AVAILABLE                                  | No OS-level remapping; limited configuring may be available inside some apps   |
+| On-screen shortcut menus                   | AVAILABLE                                  | NOT SUPPORTED                                                                  |
+| Force Proportions                          | AVAILABLE                                  | May or may not happen automatically depending on tablet firmware and Android   |
+
+## Why these limitations exist
+
+Android is a locked-down, Linux-based operating system that does not allow installing third-party manufacturer tablet drivers. Because of that, a drawing tablet only works on Android if:
+
+* The tablet's firmware exposes a standard USB pen interface (or includes a built-in "Android mode"), **or**
+* The Linux kernel version shipped on that specific Android device already includes built-in support for that tablet.
+
+This is why compatibility varies so widely between Android versions, phone/tablet models, and drawing tablets—and why you cannot configure most tablet features the way you can on Windows or macOS.
 
 ## Compatibility
 
 DO NOT assume a drawing tablet **fully** works with your Android device. Check with the tablet manufacturer before trying this.
 
-Key points
+Key points:
 
-* BOTH the Android device and the tablet have to support this working.
-* There are some specific features that must be supported for this scenario to work, and not all combinations of drawing tablet and Android device support these features correctly.
-* In general, I found that Android 14 and Android 15 worked better with drawing tablets (if the drawing tablet supports being used with Android devices)
-* In some specific cases, I have been informed that older Android versions work with some drawing tablets designed to work with those versions.
+* **Both** the Android device and the drawing tablet must support working together.
+* Specific hardware and OS features must line up for this to work well, and not all combinations of drawing tablet and Android device support them cleanly.
+* In my testing, Android 14 and Android 15 (and newer versions) generally worked better with drawing tablets that support Android.
+* In some specific cases, older Android versions can still work with drawing tablets designed for those versions.
 
-## My compatibility testing results
+## Testing results
 
 More here: [Testing Drawing Tablet Compatibility with Android devices](drawtab-android-compat-testing.md)
 
-## **Feature support**
+## Feature support
 
-### Overview
+### Active area mapping and Force Proportions (pen tablets)
 
-A drawing tablet and its driver provide many features. When used with Android not all features are supported or are supported equally well.
+Without automatic aspect-ratio matching, shapes you draw on a pen tablet will look stretched or squashed on your Android screen—the most common sign is drawing a circle on the tablet and getting an oval on screen.
 
-### **Active area mapping with automatic "Force Proportions" for pen tablets**
-
-Without this feature, if you draw a shape on the drawing tablet, it will show up as distorted on the Android tablet. The most common sign this is NOT happening is that if you draw a circle on the tablet, it will show up as an oval on the Android device.
-
-With a normal desktop computer, you can enable "Force Proportions" in the tablet driver to fix this problem. But you cannot install any tablet drivers for Android devices. So, you must rely on this happening automatically. Unfortunately, not all combinations of drawing tablets and Android devices can do this.
+On a desktop computer, you can turn on **Force Proportions** in the tablet driver to fix this. Because you cannot install a tablet driver on Android, you have to rely on the tablet firmware and Android handling it automatically, which does not happen consistently across all combinations.
 
 More here: [Matching aspect ratios with Force Proportions](../../customizing/force-proportions.md)
 
 ### Active area mapping for landscape and portrait modes
 
-An Android device can be held in either landscape or portrait orientation. Ideally, the active area of the tablet is mapped such that it maximizes the drawing space of the active area for the current orientation.
+An Android device can be held in either landscape or portrait orientation. Ideally, the tablet's active area should adapt so you get the largest distortion-free drawing area for your current orientation.
 
-A pen tablet may not be able to map the active area as you would intuitively expect to your Android device. With some tablets, only a portion of the tablet's active area will be usable for drawing when connected to an Android device.
+In practice, many pen tablets (especially from Huion and XP-Pen) include a firmware "Android mode" that automatically crops the active area to a narrow, phone-shaped vertical strip on one side of the tablet so circles do not distort on a portrait phone. On an Android tablet—or a phone held in landscape—that hardcoded crop can leave a large portion of the drawing tablet unusable unless the tablet supports switching orientations.
 
-This is another case where, on a normal computer, the tablet drivers can address this problem. But tablet drivers are not available for Android devices.
+### Tablet buttons and dials
 
-### Buttons and dials on tablet
+Because there is no manufacturer driver on Android, there is no built-in way to configure what the buttons or dials on the tablet do, and they are usually inactive.
 
-Because there is no manufacturer driver on an Android device, there is no way to control what the buttons or dials on the tablet do. They are inactive when using an Android tablet.
+As a workaround, some people have used the **KeyMapper** app on Android to map tablet buttons and dials: see [**r/huion - How to set up buttons and pen with phone**](https://www.reddit.com/r/huion/comments/1mzhx0c/how_to_set_up_buttons_and_pen_with_phone/). I have not personally tested this, but it is worth exploring.
 
-As a WORKAROUND, some people have used the KeyMapper app on Android to map the buttons and dials: see [r/huion - How to set up buttons and pen with phone](https://www.reddit.com/r/huion/comments/1mzhx0c/how_to_set_up_buttons_and_pen_with_phone/?utm_source=share\&utm_medium=web3x\&utm_name=web3xcss\&utm_term=1\&utm_content=share_button). I have not personally tested this, but it is worth exploring.
+ChromeOS has built-in settings for configuring tablet and pen buttons on some tablets, so hopefully Android adds similar OS-level support in the future.
 
-ChromeOS does have some limited support for configuring buttons on the tablet, so in the future I hope we see this feature brought into Android.\\
+### Pen buttons
 
-### Buttons on the pen
+Android does not have an OS-level setting to remap pen buttons on external drawing tablets. However, if Android detects a pen button press, **some drawing apps** let you assign an action to it inside the app's own settings.
 
-Like buttons on the tablet, currently Android devices do not let you configure what the buttons on the pen do.
+### Pressure curves
 
-### Pressure curve in the tablet driver
-
-Because there is no manufacturer driver, there is no way to control the pressure curve within the driver. You will have to rely on the pressure curve controls in your applications - if they have them.
-
-## Manufacturer tablet drivers
-
-With a PC, to use your tablet you normally install drivers provided by the manufacturers.
-
-But for Android devices, you don't install any drivers (and manufacturers don't provide any Android drivers). Instead, you will rely on the built-in support in your android device.
-
-While this seems like a good thing, it also means you cannot configure the tablet or take advantage of some specific features.
+Because there is no manufacturer driver, you cannot adjust the pressure curve at the driver level. You must rely on the pressure curve controls inside your drawing app (if it has them).
 
 ## Applications
 
-For a list of applications that work on Android go here: [Apps](../../../apps/).
+For a list of applications that work on Android, see [Apps](../../../apps/).
 
-## Considerations for a pen tablet
+## Connectivity and power
 
-Bluetooth. I don't know if this will work. I haven't tried it.
+### Pen tablets
 
-## Cabling issues
+* **OTG adapters:** Some drawing tablets require a separately purchased USB OTG ("on-the-go") adapter to connect to an Android device.
+* **Power:** An Android device can normally provide enough power for a screenless pen tablet over USB.
+* **Bluetooth:** I have not tested connecting a pen tablet to Android over Bluetooth, so I cannot confirm how well it works.
 
-Some drawing tablets require a separately-purchased OTG ("on-the-go") USB adapter to work with your Android device.
+### Pen displays
 
-## Connecting a pen display
-
-* Your android device must have a USB-C port that supports DP alt mode. Not all Android device support have such USB-C ports.
-* Your Android device must have a USB-C port that supports DP alt mode. Not all Android devices have such USB-C ports.
-* The USB-C cable you use to connect the tablet to the android device must be capable of transmitting a display signal.
-
-## **Power**
-
-With a pen tablet, your android device will be able to provide enough power for the tablet.
-
-With a pen display, your Android device may NOT be able to provide enough power. You may need to get additional power from an adapter. Even if the Android device can provide more power, be aware that the pen display reduces your battery life.
+* **Display output (DP Alt Mode):** Your Android device must have a USB-C port that supports **DisplayPort Alt Mode** (video output). Not all Android phones and tablets support this.
+* **Cable:** The USB-C cable you use must be capable of carrying a video signal (not just charging/USB data).
+* **Power:** An Android device may **not** be able to supply enough power for a pen display on its own, so you may need an external power adapter. Even when the Android device can power the display, expect much faster battery drain.
 
 ## Links
 
