@@ -100,8 +100,13 @@ Most mid-range Mini PCs (and the Apple Mac mini) support **3 simultaneous displa
 
 *(Note: prices mentioned in 2024–2025 videos reflect pre-2026 component pricing.)*
 
+* [Robtech - Top 5 Mini PCs 2026 - End of Year Edition](https://www.youtube.com/watch?v=0pELgwXesKw) 2026-11-26
+* [NotebookcheckReviews - The First 2nm Chip Is INSANE! (Apple M6 Mac Mini Review)](https://www.youtube.com/watch?v=zPhQKKp2ezw) 2026-10-30
+* [Dave2D - 2026 Mac Mini - CRAZY FAST! (M5 Pro / M5 Ultra)](https://www.youtube.com/watch?v=dDVsNmiSzwQ) 2026-09-21
+* [Robtech - Top 5 Mini PCs Right Now (2026)](https://www.youtube.com/watch?v=AymVXWyJ34A) 2026-05-19
 * [RobTech - Top 5 Best Mini PCs Under $500 Right Now! ($132 - $470)](https://www.youtube.com/watch?v=LSnCIl3Q8t8) 2025-11-24
 * [RobTech - Top 5 BEST Mini PCs 2025 ($305 to $1050)](https://www.youtube.com/watch?v=fNmqfQFBFrg) 2025-07-10
+* [ServeTheHome - A New Era of 1L PCs with 128GB and more](https://www.youtube.com/watch?v=eCvyUyk8jmk) 2025-03-03
 * [Brad Colbow - Best Budget PC + Drawing Tablet Combo](https://www.youtube.com/watch?v=JNq3LAdPho8) 2024-09-01 *(features the Minisforum UM690S)*
 * [Brad Colbow - The Cheapest Drawing Tablet + PC Setup You Can Buy (That Doesn't Suck)](https://www.youtube.com/watch?v=R89twfFhSm0) 2024-08-30 *(features the Beelink S12 Pro)*
 * [Tech Tablets - Review of Minisforum HX99G](https://www.youtube.com/watch?v=c3iF9GQoEbQ) 2023-03-03
