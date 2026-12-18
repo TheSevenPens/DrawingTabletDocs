@@ -15,7 +15,7 @@ Do not spend hours guessing or buy expensive replacement cables before asking fo
 If you want to rule out the most common causes right away, check these first:
 
 1. **Check OS Display Settings:** Does your computer detect the pen display as a second monitor? On Windows, press `Win + P` and make sure it is set to **Extend** or **Duplicate** (not "PC screen only"). See [Verify that the operating system detects the tablet's display](#verify-that-the-operating-system-detects-the-tablets-display).
-2. **Desktop PC using HDMI?** Plug the HDMI cable into your **graphics card (GPU)**, not the motherboard—and never into another monitor. See [GPU HDMI vs motherboard HDMI](#gpu-hdmi-vs-motherboard-hdmi).
+2. **Desktop PC using HDMI?** Plug the HDMI cable into your **graphics card (GPU)**, not the motherboard - and never into another monitor. See [GPU HDMI vs motherboard HDMI](#gpu-hdmi-vs-motherboard-hdmi).
 3. **Using USB-C?** Make sure the computer port supports video (DP Alt Mode / Thunderbolt), the cable is a full-featured video cable, and it is plugged into the **video-capable USB-C port on the tablet** (not a power-only port). See [USB-C connection options](#usb-c-connection-options).
 4. **Remove anything in the middle:** Temporarily unplug docks, USB hubs, HDMI splitters, KVM (keyboard-video-mouse) switches, and adapters, and test a direct connection. See [Simplify the connection options and environment](#simplify-the-connection-options-and-environment).
 5. **Restart or depower:** Restart your computer once, or fully unplug and depower the pen display for a minute. See [Restart your computer](#restart-your-computer) and [Depower your pen display](#depower-your-pen-display).
@@ -69,13 +69,13 @@ People are often surprised when the pen still works with a "no signal" message. 
 When you plug a pen display into your computer, three things have to happen in order before you see an image:
 
 1. **Your computer notices a screen is plugged in (physical detection).** The cable and port tell your computer, *"A monitor is attached here."*
-2. **Your computer asks what the screen can handle (identity check).** The pen display replies with its name and supported resolutions and refresh rates (this info is called EDID — Extended Display Identification Data).
+2. **Your computer asks what the screen can handle (identity check).** The pen display replies with its name and supported resolutions and refresh rates (this info is called EDID - Extended Display Identification Data).
 3. **Your computer sends a video signal the tablet can display.** Your graphics card (GPU) starts streaming the picture at a resolution and refresh rate the pen display supports.
 
 **Why this helps you troubleshoot:**
 
-* **Computer does NOT see the display + tablet shows NO SIGNAL:** Something failed in **Step 1 or Step 2** — usually the wrong port, a cable or adapter that doesn't carry video, a disabled laptop GPU port, or a stuck OS/GPU detection state.
-* **Computer DOES see the display in Display Settings + tablet still shows NO SIGNAL:** Steps 1 and 2 worked, and **Step 3** failed — usually an unsupported resolution or refresh rate, a cable/adapter that can't handle the bandwidth, or a GPU display-output limit.
+* **Computer does NOT see the display + tablet shows NO SIGNAL:** Something failed in **Step 1 or Step 2** - usually the wrong port, a cable or adapter that doesn't carry video, a disabled laptop GPU port, or a stuck OS/GPU detection state.
+* **Computer DOES see the display in Display Settings + tablet still shows NO SIGNAL:** Steps 1 and 2 worked, and **Step 3** failed - usually an unsupported resolution or refresh rate, a cable/adapter that can't handle the bandwidth, or a GPU display-output limit.
 
 ## Fundamentals of connecting a pen display
 
@@ -117,7 +117,7 @@ The problem might exist in any of these components. Troubleshoot each component 
 
 ### Is this a new problem?
 
-You might have bought a new pen display that has never worked — you have always seen this NO SIGNAL message. Or you may have used your pen display successfully before and suddenly started seeing a NO SIGNAL message.
+You might have bought a new pen display that has never worked - you have always seen this NO SIGNAL message. Or you may have used your pen display successfully before and suddenly started seeing a NO SIGNAL message.
 
 As a general thought, you might want to prioritize different investigations depending on your situation:
 
@@ -128,7 +128,7 @@ As a general thought, you might want to prioritize different investigations depe
 
 One of the simplest ways to diagnose or resolve a "no signal" problem is to restart your computer. This can force the computer to redetect displays, and your pen display might start showing a video signal. It may not always work, but it is worth trying. If it does not work after one or two restarts, do not repeat it.
 
-**Windows users — choose Restart, not Shut down:** By default, Windows 10 and 11 use a feature called **Fast Startup** that turns **Shut down** into a partial hibernation, saving driver state instead of resetting it. Clicking **Restart** forces a full reset of your display drivers. If your pen display repeatedly shows NO SIGNAL after powering on, try disabling Fast Startup (*Control Panel → Power Options → Choose what the power buttons do*).
+**Windows users - choose Restart, not Shut down:** By default, Windows 10 and 11 use a feature called **Fast Startup** that turns **Shut down** into a partial hibernation, saving driver state instead of resetting it. Clicking **Restart** forces a full reset of your display drivers. If your pen display repeatedly shows NO SIGNAL after powering on, try disabling Fast Startup (*Control Panel → Power Options → Choose what the power buttons do*).
 
 ### Verify that the operating system detects the tablet's display
 
@@ -159,7 +159,7 @@ If the computer does not see the display from the tablet, try the OS and GPU det
 
 ### Check the input source on the pen display
 
-Larger and higher-end pen displays (such as Wacom Cintiq Pro, Huion Kamvas Pro, XPPen Artist Pro, and Xencelabs models) have multiple video inputs—for example, HDMI, DisplayPort, and USB-C.
+Larger and higher-end pen displays (such as Wacom Cintiq Pro, Huion Kamvas Pro, XPPen Artist Pro, and Xencelabs models) have multiple video inputs - for example, HDMI, DisplayPort, and USB-C.
 
 If the pen display's built-in on-screen display (OSD) menu (opened with the physical buttons on the tablet) is set to the wrong input, or if automatic input switching gets stuck, it will show NO SIGNAL even when your cables are fine. Open the tablet's OSD menu and manually select the port you actually plugged into.
 
@@ -192,12 +192,12 @@ These three quick swap tests pinpoint which component is at fault:
 
 ### Hard power reset your laptop (Embedded Controller / EC reset)
 
-Just like a pen display can get stuck and need depowering, a laptop's internal power and USB-C controller—called the **Embedded Controller (EC)**—can lock up after static discharge, a sleep/wake glitch, or a flaky dock. When that happens, USB-C video can stop working completely (even if charging or USB data still works), and a normal Windows restart does **not** reset it because the battery keeps the controller powered.
+Just like a pen display can get stuck and need depowering, a laptop's internal power and USB-C controller - called the **Embedded Controller (EC)** - can lock up after static discharge, a sleep/wake glitch, or a flaky dock. When that happens, USB-C video can stop working completely (even if charging or USB data still works), and a normal Windows restart does **not** reset it because the battery keeps the controller powered.
 
 To do a full hardware power reset on a laptop:
 
 1. Shut down the laptop completely (not Sleep, not Restart).
-2. Unplug **everything**—the laptop's wall charger, the pen display, and all other USB devices.
+2. Unplug **everything** - the laptop's wall charger, the pen display, and all other USB devices.
 3. Press and hold the laptop's **power button for 30 to 60 seconds** (keep holding even if lights blink).
 4. Wait 1 to 5 minutes, plug the charger back in, turn the laptop on, and reconnect the pen display.
 
@@ -217,7 +217,7 @@ Your computer may have multiple HDMI ports. Try different ones.
 
 ### GPU HDMI vs motherboard HDMI
 
-If you have a desktop computer, you may have HDMI ports on the GPU or motherboard. Always try the GPU's HDMI ports first. Use the motherboard's HDMI ports only as a last resort. (Also check for small black plastic dust caps covering unused GPU ports—they pull right off.)
+If you have a desktop computer, you may have HDMI ports on the GPU or motherboard. Always try the GPU's HDMI ports first. Use the motherboard's HDMI ports only as a last resort. (Also check for small black plastic dust caps covering unused GPU ports - they pull right off.)
 
 Sometimes motherboard HDMI ports cannot send a video signal because of missing internal hardware. They may also be disabled in the computer's BIOS and difficult to enable. Do not spend time troubleshooting motherboard HDMI problems early in your investigation.
 
@@ -244,9 +244,9 @@ If you already have a working external monitor, try swapping its connection with
 
 ### Check for a worn 3-in-1 cable or loose tablet port
 
-If your pen display used to work with a 3-in-1 cable and suddenly shows NO SIGNAL—even though the screen powers on and the pen still moves the cursor—there may be physical wear where the cable meets the tablet.
+If your pen display used to work with a 3-in-1 cable and suddenly shows NO SIGNAL - even though the screen powers on and the pen still moves the cursor - there may be physical wear where the cable meets the tablet.
 
-Repeated bending where the cable exits the pen display (or hangs over the edge of a desk) can break the thin internal HDMI video wires inside a 3-in-1 cable while leaving the thicker USB data and power wires intact—or it can loosen and damage the tablet's USB-C port itself.
+Repeated bending where the cable exits the pen display (or hangs over the edge of a desk) can break the thin internal HDMI video wires inside a 3-in-1 cable while leaving the thicker USB data and power wires intact - or it can loosen and damage the tablet's USB-C port itself.
 
 **Quick check:** While everything is plugged in, gently support or slightly move the cable near the tablet's plug (without forcing it). If the image briefly flickers or your computer plays a device connect/disconnect chime, see [TSG: Tablet is sensitive to how the USB-C cable is plugged in](tsg-usbc-cable-jiggle.md) to determine whether the cable or the tablet's port is at fault.
 
@@ -297,7 +297,7 @@ The **Wacom One 2019 (DTC-133) is very sensitive to the orientation** of the 3-i
 
 USB-C ports on your computer may or may not support a video signal.
 
-You might see indicators next to a port that it can carry a display signal. These include a **Thunderbolt** symbol (which has an arrow at the bottom—do not confuse it with a plain lightning bolt, which only means charging/power), or labels such as "VIDEO," "DP ALT MODE," "DP," or "USB4."
+You might see indicators next to a port that it can carry a display signal. These include a **Thunderbolt** symbol (which has an arrow at the bottom - do not confuse it with a plain lightning bolt, which only means charging/power), or labels such as "VIDEO," "DP ALT MODE," "DP," or "USB4."
 
 If your computer has multiple USB-C ports, not all may support a video signal. It could be all, some, or none of them. Many working ports (like on MacBooks or mini PCs) have no label at all, so read your computer's documentation to be sure.
 
@@ -305,11 +305,11 @@ If your computer has multiple USB-C ports, not all may support a video signal. I
 
 Standard USB-C hubs (the inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports. Those extra USB-C ports on a hub are usually data-only or power-only.
 
-If you plug a pen display's USB-C video cable into a plain USB-C hub, you will get NO SIGNAL (or Windows' "Display connection might be limited" message). Plug directly into a video-capable USB-C port on your computer—or, if you must use a hub/dock, use a true Thunderbolt 4 / USB4 dock that explicitly supports downstream USB-C video.
+If you plug a pen display's USB-C video cable into a plain USB-C hub, you will get NO SIGNAL (or Windows' "Display connection might be limited" message). Plug directly into a video-capable USB-C port on your computer - or, if you must use a hub/dock, use a true Thunderbolt 4 / USB4 dock that explicitly supports downstream USB-C video.
 
 ### USB-C ports on your computer's motherboard
 
-Most desktop PCs do not support video over USB-C at all—switching to an HDMI / 3-in-1 cable is usually the easiest fix. If your desktop motherboard's I/O panel *does* have a Thunderbolt or video-capable USB-C port, it may still have no video signal until you route video from your GPU into it:
+Most desktop PCs do not support video over USB-C at all - switching to an HDMI / 3-in-1 cable is usually the easiest fix. If your desktop motherboard's I/O panel *does* have a Thunderbolt or video-capable USB-C port, it may still have no video signal until you route video from your GPU into it:
 
 * Connect a DisplayPort cable from your GPU to a DP IN port on the motherboard I/O panel.
 * Restart the computer.
@@ -340,7 +340,7 @@ When testing with **only** your pen display connected directly to your desktop G
 
 Your computer may have more physical video ports than active displays it can drive at once:
 
-* **Desktop GPUs and high-refresh gaming monitors (DSC limit):** Many modern GPUs (including NVIDIA RTX 30/40/50 series) have **4 internal display outputs ("heads")**, which people assume means 4 monitors. However, a high-resolution, high-refresh monitor that uses **DSC (Display Stream Compression)** — such as a 4K 144Hz/240Hz or super-ultrawide gaming monitor — can silently use **2 internal heads** instead of 1. That means two high-refresh gaming monitors can use up all 4 internal outputs, leaving an open physical port on the GPU with NO SIGNAL when you plug in a pen display.
+* **Desktop GPUs and high-refresh gaming monitors (DSC limit):** Many modern GPUs (including NVIDIA RTX 30/40/50 series) have **4 internal display outputs ("heads")**, which people assume means 4 monitors. However, a high-resolution, high-refresh monitor that uses **DSC (Display Stream Compression)** - such as a 4K 144Hz/240Hz or super-ultrawide gaming monitor - can silently use **2 internal heads** instead of 1. That means two high-refresh gaming monitors can use up all 4 internal outputs, leaving an open physical port on the GPU with NO SIGNAL when you plug in a pen display.
   * **10-second test:** Temporarily drop your main gaming monitor(s) to **60 Hz**. If the pen display suddenly appears in Display Settings, DSC output limits were the cause. You can lower one monitor's refresh rate, disable DSC in that monitor's on-screen display (OSD), or plug a secondary non-drawing monitor into your motherboard's integrated graphics (if available).
 * **Apple Silicon MacBooks:** Base **M1 and M2** MacBook Air and MacBook Pro models natively support only **one** external display (and base **M3** models support a second external display only with the laptop lid closed). If you already have an external monitor connected, plugging in a pen display will result in NO SIGNAL. Disconnect the other external monitor to test.
 
@@ -348,13 +348,13 @@ Your computer may have more physical video ports than active displays it can dri
 
 Many gaming and creator laptops have **two graphics chips**: integrated graphics (built into the CPU for battery life) and a dedicated graphics card (GPU, such as NVIDIA GeForce or AMD Radeon). On these laptops, individual HDMI and USB-C ports are physically wired to *one* of those chips.
 
-If your laptop is set to an **Eco Mode** or **integrated-only (iGPU-only)** power profile to save battery—for example in **ASUS Armoury Crate**, **Lenovo Vantage**, **MSI Center**, or **HP OMEN Gaming Hub**—it shuts off the dedicated GPU, which makes any HDMI or USB-C port wired to that GPU go completely dead (NO SIGNAL and not detected by Windows).
+If your laptop is set to an **Eco Mode** or **integrated-only (iGPU-only)** power profile to save battery - for example in **ASUS Armoury Crate**, **Lenovo Vantage**, **MSI Center**, or **HP OMEN Gaming Hub** - it shuts off the dedicated GPU, which makes any HDMI or USB-C port wired to that GPU go completely dead (NO SIGNAL and not detected by Windows).
 
 **What to try:**
 
 * Open your laptop's control utility and switch the GPU mode to **Standard** or **Hybrid** (not Eco / iGPU-only), then restart.
 * Plug the laptop into its wall charger while testing.
-* *(NVIDIA laptops)* Open **NVIDIA Control Panel → Configure Surround, PhysX** — the diagram shows which physical HDMI and USB-C ports belong to the NVIDIA GPU versus the built-in graphics.
+* *(NVIDIA laptops)* Open **NVIDIA Control Panel → Configure Surround, PhysX** - the diagram shows which physical HDMI and USB-C ports belong to the NVIDIA GPU versus the built-in graphics.
 
 ### Test mirror vs extend for your desktop
 
@@ -366,7 +366,7 @@ If your laptop is set to an **Eco Mode** or **integrated-only (iGPU-only)** powe
 
 ### Test video resolution and refresh rates
 
-If your computer recognizes an attached display but you still get no signal, try changing the resolution and refresh rate for that display. Sometimes a misconfigured refresh rate or unsupported resolution causes the computer to stop sending a signal—for example, a Windows update can reset the refresh rate to an unsupported value. Changing it back to 60 Hz can make the display work again.
+If your computer recognizes an attached display but you still get no signal, try changing the resolution and refresh rate for that display. Sometimes a misconfigured refresh rate or unsupported resolution causes the computer to stop sending a signal - for example, a Windows update can reset the refresh rate to an unsupported value. Changing it back to 60 Hz can make the display work again.
 
 1. As a baseline, set your computer to your pen display's **native resolution and 60 Hz**.
 2. If that still gives no signal, lower the resolution (even down to a low fallback resolution) and refresh rate separately to see if an image appears.
@@ -379,7 +379,7 @@ If it only works at lower settings, it often points to a cabling or adapter band
 If your computer **does** detect the pen display in Display Settings, yet the screen still shows NO SIGNAL or keeps flashing black, your GPU may be sending a signal feature the pen display (or cable/adapter) rejects:
 
 * **HDR (High Dynamic Range):** Turn **Use HDR** off for the pen display in Windows Display Settings or macOS Displays.
-* **Color depth (10-bit / 12-bit):** Drop output color depth to **8 bpc (8-bit)** in NVIDIA Control Panel or AMD Software: Adrenalin Edition — 10-bit color requires extra bandwidth that can push a cable or adapter over its limit.
+* **Color depth (10-bit / 12-bit):** Drop output color depth to **8 bpc (8-bit)** in NVIDIA Control Panel or AMD Software: Adrenalin Edition - 10-bit color requires extra bandwidth that can push a cable or adapter over its limit.
 * **VRR (Variable Refresh Rate) / FreeSync / G-Sync:** Some pen displays reject variable refresh rate signals. Disable Variable Refresh Rate (Windows) or FreeSync / G-Sync / Auto Refresh in your GPU control panel and lock the display to **60 Hz**.
 * **HDCP (High-bandwidth Digital Content Protection):** Occasionally an older pen display or adapter fails copy-protection negotiation (especially when streaming DRM video). If your GPU control panel allows disabling HDCP for testing, or if you can switch from HDMI to DisplayPort, try that to isolate it.
 
@@ -428,11 +428,11 @@ These events can trigger it:
 
 ## Advanced troubleshooting
 
-If you are comfortable editing system files, booting into Safe Mode, or using a terminal—and want to try clearing a corrupted Windows/macOS display cache, performing a clean GPU driver reinstall with Display Driver Uninstaller (DDU), or running Linux `drm`/`dmesg` diagnostics—see [TSG: Advanced NO SIGNAL and display detection fixes](tsg-no-signal-advanced.md).
+If you are comfortable editing system files, booting into Safe Mode, or using a terminal - and want to try clearing a corrupted Windows/macOS display cache, performing a clean GPU driver reinstall with Display Driver Uninstaller (DDU), or running Linux `drm`/`dmesg` diagnostics - see [TSG: Advanced NO SIGNAL and display detection fixes](tsg-no-signal-advanced.md).
 
 ## Contacting customer support
 
-If the steps above did not solve the issue—or if you want help before spending more time troubleshooting—reach out to your tablet manufacturer's support team. Including these details in your first message will save several rounds of back-and-forth:
+If the steps above did not solve the issue - or if you want help before spending more time troubleshooting - reach out to your tablet manufacturer's support team. Including these details in your first message will save several rounds of back-and-forth:
 
 * Your exact **tablet model number** and **operating system** (Windows/macOS version).
 * **How it is connected** (3-in-1 cable, single USB-C, HDMI + USB, and any adapters/docks).

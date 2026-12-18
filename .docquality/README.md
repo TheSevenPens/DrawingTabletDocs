@@ -1,6 +1,6 @@
 # Doc quality tracking
 
-Working files for tracking documentation review status. **Not published content** —
+Working files for tracking documentation review status. **Not published content** -
 this folder is a dot-directory, so GitBook's git sync ignores it (same as `.agents/`).
 
 ## `doc-review-log.tsv`
@@ -13,9 +13,9 @@ spreadsheet and stays greppable / diffable in git.
 | `path` | Repo-relative path to the doc. |
 | `section` | Top-level folder, for filtering and bulk priority assignment. |
 | `visitors_3mo` | Unique human visitors over the trailing 3 months, from GitBook Insights. See *Refreshing traffic data* below. |
-| `priority` | Revision priority: `high`, `medium`, `low`. Assigned from `visitors_3mo` — see *How priority is assigned*. |
+| `priority` | Revision priority: `high`, `medium`, `low`. Assigned from `visitors_3mo` - see *How priority is assigned*. |
 | `last_revised` | Date (`YYYY-MM-DD`) of the last *thoughtful content revision*. Blank = never revised under this process. Typo fixes, link fixes, and GitBook sync commits do not count. |
-| `notes` | Free text — what was done, or what still needs doing. |
+| `notes` | Free text - what was done, or what still needs doing. |
 
 Excluded from the log: `SUMMARY.md` (table of contents, not content) and
 everything under `.agents/`.
@@ -66,7 +66,7 @@ POST /orgs/-LBUpLETf4LFiwdypBiE/sites/site_5ZpyS/insights/events/aggregate
 
 Results are URL paths, not file paths. Mapping back to the repo: strip the
 `/drawtab` prefix, then try `<rest>.md` and `<rest>/README.md`. Roughly 200 URLs
-per pull match neither — these are pre-restructure paths still receiving traffic
+per pull match neither - these are pre-restructure paths still receiving traffic
 through redirects, and are worth reviewing separately as a redirect-health signal.
 
 Last pulled: 2026-09-04 (225,572 visitors across 947 URLs; 98.2% attributed).

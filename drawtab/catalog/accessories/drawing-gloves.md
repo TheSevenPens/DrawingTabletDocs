@@ -13,7 +13,7 @@ You may notice that some tablet users wear drawing gloves. Sometimes these glove
 
 ## Do you have to use a drawing glove?
 
-No. I don't think most people use them, but many do — especially with screen tablets. At the very least, they are worth trying.
+No. I don't think most people use them, but many do - especially with screen tablets. At the very least, they are worth trying.
 
 ## Cleaning the gloves
 

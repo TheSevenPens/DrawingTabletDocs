@@ -4,9 +4,9 @@
 
 There are three kinds of reports:
 
-* Pen reports — for pen position, pressure, tilt, and pen buttons.
-* Touch reports — to support multitouch operation.
-* Auxiliary input reports — for buttons, dials, and sliders on the tablet.
+* Pen reports - for pen position, pressure, tilt, and pen buttons.
+* Touch reports - to support multitouch operation.
+* Auxiliary input reports - for buttons, dials, and sliders on the tablet.
 
 The tablet sends these reports to the computer at different rates:
 
@@ -37,14 +37,14 @@ You can see this often in the specifications for a tablet as "report rate". Here
 
 The exact data format inside a report depends on the tablet and report type. However, reports generally follow some basic patterns. Below are typical examples.
 
-* **Report ID** — a number that identifies the report type. In this case, it identifies a pen report.
-* **X, Y position** — the pen's position.
-* **Z position** — the pen's hover height.
-* **Pressure** — `0` means no pressure. A positive integer indicates pressure.
-* **Tilt** — two angle values. These can be X and Y tilt, or altitude and azimuth.
-* **Pen buttons** — whether the pen's buttons are pressed.
-* **Status flags** — whether the pen is in range (hovering) and the tip is touching.
-* **Barrel rotation** — also called twist, for pens that support it.
+* **Report ID** - a number that identifies the report type. In this case, it identifies a pen report.
+* **X, Y position** - the pen's position.
+* **Z position** - the pen's hover height.
+* **Pressure** - `0` means no pressure. A positive integer indicates pressure.
+* **Tilt** - two angle values. These can be X and Y tilt, or altitude and azimuth.
+* **Pen buttons** - whether the pen's buttons are pressed.
+* **Status flags** - whether the pen is in range (hovering) and the tip is touching.
+* **Barrel rotation** - also called twist, for pens that support it.
 * **Eraser state**
 * **Pen ID**
 

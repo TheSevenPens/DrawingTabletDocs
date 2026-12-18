@@ -68,9 +68,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 #### Pen cross-compatibility
 
-* Tried the tablet with other PW600 pens that shipped with other tablets — **all worked totally fine**, including "P2" PW600s.
-* **PW600S** also tested — works totally fine.
-* **Eraser end tried on all the pens** — worked as expected, with pressure sensitivity.
+* Tried the tablet with other PW600 pens that shipped with other tablets - **all worked totally fine**, including "P2" PW600s.
+* **PW600S** also tested - works totally fine.
+* **Eraser end tried on all the pens** - worked as expected, with pressure sensitivity.
 
 #### Per-pen recognition
 
@@ -88,7 +88,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 ### Pressure control
 
 * RATING: EXCELLENT
-* Testing: Repeatedly ramped pressure across the range — thin to thick and back, light to heavy — many times over. Strokes easy to control.
+* Testing: Repeatedly ramped pressure across the range - thin to thick and back, light to heavy - many times over. Strokes easy to control.
 * The wide _physical_ pressure range of the pen helps a lot.
 
 ### Surface texture
@@ -101,7 +101,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 * RATING: VERY GOOD
 * Pen felt **very responsive**. Subjectively I felt it was very close to the **Wacom Intuos Pro** models.
-* **A little less lag than the XPPen Deco Pro** models — consistent with my previous experience of those tablets.
+* **A little less lag than the XPPen Deco Pro** models - consistent with my previous experience of those tablets.
 * Overall pointer lag rating: **excellent (very low).**
 
 ### Diagonal wobble
@@ -116,7 +116,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 * RATING: VERY GOOD. not quite as good as a Wacom Intuos Pro (Wacom has excellent tilt compensation on every tablet I've tried), but Huion is very close.
 * **Method:** hold the pen completely vertical and keep it stable, then tilt to \~50 degrees east, south, west and north.
-* **Result:** minor pointer displacement/drift. Totally acceptable for drawing — I don't think anyone would notice it even on a pen display, and certainly not on a pen tablet.
+* **Result:** minor pointer displacement/drift. Totally acceptable for drawing - I don't think anyone would notice it even on a pen display, and certainly not on a pen tablet.
 
 ### Other inputs
 
@@ -135,7 +135,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 ### Bluetooth
 
 * Connected successfully to a **Mac Studio**, drew in **Krita**. Drawing worked totally fine.
-* **Slight pointer lag over Bluetooth** — definitely noticeable to me, though not everyone would necessarily detect it.
+* **Slight pointer lag over Bluetooth** - definitely noticeable to me, though not everyone would necessarily detect it.
 * **I don't generally recommend Bluetooth**: computers sometimes have flaky connections to Bluetooth devices, and it adds an extra point of lag.
 * Possible corroboration: Huion's spec sheet lists the report rate as >300 PPS wired but **>133 PPS over Bluetooth**
 * **No multi-device Bluetooth.** Looking through the documents, I don't see any multi-device switching - you just have to pair and unpair as far as I can tell.

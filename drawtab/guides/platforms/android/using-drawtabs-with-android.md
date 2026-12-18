@@ -8,17 +8,17 @@ A given drawing tablet connected to an Android device might result in one of sev
 
 * The tablet does not work at all
 * The tablet works, but in an incomplete or dissatisfying way
-* The core tablet features work well — this is relatively rare
+* The core tablet features work well - this is relatively rare
 
 ## Feature availability: Android versus desktop computer
 
 Connecting your tablet to a desktop computer (Windows or macOS) with the manufacturer's tablet driver installed gives you **all** the capabilities of your tablet.
 
-Connecting your tablet to an Android device — even when everything works well — only gives you **some** of those capabilities, because manufacturer tablet drivers do not exist for Android (though a few tablets offer basic companion "helper apps" with limited options).
+Connecting your tablet to an Android device - even when everything works well - only gives you **some** of those capabilities, because manufacturer tablet drivers do not exist for Android (though a few tablets offer basic companion "helper apps" with limited options).
 
 | Feature                                    | Status on desktop OS with driver installed | Status on Android                                                              |
 | ------------------------------------------ | ------------------------------------------ | ------------------------------------------------------------------------------ |
-| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED — rely on pressure curve settings inside your drawing app        |
+| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED - rely on pressure curve settings inside your drawing app        |
 | Display Toggle for multi-monitor scenarios | AVAILABLE                                  | NOT SUPPORTED                                                                  |
 | Configuring tablet buttons and dials       | AVAILABLE                                  | NOT SUPPORTED (some users try third-party key-mapping workarounds)             |
 | Configuring pen buttons                    | AVAILABLE                                  | No OS-level remapping; limited configuring may be available inside some apps   |
@@ -32,7 +32,7 @@ Android is a locked-down, Linux-based operating system that does not allow insta
 * The tablet's firmware exposes a standard USB pen interface (or includes a built-in "Android mode"), **or**
 * The Linux kernel version shipped on that specific Android device already includes built-in support for that tablet.
 
-This is why compatibility varies so widely between Android versions, phone/tablet models, and drawing tablets—and why you cannot configure most tablet features the way you can on Windows or macOS.
+This is why compatibility varies so widely between Android versions, phone/tablet models, and drawing tablets - and why you cannot configure most tablet features the way you can on Windows or macOS.
 
 ## Compatibility
 
@@ -53,7 +53,7 @@ More here: [Testing Drawing Tablet Compatibility with Android devices](drawtab-a
 
 ### Active area mapping and Force Proportions (pen tablets)
 
-Without automatic aspect-ratio matching, shapes you draw on a pen tablet will look stretched or squashed on your Android screen—the most common sign is drawing a circle on the tablet and getting an oval on screen.
+Without automatic aspect-ratio matching, shapes you draw on a pen tablet will look stretched or squashed on your Android screen - the most common sign is drawing a circle on the tablet and getting an oval on screen.
 
 On a desktop computer, you can turn on **Force Proportions** in the tablet driver to fix this. Because you cannot install a tablet driver on Android, you have to rely on the tablet firmware and Android handling it automatically, which does not happen consistently across all combinations.
 
@@ -63,7 +63,7 @@ More here: [Matching aspect ratios with Force Proportions](../../customizing/for
 
 An Android device can be held in either landscape or portrait orientation. Ideally, the tablet's active area should adapt so you get the largest distortion-free drawing area for your current orientation.
 
-In practice, many pen tablets (especially from Huion and XP-Pen) include a firmware "Android mode" that automatically crops the active area to a narrow, phone-shaped vertical strip on one side of the tablet so circles do not distort on a portrait phone. On an Android tablet—or a phone held in landscape—that hardcoded crop can leave a large portion of the drawing tablet unusable unless the tablet supports switching orientations.
+In practice, many pen tablets (especially from Huion and XP-Pen) include a firmware "Android mode" that automatically crops the active area to a narrow, phone-shaped vertical strip on one side of the tablet so circles do not distort on a portrait phone. On an Android tablet - or a phone held in landscape - that hardcoded crop can leave a large portion of the drawing tablet unusable unless the tablet supports switching orientations.
 
 ### Tablet buttons and dials
 

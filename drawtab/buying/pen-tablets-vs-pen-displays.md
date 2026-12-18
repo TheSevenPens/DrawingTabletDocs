@@ -44,7 +44,7 @@ Some people worry that their desired art quality requires a pen display. Do not 
 <mark style="color:red;">**REALITY: Many people try a pen display and RETURN to a pen tablet**</mark>
 
 * [Ariann Art - 7 Reasons Why I Switched Back from a Display Tablet to a Pen Tablet](https://www.youtube.com/watch?v=rnW5O221e70) 2020-10-07
-* [Art by Sil — video on ditching a screen tablet](https://www.youtube.com/watch?v=Ti4u-Y6uuCM) 2025-03-25
+* [Art by Sil - video on ditching a screen tablet](https://www.youtube.com/watch?v=Ti4u-Y6uuCM) 2025-03-25
 
 ## Advice for first-time tablet users
 
@@ -129,7 +129,7 @@ In general, I do not recommend either type for note-taking. Standalone tablets s
 
 <mark style="background-color:purple;">WINNER: Pen tablets</mark>
 
-If you knock a pen tablet off your desk, almost certainly nothing bad happens. Pen tablets generally contain no moving parts beyond buttons. Dropping a pen display, however, almost certainly causes severe damage. The glass could shatter, or the display panel could suffer serious internal damage. Users cannot repair this damage, and repairs often cost a great deal — when repairs remain possible.
+If you knock a pen tablet off your desk, almost certainly nothing bad happens. Pen tablets generally contain no moving parts beyond buttons. Dropping a pen display, however, almost certainly causes severe damage. The glass could shatter, or the display panel could suffer serious internal damage. Users cannot repair this damage, and repairs often cost a great deal - when repairs remain possible.
 
 In most cases I have seen, repairing a damaged pen display costs about as much as a new one.
 

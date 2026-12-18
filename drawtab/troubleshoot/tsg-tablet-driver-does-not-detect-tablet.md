@@ -18,8 +18,8 @@ I want to be candid with you. If simple cabling issues do not cause this problem
 The same generic "Device Disconnected" message can come from very different causes. Before trying fixes at random, run these two quick checks to narrow down where the breakdown is:
 
 1. **Does the operating system notice the USB connection?** Unplug and replug the tablet's USB cable. Listen for a USB connect chime on Windows, or check **Device Manager** (Windows) / **System Information → USB** (macOS) to see if a device appears.
-   * **If NO:** The tablet driver is not the culprit — the USB data signal never reached your computer. Focus on the **Connection troubleshooting**, **3-in-1 cable**, **Depowering**, and **Test with another computer** sections below. Reinstalling drivers will not fix a dead USB link.
-2. **Does the pen still move the cursor (or work with Windows PNP)?** If the operating system *does* see the tablet — or the pen moves the cursor when no driver is running (see [DIAG: Testing with Windows PNP drawing tablet drivers](diag-windows-pnp-tablet-drivers.md)) — then **your hardware and cable are working**. Focus on **permissions, driver services, driver version, or software conflicts** below.
+   * **If NO:** The tablet driver is not the culprit - the USB data signal never reached your computer. Focus on the **Connection troubleshooting**, **3-in-1 cable**, **Depowering**, and **Test with another computer** sections below. Reinstalling drivers will not fix a dead USB link.
+2. **Does the pen still move the cursor (or work with Windows PNP)?** If the operating system *does* see the tablet - or the pen moves the cursor when no driver is running (see [DIAG: Testing with Windows PNP drawing tablet drivers](diag-windows-pnp-tablet-drivers.md)) - then **your hardware and cable are working**. Focus on **permissions, driver services, driver version, or software conflicts** below.
 
 ## Driver message
 
@@ -49,9 +49,9 @@ Your operating system may "beep" when you plug the tablet in and may even list t
 
 **The digitizer**
 
-Your tablet is a plastic shell that contains at least one component — the tablet digitizer. This digitizer is the fundamental component that interacts with the pen. When a driver says your tablet is not connected, it refers to this digitizer.
+Your tablet is a plastic shell that contains at least one component - the tablet digitizer. This digitizer is the fundamental component that interacts with the pen. When a driver says your tablet is not connected, it refers to this digitizer.
 
-For a pen display (screen tablet), there is another component — the screen. Your computer detects the screen separately from the tablet digitizer. This explains why the display still works.
+For a pen display (screen tablet), there is another component - the screen. Your computer detects the screen separately from the tablet digitizer. This explains why the display still works.
 
 **Ignore messages about keyboards**
 
@@ -63,9 +63,9 @@ Another kind of connection problem is the "NO SIGNAL" problem. It has nothing to
 
 ## Basic troubleshooting
 
-* **Restart your computer.** On Windows, choose **Restart** rather than **Shut down** — Windows Fast Startup partially hibernates drivers on Shut down instead of resetting them.
+* **Restart your computer.** On Windows, choose **Restart** rather than **Shut down** - Windows Fast Startup partially hibernates drivers on Shut down instead of resetting them.
 * **Restart the driver's background service (especially after sleep).** Tablet drivers have two parts: a background service (such as `Wacom Professional Service`) and the settings window you open. After waking from sleep, the background service can hang so the settings app claims no device is connected. Try restarting the driver service directly (for example, **Wacom Center → Settings → Restart Driver**, or in Windows **Services** (`services.msc`)).
-* **Verify you installed the right driver for your exact model and generation.** Often, if a driver does not support your tablet (especially with Wacom), the driver will explicitly say that the tablet is not supported (see [TSG: Driver no longer supports a drawing tablet](tsg-driver-drops-drawtab-support.md)). However, in some cases—such as installing the wrong driver branch or generation for Huion or XPPen (for example, v14 vs. v15, or Gen 1 vs. Gen 2)—the driver may simply show "Device Disconnected."
+* **Verify you installed the right driver for your exact model and generation.** Often, if a driver does not support your tablet (especially with Wacom), the driver will explicitly say that the tablet is not supported (see [TSG: Driver no longer supports a drawing tablet](tsg-driver-drops-drawtab-support.md)). However, in some cases - such as installing the wrong driver branch or generation for Huion or XPPen (for example, v14 vs. v15, or Gen 1 vs. Gen 2) - the driver may simply show "Device Disconnected."
 * **Uninstall and reinstall the driver.** Then restart the computer.
 * **Check for a more recent version of the driver.** Install it, then restart the computer.
 * **If you are using a pen display, verify it is getting enough power.**
@@ -121,7 +121,7 @@ If it works correctly with PNP drivers, it points to a problem with the manufact
 
 It is worth checking whether you have drivers installed from more than one tablet brand (or leftover files from an older driver or OpenTabletDriver). Tablet drivers can conflict when multiple drivers try to claim the same device.
 
-To be clear, I have seen "Device Disconnected" happen even on systems with only a single tablet driver installed, so this is not always the cause — but it is still worth ruling out. Uninstall all tablet drivers, run the cleanup tool, restart your computer, and reinstall only the one driver you need:
+To be clear, I have seen "Device Disconnected" happen even on systems with only a single tablet driver installed, so this is not always the cause - but it is still worth ruling out. Uninstall all tablet drivers, run the cleanup tool, restart your computer, and reinstall only the one driver you need:
 
 * [Using multiple tablet drivers on the same computer](../guides/drivers/multiple-tablet-drivers.md)
 * [Tablet Driver Cleanup tool](../guides/drivers/tablet-driver-cleanup-tool.md)

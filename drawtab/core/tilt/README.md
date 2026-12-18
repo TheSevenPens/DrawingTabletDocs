@@ -7,7 +7,7 @@ Almost all drawing tablets can detect the tilt of the pen. Tilt support for draw
 Tilt is described by two angles: **tilt elevation** (also called **altitude**) and **tilt azimuth**.
 
 * **elevation** (also called altitude) = "how much the pen leans over"
-* **azimuth** = "the direction of the lean — like north, west, or northwest"
+* **azimuth** = "the direction of the lean - like north, west, or northwest"
 
 <figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 

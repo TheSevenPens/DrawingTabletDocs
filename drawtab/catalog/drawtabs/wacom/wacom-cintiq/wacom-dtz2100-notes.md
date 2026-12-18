@@ -2,7 +2,7 @@
 
 ## Overview
 
-NOTE: A second-generation 21UX model (DTK-2100) was released in 2010. See [Wacom Cintiq 21UX 2010 (DTK-2100) notes](wacom-dtk2100-notes.md). Both models are called the "Cintiq 21UX," so check the model number carefully when buying used—the 2005 DTZ-2100 uses the Intuos3 pen (`ZP-501E`).
+NOTE: A second-generation 21UX model (DTK-2100) was released in 2010. See [Wacom Cintiq 21UX 2010 (DTK-2100) notes](wacom-dtk2100-notes.md). Both models are called the "Cintiq 21UX," so check the model number carefully when buying used - the 2005 DTZ-2100 uses the Intuos3 pen (`ZP-501E`).
 
 ## Core links
 
@@ -27,9 +27,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 ## Physical design and stand
 
 * **Size and weight:** Very thick (~3.5 inches at its thickest point) and heavy (~22.4 lbs with the stand). It is not practical to move on and off a desk regularly; it effectively becomes a permanent desk fixture.
-* **Bezels:** Wide bezels with a two-piece design—a dark glass drawing area surrounded by a plastic outer frame.
+* **Bezels:** Wide bezels with a two-piece design - a dark glass drawing area surrounded by a plastic outer frame.
 * **Controls:** Symmetrical layout on both sides with 4 ExpressKeys (with tactile dots) and a Touch Strip on each side, making it easy to use left- or right-handed without rotating the tablet.
-* **Power button and status LED:** The power button sits on the front top edge (easy to find), alongside a status LED that lights up whenever the pen touches the screen—a helpful visual cue that the tablet is registering pen input.
+* **Power button and status LED:** The power button sits on the front top edge (easy to find), alongside a status LED that lights up whenever the pen touches the screen - a helpful visual cue that the tablet is registering pen input.
 * **Stand:**
   * Uses dual release paddles to adjust tilt and has rear wheels so it can slide slightly on the desk.
   * Supports rotating the display (up to ~90° when lowered).
@@ -55,11 +55,11 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Drawing experience
 
-* **Surface texture:** Smoother than a modern etched-glass Cintiq—not quite as slippery as an iPad, but noticeably slicker than modern Cintiq surfaces. The surface does not appear to be user-replaceable, so check for scratches when buying used.
+* **Surface texture:** Smoother than a modern etched-glass Cintiq - not quite as slippery as an iPad, but noticeably slicker than modern Cintiq surfaces. The surface does not appear to be user-replaceable, so check for scratches when buying used.
 * **Calibration and tilt compensation:**
   * Supports the older Wacom calibration tool, which helps align the pointer when holding the pen vertically.
   * **Tilt compensation is poor**, especially on diagonal tilt directions (NE, SE, SW, NW) and steep tilts (~60°), where the cursor drifts noticeably away from the pen tip.
-* **Pointer lag:** Noticeable pointer lag—slightly more than on modern pen displays.
+* **Pointer lag:** Noticeable pointer lag - slightly more than on modern pen displays.
 * **Diagonal wobble:** Shows mild diagonal wobble on slow and fast strokes. Testing in Clip Studio Paint with Windows Ink also showed small quantization bumpiness that cleared up when switching to WinTab. Brush stabilization hides the wobble well, and it is minor in normal drawing.
 * **Overall feel:** Despite the parallax, tilt compensation drift, and smoother surface, the core pen pressure response still works well and feels surprisingly usable to draw on.
 
@@ -96,7 +96,7 @@ With modern experience and better posture:
 
 Used DTZ-2100 units can be found on eBay for roughly $70–$100 (plus ~$45–$50 for a compatible pen if one is not included).
 
-In general, **I do not recommend it** for most buyers—especially beginners on a tight budget, who are usually better served by a modern pen tablet.
+In general, **I do not recommend it** for most buyers - especially beginners on a tight budget, who are usually better served by a modern pen tablet.
 
 Consider one only if you are collecting, or if you want to experiment on a tight budget and are prepared for the trade-offs:
 

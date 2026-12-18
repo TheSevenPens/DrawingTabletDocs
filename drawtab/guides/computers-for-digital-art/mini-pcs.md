@@ -2,7 +2,7 @@
 
 ## Overview
 
-Mini PCs (sometimes called "small form factor PCs") are compact desktop computers—typically built with laptop-class components—that offer a compelling alternative to full-size desktop towers and laptops.
+Mini PCs (sometimes called "small form factor PCs") are compact desktop computers - typically built with laptop-class components - that offer a compelling alternative to full-size desktop towers and laptops.
 
 * **Pros**: Usually cost less than similarly equipped laptops, take up minimal desk space, offer plenty of ports, and many Windows models have upgradeable RAM and SSD slots.
 * **Keep in mind**: Unlike a laptop, a Mini PC does **not** include a monitor, keyboard, mouse, or (usually) good speakers. Factor those into your budget unless you already own them or plan to use a pen display as your primary screen.
@@ -12,9 +12,9 @@ Mini PCs (sometimes called "small form factor PCs") are compact desktop computer
 
 Most Mini PCs run **Windows** or **macOS** (Apple Mac mini), and many Windows Mini PCs also run **Linux** well:
 
-* **Windows** — Broadest selection of Mini PCs (Minisforum, Beelink, GMKtec, Geekom, ASUS NUC) and strong support for drawing tablets and creative apps. Most Windows Mini PCs use standard x64 (AMD or Intel) processors.
-* **macOS** — The **Apple Mac mini** is one of the quietest, most reliable Mini PCs for digital art, with strong single-core performance for brush engines and multiple Thunderbolt ports for pen displays.
-* **Linux** — Works well on many x64 Mini PCs for apps like Krita, Blender, and Inkscape. See [Using a drawing tablet on Linux](../platforms/linux/using-drawtabs-with-linux.md).
+* **Windows** - Broadest selection of Mini PCs (Minisforum, Beelink, GMKtec, Geekom, ASUS NUC) and strong support for drawing tablets and creative apps. Most Windows Mini PCs use standard x64 (AMD or Intel) processors.
+* **macOS** - The **Apple Mac mini** is one of the quietest, most reliable Mini PCs for digital art, with strong single-core performance for brush engines and multiple Thunderbolt ports for pen displays.
+* **Linux** - Works well on many x64 Mini PCs for apps like Krita, Blender, and Inkscape. See [Using a drawing tablet on Linux](../platforms/linux/using-drawtabs-with-linux.md).
 
 ## Hardware specs
 
@@ -33,13 +33,13 @@ For a **new Mini PC**, I recommend **at least 16 GB** (and 32 GB if you work wit
 
 ### Storage (SSD)
 
-* **256 GB**: Tight—especially on a base Mac mini where internal storage is not easily upgraded (though external USB4/Thunderbolt SSDs work well on a desktop).
+* **256 GB**: Tight - especially on a base Mac mini where internal storage is not easily upgraded (though external USB4/Thunderbolt SSDs work well on a desktop).
 * **512 GB**: Practical minimum for most digital artists.
 * **1 TB+**: Recommended for large layered canvases, animation, or 3D assets. Many Windows Mini PCs include two M.2 SSD slots for easy expansion.
 
 ### Barebone vs. prebuilt
 
-Many Windows Mini PCs are sold both **barebone** (no RAM, no SSD, no Windows license) and **prebuilt** (ready to use out of the box). Double-check the listing before buying—a barebone price can look dramatically cheaper until you add the cost of DDR5 RAM and an NVMe SSD.
+Many Windows Mini PCs are sold both **barebone** (no RAM, no SSD, no Windows license) and **prebuilt** (ready to use out of the box). Double-check the listing before buying - a barebone price can look dramatically cheaper until you add the cost of DDR5 RAM and an NVMe SSD.
 
 ## Connecting a drawing tablet and monitors
 
@@ -71,7 +71,7 @@ Most mid-range Mini PCs (and the Apple Mac mini) support **3 simultaneous displa
 ## Models and examples
 
 {% hint style="info" %}
-**Pricing note (December 2026):** Mini PC prices rose sharply during 2026 due to higher RAM and SSD component costs. The table below shows each model's typical **earlier price (2024–2025)** alongside its **late-2026 street price** for ready-to-use (prebuilt) configurations—excluding monitor, keyboard, and mouse. Prices fluctuate frequently with sales and between barebone vs. prebuilt listings.
+**Pricing note (December 2026):** Mini PC prices rose sharply during 2026 due to higher RAM and SSD component costs. The table below shows each model's typical **earlier price (2024–2025)** alongside its **late-2026 street price** for ready-to-use (prebuilt) configurations - excluding monitor, keyboard, and mouse. Prices fluctuate frequently with sales and between barebone vs. prebuilt listings.
 {% endhint %}
 
 | Budget tier | Model | Key specs / notes | Earlier (2024–2025) | Street price (Dec 2026) |

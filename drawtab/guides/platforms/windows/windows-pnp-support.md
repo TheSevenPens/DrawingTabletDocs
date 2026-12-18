@@ -12,7 +12,7 @@ Depending on the tablet, features such as pen position, hover, pressure, tilt, a
 
 Windows PnP drivers are useful in some cases:
 
-* You do not need the customization features that the manufacturer's tablet driver provides, such as pressure curves, custom button mappings, or active area adjustments. For example, you might only need basic drawing or intend to use the tablet as a mouse replacement—for pointing, selecting, and clicking.
+* You do not need the customization features that the manufacturer's tablet driver provides, such as pressure curves, custom button mappings, or active area adjustments. For example, you might only need basic drawing or intend to use the tablet as a mouse replacement - for pointing, selecting, and clicking.
 * You need to troubleshoot problems with the manufacturer's tablet drivers.
 * You need to use PnP drivers as a last resort because your manufacturer's tablet driver is not working.
 
@@ -41,10 +41,10 @@ Windows PnP drivers are useful in some cases:
 Windows treats pen tablets (screenless tablets) and pen displays differently.
 
 * **mapping across the entire virtual desktop** –
-  * For pen tablets, this is typically the default behavior—the pointer spans all connected displays.
+  * For pen tablets, this is typically the default behavior - the pointer spans all connected displays.
   * For pen displays, you generally want the pen mapped to the pen display's own screen rather than the entire desktop.
 * **mapping to a single specific display** –
-  * For pen displays, supported, though Windows does not always identify the correct monitor automatically for external USB pen displays—you may need to assign the display manually through [Windows Tablet PC Settings](windows-tablet-pc-settings.md) (**Setup**).
+  * For pen displays, supported, though Windows does not always identify the correct monitor automatically for external USB pen displays - you may need to assign the display manually through [Windows Tablet PC Settings](windows-tablet-pc-settings.md) (**Setup**).
   * For pen tablets, sometimes supported through [Windows Tablet PC Settings](windows-tablet-pc-settings.md), depending on how the tablet reports itself to Windows, though it does not work for every pen tablet.
 * **force proportions** - not supported. Mismatched aspect ratios between the tablet and display will stretch or squash your strokes (for example, tracing a circle on the tablet creates an oval on the display). For more information, see [Matching aspect ratios with Force Proportions](../../customizing/force-proportions.md).
 * **pen position calibration for pen displays** - supported through the **Calibrate** option in [Windows Tablet PC Settings](windows-tablet-pc-settings.md) (which runs `tabcal.exe`). I have not used this tool, so I cannot share specific experience with it.
@@ -71,7 +71,7 @@ The easiest way to see if this is how Windows is interacting with your tablet is
 
 On the desktop, your pointer normally looks like a standard arrow when you use a mouse, and most manufacturer tablet drivers show that same arrow. When Windows handles the tablet directly as a native pen (including with PnP drivers), it usually replaces the arrow with a small, fuzzy diamond, commonly called the "Windows Ink hover cursor."
 
-> **Note:** Seeing this cursor is a clue, not proof by itself that PnP is active—other setups that feed native pen input into Windows, such as OpenTabletDriver with its Windows Pen Pointer plugin or some manufacturer drivers in Windows Ink mode, can show the same cursor.
+> **Note:** Seeing this cursor is a clue, not proof by itself that PnP is active - other setups that feed native pen input into Windows, such as OpenTabletDriver with its Windows Pen Pointer plugin or some manufacturer drivers in Windows Ink mode, can show the same cursor.
 
 <figure><img src="../../../.gitbook/assets/mouse-vs-ink-16x9-actual-size-8x-blue-labeled.png" alt=""><figcaption></figcaption></figure>
 
@@ -117,4 +117,4 @@ When you connect a PnP-compatible tablet without installing a tablet driver, Win
 
 When a HID device connects, it sends a report descriptor explaining how its data is organized. Many consumer tablets expose a **standard HID Digitizer (Pen) report descriptor** that Windows' built-in HID support can interpret directly.
 
-Some tablets—particularly Wacom professional tablets such as the Intuos Pro (PTH-460, PTH-660, and PTH-860)—do not expose a standard HID pen report descriptor by default. Instead, they use vendor-specific reports (or require a vendor-specific initialization command) that Windows' built-in pen stack cannot interpret. In this situation, a dedicated tablet driver (such as the manufacturer's driver or OpenTabletDriver) is required to communicate with the device.
+Some tablets - particularly Wacom professional tablets such as the Intuos Pro (PTH-460, PTH-660, and PTH-860) - do not expose a standard HID pen report descriptor by default. Instead, they use vendor-specific reports (or require a vendor-specific initialization command) that Windows' built-in pen stack cannot interpret. In this situation, a dedicated tablet driver (such as the manufacturer's driver or OpenTabletDriver) is required to communicate with the device.

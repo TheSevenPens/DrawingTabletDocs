@@ -8,12 +8,12 @@ Windows computers running on ARM processors (such as Qualcomm Snapdragon X serie
 
 **MY RECOMMENDATION**
 
-* **Default choice:** Standard x64 (Intel or AMD) Windows PCs are still the safer, lower-friction choice for digital art—especially if you use older tablets, smaller tablet brands, emulated drawing apps, or third-party plugins.
+* **Default choice:** Standard x64 (Intel or AMD) Windows PCs are still the safer, lower-friction choice for digital art - especially if you use older tablets, smaller tablet brands, emulated drawing apps, or third-party plugins.
 * **If you want Windows on ARM:** Drawing tablets can work well on Windows on ARM today, but before buying, verify that **your exact tablet model** has an ARM64 driver (not just the brand) and that your specific drawing apps and plugins work well on ARM.
 
 ## Why drivers matter more than apps
 
-Windows on ARM can run most standard x64 **applications** through its built-in **Prism** emulator. However, Windows **cannot emulate x64 hardware drivers**. If a drawing tablet does not have an ARM64-compatible driver, the manufacturer's driver will not install or work—leaving you with only Windows' built-in PnP support (if the tablet supports it) or a third-party driver like OpenTabletDriver.
+Windows on ARM can run most standard x64 **applications** through its built-in **Prism** emulator. However, Windows **cannot emulate x64 hardware drivers**. If a drawing tablet does not have an ARM64-compatible driver, the manufacturer's driver will not install or work - leaving you with only Windows' built-in PnP support (if the tablet supports it) or a third-party driver like OpenTabletDriver.
 
 ## Drawing tablet compatibility with Windows on ARM
 
@@ -26,7 +26,7 @@ As of 2026-12-16:
 * **XP-Pen (ARM support available)**
   * ARM64 support is included in the Windows driver starting with version `4.0.6.241211` (released 2025-01-14).
   * I have tested this driver on a Windows 11 ARM PC and can confirm it works.
-* **Xencelabs (ARM support available — separate download)**
+* **Xencelabs (ARM support available - separate download)**
   * Separate ARM64 driver available since version `1.3.4-75` (released 2024-09-27).
   * I have tested this driver on a Windows 11 ARM PC and can confirm it works.
   * *Note:* For Xencelabs, the ARM64 driver is still a separate download and has lagged behind the main x64 Windows driver (`1.3.5.x`) in updates and newer features.
@@ -58,5 +58,5 @@ See this Reddit thread: [**r/Surface - Windows 11 24H2 update made my ARM tablet
 
 You will get the best performance and battery life from apps built natively for ARM64. You can check app compatibility using:
 
-* [https://worksonwoa.com/](https://worksonwoa.com/) — searchable database of verified apps and games on Windows on ARM
-* [https://armrepo.ver.lt/](https://armrepo.ver.lt/) — directory of apps with native ARM64 builds
+* [https://worksonwoa.com/](https://worksonwoa.com/) - searchable database of verified apps and games on Windows on ARM
+* [https://armrepo.ver.lt/](https://armrepo.ver.lt/) - directory of apps with native ARM64 builds

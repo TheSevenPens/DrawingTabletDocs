@@ -64,7 +64,7 @@ Three things contribute to pointer lag:
 * **Position smoothing:** Position stabilization, usually to reduce jitter.
 * **Latency:** The time required to transmit and process data between components.
 * **Sampling rates:** How frequently events occur in the system. In the context of drawing tablets, the two most common rates are:
-  * Tablet report rate — how often the tablet reports the pen position.
+  * Tablet report rate - how often the tablet reports the pen position.
   * Display refresh rate.
 
 ## Specific contributors

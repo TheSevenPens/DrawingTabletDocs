@@ -28,8 +28,8 @@ Raising the maximum physical pressure is NOT POSSIBLE.
 
 First, understand these concepts below. You will need to be clear on them to understand the step 2:
 
-* **Reported pressure** — the pressure percentage shown by the driver.
-* **Perceptual pressure** — the pressure percentage your hand and brain perceive.
+* **Reported pressure** - the pressure percentage shown by the driver.
+* **Perceptual pressure** - the pressure percentage your hand and brain perceive.
 
 ### STEP 2.1: Synchronize maximum reported and perceptual pressure
 
