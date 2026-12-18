@@ -44,13 +44,13 @@ See [Install OpenTabletDriver on Windows](windows-install.md) for how to set up 
 
 Newest first.
 
-### v0.6.8.1 — October 29, 2026
+### v0.6.8.1 - October 29, 2026
 
 A small fix-up release, one day after `v0.6.8`.
 
 * Fixes a crash on Windows when you used certain smoothing plugins (the kind called "interpolators"). If you use smoothing plugins on Windows, use this version instead of `v0.6.8`.
 
-### v0.6.8 — October 28, 2026
+### v0.6.8 - October 28, 2026
 
 **Big changes**
 
@@ -70,7 +70,7 @@ A small fix-up release, one day after `v0.6.8`.
 * **Plugin Manager** now shows a checkmark next to plugins you have installed.
 * OTD now warns you if parts of it are from different versions, which can happen after an incomplete upgrade.
 
-### v0.6.7 — April 25, 2026
+### v0.6.7 - April 25, 2026
 
 This was OTD's largest update so far, after more than half a year of work.
 
@@ -88,14 +88,14 @@ This was OTD's largest update so far, after more than half a year of work.
 * **Saving presets** no longer replaces an existing preset with the same name by accident.
 * The **Tablet Debugger**, a tool for troubleshooting tablets, was rebuilt and made more detailed.
 
-### v0.6.6.2 — October 17, 2025
+### v0.6.6.2 - October 17, 2025
 
 A small fix-up release. If `v0.6.6.1` worked for you, you did not need this one.
 
 * Pen buttons no longer get "stuck" if you lift the pen away from the tablet while holding a button.
 * Fixes for keyboard modifier keys (such as Shift) on a Mac, and for exporting diagnostics on Linux.
 
-### v0.6.6.1 — October 11, 2025
+### v0.6.6.1 - October 11, 2025
 
 A small fix-up release.
 
@@ -103,7 +103,7 @@ A small fix-up release.
 * **Better at spotting other drivers.** OTD is better at noticing when another tablet driver, such as XP-Pen's, is still installed and interfering.
 * Fixes for XP-Pen pressure, the Wacom eraser, and several Mac problems, including pressure in Adobe apps.
 
-### v0.6.6 — September 28, 2025
+### v0.6.6 - September 28, 2025
 
 An update after more than half a year of work.
 
@@ -115,7 +115,7 @@ An update after more than half a year of work.
 * **Tilt fix for many Huion, Gaomon, and Artisul tablets** whose tilt was reversed.
 * **About 22 more tablets**, including newer Wacom Intuos Pro and Cintiq Pro models, Huion Kamvas models, and XP-Pen Artist Pro (Gen 2) models.
 
-### v0.6.5.1 — February 2, 2025
+### v0.6.5.1 - February 2, 2025
 
 **Big change**
 
@@ -128,7 +128,7 @@ An update after more than half a year of work.
 * About 8 more tablets, including the XP-Pen Artist 24 and Deco 01 V3, and the Huion Kamvas 13 (Gen 3).
 * Support for the 10moons 1060N tablet was temporarily removed because it did not work correctly. It came back in `v0.6.6`.
 
-### v0.6.5 — December 18, 2024
+### v0.6.5 - December 18, 2024
 
 **Big changes**
 

@@ -37,7 +37,7 @@ A bulleted list near the top of the page, so the key links are easy to find. Its
 
 **One model:**
 
-1. **DrawTabData Explorer** — always first: a "<Model ID> specs" link to `https://thesevenpens.github.io/DrawTabDataExplorer/entity/<EntityId>`.
+1. **DrawTabData Explorer** - always first: a "<Model ID> specs" link to `https://thesevenpens.github.io/DrawTabDataExplorer/entity/<EntityId>`.
 2. The manufacturer's own links: product page, store page, user manual (and product information).
 
 ```markdown

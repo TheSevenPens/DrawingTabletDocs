@@ -6,7 +6,7 @@ VGA is a very old display technology. You should use it as a last resort.
 
 **Quality:** Because VGA is analog and must be converted to a digital signal for HDMI, you may see some degradation in video quality.
 
-**Important:** VGA-to-HDMI adapters are **active and one-way**—make sure you buy a **VGA (computer) → HDMI (tablet)** converter, not an HDMI-to-VGA adapter. Many VGA-to-HDMI converters also require a USB cable plugged in to power the conversion chip.
+**Important:** VGA-to-HDMI adapters are **active and one-way** - make sure you buy a **VGA (computer) → HDMI (tablet)** converter, not an HDMI-to-VGA adapter. Many VGA-to-HDMI converters also require a USB cable plugged in to power the conversion chip.
 
 ## Reddit threads
 

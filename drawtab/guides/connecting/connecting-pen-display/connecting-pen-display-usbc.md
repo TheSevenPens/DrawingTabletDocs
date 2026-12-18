@@ -3,7 +3,7 @@
 ## Overview
 
 {% hint style="info" %}
-Read this first: [Connecting a pen display](./) — once you understand the basics, this guide will be much easier to follow.
+Read this first: [Connecting a pen display](./) - once you understand the basics, this guide will be much easier to follow.
 {% endhint %}
 
 There are two common ways to get a video signal to a pen display: an **HDMI** cable or a **USB-C** cable. This page covers the **USB-C** approach. For the other approach, see [Connecting with HDMI](connecting-pen-display-hdmi.md).
@@ -54,9 +54,9 @@ You can test most of the requirements before you even own the tablet:
 
 When a USB-C cable carries the video signal, there are three common ways to wire everything up. They mainly differ in how **power** is delivered.
 
-* **One cable.** A single USB-C cable carries power, data, and video between your computer and the tablet. This is the simplest and most elegant setup — but it is also the hardest to get working. All three requirements must be met in three separate places: the tablet's USB-C port, the computer's USB-C port, and the cable.
+* **One cable.** A single USB-C cable carries power, data, and video between your computer and the tablet. This is the simplest and most elegant setup - but it is also the hardest to get working. All three requirements must be met in three separate places: the tablet's USB-C port, the computer's USB-C port, and the cable.
 * **Two cables.** A separate power cable delivers power (usually from a wall adapter), and a USB-C cable carries data and video. This solves the very common problem where a computer's USB-C port doesn't supply enough power. See [The two-cable connection](#the-two-cable-connection) below.
-* **Three cables.** One cable for each requirement — power, data, and video. See [The three-cable connection](#the-three-cable-connection) below.
+* **Three cables.** One cable for each requirement - power, data, and video. See [The three-cable connection](#the-three-cable-connection) below.
 
 <figure><img src="../../../.gitbook/assets/connecting-pen-display-usbc-1.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -81,7 +81,7 @@ The one-cable option is the most physically elegant and, in some sense, ideal co
 * **Power needed by screen size:**
   * A **13-inch or smaller** pen display is likely to work from USB-C power alone.
   * Around **16 inches**, it's roughly 50/50 whether a computer's USB-C port supplies enough power.
-  * At **19 inches and above**, a single USB-C cable is basically never enough — you'll need external power.
+  * At **19 inches and above**, a single USB-C cable is basically never enough - you'll need external power.
 
 If your USB-C port can't supply enough power, use a **two-cable** or **three-cable** connection (described below) to draw power from another source.
 
@@ -116,16 +116,16 @@ More here: [Recessed USB-C ports](../recessed-usbc-ports.md) and [TSG: USB-C cab
 
 Similar to the cable, you need a USB-C port on your computer described as **full-featured**, **Thunderbolt**, or **USB4**. For photos of these symbols and detailed verification steps, see [USB-C DisplayPort alt mode](../../pen-displays/usbc-dp-alt-mode.md). Look for these clues next to the port:
 
-* **Thunderbolt symbol** (has an arrow at the bottom) — supports DP Alt Mode. Do not confuse this with a **plain lightning bolt** symbol, which only indicates power delivery and has nothing to do with Thunderbolt or video.
-* **DisplayPort (DP) symbol** — indicates DP Alt Mode support (and usually data and some power).
-* **USB4** — all USB4 ports support DP Alt Mode.
-* **Unlabeled ports** — many working ports (such as Thunderbolt ports on MacBooks or USB4 ports on mini PCs) have no symbol next to them at all. The only reliable way to know is to check your computer's documentation.
+* **Thunderbolt symbol** (has an arrow at the bottom) - supports DP Alt Mode. Do not confuse this with a **plain lightning bolt** symbol, which only indicates power delivery and has nothing to do with Thunderbolt or video.
+* **DisplayPort (DP) symbol** - indicates DP Alt Mode support (and usually data and some power).
+* **USB4** - all USB4 ports support DP Alt Mode.
+* **Unlabeled ports** - many working ports (such as Thunderbolt ports on MacBooks or USB4 ports on mini PCs) have no symbol next to them at all. The only reliable way to know is to check your computer's documentation.
 
 Whether your computer has a suitable USB-C port depends heavily on the type of computer: **modern laptops and mini PCs** usually have them, while **desktop PCs rarely do** (see [Desktop computers are the hard case](#desktop-computers-are-the-hard-case) below).
 
 ### Avoid plain USB-C hubs
 
-Standard USB-C hubs (inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports—those extra USB-C ports are usually data-only or power-only. Plug your pen display's USB-C video cable directly into a video-capable port on your computer, or use a true Thunderbolt 4 / USB4 dock that explicitly lists downstream USB-C video support.
+Standard USB-C hubs (inexpensive multi-port dongles that add USB-A, SD card, and HDMI ports) almost never pass a USB-C video signal (DisplayPort Alt Mode) through their downstream USB-C ports - those extra USB-C ports are usually data-only or power-only. Plug your pen display's USB-C video cable directly into a video-capable port on your computer, or use a true Thunderbolt 4 / USB4 dock that explicitly lists downstream USB-C video support.
 
 ## USB-C cables
 
@@ -159,13 +159,13 @@ I recommend using the USB-C cable provided by the manufacturer for three reasons
 
 * **Guaranteed compatibility:** These cables are known to work with your tablet. I have personally seen third-party USB-C cables fail with a tablet even though they met the specs and worked with other tablets.
 * **Recessed ports:** The tablet may have recessed USB-C ports that physically block thicker third-party cable housings from fitting inside.
-* **Connector length and secure fit:** Manufacturer cables can have slightly longer metal plugs so they seat firmly. For example, on the Huion Kamvas Pro 19, the metal tip on Huion's own full-featured USB-C cable is about 1 mm longer than a CableMatters Thunderbolt 3 cable — Huion's cable stays locked in securely, while the third-party cable fits loosely and disconnects easily.
+* **Connector length and secure fit:** Manufacturer cables can have slightly longer metal plugs so they seat firmly. For example, on the Huion Kamvas Pro 19, the metal tip on Huion's own full-featured USB-C cable is about 1 mm longer than a CableMatters Thunderbolt 3 cable - Huion's cable stays locked in securely, while the third-party cable fits loosely and disconnects easily.
 
 More here: [Using 3rd-party cables with your drawing tablet](../3rd-party-cables-for-drawtab/)
 
 ### Cable length limits and E-Marker chips
 
-* **Keep passive USB-C video cables at 2 meters (6.6 feet) or shorter:** Standard (passive) full-featured USB-C video cables lose signal strength quickly over distance—beyond about 2 m (and 0.8–1 m for passive 40 Gbps Thunderbolt/USB4 cables), you are likely to see NO SIGNAL or intermittent blackouts. If you need a longer run, you need an **active** or **active optical (AOC)** USB-C cable (or switch to an HDMI setup).
+* **Keep passive USB-C video cables at 2 meters (6.6 feet) or shorter:** Standard (passive) full-featured USB-C video cables lose signal strength quickly over distance - beyond about 2 m (and 0.8–1 m for passive 40 Gbps Thunderbolt/USB4 cables), you are likely to see NO SIGNAL or intermittent blackouts. If you need a longer run, you need an **active** or **active optical (AOC)** USB-C cable (or switch to an HDMI setup).
 * **Avoid uncertified bargain cables (E-Marker chips):** Full-featured high-speed / 100W+ USB-C cables contain a small **E-Marker** (electronically marked) chip that tells your computer and pen display what video and power speeds the cable supports. Very cheap, uncertified cables sometimes lack a proper E-Marker chip and fail video negotiation even when their product listing claims "4K" or "100W."
 
 ### The specific Thunderbolt cables I use
@@ -174,23 +174,23 @@ I use a CableMatters Thunderbolt 3 cable. The exact cable and my testing results
 
 ### Two tips that save money and frustration
 
-* **Watch the price.** Full-featured, Thunderbolt, and USB4 cables vary a lot in price — anywhere from about $15 to $70. Before you buy a tablet, check whether the cable you need comes in the box. If it doesn't, factor in the extra cost. For example, the Wacom Movink 13 (DTH-135) includes a roughly $15 full-featured USB-C cable, while the Huion Kamvas 13 Gen 3 (GS1333) only includes a 3-in-1 (HDMI) cable — a compatible full-featured cable is sold separately for about $30 (1 m) to $70 (2 m).
+* **Watch the price.** Full-featured, Thunderbolt, and USB4 cables vary a lot in price - anywhere from about $15 to $70. Before you buy a tablet, check whether the cable you need comes in the box. If it doesn't, factor in the extra cost. For example, the Wacom Movink 13 (DTH-135) includes a roughly $15 full-featured USB-C cable, while the Huion Kamvas 13 Gen 3 (GS1333) only includes a 3-in-1 (HDMI) cable - a compatible full-featured cable is sold separately for about $30 (1 m) to $70 (2 m).
 * **Label your cables.** When a USB-C cable comes with a tablet, put a label on it with the tablet's name and whether the cable carries video. USB-C cables are nearly impossible to tell apart just by looking, and a quick label will save you a lot of confusion later.
 
 ## The two-cable connection
 
 If your computer's USB-C port can send video and data but can't supply enough power, use two cables:
 
-* A **USB-C cable** (full-featured, Thunderbolt, or USB4 — the same kind used for the one-cable case) carries data and video.
+* A **USB-C cable** (full-featured, Thunderbolt, or USB4 - the same kind used for the one-cable case) carries data and video.
 * A **separate power cable** delivers power from an external source.
 
 **Where should the power come from?** You may be able to draw power from another USB-C port, a USB-A port, a Thunderbolt dock, or a wall adapter. To keep things simple and reliable, **start with a wall adapter**. Once that works, you can experiment with other power sources.
 
-**Which power cable?** That depends entirely on your tablet — it might be USB-C, USB-A, a standard power cable, or a proprietary one. You have to use whatever the manufacturer specifies. The power cable only carries power; it will not carry data or video. Power cables are often marked in some way — for example, the Huion Kamvas Pro 19 (GT1902) ships with two USB-C cables where the power-only cable has a red end (other tablets use a small power-symbol tag). Labeling them (for example, with colored tape) makes it easy to tell the power cable from the data/video cable.
+**Which power cable?** That depends entirely on your tablet - it might be USB-C, USB-A, a standard power cable, or a proprietary one. You have to use whatever the manufacturer specifies. The power cable only carries power; it will not carry data or video. Power cables are often marked in some way - for example, the Huion Kamvas Pro 19 (GT1902) ships with two USB-C cables where the power-only cable has a red end (other tablets use a small power-symbol tag). Labeling them (for example, with colored tape) makes it easy to tell the power cable from the data/video cable.
 
 ## The three-cable connection
 
-The three-cable connection is the easiest to understand: one cable for each requirement — power, data, and video. The video cable still plugs into a USB-C port on the tablet, but remember that not every USB-C port on a computer can send video (DP alt mode).
+The three-cable connection is the easiest to understand: one cable for each requirement - power, data, and video. The video cable still plugs into a USB-C port on the tablet, but remember that not every USB-C port on a computer can send video (DP alt mode).
 
 If your computer doesn't have a USB-C port that supports video, you may be able to adapt another video output to USB-C.
 
@@ -198,7 +198,7 @@ If your computer doesn't have a USB-C port that supports video, you may be able 
 
 The tablet's video cable ends in USB-C, but your computer's video output might be something else. Here's what can and can't be adapted:
 
-* **DisplayPort → USB-C.** This works well. You can buy a DisplayPort-to-USB-C cable or adapter to feed video from your computer's DisplayPort into the tablet's USB-C port. These only carry **video** — not data and not power — so you'd use one as the video cable in a two- or three-cable setup. This is the approach I personally use; it's inexpensive and reliable.
+* **DisplayPort → USB-C.** This works well. You can buy a DisplayPort-to-USB-C cable or adapter to feed video from your computer's DisplayPort into the tablet's USB-C port. These only carry **video** - not data and not power - so you'd use one as the video cable in a two- or three-cable setup. This is the approach I personally use; it's inexpensive and reliable.
 * **HDMI → USB-C.** These adapters exist, but I haven't used them. HDMI carries only video (no data, no power). Honestly, if you have an HDMI port, you're usually better off using the HDMI 3-in-1 cable designed for your tablet instead. See [Connecting with HDMI](connecting-pen-display-hdmi.md).
 * **USB-A → USB-C.** An adapter won't help you get video. USB-A carries data and some power, but it does **not** carry a video signal (no DP alt mode).
 
@@ -208,8 +208,8 @@ Whether your computer has a USB-C port that works for a video connection depends
 
 On a desktop, USB-C ports can appear in two places, and both have catches:
 
-* **USB-C on the GPU (graphics card).** These are uncommon, and even when present they usually send video (and maybe data) but almost never supply power — so they generally don't work for a one-cable connection. More here: [Connecting a pen display to a USB-C port on a GPU](connecting-pen-display-gpu-usbc.md).
-* **USB-C (Thunderbolt) on the motherboard I/O panel.** Here's a surprise: you can have clearly-labeled Thunderbolt USB-C ports on the motherboard, plug in your pen display, and still get **no video signal**. That's because the motherboard port often has no video source of its own. The fix is to route video from the GPU into that port: check that your motherboard has a **DisplayPort IN** connector and your GPU has a **DisplayPort OUT**, then connect the two with a DisplayPort cable. That feeds the GPU's video into the motherboard's Thunderbolt port so it can pass video on to your tablet. Some unlabeled motherboard USB-C ports can work the same way — check your motherboard's documentation to confirm.
+* **USB-C on the GPU (graphics card).** These are uncommon, and even when present they usually send video (and maybe data) but almost never supply power - so they generally don't work for a one-cable connection. More here: [Connecting a pen display to a USB-C port on a GPU](connecting-pen-display-gpu-usbc.md).
+* **USB-C (Thunderbolt) on the motherboard I/O panel.** Here's a surprise: you can have clearly-labeled Thunderbolt USB-C ports on the motherboard, plug in your pen display, and still get **no video signal**. That's because the motherboard port often has no video source of its own. The fix is to route video from the GPU into that port: check that your motherboard has a **DisplayPort IN** connector and your GPU has a **DisplayPort OUT**, then connect the two with a DisplayPort cable. That feeds the GPU's video into the motherboard's Thunderbolt port so it can pass video on to your tablet. Some unlabeled motherboard USB-C ports can work the same way - check your motherboard's documentation to confirm.
 
 ## Adding a USB-C with DisplayPort to your computer
 

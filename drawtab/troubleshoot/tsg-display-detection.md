@@ -6,7 +6,7 @@
 * Most of the time, when you plug your tablet into your computer, this happens automatically.
 * Unfortunately, sometimes your operating system or GPU needs help detecting the screen.
 
-Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide—and a quick overview of the [3 steps required for a picture to appear](tsg-no-signal.md#what-has-to-happen-for-a-picture-to-appear-3-steps)—see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
+Open your operating system's **Display Settings** (Windows **Settings → System → Display**, or macOS **System Settings → Displays**). If you don't see a second monitor listed there, your computer does not think the display part of your pen display is attached. (For the broader video-signal troubleshooting guide - and a quick overview of the [3 steps required for a picture to appear](tsg-no-signal.md#what-has-to-happen-for-a-picture-to-appear-3-steps) - see [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md).)
 
 <figure><img src="../.gitbook/assets/tsg-display-detection-3.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -16,8 +16,8 @@ Open your operating system's **Display Settings** (Windows **Settings → System
 
 Your computer treats your pen display as two separate devices:
 
-* A pen tablet (input device) — talked to by the **tablet driver**.
-* A monitor (display device) — talked to by your **operating system and GPU**.
+* A pen tablet (input device) - talked to by the **tablet driver**.
+* A monitor (display device) - talked to by your **operating system and GPU**.
 
 Reinstalling the tablet driver will not make the operating system detect the monitor. Focus on the OS, GPU, and physical video connection instead.
 
@@ -49,9 +49,9 @@ Press **`Win + Ctrl + Shift + B`** to restart the Windows graphics driver withou
 
 Right-click the **Start** button → open **Device Manager** → click **View → Show hidden devices**. Look for four specific clues:
 
-* **Display adapters → "Microsoft Basic Display Adapter":** If Windows fell back to this generic driver (common after a Windows update or fresh install), **multi-monitor output is disabled** — only one screen will work until you install the actual NVIDIA, AMD, or Intel graphics driver.
+* **Display adapters → "Microsoft Basic Display Adapter":** If Windows fell back to this generic driver (common after a Windows update or fresh install), **multi-monitor output is disabled** - only one screen will work until you install the actual NVIDIA, AMD, or Intel graphics driver.
 * **Display adapters → Yellow warning triangle (Code 43 / Code 10):** Your GPU driver failed to start and needs to be reinstalled or updated.
-* **USB Connector Managers → `UCM-UCSI ACPI Device` with a yellow warning triangle:** Common on Windows laptops — this means the laptop's USB-C controller crashed, which kills USB-C video even if charging or USB data still works. Try a [laptop hard power reset (Embedded Controller / EC reset)](tsg-no-signal.md#hard-power-reset-your-laptop-embedded-controller-ec-reset).
+* **USB Connector Managers → `UCM-UCSI ACPI Device` with a yellow warning triangle:** Common on Windows laptops - this means the laptop's USB-C controller crashed, which kills USB-C video even if charging or USB data still works. Try a [laptop hard power reset (Embedded Controller / EC reset)](tsg-no-signal.md#hard-power-reset-your-laptop-embedded-controller-ec-reset).
 * **Monitors → Greyed-out ("ghost") or duplicate Generic PnP Monitor entries:** Stale monitor entries can sometimes interfere with re-detection. Right-click any greyed-out monitor entries → **Uninstall device**, then click **Action → Scan for hardware changes** (or restart).
 
 ## GPU-specific detection tools (Windows)
@@ -79,7 +79,7 @@ If you have an AMD GPU, open **AMD Software: Adrenalin Edition → Gaming → Di
 
 ## macOS display detection tools
 
-* **Force Detect Displays:** Open **System Settings → Displays**, then press and hold the **`Option`** key on your keyboard. A **Detect Displays** button will appear in the lower-right corner—click it.
+* **Force Detect Displays:** Open **System Settings → Displays**, then press and hold the **`Option`** key on your keyboard. A **Detect Displays** button will appear in the lower-right corner - click it.
 * **Allow USB-C / Thunderbolt accessories:** On Apple Silicon Macs, check **System Settings → Privacy & Security → Allow accessories to connect**. If a connection prompt was previously dismissed, set it to **Ask for New Accessories** or **Always** and reconnect the tablet.
 * **Check external display limits:** Base M1 and M2 MacBooks natively support only one external display (and base M3 models support a second only with the lid closed). Disconnect any other external monitor to test.
 * **Check macOS System Information:** Hold **`Option`**, click the **Apple menu**, and choose **System Information…**

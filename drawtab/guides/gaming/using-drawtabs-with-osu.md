@@ -23,7 +23,7 @@ osu! players overwhelmingly use screenless **pen tablets** rather than pen displ
   * OTD is highly customizable through its plug-in system
   * OTD works across many tablet models
   * OTD works on Windows, macOS, and Linux
-* **osu!lazer note**: Modern `osu!lazer` includes OpenTabletDriver built directly into the game. If you use `osu!lazer`, either use its built-in tablet driver *or* an external driver (standalone OTD or a manufacturer driver)—running both at the same time causes conflicts.
+* **osu!lazer note**: Modern `osu!lazer` includes OpenTabletDriver built directly into the game. If you use `osu!lazer`, either use its built-in tablet driver *or* an external driver (standalone OTD or a manufacturer driver) - running both at the same time causes conflicts.
 
 ## Drag vs hover
 
@@ -34,7 +34,7 @@ osu! players overwhelmingly use screenless **pen tablets** rather than pen displ
 
 There are various **clicking** styles used by osu! players:
 
-* click by using the keyboard (the most common style—typically two keys, such as Z and X, while aiming with the pen)
+* click by using the keyboard (the most common style - typically two keys, such as Z and X, while aiming with the pen)
 * click by tapping the pen on the tablet
 * click by alternating between pen tapping and keyboard presses
 

@@ -17,8 +17,8 @@ These tools were specifically intended for tablets:
 
 ## Local tools
 
-* **OpenTabletDriver** — The report rate appears in OTD's tablet debugger.
-* **osu!** — Go to **Settings**, then turn on raw input. A report rate counter appears next to it. This tip came from Kuuube.
+* **OpenTabletDriver** - The report rate appears in OTD's tablet debugger.
+* **osu!** - Go to **Settings**, then turn on raw input. A report rate counter appears next to it. This tip came from Kuuube.
 
 ## Notes
 

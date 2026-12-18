@@ -103,7 +103,7 @@ For lots of reasons, some people simply prefer using WinTab. So they will config
 
 <figure><img src="../../../../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
 
-Of course, this means the tablet driver is never talking to Windows Ink — only WinTab. While this works for an app like CSP, which can speak either language, it may interfere with an app like Microsoft OneNote, which only talks in Windows Ink. To solve this situation, you need to add a driver override for OneNote as illustrated below.
+Of course, this means the tablet driver is never talking to Windows Ink - only WinTab. While this works for an app like CSP, which can speak either language, it may interfere with an app like Microsoft OneNote, which only talks in Windows Ink. To solve this situation, you need to add a driver override for OneNote as illustrated below.
 
 <figure><img src="../../../../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 

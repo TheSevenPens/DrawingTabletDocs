@@ -8,7 +8,7 @@ Playing first-person shooters (FPS) with a drawing tablet is less common than pl
 
 Drawing tablets normally use **absolute positioning**, where each spot on the tablet maps to a fixed coordinate on your screen.
 
-Most FPS and 3D-camera games do not work with absolute positioning—they lock the cursor to the center of the screen and read **relative mouse movement** (deltas) to turn the camera. If you try to play an FPS in standard Pen (Absolute) mode, the camera will usually spin wildly or snap straight to the floor or ceiling.
+Most FPS and 3D-camera games do not work with absolute positioning - they lock the cursor to the center of the screen and read **relative mouse movement** (deltas) to turn the camera. If you try to play an FPS in standard Pen (Absolute) mode, the camera will usually spin wildly or snap straight to the floor or ceiling.
 
 To aim properly in FPS games, switch your tablet driver to **Mouse mode** (called **Relative mode** in OpenTabletDriver).
 

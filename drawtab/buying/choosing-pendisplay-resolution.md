@@ -14,7 +14,7 @@ Based on my experience, here are a few things I'd like to point out. As a Pen di
 
 How are **Pen displays** different from monitors in terms of resolution? You probably have some existing preferences for the resolution of a monitor you're using with your computer, and that is a good starting point. But the resolution that will work well for you for a **Pen display** is different from what you would typically pick for a monitor.
 
-The big difference is due to one factor: Pen displays, in order for you to draw on them, must by definition be within arm's length. Typically, they're even closer than arm's length—they are about half the distance of your arm away—and this is much closer than a typical monitor.
+The big difference is due to one factor: Pen displays, in order for you to draw on them, must by definition be within arm's length. Typically, they're even closer than arm's length - they are about half the distance of your arm away - and this is much closer than a typical monitor.
 
 Here's an example from my own background: I like really large monitors that are very far away from me, and they tend to be almost four feet away. When I draw, a Pen display is between 8 to 12 inches away, which is much closer. For a monitor that's three to four feet away, I prefer to have a 4K resolution; otherwise, I see a lot of pixelation. But for a Pen display that's close to me, I don't necessarily need 4K resolution. It will depend strongly on the size of the Pen display.
 

@@ -51,10 +51,10 @@ This is a nuanced issue. It will work well as a tablet, but you should be aware 
 
 This tablet is the largest Pen display ever made.
 
-* Desk space — You will essentially need to reserve a desk for it. It occupies so much space that you may be unable to do anything else. It can be challenging to reach a keyboard if you use many shortcuts. Consider auxiliary input devices such as the TourBox.
-* Weight — It is very heavy and incredibly difficult to move. You will not be able to push it out of the way easily.
-* Miscellaneous — My drawing pens tended to roll under the tablet. I had to lift one side to check whether anything was underneath.
-* Reachability — Some people may have trouble reaching the top edge or corners of the screen.
+* Desk space - You will essentially need to reserve a desk for it. It occupies so much space that you may be unable to do anything else. It can be challenging to reach a keyboard if you use many shortcuts. Consider auxiliary input devices such as the TourBox.
+* Weight - It is very heavy and incredibly difficult to move. You will not be able to push it out of the way easily.
+* Miscellaneous - My drawing pens tended to roll under the tablet. I had to lift one side to check whether anything was underneath.
+* Reachability - Some people may have trouble reaching the top edge or corners of the screen.
 
 ### How my preference for size changed
 

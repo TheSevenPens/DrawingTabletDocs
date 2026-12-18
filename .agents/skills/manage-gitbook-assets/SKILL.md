@@ -46,7 +46,7 @@ which meant `cleanup_orphans.py` could quarantine an image that was in use.
 `assetrefs.py` also provides `resolve()`, which resolves a reference relative to
 the markdown file containing it. `cleanup_orphans.py` matches on resolved paths
 rather than basenames, because this repo has same-named files in different
-folders — `assets/image (9).png` and `assets/unused/image (9).png` are different
+folders - `assets/image (9).png` and `assets/unused/image (9).png` are different
 images.
 
 ## Instructions for Agents

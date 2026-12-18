@@ -18,7 +18,7 @@ More here: [Using a drawing tablet with osu!](../../guides/gaming/using-drawtabs
 
 ## Roblox (drawing games)
 
-A surprisingly large number of people try to use drawing tablets with **Roblox**—not for typical 3D action games, but for popular social drawing games inside Roblox such as **Free Draw**, **Spray Paint**, **Speed Draw**, **Draw Me**, **Drawspace**, and **Starving Artists**.
+A surprisingly large number of people try to use drawing tablets with **Roblox** - not for typical 3D action games, but for popular social drawing games inside Roblox such as **Free Draw**, **Spray Paint**, **Speed Draw**, **Draw Me**, **Drawspace**, and **Starving Artists**.
 
 However, many people struggle to get drawing tablets working well with Roblox on Windows, and it is often not very easy to set up cleanly. More here: [Using a drawing tablet with Roblox](../../guides/gaming/using-drawtabs-with-roblox.md)
 
@@ -36,4 +36,4 @@ Drawing tablets also get used in a few other genres:
 
 * **Other drawing games**: Browser games like *Gartic Phone* and *Skribbl.io*, and standalone art games like *Passpartout* / *Passpartout 2* and *SuchArt*.
 * **Aim trainers**: Some players use tablets in *Aimlabs* or *Kovaak's*.
-* **Point-and-click, card, and strategy games**: Games like *Hearthstone*, *Slay the Spire*, *Balatro*, or *Old School RuneScape* work naturally with a pen—especially if you already use a tablet to avoid mouse-related wrist strain. More here: [Replacing mouse with a drawing tablet](replacing-mouse.md).
+* **Point-and-click, card, and strategy games**: Games like *Hearthstone*, *Slay the Spire*, *Balatro*, or *Old School RuneScape* work naturally with a pen - especially if you already use a tablet to avoid mouse-related wrist strain. More here: [Replacing mouse with a drawing tablet](replacing-mouse.md).

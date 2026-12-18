@@ -10,11 +10,11 @@ Very few pen tablets and pen displays work well with ChromeOS devices such as Ch
 
 Connecting your tablet to a desktop computer (Windows or macOS) with the manufacturer's tablet driver installed gives you **all** the capabilities of your tablet.
 
-Connecting your tablet to a Chromebook — even when the tablet is officially supported — only gives you **some** of those capabilities, because manufacturer tablet drivers do not exist for ChromeOS.
+Connecting your tablet to a Chromebook - even when the tablet is officially supported - only gives you **some** of those capabilities, because manufacturer tablet drivers do not exist for ChromeOS.
 
 | Feature                                    | Status on desktop OS with driver installed | Status on ChromeOS                                                                      |
 | ------------------------------------------ | ------------------------------------------ | --------------------------------------------------------------------------------------- |
-| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED — rely on pressure curve settings inside your drawing app                 |
+| Pressure curves in driver                  | AVAILABLE                                  | NOT SUPPORTED - rely on pressure curve settings inside your drawing app                 |
 | Display Toggle for multi-monitor scenarios | AVAILABLE                                  | NOT SUPPORTED                                                                           |
 | Configuring tablet buttons                 | AVAILABLE                                  | Partial support via ChromeOS Settings (varies by tablet; dials/wheels not supported)    |
 | Configuring pen buttons                    | AVAILABLE                                  | Partial support via ChromeOS Settings (varies by tablet)                                |
@@ -59,7 +59,7 @@ More here: [Matching aspect ratios with Force Proportions](../../customizing/for
 
 On Windows or macOS, the tablet driver lets you choose which monitor the pen controls.
 
-On ChromeOS, there is no manufacturer driver to manage monitor assignment, so ChromeOS determines which display to map to on its own—and the behavior depends on the tablet:
+On ChromeOS, there is no manufacturer driver to manage monitor assignment, so ChromeOS determines which display to map to on its own - and the behavior depends on the tablet:
 
 * Sometimes input is always locked to the Chromebook's built-in display.
 * Other times input goes to whichever display was last touched or last clicked with the built-in touchpad.
@@ -80,7 +80,7 @@ Unlike Android, ChromeOS includes built-in settings to customize tablet and pen 
 
 Keep the following limitations in mind:
 
-* Button customization only works on tablets whose buttons ChromeOS recognizes properly—on some tablets (especially non-certified ones), buttons may not appear or may map inconsistently.
+* Button customization only works on tablets whose buttons ChromeOS recognizes properly - on some tablets (especially non-certified ones), buttons may not appear or may map inconsistently.
 * **Dials and wheels** on tablets are not configurable in ChromeOS.
 
 ### Pressure curves

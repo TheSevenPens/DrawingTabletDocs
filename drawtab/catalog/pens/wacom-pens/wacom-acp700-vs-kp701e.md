@@ -51,7 +51,7 @@ The Art Pen 1 has two buttons, and the Art Pen 2 has three buttons. I found the 
 
 ## Pointer lag
 
-NO DIFFERENCE — this is expected. Pens do not influence the amount of pointer lag experienced.
+NO DIFFERENCE - this is expected. Pens do not influence the amount of pointer lag experienced.
 
 ## Tilt compensation
 

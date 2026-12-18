@@ -28,9 +28,9 @@ DisplayPort-to-HDMI adapters come in two types:
   * You need high-bandwidth 4K or higher-refresh-rate modes.
 * **Active adapters** contain a built-in signal-conversion chip, so they work on virtually any DisplayPort output (including docks and multi-monitor setups) and handle higher resolutions reliably.
 
-**How to tell if an adapter is active:** You usually cannot tell just by looking at the outside. Check the packaging or look up the model number printed on the adapter — manufacturers almost always advertise the word **"Active"** explicitly because it costs more to make. If the product page does not mention "Active," assume it is passive.
+**How to tell if an adapter is active:** You usually cannot tell just by looking at the outside. Check the packaging or look up the model number printed on the adapter - manufacturers almost always advertise the word **"Active"** explicitly because it costs more to make. If the product page does not mention "Active," assume it is passive.
 
-**Recommendation:** When buying a DisplayPort-to-HDMI adapter for a pen display—especially for 4K, a multi-monitor desktop, or a dock—choose an **active** adapter.
+**Recommendation:** When buying a DisplayPort-to-HDMI adapter for a pen display - especially for 4K, a multi-monitor desktop, or a dock - choose an **active** adapter.
 
 **Tips**
 

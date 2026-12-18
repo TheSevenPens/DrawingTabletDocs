@@ -11,10 +11,10 @@ This document provides advice for buying a laptop that you will connect to a dra
 
 There are four operating systems you might encounter on laptops:
 
-* **Windows** — Great support for drawing tablets and creative apps.
-* **macOS** — Great support for drawing tablets and creative apps.
-* **Linux** — Works well with many drawing tablets, though app selection is narrower (Krita, Blender, Inkscape). See [Using a drawing tablet on Linux](platforms/linux/using-drawtabs-with-linux.md).
-* **ChromeOS** — **Not recommended.** In my testing, Chromebooks do not work well with drawing tablets. See [Using drawing tablets with ChromeOS devices](platforms/chromeos/drawtabs-with-chromeos.md).
+* **Windows** - Great support for drawing tablets and creative apps.
+* **macOS** - Great support for drawing tablets and creative apps.
+* **Linux** - Works well with many drawing tablets, though app selection is narrower (Krita, Blender, Inkscape). See [Using a drawing tablet on Linux](platforms/linux/using-drawtabs-with-linux.md).
+* **ChromeOS** - **Not recommended.** In my testing, Chromebooks do not work well with drawing tablets. See [Using drawing tablets with ChromeOS devices](platforms/chromeos/drawtabs-with-chromeos.md).
 
 ### Windows vs. macOS
 
@@ -28,9 +28,9 @@ Considerations for choosing between Windows and macOS:
 
 ### Windows on ARM
 
-Windows on ARM laptops (such as Qualcomm Snapdragon X Copilot+ PCs) have improved significantly. All four major drawing tablet brands—Wacom, XP-Pen, Xencelabs, and Huion (V20 driver)—as well as OpenTabletDriver now offer Windows on ARM drivers.
+Windows on ARM laptops (such as Qualcomm Snapdragon X Copilot+ PCs) have improved significantly. All four major drawing tablet brands - Wacom, XP-Pen, Xencelabs, and Huion (V20 driver) - as well as OpenTabletDriver now offer Windows on ARM drivers.
 
-Even so, **standard x64 (Intel or AMD) Windows laptops remain the safer, lower-friction default**—especially if you use older tablets, smaller tablet brands, emulated drawing apps, or third-party plugins. If you want an ARM laptop, verify ARM64 driver support for your exact tablet model first. More here: [Windows on ARM](platforms/windows/windows-on-arm.md).
+Even so, **standard x64 (Intel or AMD) Windows laptops remain the safer, lower-friction default** - especially if you use older tablets, smaller tablet brands, emulated drawing apps, or third-party plugins. If you want an ARM laptop, verify ARM64 driver support for your exact tablet model first. More here: [Windows on ARM](platforms/windows/windows-on-arm.md).
 
 ## Hardware specs
 
@@ -51,7 +51,7 @@ Your RAM needs depend on canvas size, layer count, and whether you do 3D work. F
 
 Layered art files (`.psd`, `.clip`, `.kra`), brush packs, and reference libraries fill up small drives quickly:
 
-* **256 GB**: Tight—especially on MacBooks where internal storage cannot be upgraded later.
+* **256 GB**: Tight - especially on MacBooks where internal storage cannot be upgraded later.
 * **512 GB**: Practical minimum for most digital artists.
 * **1 TB+**: Recommended if you work with large canvases, animation, video, or 3D assets.
 
@@ -66,7 +66,7 @@ Before buying, verify how your pen display connects. More here: [Connecting a pe
 * **Minimum**: At least one USB-C port that supports **DisplayPort Alt Mode** (Thunderbolt 3/4/5 and USB4 ports support this).
 * **Ideal**: Two USB-C ports that support DisplayPort Alt Mode.
 
-Confirm display-output support in the laptop's specifications—a USB-C connector alone does not guarantee it. See [USB-C DisplayPort alt mode](pen-displays/usbc-dp-alt-mode.md) and [Connecting a pen display with USB-C](connecting/connecting-pen-display/connecting-pen-display-usbc.md).
+Confirm display-output support in the laptop's specifications - a USB-C connector alone does not guarantee it. See [USB-C DisplayPort alt mode](pen-displays/usbc-dp-alt-mode.md) and [Connecting a pen display with USB-C](connecting/connecting-pen-display/connecting-pen-display-usbc.md).
 
 ### Ports
 
@@ -89,7 +89,7 @@ A pen display acts as an additional monitor, so verify how many simultaneous dis
 
 ### Built-in display quality
 
-* If you use a **screenless pen tablet**, the laptop's built-in screen **is** your canvas—look for **100% sRGB** color coverage (or P3 for print/photo work) and comfortable brightness.
+* If you use a **screenless pen tablet**, the laptop's built-in screen **is** your canvas - look for **100% sRGB** color coverage (or P3 for print/photo work) and comfortable brightness.
 * If you primarily draw on a **pen display**, the laptop's built-in screen matters much less.
 
 ### Power consumption
@@ -103,8 +103,8 @@ A pen display acts as an additional monitor, so verify how many simultaneous dis
 
 * [Microsoft Surface Pro 9](../catalog/computers/microsoft/microsoft-surface-pro-9/)
 * [Microsoft Surface Pro 8 notes](../catalog/computers/microsoft/microsoft-surface-pro-9/microsoft-surface-pro-8-notes.md)
-* 2023 M3 MacBook Pro — [Apple M3 MacBook Pro](../catalog/computers/apple/apple-m3-macbook-pro.md)
-* Surface Laptop 5 & 6 *(for Surface Laptop 7, check whether you are buying the Snapdragon ARM version or the Intel business version—see [Windows on ARM](#windows-on-arm) above)*
+* 2023 M3 MacBook Pro - [Apple M3 MacBook Pro](../catalog/computers/apple/apple-m3-macbook-pro.md)
+* Surface Laptop 5 & 6 *(for Surface Laptop 7, check whether you are buying the Snapdragon ARM version or the Intel business version - see [Windows on ARM](#windows-on-arm) above)*
 * Samsung Galaxy Book5 Pro 360
 
 ### Laptops I have not used but should work well

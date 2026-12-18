@@ -18,13 +18,13 @@ Most people adjust to a pen tablet faster than they expect. Broadly, people fall
 
 Drawing tablets with screens integrate your hand and eye movements. Like drawing on paper, you draw on the surface you are looking at, with your eyes focused near the pen tip.
 
-Pen tablets, however, separate your hand and eye movements—you look at your monitor while your hand draws on the desk. This is similar to using a computer mouse (see [Drawing tablets vs mice](../../basics/drawtabs-vs-mice.md)), though holding a pen while looking elsewhere can feel disconcerting at first.
+Pen tablets, however, separate your hand and eye movements - you look at your monitor while your hand draws on the desk. This is similar to using a computer mouse (see [Drawing tablets vs mice](../../basics/drawtabs-vs-mice.md)), though holding a pen while looking elsewhere can feel disconcerting at first.
 
 While you cannot change that separation, fixing a few driver settings and trying some targeted exercises can make adjusting much easier.
 
 ## Fix basic setup friction first
 
-Before trying exercises—or deciding a pen tablet isn't for you—check these driver and desk settings. (If you aren't sure where to open your driver, see [Finding the driver settings UI](../drivers/finding-the-driver-settings-ui.md).)
+Before trying exercises - or deciding a pen tablet isn't for you - check these driver and desk settings. (If you aren't sure where to open your driver, see [Finding the driver settings UI](../drivers/finding-the-driver-settings-ui.md).)
 
 ### Enable Force Proportions (start here)
 
@@ -68,11 +68,11 @@ For most people, a medium-sized pen tablet is the best balance of comfort and co
 
 ### Tablets that are too large (about 15")
 
-A [large pen tablet](large-pen-tablets.md) can cause arm fatigue because you have to move the pen across a greater distance. In this case, you can shrink the active area in your tablet driver—the physical tablet stays the same, but the drawing area gets smaller. See [Shrinking the active area](../customizing/shrinking-active-area.md).
+A [large pen tablet](large-pen-tablets.md) can cause arm fatigue because you have to move the pen across a greater distance. In this case, you can shrink the active area in your tablet driver - the physical tablet stays the same, but the drawing area gets smaller. See [Shrinking the active area](../customizing/shrinking-active-area.md).
 
 ### Matching monitor size to pen tablet size
 
-There is also a relationship between your tablet's active area and your monitor size. In my own testing, I generally prefer monitors that are roughly **2× to 3× larger** diagonally than the tablet's active area—for example, a ~12" active area with a 27" monitor, or a 15–16" large tablet with a 32" to 43" monitor.
+There is also a relationship between your tablet's active area and your monitor size. In my own testing, I generally prefer monitors that are roughly **2× to 3× larger** diagonally than the tablet's active area - for example, a ~12" active area with a 27" monitor, or a 15–16" large tablet with a 32" to 43" monitor.
 
 Everyone's preferences vary, so if you have access to different monitors, it's worth testing what feels best. For more detail, see [Matching pen tablet size to monitor size](pen-tablet-monitor-size.md) (and if you use an ultrawide display, see [Using pen tablets with ultrawide monitors](../customizing/pen-tablets-with-ultrawide-monitors.md)).
 
@@ -105,7 +105,7 @@ Many people recommend playing **osu!**, a free rhythm game that relies heavily o
 
 People sometimes ask whether they should replace their mouse with their drawing tablet for a week or two to adjust faster. I actually used a drawing tablet instead of a mouse for about ten years, so I know the workflow well.
 
-It can be worth trying briefly as an experiment, though I don't generally recommend it as a permanent mouse replacement—some everyday desktop tasks are simply more awkward with a pen than with a mouse. If it feels irritating, don't force yourself to push through it; stick to drawing exercises instead. See [Replacing mouse with a drawing tablet](../../basics/scenarios/replacing-mouse.md).
+It can be worth trying briefly as an experiment, though I don't generally recommend it as a permanent mouse replacement - some everyday desktop tasks are simply more awkward with a pen than with a mouse. If it feels irritating, don't force yourself to push through it; stick to drawing exercises instead. See [Replacing mouse with a drawing tablet](../../basics/scenarios/replacing-mouse.md).
 
 ## Links
 

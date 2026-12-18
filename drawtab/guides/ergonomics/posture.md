@@ -32,7 +32,7 @@ If you are smaller or have shorter arms, you can compensate in two ways:
 * Choose a **smaller pen tablet** so the entire active area stays within comfortable reach
 * Place a **stand** under the pen tablet to tilt it, which brings the top edge closer into your arm's reach
 
-In practice, using a stand with a pen tablet is relatively rare — modern pen tablets are rarely large enough to require one (unlike oversized legacy models such as the 23-inch diagonal Wacom Intuos4 XL).
+In practice, using a stand with a pen tablet is relatively rare - modern pen tablets are rarely large enough to require one (unlike oversized legacy models such as the 23-inch diagonal Wacom Intuos4 XL).
 
 ## The pen display posture
 
@@ -44,7 +44,7 @@ Most people use a pen display at an angle rather than flat on the desk, though u
 
 Your posture will generally be as follows:
 
-* Your back — especially your **lower back** — leans in toward the tablet, which can cause significant strain over time
+* Your back - especially your **lower back** - leans in toward the tablet, which can cause significant strain over time
 * Your head and neck tilt down toward the tablet screen (how much depends on the tablet's angle), which causes neck pain for some people
 * Your eyes look down and focus much closer than they would on a regular monitor, because you are watching the pen tip on a screen that has to stay within arm's reach. Focusing on a display that close can strain your eyes, especially as you get older
 * One hand holds the pen on the tablet
@@ -57,7 +57,7 @@ Because a pen display requires you to both **look at** and **reach** the same su
 * **Reaching the top edge**: On larger pen displays, the top of the screen can fall outside your comfortable arm's reach. Simply sliding the display slightly closer on the desk often does not make much difference on its own.
 * **Tilting steeper blocks your main monitor**: Angling the pen display steeper brings the top edge back into arm's reach, but a large angled display can block most or all of the desktop monitor behind it.
 * **Distance vs. reach**: Moving the display slightly farther away can relieve an awkward body or arm position, but doing so pushes the top of the screen back out of reach.
-* **Near-vertical angles**: Some people angle a pen display very close to vertical, which can work well if you adjust the distance to suit your setup. However, sitting too close puts the glass right in your face — increasing eye strain and putting your arm in an awkward position for holding the pen. As the display gets larger, pulling it closer so you can reach the top brings back that same close-up discomfort.
+* **Near-vertical angles**: Some people angle a pen display very close to vertical, which can work well if you adjust the distance to suit your setup. However, sitting too close puts the glass right in your face - increasing eye strain and putting your arm in an awkward position for holding the pen. As the display gets larger, pulling it closer so you can reach the top brings back that same close-up discomfort.
 
 ## Which has better posture?
 
@@ -65,7 +65,7 @@ Overall, **pen tablets provide better posture** for your eyes, neck, and lower b
 
 That does not mean a pen tablet is the right answer for everyone, and many artists prefer pen displays. Even so, people who use pen displays typically have to be conscious of their posture, dial in their stand or monitor arm setup, take breaks, and stretch.
 
-Be aware that many people find the posture of a pen display very difficult to deal with. For some people it causes real pain — especially in the lower back, neck, or shoulders — and back pain is one of the most common reasons people buy a pen display, return it, and switch back to a pen tablet.
+Be aware that many people find the posture of a pen display very difficult to deal with. For some people it causes real pain - especially in the lower back, neck, or shoulders - and back pain is one of the most common reasons people buy a pen display, return it, and switch back to a pen tablet.
 
 Here is an example:
 

@@ -100,8 +100,8 @@ Strokes using screen coordinates look different from diagonal wobble. Wobble is 
 
 Both are more visible when you draw slowly or diagonally. Those traits do not distinguish them. Instead, check:
 
-* **The shape** — Quantization creates tight, sudden steps. Wobble creates a smooth wave.
-* **Whether it goes away** — If restarting or switching the pen API fixes it, it was quantization. Wobble persists.
+* **The shape** - Quantization creates tight, sudden steps. Wobble creates a smooth wave.
+* **Whether it goes away** - If restarting or switching the pen API fixes it, it was quantization. Wobble persists.
 
 Learn more: [Diagonal wobble](diagonal-wobble.md)
 

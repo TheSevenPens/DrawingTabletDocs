@@ -8,7 +8,7 @@ To give a concrete sense of what drawing tablets osu! players use, how small the
 
 ## Top 6 drawing tablets used by osu! players
 
-Out of the **646 players** with a tablet on record, just six models account for **76.0%** (491 players)—and the Wacom One by Wacom Small (`CTL-472`) alone accounts for **43.0%**:
+Out of the **646 players** with a tablet on record, just six models account for **76.0%** (491 players) - and the Wacom One by Wacom Small (`CTL-472`) alone accounts for **43.0%**:
 
 | Rank | Tablet model | Players | % of 646 players |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Another detail that surprises creative users: artists almost always enable [Forc
 
 Looking at the aspect ratios (`width ÷ height`) of the **206 Wacom CTL-472 players** with recorded areas, most osu! players do the opposite:
 
-* **Only 28.6% (59 players)** sit within ±3% of **16:9 (`1.78:1`)**—the sharp spike on the right of the chart below.
+* **Only 28.6% (59 players)** sit within ±3% of **16:9 (`1.78:1`)** - the sharp spike on the right of the chart below.
 * **69.9% (144 players)** use an area **squarer than 16:9** (`< 1.72:1`), with a **median of `1.52:1`** and a broad cluster between `1.25:1` and `1.65:1`. (A squarer area makes horizontal movement faster relative to vertical movement, which many players prefer for wide jumps.)
 * **13.6% (28 players)** sit near **16:10 (`1.60:1`, ±3%)**, which is the `CTL-472`'s own native active area ratio.
 * Only **1.5% (3 players)** use an area wider than 16:9 (`> 1.83:1`), while a few players even use exact `1:1` squares or portrait ratios (`< 1.0:1`).

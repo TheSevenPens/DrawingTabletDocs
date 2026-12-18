@@ -3,21 +3,21 @@
 ## Overview
 
 {% hint style="warning" %}
-**Advanced steps — proceed with care.** Only use this page if you have already worked through [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md) and [TSG: Computer does not detect the display](tsg-display-detection.md), and you are comfortable editing system files, booting into Safe Mode, or using a terminal. If you are not comfortable with these steps, **contact your tablet manufacturer's customer support first**.
+**Advanced steps - proceed with care.** Only use this page if you have already worked through [TSG: Pen display shows NO SIGNAL message](tsg-no-signal.md) and [TSG: Computer does not detect the display](tsg-display-detection.md), and you are comfortable editing system files, booting into Safe Mode, or using a terminal. If you are not comfortable with these steps, **contact your tablet manufacturer's customer support first**.
 {% endhint %}
 
-These techniques target stubborn operating-system and GPU-driver issues—especially when a pen display **worked before** and stopped working after an OS update, GPU driver update, or display configuration change.
+These techniques target stubborn operating-system and GPU-driver issues - especially when a pen display **worked before** and stopped working after an OS update, GPU driver update, or display configuration change.
 
 ---
 
 ## Resetting a corrupted display cache
 
-Operating systems cache each monitor's identity (EDID — Extended Display Identification Data), layout, and scaling settings. If that cache gets corrupted after an OS or driver update, the computer can refuse to detect or enable a previously working pen display even when the cables and hardware are fine.
+Operating systems cache each monitor's identity (EDID - Extended Display Identification Data), layout, and scaling settings. If that cache gets corrupted after an OS or driver update, the computer can refuse to detect or enable a previously working pen display even when the cables and hardware are fine.
 
 ### Windows: clear the GraphicsDrivers registry cache
 
 {% hint style="warning" %}
-Back up each registry key (**File → Export**) before deleting anything, and only delete the **subkeys inside** the folders listed below—not the parent folders themselves.
+Back up each registry key (**File → Export**) before deleting anything, and only delete the **subkeys inside** the folders listed below - not the parent folders themselves.
 {% endhint %}
 
 1. Disconnect the pen display.
@@ -42,7 +42,7 @@ After a macOS update (or toggling Mirroring off), macOS can corrupt its system d
 
 ## Clean GPU driver reinstall with DDU (Display Driver Uninstaller)
 
-Normal GPU driver updates—and Windows Update silently overwriting NVIDIA or AMD drivers—can leave behind stale display configuration files that cause persistent NO SIGNAL or detection failures.
+Normal GPU driver updates - and Windows Update silently overwriting NVIDIA or AMD drivers - can leave behind stale display configuration files that cause persistent NO SIGNAL or detection failures.
 
 On Windows, **DDU (Display Driver Uninstaller)** performs a full clean removal:
 
