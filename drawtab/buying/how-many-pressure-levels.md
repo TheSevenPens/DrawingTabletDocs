@@ -10,18 +10,34 @@ These days, it's fashionable for drawing tablets to advertise 8,000 or 16,000 le
 
 ## Reasoning
 
-Summary: there are natural limits on the **input** side (how smoothly pressure is sampled and applied by a human hand) and the **output** side (how many distinctions are actually visible in your artwork).
+There are natural limits on the **input** side (how smoothly pressure is sampled and applied by a human hand) and the **output** side (how many distinctions are actually visible in your artwork). These limits mean that you will have a tough time noticing the effect of having more pressure levels in many common conditions.
 
-* **How strokes are actually sampled and drawn:**&#x20;
-  * Real EMR pens allocate their pressure levels unevenly -
-  * During slow strokes, natural hand force wobble tends to blur individual steps
-  * During fast strokes, consecutive tablet reports are already many levels apart, so the app's between-packet interpolation does most of the smoothing.
-* **Brush size:** If your pen supports 8,000 levels of pressure and you are drawing with a 100-pixel brush, even accounting for sub-pixel anti-aliasing, most of those 8,000 pressure levels map to visually indistinguishable brush sizes.&#x20;
-* **Opacity / transparency:** Most people work in 8-bit color, which provides 256 levels of transparency per channel. While low-flow overlapping dabs can blend smoothly, the vast majority of 8,000 or 16,000 pressure levels still collapse into identical or indistinguishable tonal steps.
+Let me be clear:
+
+* I am NOT saying that more pressure levels make no difference
+* I am saying that the differences more pressure levels cause are very hard to distinguish in most common cases.
+
+## **How strokes are actually sampled and drawn**
+
+* Real EMR pens allocate their pressure levels unevenly -&#x20;
+  * For example for a pen it might be that 11% of the bottom part of the physical pressure range gets 50% of the pressure levels available.&#x20;
+* During slow strokes - your hand's natural pressure jitter **hides** the tiny stair-step transitions between individual levels.
+* During fast strokes - Suppose you draw a **quick tapered stroke** across **200 pixels** that ramps from 0% to 100% pressure in **0.1 seconds (100 ms)**:
+  * **The tablet only sends \~20 reports during the whole stroke.** A typical 200 Hz tablet sends one data packet every 5 ms—so in 100 ms, your app only receives **20 snapshots** of your pen, spaced about **10 pixels apart**.
+  * **Each report jumps by hundreds of pressure levels at once.** On an 8,192-level tablet, those 20 snapshots jump by roughly **\~410 levels per report** (`0 → 410 → 820 → 1,230 → ...`). On a 2,048-level tablet, they jump by **\~102 levels per report** (`0 → 102 → 205 → 307 → ...`). Either way, consecutive reports are jumping by \~5% of full pressure at a time—not 1 level at a time.
+  * **The drawing app fills in the gaps between reports.** To draw a solid line between pixel 0 (0% pressure) and pixel 10 (5% pressure), your art app (Krita, Clip Studio Paint, Photoshop, Procreate) stamps brush dabs every pixel or two and **smoothly blends (interpolates) the pressure in between** (`0.5%`, `1.0%`, `1.5%`, `2.0%`, ...).
+
+### **Brush size**
+
+If your pen supports 8,000 levels of pressure and you are drawing with a 100-pixel brush, even accounting for sub-pixel anti-aliasing, most of those 8,000 pressure levels map to visually indistinguishable brush sizes.
+
+### **Opacity / transparency**
+
+Most people work in 8-bit color, which provides 256 levels of transparency per channel. While low-flow (Low amount of paint per dab) overlapping dabs can blend smoothly, the vast majority of 8,000 or 16,000 pressure levels still collapse into identical or indistinguishable tonal steps.
 
 ### Where extra levels might still help
 
-Having 4,096 or 8,192 levels isn't completely pointless - in theory, it **may** serve as **internal headroom** that could be beneficial when you apply steep pressure curves or linearize a strongly curved EMR pen response (where a small slice of logical pressure levels gets stretched across a wider range of brush sizes or opacity), _provided_ the pen's sensor actually resolves those extra bits cleanly above hardware noise.&#x20;
+Having 4,096 or 8,192 levels isn't completely pointless - in theory, it **may** serve as **internal headroom** that could be beneficial when you apply steep pressure curves or linearize a strongly curved EMR pen response (where a small slice of logical pressure levels gets stretched across a wider range of brush sizes or opacity), _provided_ the pen's sensor actually resolves those extra bits cleanly above hardware noise.
 
 There are also specialized workflows - such as working with very large hard-edged brushes, 16-bit canvases, or 3D sculpting - where extra headroom is might be useful.
 
@@ -42,7 +58,7 @@ Here is an older video I made on this topic (September 2024). While my core conc
 
 ## More investigation needed
 
-I want to keep testing this position rather than treat it as settled. Here are the follow-up experiments I am considering to gather stronger evidence - or find out where the 2,048 rule actually breaks down:
+Although I stand by my statement that 2K pressure levels will meet the needs of most people in most cases, I think I could provide a stronger argument with more experiments and research. In particular I want to identify those situations where more pressure levels DOES make a difference and where my 2K rule breaks down.
 
 * **Stress-testing pressure curves (driver vs. app):** Replaying strokes at 1,024, 2,048, and 8,192 levels with a real measured EMR response curve and an aggressive light-touch curve - and comparing a curve applied in the **tablet driver** (before OS quantization) versus inside the **drawing app** afterward.
 * **Measuring hand force wobble:** Logging pressure while holding a pen as steadily as possible (and during slow ramps) to see how wide natural human force fluctuation is compared to a single pressure level.
