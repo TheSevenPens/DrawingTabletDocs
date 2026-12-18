@@ -12,7 +12,7 @@
 
 ## OnePlus Pad 2
 
-* [Gartzia Artz - Review of the OnePlus Pad 2](https://www.youtube.com/watch?v=9fozoce1M4Y) - 2024-08-08
+* [Gartzia Artz - Review of the OnePlus Pad 2](https://www.youtube.com/watch?v=9fozoce1M4Y) 2024-08-08
 * [Teoh on Tech - Review of OnePlus Pad 2](https://www.youtube.com/watch?v=YepBZgALtRk) 2024-08-15
 * [Brad Colbow - Review of OnePlus Pad 2](https://www.youtube.com/watch?v=TxLVREd52nU) 2024-08-15
 

@@ -4,9 +4,9 @@
 
 <mark style="color:red;">**I do not recommend the Wacom One 2023 pen tablets because of their bad pressure handling. They produce poor strokes.**</mark>
 
-The Wacom One 2023 pen tablets have pressure issues. See this video for details: [https://youtu.be/415ngQOHiME](https://youtu.be/415ngQOHiME)
+The Wacom One 2023 pen tablets have pressure issues. See this video for details: [Seven Pens - Pressure problems with new Wacom One (2023/GEN2) drawing tablets](https://youtu.be/415ngQOHiME) 2023-09-11
 
-In 2025, a firmware update improved the pressure handling, but not enough. More here: [https://www.youtube.com/watch?v=\_A6hmEay-xs](https://www.youtube.com/watch?v=_A6hmEay-xs)
+In 2025, a firmware update improved the pressure handling, but not enough. More here: [Seven Pens - Pressure Improvements for Wacom One 2023 pen tablets (firmware update 1.7.0.0)](https://www.youtube.com/watch?v=_A6hmEay-xs) 2025-02-23
 
 {% hint style="info" %}
 The Wacom One 2023 tablets are sometimes referred to as the Wacom One GEN2 tablets.

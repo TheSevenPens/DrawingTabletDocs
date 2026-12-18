@@ -8,8 +8,8 @@ As of November 2025 it serves as my primary art computer.
 
 ## Links
 
-* [RobTech - Review of Minisforum UM870 Slim](https://www.youtube.com/watch?v=xKD2mU6shdo) Dec 8, 2024
-* [ETA Prime - Review of Minisforum UM870 Slim](https://www.youtube.com/watch?v=aBRo-44rDu8) Nov 27, 2024
+* [RobTech - Review of Minisforum UM870 Slim](https://www.youtube.com/watch?v=xKD2mU6shdo) 2024-12-08
+* [ETA Prime - Review of Minisforum UM870 Slim](https://www.youtube.com/watch?v=aBRo-44rDu8) 2024-11-27
 
 ## Price
 

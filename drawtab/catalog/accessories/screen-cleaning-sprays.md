@@ -14,7 +14,7 @@ I spray them into a microfiber towel that comes with the bottle. I want the clot
 
 ## Demonstration
 
-Here's a good video showing WOOSH in use: [https://www.youtube.com/watch?v=6zNUKkehnpc](https://www.youtube.com/watch?v=6zNUKkehnpc)
+Here's a good video showing WOOSH in use: [Lon.TV - Whoosh 2.0 Screen Cleaner Review for laptops, smartphones, tablets etc - It Actually Works!](https://www.youtube.com/watch?v=6zNUKkehnpc) 2022-09-21
 
 <figure><img src="../../.gitbook/assets/screen-cleaning-sprays-1.jpg" alt="" width="375"><figcaption><p>WOOSH! bottle with its microfiber towel</p></figcaption></figure>
 

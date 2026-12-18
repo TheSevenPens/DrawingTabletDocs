@@ -89,7 +89,7 @@ I have also noticed that, in some pens, an extremely low IAF can cause the pen t
 
 ## How IAF is measured
 
-This video from XP-Pen demonstrates the measurement process: [https://www.youtube.com/watch?v=QLmkI2vgfBg](https://www.youtube.com/watch?v=QLmkI2vgfBg)
+This video from XP-Pen demonstrates the measurement process: [XPPen - The IAF testing of the X3 Smart Chip Pen](https://www.youtube.com/watch?v=QLmkI2vgfBg) 2021-09-10
 
 ## Resources
 

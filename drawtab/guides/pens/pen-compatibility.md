@@ -34,7 +34,7 @@ Two cautions when you use it:
 * Compatibility is recorded thinly for older hardware. If a tablet lists one pen, that is what I know of - it is not proof that nothing else fits.
 * Confirm with customer support before buying either way.
 
-## Video: Buying compatible pens for your drawing tablet [https://youtu.be/cKBSpIVeZJk](https://youtu.be/cKBSpIVeZJk)
+## Video: Buying compatible pens for your drawing tablet [Seven Pens - Buying compatible pens for your drawing tablet](https://youtu.be/cKBSpIVeZJk) 2022-08-31
 
 {% embed url="https://youtu.be/cKBSpIVeZJk" %}
 

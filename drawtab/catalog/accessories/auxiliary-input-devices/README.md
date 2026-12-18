@@ -8,7 +8,7 @@ Some tablets have built-in buttons and dials called [Auxiliary inputs](../../../
 
 But some tablets do not have express keys, and some people simply do not like using them, so they rely on other input devices.
 
-* [Brad Colbow - Ranking The Best Drawing Remotes - Wacom, Tourbox, Huion, XP Pen](https://www.youtube.com/watch?v=JdAJM7EGp80) - 2026-04-11
+* [Brad Colbow - Ranking The Best Drawing Remotes - Wacom, Tourbox, Huion, XP Pen](https://www.youtube.com/watch?v=JdAJM7EGp80) 2026-04-11
 
 ## Drawing tablet remote controllers
 
@@ -73,7 +73,7 @@ Keyboards are popular. Often, you will see someone using a much smaller keyboard
 
 Some people use a MIDI device with some additional software to translate the MIDI data to keystrokes as another way to enter shortcut keys and use dials.
 
-See this video for an example: ([https://youtu.be/TBF8NiWAue8](https://youtu.be/TBF8NiWAue8))
+See this video for an example: ([Work From Hype - This Desk Gadget is CHEAP and has 8 KNOBS?](https://youtu.be/TBF8NiWAue8) 2023-05-15)
 
 ## Considerations
 

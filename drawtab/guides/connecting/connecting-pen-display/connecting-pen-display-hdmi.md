@@ -10,7 +10,7 @@ There are two common ways to get a video signal to a pen display: an **HDMI** ca
 
 ## Video
 
-[https://youtu.be/iKl\_3NYjlsY](https://youtu.be/iKl_3NYjlsY)
+[Seven Pens - Connecting a Pen Display: HDMI for video](https://youtu.be/iKl_3NYjlsY) 2024-12-30
 
 {% embed url="https://youtu.be/iKl_3NYjlsY" %}
 

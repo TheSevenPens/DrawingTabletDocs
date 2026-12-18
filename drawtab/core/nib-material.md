@@ -21,7 +21,7 @@ Both kinds of nibs wear over time and the amount of wear depends on how "heavy-h
 
 ## Example: Wacom One GEN2 pen (CP-923) nib material
 
-Wacom offers three materials for this pen (standard, elastomer, felt). See this video for an explanation of how standard, elastomer, and felt feel: [https://www.youtube.com/watch?v=APAO-yWc\_PY](https://www.youtube.com/watch?v=APAO-yWc_PY)
+Wacom offers three materials for this pen (standard, elastomer, felt). See this video for an explanation of how standard, elastomer, and felt feel: [Stacey Roshan - Wacom One Nibs: Felt vs Elastomer vs Standard](https://www.youtube.com/watch?v=APAO-yWc_PY) 2023-11-27
 
 ## Metal nibs
 

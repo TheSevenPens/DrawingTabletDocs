@@ -10,7 +10,7 @@ If you are new to drawing tablets, read this first: [Beginner's guide to drawing
 
 ## Buying guide video series
 
-If you prefer watching a video, see this playlist: [Drawing tablet buying guides](https://www.youtube.com/watch?v=QpAJOOKaQUM\&list=PLp1wHemgDmJ0FZV9toNieYZ1qku9C4REB)
+If you prefer watching a video, see this playlist: [Drawing tablet buying guides](https://www.youtube.com/watch?v=QpAJOOKaQUM\&list=PLp1wHemgDmJ0FZV9toNieYZ1qku9C4REB) 2023-11-10
 
 ## Choosing the type of drawing tablet
 

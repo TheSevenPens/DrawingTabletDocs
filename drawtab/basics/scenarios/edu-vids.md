@@ -39,9 +39,9 @@ Khan Academy also has this document: [**What software program/equipment is used 
 
 ## Resources
 
-* [Teach with Khan - Sal's Tips for Creating Blackboard Videos for Remote Learning](https://www.youtube.com/watch?v=qcqPMKAVM04) - this is the video where he shows that he uses a Wacom Intuos Pro Medium.
+* [Teach with Khan - Sal's Tips for Creating Blackboard Videos for Remote Learning](https://www.youtube.com/watch?v=qcqPMKAVM04) 2020-12-18 - this is the video where he shows that he uses a Wacom Intuos Pro Medium.
 * [Khan Academy - Be Like Sal: 3 Ways a Tablet Can Energize Your Digital Teaching!](https://www.youtube.com/watch?v=ITsSBEkEo0c) 2020-12-09
-* [ClassPoint - Best Way to Use Wacom Tablet for Online Teaching with PowerPoint](https://www.youtube.com/watch?v=HV9BVNpwtZs) \[One by Wacom] 2020-12-02
+* [ClassPoint - Best Way to Use Wacom Tablet for Online Teaching with PowerPoint](https://www.youtube.com/watch?v=HV9BVNpwtZs) 2020-12-02 \[One by Wacom] 2020-12-02
 * [Joshua Tarbutton - My Workflow for Recording Khan Academy Style Lectures](https://www.youtube.com/watch?v=i_YvA5quXMY) 2020-03-28
 * [Be a Better Dev - How to make Khan Academy Style Videos for YouTube](https://www.youtube.com/watch?v=6Fk9xDpJhvk\&pp=ygUlaG93IHRvIG1ha2Uga2hhbiBhY2FkZW15IHN0eWxlIHZpZGVvcw%3D%3D) 2020-12-26
 * [GRUMO - Teach with a Tablet (Full Tutorial + Demo)](https://www.youtube.com/watch?v=S3rYfgm0Asw) 2020-05-26

@@ -7,7 +7,7 @@
 
 ## Tutorials
 
-* [Mr Nghi Infinite Painter Tutorial playlist](https://www.youtube.com/watch?v=8vqgwx4B7yo\&list=PLY-KcCRwuETSCJh4AaBNn3MRSB1D_thMk)
+* [Mr Nghi Infinite Painter Tutorial playlist](https://www.youtube.com/watch?v=8vqgwx4B7yo\&list=PLY-KcCRwuETSCJh4AaBNn3MRSB1D_thMk) 2023-03-30
 
 ## Tips
 
@@ -16,11 +16,11 @@
 
 ## Infinite Painter vs...
 
-* [Joel Designs - Infinite Painter from a Procreate users perspective](https://www.youtube.com/watch?v=eDxacikqYhU) Dec 21, 2022
+* [Joel Designs - Infinite Painter from a Procreate users perspective](https://www.youtube.com/watch?v=eDxacikqYhU) 2022-12-21
 * [Wesley Gardner - ArtStudio Pro vs. Infinite Painter // The BEST Digital Art Softwares for IPad?](https://www.youtube.com/watch?v=M4l8uFJwRb4) 2023-05-01
 
 ## Reviews
 
 * [Drawing with Avi - The Best Android Drawing App? | Infinite Painter Review](https://www.youtube.com/watch?v=5OHlfzRkuiI) 2023-08-24
-* [Adam Duff LUCIDPIXUL - Why Isn't EVERYONE Talking About This App?!](https://www.youtube.com/watch?v=R9F_UcJHrfI) Dec 19, 2019
-* [Brad Colbow - Infinite Painter - Android's Best Drawing App?](https://www.youtube.com/watch?v=YgV-dy0tc-A) Jun 26, 2017
+* [Adam Duff LUCIDPIXUL - Why Isn't EVERYONE Talking About This App?!](https://www.youtube.com/watch?v=R9F_UcJHrfI) 2019-12-19
+* [Brad Colbow - Infinite Painter - Android's Best Drawing App?](https://www.youtube.com/watch?v=YgV-dy0tc-A) 2017-06-26

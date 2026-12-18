@@ -30,7 +30,7 @@ If you want to rotate your tablet, then you have to use the **extended** setting
 
 ## Video Demonstration
 
-Here is a demonstration of how to rotate a pen display: [https://youtu.be/\_OkANovOxBQ](https://youtu.be/_OkANovOxBQ)
+Here is a demonstration of how to rotate a pen display: [Seven Pens - How to rotate your Pen Display in Windows 11](https://youtu.be/_OkANovOxBQ) 2022-02-03
 
 {% embed url="https://youtu.be/_OkANovOxBQ" %}
 

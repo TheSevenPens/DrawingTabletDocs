@@ -21,7 +21,7 @@ Here's an example of such an adapter.
 
 ## Videos
 
-* [ZachEberly - DVI-D to HDMI Adapter TESTING! | Questions and Answers!!](https://www.youtube.com/watch?v=oaFlLtkOh_c) \[2020]
+* [ZachEberly - DVI-D to HDMI Adapter TESTING! | Questions and Answers!!](https://www.youtube.com/watch?v=oaFlLtkOh_c) 2020-01-14 \[2020]
 
 ## Reddit threads
 

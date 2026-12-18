@@ -66,7 +66,7 @@ Contact your manufacturer to see if they sell replacement films.
 
 Examples:
 
-* The **Huion Kamvas 13** has a protective film on top of it that can be replaced: [Huion - How to Replace Huion Pen Display Screen Protector](https://www.youtube.com/watch?v=B8CyIZfX8co)
+* The **Huion Kamvas 13** has a protective film on top of it that can be replaced: [Huion - How to Replace Huion Pen Display Screen Protector](https://www.youtube.com/watch?v=B8CyIZfX8co) 2020-09-04
 
 ## 3rd-party screen protectors
 

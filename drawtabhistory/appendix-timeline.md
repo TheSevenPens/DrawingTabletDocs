@@ -93,7 +93,7 @@
   * [https://en.wikipedia.org/wiki/Quantel\_Paintbox](https://en.wikipedia.org/wiki/Quantel_Paintbox)
   * [ACM - Computer Graphics in Court - The Adobe/Quantel Case](https://dl.acm.org/doi/pdf/10.1145/281278.281322)
   * [https://www.redsharknews.com/the-quantel-name-is-legendary.-this-is-its-story-and-ultimately-what-happened-to-it](https://www.redsharknews.com/the-quantel-name-is-legendary.-this-is-its-story-and-ultimately-what-happened-to-it)
-  * [1990 Quantel Paintbox Demo](https://www.youtube.com/watch?v=BwO4LP0wLbY)
+  * [1990 Quantel Paintbox Demo](https://www.youtube.com/watch?v=BwO4LP0wLbY) 2009-06-20
   * [Broadcasting, April 24 1989 - NAB preview announcing the Paintbox V-Series](https://www.worldradiohistory.com/Archive-BC/BC-1989/BC-1989-04-24.pdf)
   * [Quantel - Digital Fact Book (20th anniversary edition)](https://www.theodoropoulos.info/attachments/076_DigitalFactBook_20th.pdf) - printed p. 4 (1989 V-Series with cordless pen), printed p. 5 (2002 generationQ, SD Paintbox, QPaintbox)
   * [Quantel patent application EP0403054A2](https://patents.google.com/patent/EP0403054A2/en#description) - UK priority April 17, 1989; published December 19, 1990

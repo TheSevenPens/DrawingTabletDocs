@@ -6,7 +6,7 @@ Parallax is an **apparent** inaccuracy in pen tracking caused by physical separa
 
 ## Video
 
-Parallax is discussed in great detail in this video ([https://youtu.be/M4rEk\_RNBrM](https://youtu.be/M4rEk_RNBrM))
+Parallax is discussed in great detail in this video ([Seven Pens - Accuracy in Drawing Tablets (Pen Displays)](https://youtu.be/M4rEk_RNBrM) 2023-02-02)
 
 ## Cause
 

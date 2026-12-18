@@ -10,7 +10,7 @@ If you are looking into removing or reducing the amount of AG sparkle, go here: 
 
 ## Companion video
 
-Because this is a visible phenomenon, watching the video I made on this topic may be a good starting point. [https://youtu.be/g\_nsvraK3P8](https://youtu.be/g_nsvraK3P8)
+Because this is a visible phenomenon, watching the video I made on this topic may be a good starting point. [Seven Pens - Anti-glare Sparkle in Drawing Tablets](https://youtu.be/g_nsvraK3P8) 2022-10-19
 
 {% embed url="https://youtu.be/g_nsvraK3P8" %}
 

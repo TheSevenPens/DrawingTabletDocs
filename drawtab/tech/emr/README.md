@@ -32,7 +32,7 @@ Think of the EMR design illustrated in the video as a baseline example that demo
 
 ### **Resonant frequency**
 
-The exact resonant frequency used by the pen varies. In the case of the Wacom Bamboo Fun tablet (CTH-661), the frequency is around 750 kHz. Source: the last 10 seconds of this scanlime video: [https://www.youtube.com/watch?v=oKVCwPn6OPI](https://www.youtube.com/watch?v=oKVCwPn6OPI)
+The exact resonant frequency used by the pen varies. In the case of the Wacom Bamboo Fun tablet (CTH-661), the frequency is around 750 kHz. Source: the last 10 seconds of this scanlime video: [scanlime - Your Wacom pen is an Electric Pendulum](https://www.youtube.com/watch?v=oKVCwPn6OPI) 2016-08-10
 
 ### **How fast does the tablet switch between sensing the pen and sending it power?**
 
@@ -44,4 +44,4 @@ Even though EMR is used in drawing tablets, many other pen technologies are also
 
 ### Apple Pencil
 
-The Apple Pencil does not use EMR. Apple uses a proprietary protocol for its pen. If you are curious about what is inside an Apple Pencil, see this video: [https://youtube.com/shorts/M9sArtVjRps?feature=share](https://youtube.com/shorts/M9sArtVjRps?feature=share)
+The Apple Pencil does not use EMR. Apple uses a proprietary protocol for its pen. If you are curious about what is inside an Apple Pencil, see this video: [The Verge - We did it again: X-raying the Apple Pencil with Lumafield. #shorts](https://youtube.com/shorts/M9sArtVjRps?feature=share) 2023-03-24

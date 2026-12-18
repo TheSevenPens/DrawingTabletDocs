@@ -10,7 +10,7 @@ I do not have this tablet. This page collects information that we know so far.
 * [Product page](https://www.xp-pen.com/product/artist-ultra-16.html)
 * [Store page](https://www.xp-pen.com/store/buy/artist-ultra-16.html)
 * [User manual](https://www.xp-pen.com/user-manual/artist-ultra-16.html)
-* [Product information](https://www.youtube.com/watch?v=k1kmo6r8WqQ)
+* [Product information](https://www.youtube.com/watch?v=k1kmo6r8WqQ) 2025-09-25
 
 ## Other links
 

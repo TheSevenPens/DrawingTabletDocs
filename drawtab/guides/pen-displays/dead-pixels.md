@@ -10,7 +10,7 @@ I have not seen it be very common on pen displays from any manufacturer, and non
 
 It _might_ be possible to fix a dead pixel.
 
-See this video: [https://www.youtube.com/watch?v=5pvtiV3B\_nE](https://www.youtube.com/watch?v=5pvtiV3B_nE)
+See this video: [ThioJoe - Dead & Stuck Pixels: Causes and How to Fix Them](https://www.youtube.com/watch?v=5pvtiV3B_nE) 2021-02-20
 
 ## Returning your tablet or getting a refund
 

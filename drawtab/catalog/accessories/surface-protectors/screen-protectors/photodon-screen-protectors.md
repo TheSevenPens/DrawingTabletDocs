@@ -8,7 +8,7 @@ Direct link to their protectors for drawing tablets: [https://www.photodon.com/s
 
 ## How to install
 
-Installation process: [https://www.youtube.com/watch?v=xnykx7BvKC4](https://www.youtube.com/watch?v=xnykx7BvKC4)
+Installation process: [Photodon - Photodon Screen Protector Installation on a 27" Monitor](https://www.youtube.com/watch?v=xnykx7BvKC4) 2022-12-12
 
 ## **Film choices**
 
@@ -30,4 +30,4 @@ These sample packs are inexpensive and i HIGHLY SUGGEST you try them out before 
 
 ## **My experience with photodon**
 
-I tested out a sample pack of Photodon films in June of 2023. You can see my experiments here: [https://youtu.be/3x5pfmbsQys](https://youtu.be/3x5pfmbsQys)
+I tested out a sample pack of Photodon films in June of 2023. You can see my experiments here: [Seven Pens - Reducing Anti-Glare Sparkle in Drawing Tablets](https://youtu.be/3x5pfmbsQys) 2023-06-24

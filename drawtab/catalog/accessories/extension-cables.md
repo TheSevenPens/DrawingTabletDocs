@@ -65,5 +65,5 @@ For example, The USBean extender I use does NOT go deep enough to fit into a Hui
 
 ### Links
 
-* Teoh on Tech: Using Extension Cables with Pen Displays or Graphics Tablets [https://www.youtube.com/watch?v=y7kvIGbnjzo](https://www.youtube.com/watch?v=y7kvIGbnjzo)
+* Teoh on Tech: Using Extension Cables with Pen Displays or Graphics Tablets [Teoh on Tech - Using Extension Cables with Pen Displays or Graphics Tablets](https://www.youtube.com/watch?v=y7kvIGbnjzo) 2022-07-07
 * [**r/huion - Extending the 3 in 1 cable.**](https://www.reddit.com/r/huion/comments/11wvplt/extending_the_3_in_1_cable/) 2023-03-20

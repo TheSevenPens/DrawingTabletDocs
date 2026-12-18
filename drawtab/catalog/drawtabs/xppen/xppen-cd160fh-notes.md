@@ -34,7 +34,7 @@ HIGH. Diagonal wobble noticed at at most drawing speeds. Can be handled with app
 
 The wobble is present even in fast strokes (10cm/s) which is very unusual for a pen display. Most pen displays only have visible diagonal wobble (and usually much less) at a slow speed like (1cm/s)
 
-Brad Colbow demonstrates the wobble with fast strokes here at 7:04 in this video: [https://youtu.be/4czV7jv9mPg](https://youtu.be/4czV7jv9mPg).
+Brad Colbow demonstrates the wobble with fast strokes here at 7:04 in this video: [Brad Colbow - XP-Pen Artist 16 (2nd Gen) Review](https://youtu.be/4czV7jv9mPg) 2022-06-01.
 
 ## Anti-glare sparkle
 

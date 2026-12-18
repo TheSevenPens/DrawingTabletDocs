@@ -5,7 +5,7 @@
 There are **many** tablet brands, and choosing one is one of the most important decisions you will make when buying a tablet.
 
 {% hint style="info" %}
-* I covered brands extensively in this video: [https://youtu.be/kw7fKQik3YY](https://youtu.be/kw7fKQik3YY)
+* I covered brands extensively in this video: [Seven Pens - Drawing Tablet Buying Guide Part 2 (2023)](https://youtu.be/kw7fKQik3YY) 2023-11-16
 * If you are not familiar with drawing tablets, please read the [Beginner's guide to drawing tablets](../basics/beginners-guide.md)
 {% endhint %}
 

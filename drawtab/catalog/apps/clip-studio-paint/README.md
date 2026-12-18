@@ -41,7 +41,7 @@ The discounts are amazing!
 ## Tutorials
 
 * [vampbyteart - Master list of Clip Studio Paint tutorials](https://vampbyteart.tumblr.com/post/705442374570115072/clip-studio-paint-tutorial-masterlist)
-* [Yukinocomic - lots of CSP tutorials](https://youtu.be/W2krGZWoKkw)
+* [Yukinocomic - lots of CSP tutorials](https://youtu.be/W2krGZWoKkw) 2022-02-26
 
 ## Tips
 
@@ -51,7 +51,7 @@ The discounts are amazing!
 * [JP Art - 50 Quick Tips & Tricks You Need](https://youtu.be/CQ3V5i5xm0g) 2021-12-17
 * [JP Art - CLIP STUDIO PAINT - 50 MORE Tips & Tricks You Need](https://www.youtube.com/watch?v=g6JttkY05zY) 2022-05-27
 * [Reddit - u/Trevor-On-Reddit - CSP brush recommendations](https://www.reddit.com/r/ClipStudio/comments/179atr6/just_started_out_any_brush_recommendations)
-* [Wesley Gardner - My FAVORITE CLIP Studio Paint Features! Version 3 is here!](https://www.youtube.com/watch?v=kAnP_jtSKMI) - 2024-04-25
+* [Wesley Gardner - My FAVORITE CLIP Studio Paint Features! Version 3 is here!](https://www.youtube.com/watch?v=kAnP_jtSKMI) 2024-04-25
 * [Nadiaxel - Clip Studio Paint Tutorial 5 Features you should know (Quick Mask, Selection Layers, etc.)](https://www.youtube.com/watch?v=VyTER9GdbHQ) 2022-02-11
 
 ## Deep knowledge
@@ -81,4 +81,4 @@ The discounts are amazing!
 
 ## Licensing
 
-* [Create Now Sleep Later - Avoid Mistakes: Clip Studio Paint 3.0 License Guide](https://www.youtube.com/watch?v=8pBF2OL_jrs) 2024/006/24
+* [Create Now Sleep Later - Avoid Mistakes: Clip Studio Paint 3.0 License Guide](https://www.youtube.com/watch?v=8pBF2OL_jrs) 2024-06-24 2024/006/24

@@ -16,7 +16,7 @@ This explains why we are able to place a sheet of paper or a plastic cover over 
 
 * You can reposition the pointer without drawing or clicking.
 * You can see where your stroke will go before you start it.
-* For some art styles it is very important: [https://youtu.be/ZpcKfipVy24](https://youtu.be/ZpcKfipVy24)
+* For some art styles it is very important: [Adam Duff LUCIDPIXUL - Apple Pencil Hover Is a Big Deal For Artists - iPad Pros Are Finally Good For Professionals!](https://youtu.be/ZpcKfipVy24) 2022-11-01
 
 ## Some people don't like hover
 

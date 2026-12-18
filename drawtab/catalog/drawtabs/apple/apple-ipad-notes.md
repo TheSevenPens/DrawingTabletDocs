@@ -174,7 +174,7 @@ Also see: [Transferring files](../../../guides/general/transferring-files.md)
 * [PiXimperfect - iPad as a Graphics Tablet for Photoshop? Yes!](https://www.youtube.com/watch?v=QNgtQDwW9P4) 2019-10-11
 * [Brad Colbow - How the iPad Became my Go To Drawing Tablet](https://youtu.be/c2ewLZplxY8) 2019-06-24
 * [Teoh on Tech - Can you do graphic design on iPad (vs computer)](https://youtu.be/R68_Q7CiCzs) 2022-10-01
-* [Teoh on Tech - Why I prefer Concepts over Procreate for drawing](https://youtu.be/5ORoSQ8Q0fM) Aug 1, 2022
+* [Teoh on Tech - Why I prefer Concepts over Procreate for drawing](https://youtu.be/5ORoSQ8Q0fM) 2022-08-01
 * [Adam Duff - Apple Pencil Hover NOW WORKS! Pro Illustrator First Impressions!](https://youtu.be/ZpcKfipVy24) 2022-11-01
 * [Ergojosh - 8 Reasons Why I Switched to the iPad Pro for ALL my Art](https://www.youtube.com/watch?v=MJN8e8k-w-I) 2023-10-25
 * [Adam Duff - Some Of The Best iPad Pro ARTIST Accessories - Astropad](https://www.youtube.com/watch?v=DDcdJu_gUb0) 2023-04-13

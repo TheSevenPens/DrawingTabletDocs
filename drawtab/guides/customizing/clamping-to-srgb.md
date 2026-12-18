@@ -40,5 +40,5 @@ A possible downside is that these displays often not only restrict the color gam
 * r/Monitors - [sRGB clamp - what is it and how can it affect user experience.](https://www.reddit.com/r/Monitors/comments/qes94q/srgb_clamp_what_is_it_and_how_can_it_affect_user/) 10/24/2021
 * r/Monitors - [sRGB clamp for NVIDIA GPUs](https://www.reddit.com/r/Monitors/comments/pakpy9/srgb_clamp_for_nvidia_gpus/) 8/24/2021
 * **novideo\_rgb** tool ([https://github.com/ledoge/novideo\_srgb](https://github.com/ledoge/novideo_srgb))
-* **Blog: Wide Colour Gamut & SRGB Clamp** ([https://youtu.be/blcWTkv1bvQ](https://youtu.be/blcWTkv1bvQ))
+* **Blog: Wide Colour Gamut & SRGB Clamp** ([DIGITAL MEAT - Blog: Wide Colour Gamut & SRGB Clamp](https://youtu.be/blcWTkv1bvQ) 2021-10-14)
 * **What Is sRGB Emulation Mode And Why Is It Important?** ([https://www.displayninja.com/what-is-srgb-emulation-mode/](https://www.displayninja.com/what-is-srgb-emulation-mode/))

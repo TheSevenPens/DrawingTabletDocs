@@ -88,7 +88,7 @@ Feels ever so slightly "stickier" than an etched glass display.
 
 ## Fans
 
-It does not have any fans. You can clearly see that there are no fans in various teardowns ([teardown 1](https://www.youtube.com/watch?v=zip2xj-nBIw), [teardown 2](https://www.youtube.com/watch?v=Pr1bAqkNhV4))
+It does not have any fans. You can clearly see that there are no fans in various teardowns ([Ian Tompkins - Another Cintiq 22HD Repair Walkthrough 1/3 different symptoms, same problem](https://www.youtube.com/watch?v=zip2xj-nBIw) 2019-01-11, [The Real Phoenix - (Attempting Repairs) Wacom Cintiq 22HD (DTK-2200)](https://www.youtube.com/watch?v=Pr1bAqkNhV4) 2020-11-18)
 
 ## Noise
 

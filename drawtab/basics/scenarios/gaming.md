@@ -12,7 +12,7 @@ For technical setup details and common gotchas when gaming with a tablet, see th
 
 **osu!** is a popular rhythm game with millions of players where you click circles in time to music, and many of its players use a drawing tablet instead of a mouse. ([Wikipedia](https://en.wikipedia.org/wiki/Osu!))
 
-[**Example of someone playing osu! with a tablet**](https://youtu.be/j3wIf_kWmPM) - this video is relatively well known in the osu! community.
+[**Example of someone playing osu! with a tablet**](https://youtu.be/j3wIf_kWmPM) 2022-12-11 - this video is relatively well known in the osu! community.
 
 More here: [Using a drawing tablet with osu!](../../guides/gaming/using-drawtabs-with-osu.md)
 
@@ -26,7 +26,7 @@ However, many people struggle to get drawing tablets working well with Roblox on
 
 Players using drawing tablets for FPS games is less common than for rhythm games, but this is the preferred input device for some people.
 
-* Example: [video](https://youtu.be/9yVK859vZRs)
+* Example: [Star Rain - I switched from Mouse to Drawing Tablet for a year...](https://youtu.be/9yVK859vZRs) 2020-09-17
 
 More here: [Using a drawing tablet with FPS games](../../guides/gaming/using-drawtabs-with-fps-games.md)
 

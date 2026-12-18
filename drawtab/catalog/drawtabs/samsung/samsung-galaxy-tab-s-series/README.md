@@ -59,7 +59,7 @@ The Tab S series spans a number of different devices that vary in size and power
 ## S7 series
 
 * S7 FE
-  * [Brad Colbow Samsung Galaxy Tab S7 FE](https://www.youtube.com/watch?v=9AILIj9lmWY) - Is it still Good? 2022-12-02
+  * [Brad Colbow Samsung Galaxy Tab S7 FE](https://www.youtube.com/watch?v=9AILIj9lmWY) 2022-12-02 - Is it still Good? 2022-12-02
   * [MobileTechReview review of Galaxy Tab S7 FE](https://www.youtube.com/watch?v=4iF_kVSGwPE) 2021-09-01
   * [Tech Gear - You should buy the Galaxy Tab S7 and here is why](https://www.youtube.com/watch?v=PkyA_rl7U4Y) 2021-03-22
 

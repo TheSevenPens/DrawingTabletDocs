@@ -12,4 +12,4 @@
 
 ## Videos
 
-* [Brad Colbow - HiPaint - A Procreate Clone for Android](https://youtu.be/PeIJGLkwLKU) May 15, 2023
+* [Brad Colbow - HiPaint - A Procreate Clone for Android](https://youtu.be/PeIJGLkwLKU) 2023-05-15

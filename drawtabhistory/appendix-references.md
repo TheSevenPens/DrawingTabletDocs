@@ -20,7 +20,7 @@
 * **CalComp**
   * [Tech Tangents - 90's CAD Digitizer and AutoCAD - CalComp DrawingBoard II](https://www.youtube.com/watch?v=QAy08gnA_14) 2022-10-19
 * **HP**
-  * [Tech Tangents - HP CAD Digitizer - 9111A Graphics Tablet](https://www.youtube.com/watch?v=Kq6GO5nNoxM) - Aug 12, 2023
+  * [Tech Tangents - HP CAD Digitizer - 9111A Graphics Tablet](https://www.youtube.com/watch?v=Kq6GO5nNoxM) 2023-08-12
 * **Microsoft**
   * [https://en.wikipedia.org/wiki/Microsoft\_Tablet\_PC](https://en.wikipedia.org/wiki/Microsoft_Tablet_PC)
   * [https://en.wikipedia.org/wiki/Microsoft\_Windows](https://en.wikipedia.org/wiki/Microsoft_Windows)
@@ -28,7 +28,7 @@
   * [https://en.wikipedia.org/wiki/Quantel\_Paintbox](https://en.wikipedia.org/wiki/Quantel_Paintbox)
   * [ACM - Computer Graphics in Court - The Adobe/Quantel Case](https://dl.acm.org/doi/pdf/10.1145/281278.281322)
   * [https://www.redsharknews.com/the-quantel-name-is-legendary.-this-is-its-story-and-ultimately-what-happened-to-it](https://www.redsharknews.com/the-quantel-name-is-legendary.-this-is-its-story-and-ultimately-what-happened-to-it)
-  * [1990 Quantel Paintbox Demo](https://www.youtube.com/watch?v=BwO4LP0wLbY)
+  * [1990 Quantel Paintbox Demo](https://www.youtube.com/watch?v=BwO4LP0wLbY) 2009-06-20
 * **Sketchpad**
   * [https://en.wikipedia.org/wiki/Sketchpad](https://en.wikipedia.org/wiki/Sketchpad)
 * **RAND Tablet**

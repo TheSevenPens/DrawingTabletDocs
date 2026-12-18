@@ -12,6 +12,6 @@ These days tablet brands say that they can handle 8K (8192) levels of pressure. 
 
 <mark style="color:red;">**Don't get caught up in hype about pressure levels**</mark>.
 
-I claim you only need 2048 levels of pressure, and probably even less than that. As a quick example, watch this 35-second video: [https://youtu.be/V-79hS5sRQw](https://youtu.be/V-79hS5sRQw)
+I claim you only need 2048 levels of pressure, and probably even less than that. As a quick example, watch this 35-second video: [Seven Pens - Don't believe the pressure levels hype](https://youtu.be/V-79hS5sRQw) 2023-09-11
 
 {% embed url="https://youtu.be/V-79hS5sRQw" %}
