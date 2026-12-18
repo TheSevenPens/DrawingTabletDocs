@@ -22,4 +22,25 @@ Having 4,096 or 8,192 levels isn't completely pointless—in theory, it may serv
 
 If a newer 8K tablet feels noticeably better than an older 2K tablet, that difference usually comes from improvements in **physical pressure range** (initial activation force to maximum force), pen response linearity, and overall hardware quality—not the raw number of pressure levels.
 
+## Video
+
+Here is an older video I made on this topic (September 2024). While my core conclusion still holds, my understanding has evolved since I recorded it, and there are a few important qualifications to keep in mind when watching:
+
+* **Linear ("null") pressure curves only:** All tests in the video used linear driver and brush curves. That doesn't test what happens when a steep custom curve—or a curve that linearizes a strongly bowed EMR pen response—stretches a small slice of pressure levels across a wider range of brush size or opacity.
+* **2D raster tests only:** The video tested stroke width and 8-bit opacity individually, and did not test 16-bit canvases, low-flow dab accumulation, or 3D sculpting.
+* **Output-focused framing:** The video argued primarily from output limits (brush size in pixels and 8-bit alpha) and did not measure input-side factors such as hand force wobble, pen sensor noise / missing codes, or effective pressure scan rate.
+* **Downsampled replay from one tablet:** Replaying recorded packets from a single Wacom Intuos Pro (PTH-660) isolates logical quantization well, but real-world differences between older 2K tablets and newer 8K tablets also involve IAF, max force, linearity, and report rate.
+
 {% embed url="https://youtu.be/PRbI02Y0CAo" %}
+
+## More investigation needed
+
+I want to keep testing this position rather than treat it as settled. Here are the follow-up experiments I am considering to gather stronger evidence—or find out where the 2,048 rule actually breaks down:
+
+* **Stress-testing pressure curves (driver vs. app):** Replaying strokes at 1,024, 2,048, and 8,192 levels with a real measured EMR response curve and an aggressive light-touch curve—and comparing a curve applied in the **tablet driver** (before OS quantization) versus inside the **drawing app** afterward.
+* **Measuring hand force wobble:** Logging pressure while holding a pen as steadily as possible (and during slow ramps) to see how wide natural human force fluctuation is compared to a single pressure level.
+* **Checking real hardware resolution on 8K and 16K pens:** Recording raw pressure streams to look for sensor noise and missing codes, to verify whether advertised 16K pens actually emit 16,384 usable, distinct levels.
+* **Auditing Windows input paths across apps:** Counting how many distinct pressure values major apps (Krita, Photoshop, Clip Studio Paint, Rebelle, Blender, ZBrush) actually receive under Windows Ink (`WM_POINTER` / `GetRawPointerDeviceData`) versus Wintab.
+* **Measuring effective pressure scan rates:** Checking how often pressure values actually update per second (not just headline position report rate) across different pens and brands.
+* **Testing specialized workflows:** Checking whether 1,024 vs. 2,048 vs. 8,192 levels produces visible differences in 16-bit low-flow painting or 3D sculpting (Blender / ZBrush).
+
