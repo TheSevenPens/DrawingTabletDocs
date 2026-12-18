@@ -128,8 +128,12 @@ Make use of Reddit communities to get up-to-date feedback for your specific budg
 
 ### Videos
 
-*(Note: older videos are still helpful for general buying criteria even though specific laptop models have been updated.)*
-
+* [Andrew Marc David - BEST OF 2026: The Laptop AWARDS](https://www.youtube.com/watch?v=hYWbt4yLEKY) 2026-11-24
+* [Just Josh - Best Laptops of 2026 – Our Laptop of the Year Awards!](https://www.youtube.com/watch?v=UisOYzhm_HQ) 2026-11-22
+* [Matthew Moniz - The Best Laptops of 2026 (I Tested Them All)](https://www.youtube.com/watch?v=lcrsM92zFfw) 2026-11-21
+* [Just Josh - The Ultimate Laptop Buying Guide for 2026](https://www.youtube.com/watch?v=L30S0WdRKQ4) 2026-07-17
+* [Ben G Kaiser - Top 6 Laptops I Would Buy with My OWN Money in 2026](https://www.youtube.com/watch?v=7TNOH1VmSF4) 2025-09-19
+* [Ben G Kaiser - (2025) Best Design Laptops | Design Laptop Buyers Guide](https://www.youtube.com/watch?v=eIb0V-CtJcU) 2025-07-12
 * [Ben G Kaiser - Best Laptops for Graphic Design, Art, and Photography Heading Into 2024 | Laptop Buyers Guide](https://www.youtube.com/watch?v=JLmPaBMeMKk) 2024-03-06
 * [Ben G Kaiser - Best Laptops for Graphic Design & Digital Art Heading Into 2023 | Graphic Design Laptop Buyers Guide](https://www.youtube.com/watch?v=3zE9RetXJ8Y) 2023-02-09
 * [Ben G Kaiser - Best Laptops for Graphic Design, Art, and Photography Students](https://www.youtube.com/watch?v=0JYW0KUO0VU) 2022-08-22
