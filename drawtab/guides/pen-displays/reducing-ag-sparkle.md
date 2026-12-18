@@ -18,7 +18,7 @@ Here is an example:
 
 **Tablets with replaceable AG films**
 
-Some tablets have a film that is designed to be removed and replaced. For example the Huion Kamvas 13 [https://www.youtube.com/watch?v=B8CyIZfX8co](https://www.youtube.com/watch?v=B8CyIZfX8co). If you have such a tablet you could remove the film.
+Some tablets have a film that is designed to be removed and replaced. For example the Huion Kamvas 13 [Huion Tablet - How to Replace Huion Pen Display Screen Protector?](https://www.youtube.com/watch?v=B8CyIZfX8co) 2020-09-04. If you have such a tablet you could remove the film.
 
 You could also try 3rd party screen protectors to replace the one you have. See [Screen protectors](../../catalog/accessories/surface-protectors/screen-protectors/README.md).
 

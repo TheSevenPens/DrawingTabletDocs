@@ -56,7 +56,7 @@ I hope future updates or generations address a few things:
 
 ### Links
 
-* [Seven Pens - XP-Pen Magic Pro 13: Unboxing and testing](https://www.youtube.com/watch?v=7pi0qknqPuw) - 2026-11-17
+* [Seven Pens - XP-Pen Magic Pro 13: Unboxing and testing](https://www.youtube.com/watch?v=7pi0qknqPuw) 2026-11-17
 
 ## Core links
 

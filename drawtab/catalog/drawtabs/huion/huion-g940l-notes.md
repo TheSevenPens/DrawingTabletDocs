@@ -30,7 +30,7 @@ Wacom has released a new Intuos in China (CTK-4120 small, CTK-6120 medium) that 
 
 ### Links
 
-* [Seven Pens - Unboxing and testing: Huion Inspiroy Giano V2 (G940L)](https://www.youtube.com/watch?v=YBb3G2p7kPM) - 2026-10-26
+* [Seven Pens - Unboxing and testing: Huion Inspiroy Giano V2 (G940L)](https://www.youtube.com/watch?v=YBb3G2p7kPM) 2026-10-26
 
 ## Core links
 

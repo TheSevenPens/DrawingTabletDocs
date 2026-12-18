@@ -6,6 +6,6 @@
 
 ## Videos
 
-* [Microsoft Helps - How to use OneNote | Microsoft](https://www.youtube.com/watch?v=_dqrmOCtivE) Aug 18, 2023
-* [Kevin Stratvert - How to use OneNote](https://www.youtube.com/watch?v=hjnQ937cg8g) Sep 9, 2019
-* [Leila Gharani - How to Use OneNote Effectively - Stay organized with little effort!](https://www.youtube.com/watch?v=Poepoh1b_3k) May 14, 2020
+* [Microsoft Helps - How to use OneNote | Microsoft](https://www.youtube.com/watch?v=_dqrmOCtivE) 2023-08-18
+* [Kevin Stratvert - How to use OneNote](https://www.youtube.com/watch?v=hjnQ937cg8g) 2019-09-09
+* [Leila Gharani - How to Use OneNote Effectively - Stay organized with little effort!](https://www.youtube.com/watch?v=Poepoh1b_3k) 2020-05-14

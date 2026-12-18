@@ -1,6 +1,6 @@
 # 2024 Drawing tablet tier list
 
-This is an updated tier list from the original livestream: [https://youtube.com/live/CKki6AEzdzA](https://youtube.com/live/CKki6AEzdzA)
+This is an updated tier list from the original livestream: [Seven Pens - Late night 7P stream: Drawing Tablet Tier List](https://youtube.com/live/CKki6AEzdzA) 2024-12-13
 
 To see the next year's tier list: [2025 Drawing tablet tier list](2025-drawtab-tier-list.md)
 

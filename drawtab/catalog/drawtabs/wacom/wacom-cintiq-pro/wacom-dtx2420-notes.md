@@ -37,7 +37,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | Brian Allen | [Wacom Cintiq Pro 24" Review](https://www.youtube.com/watch?v=ERza2YeJTLw) | 2018-05-01 |
 
 * r/Wacom - [Just got my Cintiq 24 Pro! An in-depth review/first impression/recommendations.](https://www.reddit.com/r/wacom/comments/s2cum8/just_got_my_cintiq_24_pro_an_indepth_reviewfirst/) 2022-01-12
-* [Crowne Prince - Cintiq Pro 24 How to Remove Fans, Fix Noise](https://www.youtube.com/watch?v=89qTdTnTWMw) - 2024-10-24
+* [Crowne Prince - Cintiq Pro 24 How to Remove Fans, Fix Noise](https://www.youtube.com/watch?v=89qTdTnTWMw) 2024-10-24
 
 ## Notes on specs
 

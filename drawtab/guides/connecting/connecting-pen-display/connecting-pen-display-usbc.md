@@ -12,7 +12,7 @@ A pen display has three requirements to work: **power**, **data**, and a **video
 
 ## Video
 
-If you'd like a video walkthrough of this topic, watch [this video](https://youtu.be/eyHkd3kcOZk).
+If you'd like a video walkthrough of this topic, watch [Seven Pens - Connecting a pen display: USB-C for video](https://youtu.be/eyHkd3kcOZk) 2025-10-29.
 
 {% embed url="https://youtu.be/eyHkd3kcOZk" %}
 
@@ -222,5 +222,5 @@ See: [Dan S Charlton: Add USB-C with DisplayPort-alt-mode to your PC](https://da
 ## Resources
 
 * Huion's list of devices that can use a single USB-C cable: [compatible devices](https://support.huion.com/en/support/solutions/articles/44002011098-list-of-compatible-devices-support-usb-c-to-usb-c-connection-with-huion-displays)
-* Brad Colbow connects the Huion Kamvas 13 with a single USB-C cable. See 6:00 in [this video](https://youtu.be/ku8x1q_nhFQ).
-* Teoh on Tech connects the XP-Pen Artist 13 (2nd gen) using a single USB-C cable. See 4:30 in [this video](https://youtu.be/Exj2PZu4MHM).
+* Brad Colbow connects the Huion Kamvas 13 with a single USB-C cable. See 6:00 in [Brad Colbow - Huion Kamvas 13 Review (2020 version)](https://youtu.be/ku8x1q_nhFQ) 2020-03-26.
+* Teoh on Tech connects the XP-Pen Artist 13 (2nd gen) using a single USB-C cable. See 4:30 in [Teoh on Tech - XP-Pen Artist 10 & 13 (2nd gen) Unboxing and Impression](https://youtu.be/Exj2PZu4MHM) 2022-08-18.

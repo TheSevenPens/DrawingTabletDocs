@@ -50,7 +50,7 @@ All models are excellent and highly recommended. I have spent MANY hours with al
 
 * My creative time has been spent with PTH-660 and PTH-860.
 * I used the PTH-660 primarily until 2022 when I switched to the PTH-860.
-* To understand my experience with the PTH-860, see: [https://www.youtube.com/watch?v=YCmVugc3w\_g](https://www.youtube.com/watch?v=YCmVugc3w_g)
+* To understand my experience with the PTH-860, see: [Seven Pens - Is a LARGE pen tablet right for you? (Wacom Intuos Pro Large PTH-860)](https://www.youtube.com/watch?v=YCmVugc3w_g) 2022-06-27
 * I do use the PTH-460 - but not for creative work. Primarily when I need to test pens or test apps, I find it very convenient to use small PTH-460.
 
 ## Which model works for you
@@ -58,7 +58,7 @@ All models are excellent and highly recommended. I have spent MANY hours with al
 Again, I recommend all three. But specifically, I suggest looking at these models
 
 * **For most users (the vast majority)** - I recommend the PTH-660 for most users. This reflects my standard guidance that medium-sized tablets are the best choice for the vast majority of people.
-* **For people who KNOW they need a large tablet** - then these people should get the PTH-860. See this video that covers what it is like to use a large tablet: [https://www.youtube.com/watch?v=Tv\_qX1Z9-wI](https://www.youtube.com/watch?v=Tv_qX1Z9-wI). I and some others find that this size fits in well for line work, offering better control over strokes, especially if you are used to drawing from the arm instead of from the wrist.
+* **For people who KNOW they need a large tablet** - then these people should get the PTH-860. See this video that covers what it is like to use a large tablet: [Seven Pens - Is an EXTRA LARGE Pen tablet right for you? (Wacom Intuos 4 XL PTK-1240)](https://www.youtube.com/watch?v=Tv_qX1Z9-wI) 2022-07-25. I and some others find that this size fits in well for line work, offering better control over strokes, especially if you are used to drawing from the arm instead of from the wrist.
 
 **The PTH-460 is a fine tablet**, but I generally see that adult-sized people complain of pain in their wrists when drawing with small tablets like this one. This certainly happens for me. It is a good size for smaller people, or for people who want to use it as a mouse replacement.
 
@@ -76,7 +76,7 @@ Quality of pressure handling due to the pen. And the KP-504E pen is EXCELLENT at
 
 ### **Pointer lag**
 
-EXCELLENT. These tablets have very little pointer lag. You can see that demonstrated in this video: [https://youtu.be/CRwzPJPA\_5A](https://youtu.be/CRwzPJPA_5A).
+EXCELLENT. These tablets have very little pointer lag. You can see that demonstrated in this video: [Seven Pens - Drawing Tablet Lag Part 1: Basics](https://youtu.be/CRwzPJPA_5A) 2023-04-28.
 
 ### Diagonal wobble
 

@@ -65,7 +65,7 @@ The pen has somewhat delicate parts inside and is the most likely thing you will
 * You can go to the manufacturer's website, download the driver, and install it before your tablet arrives.
 * If the driver is already installed, the driver will detect the tablet when you connect it with a USB cable. The pen will work as soon as it comes within about 10 mm of the tablet.
 * The driver also installs an app you can use to configure the tablet. That app has a different name depending on the brand.
-* Why you need to install tablet drivers: [https://www.youtube.com/watch?v=qUsZUcH6SWk](https://www.youtube.com/watch?v=qUsZUcH6SWk)
+* Why you need to install tablet drivers: [Seven Pens - Do you have to install drawing tablet drivers? (YES)](https://www.youtube.com/watch?v=qUsZUcH6SWk) 2025-08-01
 * More here: [Drivers](../guides/drivers/)
 
 ## Connect the tablet

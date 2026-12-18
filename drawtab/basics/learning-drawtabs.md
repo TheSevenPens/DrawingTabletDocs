@@ -10,8 +10,8 @@ Using a drawing tablet is a skill, and like any skill it takes a little practice
 
 ## Videos
 
-* [**Brad Colbow - How to Use a Drawing Tablet**](https://youtu.be/Sb8FtNJOGS4) - Oct 4, 2022
-* [**Aaron Rutten - How to Use a DRAWING TABLET for Beginners (2022)**](https://youtu.be/OFw4jcBjQKs) - Sep 11, 2022
+* [**Brad Colbow - How to Use a Drawing Tablet**](https://youtu.be/Sb8FtNJOGS4) 2022-10-04
+* [**Aaron Rutten - How to Use a DRAWING TABLET for Beginners (2022)**](https://youtu.be/OFw4jcBjQKs) 2022-09-11
 
 ## Getting used to drawing on a tablet
 

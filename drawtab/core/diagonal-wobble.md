@@ -12,7 +12,7 @@ Not to be confused with [Stroke quantization](digitizer-vs-screen-coordinates.md
 
 ## Companion video
 
-I covered wobble extensively in this video about pen display accuracy: [https://youtu.be/M4rEk\_RNBrM](https://youtu.be/M4rEk_RNBrM)
+I covered wobble extensively in this video about pen display accuracy: [Seven Pens - Accuracy in Drawing Tablets (Pen Displays)](https://youtu.be/M4rEk_RNBrM) 2023-02-02
 
 ## Appearance
 
@@ -112,7 +112,7 @@ All were created using my standard testing process: [Measuring diagonal wobble](
 
 **Two different results from two units of the same model**
 
-* See at 8:06 in this Brad Colbow video: [https://youtu.be/0VaH-UTRL7A?t=486](https://youtu.be/0VaH-UTRL7A?t=486)
+* See at 8:06 in this Brad Colbow video: [Brad Colbow - Testing the XP-Pen Deco LW Drawing Tablet](https://youtu.be/0VaH-UTRL7A?t=486) 2022-02-16
   * There is some wobble in that segment of the video.
   * However, in my own testing of a unit, I did not find much wobble at all: [XP-Pen Deco LW (IT1060B) notes](../catalog/drawtabs/xppen/xppen-it1060b-notes.md)
   * Why do these results differ? A couple of theories:
@@ -122,8 +122,8 @@ All were created using my standard testing process: [Measuring diagonal wobble](
 
 **Some obvious wobble examples**
 
-* XP-Pen Artist 16 (Gen 2) at 7:04 in this video: [https://youtu.be/0VaH-UTRL7A?t=424](https://youtu.be/0VaH-UTRL7A?t=424)
-* XP-Pen Artist 12 (Gen 2) at 5:45 in this video: [https://youtu.be/O6OzBT7BLsA?t=345](https://youtu.be/O6OzBT7BLsA?t=345)
+* XP-Pen Artist 16 (Gen 2) at 7:04 in this video: [Brad Colbow - Testing the XP-Pen Deco LW Drawing Tablet](https://youtu.be/0VaH-UTRL7A?t=424) 2022-02-16
+* XP-Pen Artist 12 (Gen 2) at 5:45 in this video: [Brad Colbow - XP-Pen Artist 12 (2nd Gen) review](https://youtu.be/O6OzBT7BLsA?t=345) 2021-12-13
 
 ## Discussions
 

@@ -109,10 +109,10 @@ General
 Pen tablets
 
 * [Wacom - Connect your Wacom One pen tablet and turn it on (Android)](https://www.youtube.com/watch?v=22-ASsVGsuM) 2023-08-10
-* [Wacom - Wacom Center for Android](https://www.youtube.com/watch?v=sf8r_zxLl7o) app 2023-08-10
+* [Wacom - Wacom Center for Android](https://www.youtube.com/watch?v=sf8r_zxLl7o) 2023-08-10 app 2023-08-10
 * [Wacom - How to Setup your Wacom Intuos for Android - English](https://www.youtube.com/watch?v=JFTjUCiEy1s) 2019-11-07
 * [Aaron Rutten - Wacom Intuos on ANDROID - Review](https://www.youtube.com/watch?v=tMWwTuNO_7A) 2019-11-21
-* [ibisPaint - I connected a Wacom pen tablet to my smartphone](https://www.youtube.com/watch?v=f1WudQ4MbnI) \[Wacom Intuos] 2019-10-04
+* [ibisPaint - I connected a Wacom pen tablet to my smartphone](https://www.youtube.com/watch?v=f1WudQ4MbnI) 2019-10-04 \[Wacom Intuos] 2019-10-04
 
 Pen displays
 

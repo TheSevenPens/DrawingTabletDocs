@@ -23,8 +23,8 @@ If you want to have ZERO wobble you need to use a stand with your pen display.
 
 Wacom has designed an arm for the Cintiq line called the Wacom Flex Arm. It is specifically designed for these products. Note that this arm only works with specific Cintiq models.
 
-* [MobileTechReview: Wacom Ergo Flex Arm for Cintiq Pro 24 & 32 Review](https://www.youtube.com/watch?v=iuqRv5wN2p8) Dec 17, 2018
-* [Brad Colbow - Wacom Flex Arm Review](https://www.youtube.com/watch?v=4zIKQqBeF9o) Dec 10, 2018
+* [MobileTechReview: Wacom Ergo Flex Arm for Cintiq Pro 24 & 32 Review](https://www.youtube.com/watch?v=iuqRv5wN2p8) 2018-12-17
+* [Brad Colbow - Wacom Flex Arm Review](https://www.youtube.com/watch?v=4zIKQqBeF9o) 2018-12-10
 
 ## **Wacom VESA mount**
 

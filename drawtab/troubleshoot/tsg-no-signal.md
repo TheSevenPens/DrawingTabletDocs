@@ -451,7 +451,7 @@ If the steps above did not solve the issue—or if you want help before spending
 
 * [Microsoft Support - Troubleshoot external monitor connections in Windows](https://support.microsoft.com/en-us/windows/troubleshoot-external-monitor-connections-in-windows-10-5b46f4a4-9634-06bb-7622-f960facdfd49)
 * [Windows Central - How to fix a second monitor not being detected on Windows](https://www.windowscentral.com/how-fix-your-second-monitor-not-being-detected-windows-10)
-* [TheHowToGuy123 - How To Enable Motherboard HDMI Port for Multiple Monitors - Use Graphics Card & Integrated Graphics](https://youtu.be/_Ftk8jQhsqE) Jul 3, 2020
+* [TheHowToGuy123 - How To Enable Motherboard HDMI Port for Multiple Monitors - Use Graphics Card & Integrated Graphics](https://youtu.be/_Ftk8jQhsqE) 2020-07-03
 
 ### Manufacturer guidance
 

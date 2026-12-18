@@ -8,18 +8,18 @@ If you are wearing out your plastic pen nibs too quickly, you might be consideri
 
 Are metal nibs safe for your pen tablet?
 
-* (part 1) ([https://youtu.be/m0kYXa7Y4a8](https://youtu.be/m0kYXa7Y4a8))
-* (part 2) ([https://youtu.be/aByhTQOcIeM](https://youtu.be/aByhTQOcIeM))
-* (part 3) ([https://youtu.be/mU8MsD-DY0w](https://youtu.be/mU8MsD-DY0w))
-* (part 4) ([https://youtu.be/c1dQj4q5lDk](https://youtu.be/c1dQj4q5lDk))
-* (part 5) ([https://youtu.be/WvmMHzZoclg](https://youtu.be/WvmMHzZoclg))
+* (part 1) ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 1)](https://youtu.be/m0kYXa7Y4a8) 2022-07-12)
+* (part 2) ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 2)](https://youtu.be/aByhTQOcIeM) 2022-08-23)
+* (part 3) ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 3) October 2022 Update](https://youtu.be/mU8MsD-DY0w) 2022-10-27)
+* (part 4) ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 4)](https://youtu.be/c1dQj4q5lDk) 2023-02-19)
+* (part 5) ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 5)](https://youtu.be/WvmMHzZoclg) 2023-03-12)
 
 ## Metal nibs can damage pens
 
 <mark style="color:red;">**I DO NOT recommend using a metal nib**</mark>
 
 * **ferrite core damage** - Some people report that the metal nibs can cause the pen's ferrite core to easily break. When the ferrite core breaks it cannot be replaced. You have to buy a new pen. I did not experience damage to the ferrite core even after I dropped my KP-504E pen repeatedly with the metal nib hitting the floor directly. However, I don't doubt that others have experienced real damage.
-* **pressure sensor damage** - I personally experienced that a metal nib cause a permanent increase in the initial activation force of my Wacom Pro Pen 2. This means the pen become less sensitive and going back plastic nib does not restore a low initial activation force. See this video for more details ([https://youtu.be/WvmMHzZoclg](https://youtu.be/WvmMHzZoclg\))).
+* **pressure sensor damage** - I personally experienced that a metal nib cause a permanent increase in the initial activation force of my Wacom Pro Pen 2. This means the pen become less sensitive and going back plastic nib does not restore a low initial activation force. See this video for more details ([Seven Pens - Are Metal Nibs safe for your Pen Tablet? (Part 5)](https://youtu.be/WvmMHzZoclg\) 2023-03-12)).
 
 ## Metal nibs and pen displays
 

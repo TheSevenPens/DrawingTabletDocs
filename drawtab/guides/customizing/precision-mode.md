@@ -27,4 +27,4 @@ Precision mode is available in:
 
 ## Links
 
-[Wacom - How to use the Wacom's Precision Mode](https://www.youtube.com/watch?v=FzhQcPQaDWs) Nov 14, 2024
+[Wacom - How to use the Wacom's Precision Mode](https://www.youtube.com/watch?v=FzhQcPQaDWs) 2024-11-14

@@ -27,7 +27,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | AppleInsider | [Xencelabs Pen Display 16 review: A compact digital art masterpiece](https://appleinsider.com/articles/24/05/28/xencelabs-pen-display-16-review-a-compact-digital-art-masterpiece) | 2024-05-28 |
 | Parka Blogs  | [Review: Xencelabs Pen Display 16 (OLED)](https://www.parkablogs.com/content/xencelabs-pen-display-16-oled-review)                                                                 |            |
 
-* [The Honest Laborers Review - Xencelabs 16-inch 4K Pen Display Hands-On and Test](https://www.youtube.com/watch?v=FCuVrJMncKI) - 2024-05-23
+* [The Honest Laborers Review - Xencelabs 16-inch 4K Pen Display Hands-On and Test](https://www.youtube.com/watch?v=FCuVrJMncKI) 2024-05-23
 
 ## Notes on specs
 

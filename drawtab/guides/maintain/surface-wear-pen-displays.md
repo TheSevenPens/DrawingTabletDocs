@@ -17,7 +17,7 @@ Etched glass used for a pen display is highly durable. It is designed to be draw
 
 ### Example of durability
 
-See this video by David Revoy who is testing the Kamvas Pro 19: [https://www.youtube.com/watch?v=M9VbiVJX-J4](https://www.youtube.com/watch?v=M9VbiVJX-J4)
+See this video by David Revoy who is testing the Kamvas Pro 19: [David Revoy - Webcomic Creator - Huion Kamvas Pro 19 - review](https://www.youtube.com/watch?v=M9VbiVJX-J4) 2024-11-21
 
 At 3:32 he performs a scratch test. He tries to deliberately scratch the glass with:
 

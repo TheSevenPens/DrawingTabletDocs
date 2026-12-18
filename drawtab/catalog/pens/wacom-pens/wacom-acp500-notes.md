@@ -18,7 +18,7 @@ See:
 ## Links
 
 * Koyo - [Wacom Pro Pen 3's problems](https://koyodraw.gitbook.io/drawtab/tablet-reviews/wacom-pro-pen-3s-problems)
-* Teoh on Tech - [Wacom Pro Pen 3: All You Need to Know](https://www.youtube.com/watch?v=y0LJAcmI7aM) - 2026-04-14
+* Teoh on Tech - [Wacom Pro Pen 3: All You Need to Know](https://www.youtube.com/watch?v=y0LJAcmI7aM) 2026-04-14
 * r/wacom - [The Chinese made Pro Pen3 (25B) vs the Vietnam made Pro Pen3 (25G)](https://www.reddit.com/r/wacom/comments/1rv3evg/the_chinese_made_pro_pen3_25b_vs_the_vietnam_made/) 2026-03-16
 
 ## Pressure

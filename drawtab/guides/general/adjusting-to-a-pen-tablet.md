@@ -111,8 +111,8 @@ It can be worth trying briefly as an experiment, though I don't generally recomm
 
 ### Videos
 
-* https://www.youtube.com/watch?v=MzpdGBs0S2w
-* https://www.youtube.com/watch?v=c6HJt-ldZ1I
+* [JP Art - How to get used to your Drawing Tablet](https://www.youtube.com/watch?v=MzpdGBs0S2w) 2022-06-10
+* [Aaron Rutten - 14 Tips for How to Draw on a Tablet Without a Screen ✏️](https://www.youtube.com/watch?v=c6HJt-ldZ1I) 2025-04-29
 
 ### Articles and exercises
 

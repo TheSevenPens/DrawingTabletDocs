@@ -17,7 +17,7 @@ This is an EXCELLENT tablet, but may not be the right one for you if:
 
 ## Companion video
 
-If you would rather watch, use this video: [https://www.youtube.com/watch?v=Q2rH32pBpq0](https://www.youtube.com/watch?v=Q2rH32pBpq0)
+If you would rather watch, use this video: [Seven Pens - Notes on Wacom Intuos Pro 2025](https://www.youtube.com/watch?v=Q2rH32pBpq0) 2025-04-23
 
 But do check this document for any updates since the original video was published.
 

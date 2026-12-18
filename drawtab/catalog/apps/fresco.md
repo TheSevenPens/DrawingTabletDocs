@@ -13,5 +13,5 @@ Adobe focuses on Fresco for drawing and painting, rather than directing people t
 
 ## Videos
 
-* [Adobe Fresco Tutorial for Beginners: Getting Started in 2023!](https://youtu.be/pW2QpieN4fE) Feb 28, 2023
-* [What's new in Adobe Fresco?](https://youtu.be/6_RC3P2TOoU) Feb 15, 2023
+* [Adobe Fresco Tutorial for Beginners: Getting Started in 2023!](https://youtu.be/pW2QpieN4fE) 2023-02-28
+* [What's new in Adobe Fresco?](https://youtu.be/6_RC3P2TOoU) 2023-02-15

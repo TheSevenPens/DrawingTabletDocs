@@ -159,7 +159,7 @@ All the devices listed below worked well with the Frego.
 **Wired vs Wireless**
 
 * Wireless - I connected via Bluetooth. And it worked.
-* Wired - Huion says it should work with when using a USB-C cable. I was not able to make this work. That may be my fault. Still investigating. (Huion clearly demonstrated that this is possible in this video: [https://www.youtube.com/watch?v=Oq6KeACQo68](https://www.youtube.com/watch?v=Oq6KeACQo68))
+* Wired - Huion says it should work with when using a USB-C cable. I was not able to make this work. That may be my fault. Still investigating. (Huion clearly demonstrated that this is possible in this video: [Huion Tablet - Tutorial | How to connect Kamvas 13 (Gen 3) to your Android Phone](https://www.youtube.com/watch?v=Oq6KeACQo68) 2024-10-29)
 
 **Orientation**
 

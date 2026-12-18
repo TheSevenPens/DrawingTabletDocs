@@ -59,5 +59,5 @@ See the note-taking section here: [Taking notes with drawing tablets](taking-not
 
 ## Resources
 
-* [Teoh on Tech - Best tablet for note taking in 2023: Xiaomi v OnePlus v Apple v Samsung](https://www.youtube.com/watch?v=ywnQpqv9AHQ) Oct 7, 2023
-* [Teoh on Tech - Onyx Boox Note Air3 C e-Ink tablet (review)](https://www.youtube.com/watch?v=7WHAGFYjhT8) Oct 16, 2023
+* [Teoh on Tech - Best tablet for note taking in 2023: Xiaomi v OnePlus v Apple v Samsung](https://www.youtube.com/watch?v=ywnQpqv9AHQ) 2023-10-07
+* [Teoh on Tech - Onyx Boox Note Air3 C e-Ink tablet (review)](https://www.youtube.com/watch?v=7WHAGFYjhT8) 2023-10-16

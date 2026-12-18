@@ -80,7 +80,7 @@ Good
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/wacom-one-2023-pen-displays-notes-5.jpg" alt="" width="358"><figcaption></figcaption></figure></div>
 
-Picture above from this video: ([https://youtu.be/-vwMZf1nbVU](https://youtu.be/-vwMZf1nbVU))
+Picture above from this video: ([Wacom - On-Screen Display Button (OSD)](https://youtu.be/-vwMZf1nbVU) 2023-08-10)
 
 ## Ergonomics
 

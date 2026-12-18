@@ -8,7 +8,7 @@ My recommendation: Wait until this is improved.
 
 ## Links
 
-* [Teoh on Tech - Wacom Instant Pen Display Mode: Pros, cons, limitations](https://www.youtube.com/watch?v=QfyWMFIw1a4) - 2028-02-18
+* [Teoh on Tech - Wacom Instant Pen Display Mode: Pros, cons, limitations](https://www.youtube.com/watch?v=QfyWMFIw1a4) 2026-02-19
 
 ## Overview
 

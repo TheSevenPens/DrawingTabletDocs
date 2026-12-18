@@ -21,8 +21,8 @@ These are very, very similar tablets. There is NO CLEAR winner - each has positi
 
 ## Links
 
-* [Teoh on Tech review of XP-Pen Artist 13 GEN2](https://youtu.be/-q_eFIuibnc)
-* [Create Now Sleep Later review of XP-Pen Artist 13 GEN2](https://youtu.be/NJRYgW63dyM)
+* [Teoh on Tech review of XP-Pen Artist 13 GEN2](https://youtu.be/-q_eFIuibnc) 2022-09-27
+* [Create Now Sleep Later review of XP-Pen Artist 13 GEN2](https://youtu.be/NJRYgW63dyM) 2022-08-16
 
 ## Evaluation notes
 

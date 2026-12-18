@@ -16,7 +16,7 @@ Without tablet drivers, you will not be able to:
 * Ensure that you have matching aspect ratios between your tablet and display so that you are drawing without distortion
 * Control the pressure curve of the pen, though you may still be able to control it in apps that support it.
 
-Related video: Why you need to install tablet drivers: [https://www.youtube.com/watch?v=qUsZUcH6SWk](https://www.youtube.com/watch?v=qUsZUcH6SWk)
+Related video: Why you need to install tablet drivers: [Seven Pens - Do you have to install drawing tablet drivers? (YES)](https://www.youtube.com/watch?v=qUsZUcH6SWk) 2025-08-01
 
 ## Using a tablet without installing drivers
 

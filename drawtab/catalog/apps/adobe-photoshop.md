@@ -16,8 +16,8 @@ Second, I do make use of some of its AI features and filters. For example, its o
 
 ## Learning how to use Photoshop
 
-* [PiXimplerfect - Photoshop for beginners playlist](https://www.youtube.com/watch?v=xTzvQkOll2U\&list=PLLlSBGLVsEPIFGSGw2zJ2K43V5vxMMMTE)
-* [PHLEARN - 30 Days of Photoshop](https://www.youtube.com/watch?v=jFfd0RYax5k\&list=PL7JpMMpENaD3KL_lvmw4eS5U5AD746yKB)
+* [PiXimplerfect - Photoshop for beginners playlist](https://www.youtube.com/watch?v=xTzvQkOll2U\&list=PLLlSBGLVsEPIFGSGw2zJ2K43V5vxMMMTE) 2023-04-13
+* [PHLEARN - 30 Days of Photoshop](https://www.youtube.com/watch?v=jFfd0RYax5k\&list=PL7JpMMpENaD3KL_lvmw4eS5U5AD746yKB) 2020-01-01
 
 ## Channels
 
@@ -26,7 +26,7 @@ Second, I do make use of some of its AI features and filters. For example, its o
 
 ## Playlists
 
-* [PiXimperfect - Photoshop for Complete Beginners](https://www.youtube.com/watch?v=xTzvQkOll2U\&list=PLLlSBGLVsEPIFGSGw2zJ2K43V5vxMMMTE)
+* [PiXimperfect - Photoshop for Complete Beginners](https://www.youtube.com/watch?v=xTzvQkOll2U\&list=PLLlSBGLVsEPIFGSGw2zJ2K43V5vxMMMTE) 2023-04-13
 
 ## Tips & Tricks
 
@@ -34,7 +34,7 @@ Second, I do make use of some of its AI features and filters. For example, its o
 
 ## Using Photoshop with a drawing tablet
 
-* [PixImperfect - How to Set Up a Wacom Tablet for Retouching](https://www.youtube.com/watch?v=5e4Qok37Qi4) Jan 17, 2019
-* [PHLEARN - How to Set Up and Use a Wacom Tablet](https://www.youtube.com/watch?v=7BMtSqETvjg) Aug 30, 2018
-* [B\&H Photo Video - Getting Started with the Wacom Intuos Pro: How to Set Up for Photoshop](https://www.youtube.com/watch?v=iLs1_jXGJBQ) Jun 6, 2021
+* [PixImperfect - How to Set Up a Wacom Tablet for Retouching](https://www.youtube.com/watch?v=5e4Qok37Qi4) 2019-01-17
+* [PHLEARN - How to Set Up and Use a Wacom Tablet](https://www.youtube.com/watch?v=7BMtSqETvjg) 2018-08-30
+* [B\&H Photo Video - Getting Started with the Wacom Intuos Pro: How to Set Up for Photoshop](https://www.youtube.com/watch?v=iLs1_jXGJBQ) 2021-06-06
 * [PiXimperfect - Do you REALLY need a tablet for Photoshop?](https://www.youtube.com/watch?v=09sK9ZRTobw) 2024-04-04

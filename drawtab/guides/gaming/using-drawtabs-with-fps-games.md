@@ -2,7 +2,7 @@
 
 Playing first-person shooters (FPS) with a drawing tablet is less common than playing rhythm games like osu!, but it is the preferred input device for some players.
 
-* Example: [video](https://youtu.be/9yVK859vZRs)
+* Example: [Star Rain - I switched from Mouse to Drawing Tablet for a year...](https://youtu.be/9yVK859vZRs) 2020-09-17
 
 ## Use Mouse mode (Relative mode)
 

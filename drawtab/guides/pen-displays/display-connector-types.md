@@ -85,4 +85,4 @@ USB-A ports do not provide a display signal. They are listed here for reference,
 
 ## Resources
 
-* [Techquickie - Why DisplayPort Is Still Better Than HDMI](https://www.youtube.com/watch?v=qr-ACsQ1BXA) Aug 11, 2023
+* [Techquickie - Why DisplayPort Is Still Better Than HDMI](https://www.youtube.com/watch?v=qr-ACsQ1BXA) 2023-08-11

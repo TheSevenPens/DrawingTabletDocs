@@ -35,7 +35,7 @@ They are separated by type and size of tablet, with options available at multipl
 
 See the full [Drawing tablet buying guide](./).
 
-These tips will be useful: Video: [Practical tips for buying a drawing tablet](https://youtu.be/57-W_dmtLJU)
+These tips will be useful: Video: [Practical tips for buying a drawing tablet](https://youtu.be/57-W_dmtLJU) 2024-12-16
 
 ## Make sure the tablet will physically connect to their computer
 

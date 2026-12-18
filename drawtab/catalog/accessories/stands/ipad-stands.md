@@ -18,8 +18,8 @@ Site: [https://sketchboardpro.com/](https://sketchboardpro.com/)
 
 **Reviews**
 
-* [Ergojosh - SKETCHBOARD PRO - COMPLETE REVIEW](https://youtu.be/G8ZyAkj9LwI) Jan 16, 2021
-* [Let's Draw with BeeJayDeL - Sketchboard Pro Review: Should You Buy?](https://www.youtube.com/watch?v=gcoZ8m1pUJA) Mar 13, 2021
+* [Ergojosh - SKETCHBOARD PRO - COMPLETE REVIEW](https://youtu.be/G8ZyAkj9LwI) 2021-01-16
+* [Let's Draw with BeeJayDeL - Sketchboard Pro Review: Should You Buy?](https://www.youtube.com/watch?v=gcoZ8m1pUJA) 2021-03-13
 
 ## Sketchboard Pro II for iPad
 
@@ -28,13 +28,13 @@ Site: [https://sketchboardpro.com/](https://sketchboardpro.com/)
 ## Astropad Darkboard
 
 * Product page - [https://astropad.com/darkboard/](https://astropad.com/darkboard/)
-* [Adum Duff - Turn your iPad into a Portable PEN DISPLAY! - The ASTROPAD Darkboard Stand](https://www.youtube.com/watch?v=xoBbskGIExU) Jul 12, 2023
-* [UmaiPixel - Darkboard D2 for iPad - A Better Way to Draw](https://www.youtube.com/watch?v=fhMmJJcqzWs) Oct 3, 2023
-* [Chris Piascik - Darkboard vs Sketchboard Pro: Which is the Ultimate iPad Drawing Accessory?](https://www.youtube.com/watch?v=reNp7wKJlLk) Jul 4, 2023
+* [Adum Duff - Turn your iPad into a Portable PEN DISPLAY! - The ASTROPAD Darkboard Stand](https://www.youtube.com/watch?v=xoBbskGIExU) 2023-07-12
+* [UmaiPixel - Darkboard D2 for iPad - A Better Way to Draw](https://www.youtube.com/watch?v=fhMmJJcqzWs) 2023-10-03
+* [Chris Piascik - Darkboard vs Sketchboard Pro: Which is the Ultimate iPad Drawing Accessory?](https://www.youtube.com/watch?v=reNp7wKJlLk) 2023-07-04
 
 ## Sketchslate for iPad
 
 <div align="left"><figure><img src="../../../.gitbook/assets/ipad-stands-2.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 * Product page: [https://www.thesketchslate.com/](https://www.thesketchslate.com/)
-* [Adam Duff - ULTIMATE iPad Pro Stand Buyer's Guide for Artists](https://youtu.be/I4M1HzcAjEM)
+* [Adam Duff - ULTIMATE iPad Pro Stand Buyer's Guide for Artists](https://youtu.be/I4M1HzcAjEM) 2023-03-24

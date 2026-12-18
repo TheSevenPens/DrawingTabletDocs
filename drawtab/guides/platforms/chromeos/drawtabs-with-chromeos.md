@@ -98,7 +98,7 @@ Because there is no manufacturer driver, you cannot adjust the pressure curve at
 * [Wacom - Connect Wacom One with Chromebook 1](https://www.youtube.com/watch?v=6-TQN7S0yes) 2021-11-11
 * [Huion - Draw on Huion Kamvas Pro 16 with Chromebook](https://www.youtube.com/watch?v=twoB3GBHTSM) 2021-03-28
 * [Huion - Do Huion Drawing Tablets Work on Chromebooks?](https://store.huion.com/posts/do-huion-drawing-tablets-work-on-chromebooks)
-* [Brad Colbow - Can you Draw On A Chromebook?](https://www.youtube.com/watch?v=dWvY7pwVrBA) (Testing One by Wacom and XP-Pen Deco) 2021-02-22
+* [Brad Colbow - Can you Draw On A Chromebook?](https://www.youtube.com/watch?v=dWvY7pwVrBA) 2021-02-22 (Testing One by Wacom and XP-Pen Deco) 2021-02-22
 * [Aaron Rutten - Low-Cost Digital Art Setup: Wacom + CHROMEBOOK](https://www.youtube.com/watch?v=O7ciUtNE_uw) 2021-01-26
 * [57 doesn't work - I bought a graphic tablet for my Chromebook](https://www.youtube.com/watch?v=qHFJhy19pl8) 2022-10-29
 
@@ -107,6 +107,6 @@ Because there is no manufacturer driver, you cannot adjust the pressure curve at
 Even without an external drawing tablet attached, **some** Chromebooks support drawing directly on their touchscreen with a stylus (such as USI 2.0 or Wacom EMR pens).
 
 * [Chrome Unboxed - Better pen experiences are coming soon to Chromebook tablets](https://www.youtube.com/watch?v=GAHxEvu8-d4) 2023-05-04 - NOTE: this video is speculation.
-* [Tablet Pro - The Best Stylus for Chromebooks: A Game-Changer for Artists and Designers](https://www.youtube.com/watch?v=366A8Kx9-hI) - Introducing USI 2.0 2023-06-17
+* [Tablet Pro - The Best Stylus for Chromebooks: A Game-Changer for Artists and Designers](https://www.youtube.com/watch?v=366A8Kx9-hI) 2023-06-17 - Introducing USI 2.0 2023-06-17
 * [John R Sowash - 3 digital pens for Chromebooks (great for teachers & students!)](https://www.youtube.com/watch?v=FOU4fwq0njQ) 2020-11-13
 * [Staedtler - List of Devices with EMR technology](https://e.staedtlercdn.com/fileadmin/user_upload/Product/PDF/Compatibility_Noris_digital.1598339239.pdf)

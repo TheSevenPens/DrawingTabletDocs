@@ -52,5 +52,5 @@ You can still use these tablets with the caveats that come with using older tabl
 
 ## Wacom Intuos 4 Large
 
-* [EyeKooDrawsStuff review of Intuos 4 large](https://www.youtube.com/watch?v=GAb-mte-j5w) Oct 12, 2021
-* [Terry Lee White review of Wacom Intuos 4](https://www.youtube.com/watch?v=yKQlAiATVzI) May 11, 2009
+* [EyeKooDrawsStuff review of Intuos 4 large](https://www.youtube.com/watch?v=GAb-mte-j5w) 2021-10-12
+* [Terry Lee White review of Wacom Intuos 4](https://www.youtube.com/watch?v=yKQlAiATVzI) 2009-05-11

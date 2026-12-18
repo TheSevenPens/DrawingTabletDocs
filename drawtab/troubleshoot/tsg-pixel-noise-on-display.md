@@ -8,7 +8,7 @@
 
 ## Video examples
 
-This video gives an example ([https://www.youtube.com/watch?v=nTGG1NiF2MY](https://www.youtube.com/watch?v=nTGG1NiF2MY)) with red pixels.
+This video gives an example ([ION HowTo - GPU Corruption artifacts red dots vs cable vs Monitor problem](https://www.youtube.com/watch?v=nTGG1NiF2MY) 2021-06-22) with red pixels.
 
 ## Appearance
 

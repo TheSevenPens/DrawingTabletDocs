@@ -82,7 +82,7 @@ I tested three units of the CP-923, and it works with the DTC-133.
 
 ### Weirdness at low pressure
 
-* In my early testing, the CP-923 pen had issues with low pressure. See this video: [https://youtu.be/415ngQOHiME](https://youtu.be/415ngQOHiME)
+* In my early testing, the CP-923 pen had issues with low pressure. See this video: [Seven Pens - Pressure problems with new Wacom One (2023/GEN2) drawing tablets](https://youtu.be/415ngQOHiME) 2023-09-11
 * My later IAF measurements across more units are more mixed - see the comparison at the top of this page.
 
 ## IAF

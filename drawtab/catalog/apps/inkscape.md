@@ -5,7 +5,7 @@
   * Source: [https://gitlab.com/inkscape/inkscape](https://gitlab.com/inkscape/inkscape)
   * Wikipedia: [https://en.wikipedia.org/wiki/Inkscape](https://en.wikipedia.org/wiki/Inkscape)
 * Playlists
-  * [TJ FREE - Inkscape Tutorials Aug](https://www.youtube.com/watch?v=8f011wdiW7g\&list=PLqazFFzUAPc5lOQwDoZ4Dw2YSXtO7lWNv)
+  * [TJ FREE - Inkscape Tutorials Aug](https://www.youtube.com/watch?v=8f011wdiW7g\&list=PLqazFFzUAPc5lOQwDoZ4Dw2YSXtO7lWNv) 2018-08-24
 * Videos
   * [Logos by Nick - Inkscape VS Illustrator | Updated Comparison for 2024](https://www.youtube.com/watch?v=aDfabvIxkVw) 2024-05-10
   * [Logos by Nick - Inkscape Tutorial: Complete Starter Guide for New Users](https://www.youtube.com/watch?v=fzk-suGcqrc) 2023-11-08

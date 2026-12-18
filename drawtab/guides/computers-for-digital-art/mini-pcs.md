@@ -14,8 +14,8 @@ The prices below are from Sept 2024 and only include the cost of a Mini-PC.
 
 ## Links
 
-* [RobTech - Top 5 Best Mini PCs Under $500 Right Now! ($132 - $470)](https://www.youtube.com/watch?v=LSnCIl3Q8t8) Nov 24, 2025
-* [RobTech - Top 5 BEST Mini PCs 2025 ($305 to $1050)](https://www.youtube.com/watch?v=fNmqfQFBFrg) Jul 10, 2025
+* [RobTech - Top 5 Best Mini PCs Under $500 Right Now! ($132 - $470)](https://www.youtube.com/watch?v=LSnCIl3Q8t8) 2025-11-24
+* [RobTech - Top 5 BEST Mini PCs 2025 ($305 to $1050)](https://www.youtube.com/watch?v=fNmqfQFBFrg) 2025-07-10
 
 ### Tiny budget
 
@@ -27,11 +27,11 @@ The prices below are from Sept 2024 and only include the cost of a Mini-PC.
 * Minisforum UM870 slim ($475 to $550)
   * [Minisforum UM870 slim notes](../../catalog/computers/minisforum/minisforum-um870-slim-notes.md)
 * Minisforum UM690S ($410)
-  * [Brad Colbow - Best Budget PC + Drawing Tablet Combo](https://www.youtube.com/watch?v=JNq3LAdPho8) - 2024/09/1
+  * [Brad Colbow - Best Budget PC + Drawing Tablet Combo](https://www.youtube.com/watch?v=JNq3LAdPho8) 2024-09-01
 
 ### Big budget
 
 * The MinisForum Neptune HX99G $1500
   * sometimes on sale for $1000
   * [Minisforum Neptune HX99G notes](../../catalog/computers/minisforum/minisforum-neptune-hx99g-notes.md)
-  * [Tech tablets - review of Minisforum HX99G](https://www.youtube.com/watch?v=c3iF9GQoEbQ) - 2023-03-03
+  * [Tech tablets - review of Minisforum HX99G](https://www.youtube.com/watch?v=c3iF9GQoEbQ) 2023-03-03

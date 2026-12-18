@@ -21,4 +21,4 @@ I mentioned the Huion PEN80 in my 2022 EMR video as an example of one older meth
 * The plastic piece fits into the spring.
 * The wires from the inductor coil to the circuit board have been cut to make it easier to present.
 * The wires from the circuit board to the rechargeable battery have been cut to make it easier to present.
-* Panda Tech: Huion Pen80 Disassemble & Reassemble ([https://youtu.be/F3Y3uxPhVlY](https://youtu.be/F3Y3uxPhVlY))
+* Panda Tech: Huion Pen80 Disassemble & Reassemble ([Panda Tech - Huion Pen80 Disassemble & Reassemble](https://youtu.be/F3Y3uxPhVlY) 2016-02-02)

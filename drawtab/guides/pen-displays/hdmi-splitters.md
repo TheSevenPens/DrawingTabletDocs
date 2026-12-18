@@ -78,7 +78,7 @@ Sometimes displays just don't like receiving a signal from an HDMI splitter and 
 
 ## Alternatives
 
-This video explains the overall topic and your options: [https://www.youtube.com/watch?v=iKl\_3NYjlsY](https://www.youtube.com/watch?v=iKl_3NYjlsY)
+This video explains the overall topic and your options: [Seven Pens - Connecting a Pen Display: HDMI for video](https://www.youtube.com/watch?v=iKl_3NYjlsY) 2024-12-30
 
 In summary:
 
@@ -90,6 +90,6 @@ In summary:
 
 There are many threads on this, some linked below, and there is not a clear consensus. Some claim that there is no additional lag, while others claim there is. Overall, I have not noticed that splitters I have personally used introduced any lag into the signal.
 
-* Do HDMI Splitters add LAG to your games ??? [https://www.youtube.com/watch?v=N-4IGVKkWvs](https://www.youtube.com/watch?v=N-4IGVKkWvs)
+* Do HDMI Splitters add LAG to your games ??? [CheapSkate Gaming - Do HDMI Splitters add LAG to your games ???](https://www.youtube.com/watch?v=N-4IGVKkWvs) 2021-01-11
 * [**r/pcmasterrace - Will a hdmi switch affect my Fps?**](https://www.reddit.com/r/pcmasterrace/comments/a015up/will_a_hdmi_switch_affect_my_fps/) 2018-11-24
 * [**r/techsupport - Do HDMI splitters/switchers add intput lag or degrade picture quality?**](https://www.reddit.com/r/techsupport/comments/2pbbwj/do_hdmi_splittersswitchers_add_intput_lag_or/) 2014-12-14

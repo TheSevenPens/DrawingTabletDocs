@@ -19,7 +19,7 @@ The **very old technique:** The nib goes into the hollow ferrite rod but does no
 
 ## Video
 
-In a video I published in 2022 ([**How do EMR pens work**](https://www.youtube.com/watch?v=Vv668I4LEdg)) I showed this older technique.
+In a video I published in 2022 ([**How do EMR pens work**](https://www.youtube.com/watch?v=Vv668I4LEdg) 2022-02-14) I showed this older technique.
 
 A specific method to detect pressure is shown. This method involves moving the ferrite core, which then alters the resonant frequency of the LC circuit. This design is from a very, very old EMR pen design.
 

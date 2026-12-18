@@ -16,7 +16,7 @@ For more information:
 
 ## Resources
 
-* [EyekooDrawsStuff - EasyCanvas Review - your iPad as a drawing tablet and extended display](https://www.youtube.com/watch?v=ooIMrv5UjKg) Dec 30, 2023
+* [EyekooDrawsStuff - EasyCanvas Review - your iPad as a drawing tablet and extended display](https://www.youtube.com/watch?v=ooIMrv5UjKg) 2023-12-30
 * [Brad Colbow - Testing Luna Display and Astropad on Windows](https://www.youtube.com/watch?v=ysZziCPWGOY) 2021-12-06
 * [Teoh on Tech - Luna Display for Windows (review)](https://www.youtube.com/watch?v=JvJUScnlu_8) 2021-11-26
-* [EyekooDrawsStuff - iPad as a drawing tablet? Astropad Studio for Windows (2022 Review)](https://www.youtube.com/watch?v=zivSZI8PuDU) Aug 26, 2022
+* [EyekooDrawsStuff - iPad as a drawing tablet? Astropad Studio for Windows (2022 Review)](https://www.youtube.com/watch?v=zivSZI8PuDU) 2022-08-26

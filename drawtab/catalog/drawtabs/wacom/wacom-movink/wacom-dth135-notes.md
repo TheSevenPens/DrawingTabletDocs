@@ -15,7 +15,7 @@ An easy recommendation if you need what it offers.
 * [Product page](https://www.wacom.com/en-us/products/pen-displays/wacom-movink)
 * [Store page](https://estore.wacom.com/en-us/wacom-movink-dth135k0a.html)
 * [User manual](https://101.wacom.com/userhelp/en/toc/dth135.html)
-* [Product information](https://www.youtube.com/watch?v=VANNNQkPvfg)
+* [Product information](https://www.youtube.com/watch?v=VANNNQkPvfg) 2024-07-25
 * [User manual](https://101.wacom.com/UserHelp/en/TOC/DTH135TOC.html)
 
 ## Basics
@@ -55,7 +55,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | Parka Blogs  | [Review: Wacom Movink 13.3-inch OLED touchscreen pen display](https://www.parkablogs.com/content/wacom-movink-oled-touchscreen-pen-display) | 2024-11-12 |
 | Brad Colbow  | [Wacom Movink 13 Review](https://www.youtube.com/watch?v=Y3ASJNcFinI)                                                                       | 2024-05-16 |
 
-* [Wacom - Wacom Movink OLED pen display unboxing and setup Android ](https://www.youtube.com/watch?v=c_NEKl4MXX0)2024-04-24
+* [Wacom - Wacom Movink OLED pen display unboxing and setup Android ](https://www.youtube.com/watch?v=c_NEKl4MXX0) 2024-04-24
 
 ## Notes on specs
 
