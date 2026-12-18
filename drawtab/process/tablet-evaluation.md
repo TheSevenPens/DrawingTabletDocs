@@ -2,8 +2,6 @@
 
 These are my notes on the things to look at when I evaluate a tablet. This is a work in progress. It evolves over time.
 
-
-
 * Overview
   * Verdict
   * Highlights
@@ -53,25 +51,34 @@ These are my notes on the things to look at when I evaluate a tablet. This is a 
   * NOTE: Again we aren’t just re-listing specs, these are my thoughts on the drawing experience
   * Surface texture
   * Pen compatibility I tested (optional): note the exact model of any non-bundled pen I tried, whether it worked, and any differences I noticed.
-  * Static Pen tracking accuracy : center, edges and corners
+  * Static Pen tracking accuracy :&#x20;
+    * **Pointer tracking accuracy (vertical and static)** - When holding a pen still and perpendicular to the tablet surface, is the pointer directly under the pen tip?
+    * center, edges and corners
   * Hover height
-  * Parallax
-  * Initial activation force and maximum pressure
-  * low-pressure artifacts
-  * Tilt compensation
-  * Diagonal wobble
-  * Pointer lag
-  * Pressure scan rate
-* Display experience (tablets with screens)
+  * Pressure
+    * Initial activation force and maximum pressure for pen
+    * Smooth pressure transition - Strokes move from low to high pressure without weird hiccups.
+    * low-pressure artifacts - See: [Drawing at low physical pressure](../core/pressure/drawing-low-pressure.md)
+    * Pressure scan rate - A high rate means fast dots and quick strokes are not missed.
+    * Pressure to brush size or brush opacity
+  * Tilt
+    * Tilt to brush size, usually along one dimension, or brush rotation
+  * [Tilt compensation](../core/tilt/tilt-compensation.md)
+  * [Diagonal wobble](../core/diagonal-wobble.md)
+  * [Parallax](../guides/pen-displays/parallax.md)
+  * [Pointer lag](../core/pointer-lag.md)
+* Display experience (for tablets with screens)
   * Sharpness and pixel structure
-  * Glare - basic test is if lights behind me appears diffuse or or not
-  * anti-glare treatment
-  * anti-glare sparkle
+  * Glare
+    * Glare - basic test is if lights behind me appears diffuse or or not
+    * anti-glare treatment
+    * anti-glare sparkle
   * Brightness (tablets with screens)
-  * contrast (tablets with screens)
-  * blacks (tablets with screens - usually only mention if the black levels are really good like with OLED)
-  * color modes (tablets with screens)
-  * color general - I’m not a color expert I just point out whether it looks washed out or not looks colorful enough - no comment on color accuracy
+  * Color
+    * contrast (tablets with screens)
+    * blacks (tablets with screens - usually only mention if the black levels are really good like with OLED)
+    * color modes (tablets with screens)
+    * color general - I’m not a color expert I just point out whether it looks washed out or not looks colorful enough - no comment on color accuracy
   * PWM flicker - I test this sometimes
   * Viewing angles - looking for drop in saturation and color shifting at extreme angles - most tablets and are pretty good at this
   * panel defects - bad pixels, etc.
@@ -100,3 +107,8 @@ These are my notes on the things to look at when I evaluate a tablet. This is a 
   * Other reviews and community discussions
   * Test images, measurements and photos
 
+## Resources
+
+* [Teoh on Tech - About those line tests in my drawing tablet reviews](https://www.youtube.com/watch?v=KTLsWe08Bd0) 2026-06-24
+  * Which software is used and why
+  * Various tests, including IAF and diagonal wobble
