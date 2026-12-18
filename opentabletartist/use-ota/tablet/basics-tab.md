@@ -18,11 +18,22 @@ The Tablet page opens here. The top half has three choices that decide how the p
 
 **Pen output** is how pressure and tilt get from the tablet to your drawing apps. Each tablet has its own setting.
 
-* **Windows Ink (VMulti)** is the default and the proven method. It needs the VMulti driver.
-* **Windows Pen Pointer** needs no driver, but it is newer. It has some limits:
-  * It works only when **movement** is set to **Normal (Absolute)**.
-  * Pen buttons set to a mouse click or scroll don't work.
-  * If your displays add up to more than about 4,600 pixels wide, the pen can't press things in part of OTA's own window. Use the mouse there, or switch back to Windows Ink.
+* **Windows Ink (VMulti)** is the default and the proven method.
+* **Windows Pen Pointer** is the newer method.
+
+How they compare:
+
+|                                           | Windows Ink                           | Windows Pen Pointer |
+| ----------------------------------------- | ------------------------------------- | ------------------- |
+| Requires VMulti                           | Yes                                   | No                  |
+| Movement                                  | Normal or Mouse-like                  | Normal only         |
+| Pressure and tilt                         | Yes                                   | Yes                 |
+| Rotation                                  | No                                    | Yes                 |
+| Pen button set to a mouse click           | Clicks, but can interrupt your stroke | Does nothing        |
+| Pen button set to scroll                  | Does nothing                          | Does nothing        |
+| Barrel switch (the pen's own right-click) | Works                                 | Works               |
+
+Under Windows Pen Pointer, if your displays add up to more than about 4,600 pixels wide, the pen can't press things in part of OTA's own window. Use the mouse there, or switch back to Windows Ink.
 
 OTA never moves a tablet from one method to the other by itself.
 
