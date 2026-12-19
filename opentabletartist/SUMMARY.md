@@ -20,7 +20,7 @@
   * [pen tip & eraser tab](use-ota/pen/tip-and-eraser-tab.md)
   * [pen buttons tab](use-ota/pen/buttons-tab.md)
   * [pen pressure tab](use-ota/pen/pressure-tab.md)
-  * [pen smoothing tab](use-ota/pen/smoothing-tab.md)
+  * [pen anti-jitter tab](use-ota/pen/smoothing-tab.md)
   * [pen orientation tab](use-ota/pen/orientation-tab.md)
 * [Scribble page](use-ota/scribble.md)
 * [Presets page](use-ota/presets.md)

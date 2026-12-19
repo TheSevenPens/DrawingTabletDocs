@@ -89,7 +89,7 @@ missing or older than OTA's copy. The plugin adds three filters to the daemon:
 
 | Filter | What it does |
 | --- | --- |
-| OpenTabletArtist - Pen Dynamics | The pressure settings on the [Pressure tab](../use-ota/pen/pressure-tab.md): the curve's softness, the input and output range, and smoothing. Also the position smoothing on the [Smoothing tab](../use-ota/pen/smoothing-tab.md). |
+| OpenTabletArtist - Pen Dynamics | The pressure settings on the [Pressure tab](../use-ota/pen/pressure-tab.md): the curve's softness, the input and output range, and smoothing. Also the anti-jitter on the [anti-jitter tab](../use-ota/pen/smoothing-tab.md). |
 | OpenTabletArtist - Calibration | The correction measured on the [Calibration tab](../use-ota/tablet/calibration-tab.md). |
 | OpenTabletArtist - Hover Limit | A hover-distance limit. It is switched off in this version and has no effect. |
 

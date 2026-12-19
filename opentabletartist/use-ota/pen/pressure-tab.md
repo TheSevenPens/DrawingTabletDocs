@@ -20,7 +20,7 @@ You can do that by directly moving the dead zone slider or by dragging the pink 
 
 Pressure smoothing
 
-The pressure smoothing slider adds a little bit of EMA smoothing to the pressure. It's completely unrelated to the pressure curve. This will be especially useful when you have very sensitive EMR pens that might have slightly erratic pressure when you're getting very close to the initial activation force. Smoothing the pen's position is on the [smoothing tab](smoothing-tab.md).
+The pressure smoothing slider adds a little bit of EMA smoothing to the pressure. It's completely unrelated to the pressure curve. This will be especially useful when you have very sensitive EMR pens that might have slightly erratic pressure when you're getting very close to the initial activation force. Steadying the pen's position is on the [anti-jitter tab](smoothing-tab.md).
 
 What actually is happening to the pressure
 
