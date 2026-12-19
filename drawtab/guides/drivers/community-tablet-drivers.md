@@ -20,331 +20,67 @@ For general use, I STRONGLY RECOMMEND that you use:
 
 Why does OpenTabletDriver have this privileged place? Because it is a well established driver, whose devs are well known, and trusted.
 
-## Projects that are UIs on top of existing drivers
+## Projects built on an existing driver
 
-* [**OpenTabletArtist**](https://github.com/TheSevenPens/OpenTabletArtist) by TheSevenPens (that's me!)
-  * **Date:** July 2026
-  * **Platform:** Windows public release (OTD itself is cross-platform)
-  * **OTD relationship:** Yes (daemon) - front-end UI for the upstream OpenTabletDriver daemon; not a separate tablet decoder
-  * **Target tablets:** All OTD-supported tablets
-  * **Tech stack:** C#
-  * **License:** GPL-3.0
-  * **AI assistance:** Yes - I used Claude and ChatGPT Codex to build the entire thing
-  * **Notes:** Artist-focused interface with visual tablet controls and a Scribble test and recording area.
-* [**TabletFlow**](https://github.com/UnderWeek/TabletFlow) by UnderWeek
-  * **Date:** August 2026
-  * **Platform:** macOS arm64 primary; other desktop builds marked beta
-  * **OTD relationship:** Yes (daemon) - front-end UI powered by the upstream OpenTabletDriver daemon
-  * **Target tablets:** All OTD-supported tablets
-  * **Tech stack:** Rust, Slint
-  * **License:** LGPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Highlights include a drag-to-edit tablet area with exact numeric fields and a preview before applying.
-* [**Tablet App for Mac**](https://github.com/DigitalGroceries/tablet-app-for-mac) by DigitalGroceries
-  * **Date:** October 2026
-  * **Platform:** macOS 15+, Apple silicon
-  * **OTD relationship:** Yes (fork / packaged) - derived from OpenTabletArtist and OpenTabletDriver; packages its own OTD-based driver
-  * **Target tablets:** Wacom focus; inherits the broader OTD device list (note: Wacom hardware results and the inherited list are not the same thing)
-  * **Tech stack:** C#
-  * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Wacom-style settings, separate pen and eraser feel, and a radial menu.
-* [**OpenTabletDriver for Windows 7 x86**](https://github.com/The-Hassle/OpenTabletDriver) by The-Hassle
-  * **Date:** November 2026
-  * **Platform:** Windows 7 (32-bit x86)
-  * **OTD relationship:** Yes (fork / port) - explicit OTD port, not a new engine and not an upstream OTD release
-  * **Target tablets:** OTD-supported tablets
-  * **Tech stack:** C#
-  * **License:** LGPL-3.0
-  * **AI assistance:** Disclosed (Claude - credited in the repository description)
-  * **Notes:** Unofficial 32-bit Windows 7 build of OpenTabletDriver.
-* [**OpenTabletDriver UIoverhaul**](https://github.com/Silvobi/OpenTabletDriver-UIoverhaul) by Silvobi
-  * **Date:** December 2026
-  * **Platform:** Windows x64
-  * **OTD relationship:** Yes (fork / modified) - modified OTD 0.6.8.1 UI and daemon
-  * **Target tablets:** OTD-supported tablets
-  * **Tech stack:** C#
-  * **License:** LGPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Adds live themes, draggable mapping-area corners, and multi-monitor snapping.
-* [**OpenTabletArtist-RTM500-RTP700**](https://github.com/somewhat69/OpenTabletArtist-RTM500-RTP700) by somewhat69
-  * **Date:** December 2026
-  * **Platform:** Windows (x64, ARM64), Linux (`.deb`, `.rpm`, glibc and musl `.tar.gz`), and macOS (Apple silicon and Intel)
-  * **OTD relationship:** Yes (fork / packaged) - fork of OpenTabletArtist bundling a patched [OpenTabletDriver-RTM500-RTP700](https://github.com/somewhat69/OpenTabletDriver-RTM500-RTP700) daemon
-  * **Target tablets:** Huion Inspiroy RTM-500 and RTP-700 focus; keeps support for all OTD-supported tablets
-  * **Tech stack:** C#, Avalonia
-  * **License:** GPL-3.0 (bundled OTD fork is LGPL-3.0)
-  * **AI assistance:** Not disclosed (fork of OpenTabletArtist; public commits include a Claude-credited contribution)
-  * **Notes:** Adds 8-step Huion RTM-500/RTP-700 touch strip support (motion-based scrolling, glide, and mode cycling), per-app preset auto-switching, left-handed mode, Linux Wayland stylus button routing, and self-contained cross-platform packages.
-* [**Trazo**](https://github.com/jdswe/trazo) by jdswe
-  * **Date:** October 2026
-  * **Platform:** Linux (maintainer tested GNOME Wayland)
-  * **OTD relationship:** No - uses the Linux `wacom` kernel driver with its own remapping helper and virtual input output
-  * **Target tablets:** Wacom tablets supported by the Linux `wacom` kernel driver
-  * **Tech stack:** Python, GTK, uinput
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Includes per-app settings, tip feel, touch mode, a radial menu, and live pressure testing.
+These tables are generated from DrawTabData. To sort and filter them, or to see license, tech stack and AI-assistance details, use the [Software list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/software).
 
-## Projects that are drivers
+Front-ends, forks, ports and patches of another project. These are not new drivers.
+
+| Project | Platforms | Target tablets | Built on | Date | Notes |
+| --- | --- | --- | --- | --- | --- |
+| [**AetherGUI**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/silentlag.software.aethergui) by silentlag ([GitHub](https://github.com/silentlag/AetherGUI)) | Windows | Broad (Hawku/Devocub-style tablet configs) | Fork of [TabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/hawku.software.tabletdriver) | April 2026 | Native control panel, 0.5 ms timer tick, smoothing filters, and optional VMulti output. |
+| [**OpenTabletArtist**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/thesevenpens.software.opentabletartist) by TheSevenPens ([GitHub](https://github.com/TheSevenPens/OpenTabletArtist)) | Windows | All OTD-supported tablets | Front-end for [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | July 2026 | Artist-focused interface with visual tablet controls and a Scribble test and recording area. |
+| [**TabletFlow**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/underweek.software.tabletflow) by UnderWeek ([GitHub](https://github.com/UnderWeek/TabletFlow)) | macOS | All OTD-supported tablets | Front-end for [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | August 2026 | Highlights include a drag-to-edit tablet area with exact numeric fields and a preview before applying. |
+| [**Tablet App for Mac**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digitalgroceries.software.tabletappformac) by DigitalGroceries ([GitHub](https://github.com/DigitalGroceries/tablet-app-for-mac)) | macOS | All OTD-supported tablets | Fork of [OpenTabletArtist](https://thesevenpens.github.io/DrawTabDataExplorer/entity/thesevenpens.software.opentabletartist); Fork of [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | October 2026 | Wacom-style settings, separate pen and eraser feel, and a radial menu. |
+| [**Trazo**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/jdswe.software.trazo) by jdswe ([GitHub](https://github.com/jdswe/trazo)) | Linux | All Linux Wacom-supported tablets | Front-end for [Linux Wacom](https://thesevenpens.github.io/DrawTabDataExplorer/entity/linuxwacom.software.linuxwacom) | October 2026 | Includes per-app settings, tip feel, touch mode, a radial menu, and live pressure testing. |
+| [**OpenTabletDriver for Windows 7 x86**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/thehassle.software.opentabletdriverwin7x86) by The-Hassle ([GitHub](https://github.com/The-Hassle/OpenTabletDriver)) | Windows | All OTD-supported tablets | Port of [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | November 2026 | Unofficial 32-bit Windows 7 build of OpenTabletDriver. |
+| [**OpenTabletArtist-RTM500-RTP700**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/somewhat69.software.opentabletartistrtm500rtp700) by somewhat69 ([GitHub](https://github.com/somewhat69/OpenTabletArtist-RTM500-RTP700)) | Windows, Linux, macOS | [Huion Inspiroy RTM-500](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.rtm500), [Huion Inspiroy RTP-700](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.rtp700), all OTD-supported tablets | Fork of [OpenTabletArtist](https://thesevenpens.github.io/DrawTabDataExplorer/entity/thesevenpens.software.opentabletartist); Fork of [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | December 2026 | Adds 8-step Huion RTM-500/RTP-700 touch strip support (motion-based scrolling, glide, and mode cycling), per-app preset auto-switching, left-handed mode, Linux Wayland stylus button routing, and self-contained cross-platform packages. |
+| [**OpenTabletDriver UIoverhaul**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/silvobi.software.opentabletdriveruioverhaul) by Silvobi ([GitHub](https://github.com/Silvobi/OpenTabletDriver-UIoverhaul)) | Windows | All OTD-supported tablets | Fork of [OpenTabletDriver](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver) | December 2026 | Adds live themes, draggable mapping-area corners, and multi-monitor snapping. |
+
+## Independent drivers
+
+New drivers that do their own tablet input handling. Some reuse device data or use another driver as a reference.
 
 ### macOS
 
-* [**MockTab**](https://github.com/Cyzor/tablet-driver) by Cyzor
-  * **Date:** May 2026
-  * **Platform:** macOS
-  * **OTD relationship:** Partial (device data) - native driver, not the OTD daemon; credits OTD device data, Linux Wacom HID descriptors, and libwacom
-  * **Target tablets:** Legacy Wacom tablets and selected Xencelabs models (check the repo's exact-model table)
-  * **Tech stack:** Swift, IOKit, AppKit, [TabletKit](https://github.com/Cyzor/TabletKit)
-  * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Per-app settings, legacy Wacom touch and hardware controls.
-* [**wacomd**](https://github.com/yanickb/wacomd) by yanickb
-  * **Date:** May 2026
-  * **Platform:** macOS (targets macOS 26 Tahoe; no kext, no DriverKit)
-  * **OTD relationship:** Partial (architectural reference) - parser ported from the Linux Wacom kernel driver; OTD used as an architectural reference
-  * **Target tablets:** Wacom Intuos Pro Small (PTH-451)
-  * **Tech stack:** Swift, HID, CGEvent
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Supports 2048-level pressure, eraser, and two-finger scrolling, but no ExpressKeys or Touch Ring. Distributed as an Apple-notarized `.pkg`.
-* [**Nib for Wacom**](https://github.com/modfox/nib) by modfox
-  * **Date:** July 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No - independent clean-room driver built from documented hardware captures and protocol work; no OTD runtime
-  * **Target tablets:** Wacom pen displays; reference hardware is Cintiq Pro 24 Touch (DTH-2420)
-  * **Tech stack:** Swift, C, IOKit, CoreGraphics
-  * **License:** Custom / non-standard (`NOASSERTION`)
-  * **AI assistance:** Disclosed (Claude / Claude Code - disclosed in README)
-  * **Notes:** Supports pressure, tilt, pen position calibration, and multi-touch.
-* [**TabletDriver**](https://github.com/itsjaspermilan/TabletDriver) by itsjaspermilan
-  * **Date:** September 2026
-  * **Platform:** macOS
-  * **OTD relationship:** Partial (ported data & techniques) - native Swift runtime that explicitly ports OTD device IDs, report layouts, and macOS pressure-event techniques
-  * **Target tablets:** XP-Pen Deco mini7 V2
-  * **Tech stack:** Swift, SwiftUI, HID, CGEvent
-  * **License:** Not specified
-  * **AI assistance:** Not disclosed
-  * **Notes:** Can map active area to the frontmost app window and customize buttons per app.
-* [**WacomDriver**](https://github.com/cadenburleson/wacom-driver) by Caden Burleson
-  * **Date:** October 2026
-  * **Platform:** macOS (no kernel extension)
-  * **OTD relationship:** No - report layout based on Linux Wacom kernel source
-  * **Target tablets:** Wacom 2015 Intuos models - CTL-490 tested by maintainer; CTH-490, CTL-690, and CTH-690 listed as untested
-  * **Tech stack:** Swift
-  * **License:** GPL-2.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Supports pen pressure and eraser; does not promise touch support.
-* [**wdrive**](https://github.com/kemuri/pen-driver) by kemuri
-  * **Date:** October 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No - reads each device's HID descriptor directly with a Linux-inspired Wacom usage mapping
-  * **Target tablets:** Wacom Intuos Pro Medium (PTH-660) tested by maintainer; XP-Pen listed but not hardware-verified there
-  * **Tech stack:** Swift, SwiftUI, IOKit, CGEvent
-  * **License:** Not specified
-  * **AI assistance:** Not disclosed
-  * **Notes:** Minimal low-latency driver with a real-time input thread and a tap/click guard that prevents tiny drags on touchdown.
-* [**AI-Open\_WacomDriver**](https://github.com/ismaelfaro/AI-Open_WacomDriver) by Ismael Faro Sertage
-  * **Date:** November 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No - Linux Wacom report layout checked against captures; no OTD daemon
-  * **Target tablets:** Wacom Bamboo (CTH-670 tested; CTL-470 and CTH-470 also targeted)
-  * **Tech stack:** Swift, BambooKit, HID, CGEvent
-  * **License:** Apache-2.0
-  * **AI assistance:** Disclosed (Claude - credited in public commits and repo name)
-  * **Notes:** Userspace driver supporting pressure, touch gestures, and four hardware keys.
-* [**Wacom Driver**](https://github.com/carlosrberto/wacom-driver) by carlosrberto
-  * **Date:** November 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No (further code ancestry not established)
-  * **Target tablets:** Wacom Intuos Small Bluetooth (CTL-4100WL)
-  * **Tech stack:** Swift
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Standalone USB mouse substitute with pen-button scrolling and remappable keys; **no pressure, tilt, or eraser**.
-* [**OpenNib**](https://github.com/infinition/OpenNib) by infinition
-  * **Date:** December 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No - independent implementation (separate project from modfox's Nib)
-  * **Target tablets:** Legacy Wacom Intuos5 and Intuos Pro Gen 1 (USB and RF wireless; check the repo's hardware table for tested models)
-  * **Tech stack:** Swift, SwiftUI, AppKit, IOKit, CoreGraphics, CGEvent
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Includes Touch Ring LEDs, wireless battery readout, per-app profiles, an 8-slice radial menu, and an optional Ghost Pen overlay.
-
-Other macOS examples:
-
-* [**Hanvon macOS Driver**](https://github.com/solmazmaabi-droid/hanvon-macos-driver) by solmazmaabi-droid
-  * **Date:** May 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No - reads raw HID reports directly
-  * **Target tablets:** Older USB Hanvon tablets
-  * **Tech stack:** Swift, IOKit, CoreGraphics
-  * **License:** Not specified
-  * **AI assistance:** Not disclosed
-  * **Notes:** Reverse-engineered driver with absolute pen mapping, pressure, and smoothing.
-* [**Lax Pen**](https://github.com/laxmikanta415/lax-pen-xp-pen-mac-driver) by laxmikanta415
-  * **Date:** November 2026
-  * **Platform:** macOS 13+ (Intel + Apple silicon)
-  * **OTD relationship:** No
-  * **Target tablets:** XP-Pen Deco 01 V2
-  * **Tech stack:** Swift
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Includes light-touch pressure, smoothing, express keys, screen annotation/whiteboard tools, and a notebook with PDF export.
-* [**T503 Driver**](https://github.com/turistatistik/10moons-t503-mac-driver) by turistatistik
-  * **Date:** December 2026
-  * **Platform:** macOS (Apple silicon, M1–M4)
-  * **OTD relationship:** No
-  * **Target tablets:** 10moons T503 (`08F2:6811`)
-  * **Tech stack:** Swift, C, HID
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Supports pressure, orientation, button mapping, and Krita shortcut presets.
-* [**jayminwest/nib**](https://github.com/jayminwest/nib) by jayminwest
-  * **Date:** December 2026
-  * **Platform:** macOS
-  * **OTD relationship:** No
-  * **Target tablets:** XP-Pen Artist 13.3 Pro V2
-  * **Tech stack:** Rust
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Userspace replacement for vendor software, focused on keeping display mapping intact after reconnects.
-* [**alvaldes/nib**](https://github.com/alvaldes/nib) by alvaldes
-  * **Date:** December 2026
-  * **Platform:** macOS
-  * **OTD relationship:** Partial (initialization & tablet data) - cites OTD's initialization approach and tablet data
-  * **Target tablets:** LetSketch WP9620C (`6161:4D15`)
-  * **Tech stack:** Swift, SwiftUI, IOKit, CGEvent
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Menu bar app with pressure curve, express keys, and per-app profiles.
+| Project | Platforms | Target tablets | Date | Notes |
+| --- | --- | --- | --- | --- |
+| [**Hanvon macOS Driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/solmazmaabidroid.software.hanvonmacosdriver) by solmazmaabi-droid ([GitHub](https://github.com/solmazmaabi-droid/hanvon-macos-driver)) | macOS | Older USB Hanvon tablets | May 2026 | Reverse-engineered driver with absolute pen mapping, pressure, and smoothing. |
+| [**MockTab**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/cyzor.software.mocktab) by Cyzor ([GitHub](https://github.com/Cyzor/tablet-driver)) | macOS | Legacy Wacom tablets, Selected Xencelabs models | May 2026 | Per-app settings, legacy Wacom touch and hardware controls. |
+| [**wacomd**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/yanickb.software.wacomd) by yanickb ([GitHub](https://github.com/yanickb/wacomd)) | macOS | [Wacom Intuos Pro Small (PTH-451)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.pth451) | May 2026 | Supports 2048-level pressure, eraser, and two-finger scrolling, but no ExpressKeys or Touch Ring. Distributed as an Apple-notarized .pkg. |
+| [**Nib for Wacom**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/modfox.software.nibforwacom) by modfox ([GitHub](https://github.com/modfox/nib)) | macOS | Wacom pen displays, [Wacom Cintiq Pro 24 Touch (DTH-2420)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.dth2420) | July 2026 | Supports pressure, tilt, pen position calibration, and multi-touch. |
+| [**TabletDriver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/itsjaspermilan.software.tabletdriver) by itsjaspermilan ([GitHub](https://github.com/itsjaspermilan/TabletDriver)) | macOS | [XP-Pen Deco mini7 V2](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tablet.decomini7v2) | September 2026 | Can map active area to the frontmost app window and customize buttons per app. |
+| [**WacomDriver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/cadenburleson.software.wacomdriver) by Caden Burleson ([GitHub](https://github.com/cadenburleson/wacom-driver)) | macOS | [Wacom Intuos CTL-490](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl490), [Wacom Intuos CTH-490](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth490) (untested), [Wacom Intuos CTL-690](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl690) (untested), [Wacom Intuos CTH-690](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth690) (untested) | October 2026 | Supports pen pressure and eraser; does not promise touch support. |
+| [**wdrive**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/kemuri.software.wdrive) by kemuri ([GitHub](https://github.com/kemuri/pen-driver)) | macOS | [Wacom Intuos Pro Medium (PTH-660)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.pth660), XP-Pen tablets (untested) | October 2026 | Minimal low-latency driver with a real-time input thread and a tap/click guard that prevents tiny drags on touchdown. |
+| [**AI-Open_WacomDriver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/ismaelfaro.software.aiopenwacomdriver) by Ismael Faro Sertage ([GitHub](https://github.com/ismaelfaro/AI-Open_WacomDriver)) | macOS | [Wacom Bamboo CTH-670](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth670), [Wacom Bamboo CTL-470](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl470) (untested), [Wacom Bamboo CTH-470](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth470) (untested) | November 2026 | Userspace driver supporting pressure, touch gestures, and four hardware keys. |
+| [**Lax Pen**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/laxmikanta415.software.laxpen) by laxmikanta415 ([GitHub](https://github.com/laxmikanta415/lax-pen-xp-pen-mac-driver)) | macOS | [XP-Pen Deco 01 V2](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tablet.deco01v2) | November 2026 | Includes light-touch pressure, smoothing, express keys, screen annotation/whiteboard tools, and a notebook with PDF export. |
+| [**Wacom Driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/carlosrberto.software.wacomdriver) by carlosrberto ([GitHub](https://github.com/carlosrberto/wacom-driver)) | macOS | [Wacom Intuos Small Bluetooth (CTL-4100WL)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl4100wl) | November 2026 | Standalone USB mouse substitute with pen-button scrolling and remappable keys; no pressure, tilt, or eraser. |
+| [**nib**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/alvaldes.software.nib) by alvaldes ([GitHub](https://github.com/alvaldes/nib)) | macOS | LetSketch WP9620C | December 2026 | Menu bar app with pressure curve, express keys, and per-app profiles. |
+| [**nib**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/jayminwest.software.nib) by jayminwest ([GitHub](https://github.com/jayminwest/nib)) | macOS | XP-Pen Artist 13.3 Pro V2 | December 2026 | Userspace replacement for vendor software, focused on keeping display mapping intact after reconnects. |
+| [**OpenNib**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/infinition.software.opennib) by infinition ([GitHub](https://github.com/infinition/OpenNib)) | macOS | Wacom Intuos5, Wacom Intuos Pro Gen 1 | December 2026 | Includes Touch Ring LEDs, wireless battery readout, per-app profiles, an 8-slice radial menu, and an optional Ghost Pen overlay. |
+| [**T503 Driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/turistatistik.software.t503driver) by turistatistik ([GitHub](https://github.com/turistatistik/10moons-t503-mac-driver)) | macOS | 10moons T503 | December 2026 | Supports pressure, orientation, button mapping, and Krita shortcut presets. |
 
 ### Windows and Linux
 
-* [**AetherGUI**](https://github.com/silentlag/AetherGUI) by silentlag
-  * **Date:** April 2026
-  * **Platform:** Windows
-  * **OTD relationship:** No - credits Devocub; service contains code matching the Devocub lineage of Hawku, not the OTD daemon
-  * **Target tablets:** Broad (Hawku/Devocub-style tablet configs)
-  * **Tech stack:** C++, C, HID, VMulti, Windows Ink
-  * **License:** Restrictive source-available (not a standard open-source license)
-  * **AI assistance:** Not disclosed
-  * **Notes:** Native control panel, 0.5 ms timer tick, smoothing filters, and optional VMulti output.
-* [**NextTabletDriver**](https://github.com/Next-Tablet-Driver/NextTabletDriver) by [iSweat](https://github.com/Next-Tablet-Driver/NextTabletDriver/blob/bfd21c6e35a85ebea33326d46c21cefcb5e95159/.github/CITATION.cff) and contributors
-  * **Date:** May 2026
-  * **Platform:** Windows and Linux (X11 / Wayland)
-  * **OTD relationship:** Partial (configs & ported parsers) - independent Rust engine with OTD configurations and C# parsers ported to Rust
-  * **Target tablets:** Multi-brand (osu! focus)
-  * **Tech stack:** Rust, TypeScript, Svelte (UI), uinput (Linux)
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Plugins and a local data feed. Current project docs say **Linux sends pressure and tilt; Windows output is mouse-like**.
-* [**huion\_driver**](https://github.com/Caellian/huion_driver) by Caellian
-  * **Date:** May 2026
-  * **Platform:** Linux (X11 / Wayland)
-  * **OTD relationship:** No - standalone userspace driver (raw HID in, virtual input out; no OTD runtime)
-  * **Target tablets:** Huion Kamvas 13 Gen 3 (GS1333) marked tested (including two dials); most other entries in maintainer's table are untested
-  * **Tech stack:** Rust, raw HID, virtual input
-  * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Minimal FOSS userspace driver.
-* [**OpenCTL 460**](https://github.com/NullMagic2/OpenCTL-460) by NullMagic2
-  * **Date:** September 2026
-  * **Platform:** Windows
-  * **OTD relationship:** No - separate implementation with no bundled Linux or OTD driver
-  * **Target tablets:** Wacom Bamboo CTL-460
-  * **Tech stack:** Rust, HID, WinTab, Windows Ink
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Per-app WinTab/Windows Ink and smoothing controls; virtual HID and handwriting assistance are experimental.
-* [**HuionHS64-Wayland**](https://github.com/Nirusaki-Malaal/HuionHS64-Wayland) by nirusaki
-  * **Date:** October 2026
-  * **Platform:** Linux (Wayland)
-  * **OTD relationship:** No - reverse-engineered X11 driver ported to Wayland
-  * **Target tablets:** Huion HS64
-  * **Tech stack:** Rust, Python, GTK4, Wayland
-  * **License:** GPL-3.0
-  * **AI assistance:** Disclosed (Gemini 3.8 Flash, Muse Spark 1.3, and GPT-6.1 Sol Light - disclosed in README)
-  * **Notes:** Includes a GTK4 settings app focused on Wayland and matching the tablet's controls.
-* [**simple-wacom-driver**](https://github.com/eriksimonic/simple-wacom-driver) by Erik Simonič
-  * **Date:** October 2026
-  * **Platform:** Windows
-  * **OTD relationship:** No - small standalone WinUSB tool
-  * **Target tablets:** Wacom Intuos Medium Bluetooth (CTL-6100WL, wired only)
-  * **Tech stack:** Rust, WinUSB, Windows Ink
-  * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Supports Windows Ink pressure and per-app curves; **no tilt, Bluetooth, or multi-monitor mapping**.
-* [**VEIKK S640 Linux Driver**](https://github.com/arnb7/veikk-s640-linux) by arnb7
-  * **Date:** November 2026
-  * **Platform:** Linux (X11 / Wayland)
-  * **OTD relationship:** No - standalone userspace daemon
-  * **Target tablets:** VEIKK S640
-  * **Tech stack:** Python, GTK4, evdev
-  * **License:** Not specified
-  * **AI assistance:** Not disclosed
-  * **Notes:** Exposes separate pen and button devices for remapping, plus different motion scaling in hover vs. contact.
-* [**Gotop T501 Linux driver**](https://github.com/SawabS/gotop-t501-tablet-linux) by SawabS
-  * **Date:** November 2026
-  * **Platform:** Linux (X11 / Wayland)
-  * **OTD relationship:** No - fork of **feveal's VINSA driver**, not OTD
-  * **Target tablets:** VINSA 1060 Plus tested; also lists 10moons G10/1060 Plus, Multilaser MX002, and Gotop T501 (`08f2:6811` - same USB ID on another brand does not guarantee compatibility)
-  * **Tech stack:** Rust, libusb, uinput, evdev
-  * **License:** GPL-3.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** 8192-level pressure, express keys, and media strip.
-* [**Inkdeck**](https://github.com/subhaan0804/huion-hs611-linux-driver) by subhaan0804
-  * **Date:** December 2026
-  * **Platform:** Linux (X11 / Wayland)
-  * **OTD relationship:** No - separate HID/virtual-input stack
-  * **Target tablets:** Huion HS611
-  * **Tech stack:** Rust, HID, virtual input
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Supports pen, express keys, touch strip, media keys, and profiles.
-
-Other Windows and Linux examples:
-
-* [**Huion Note X10 BLE**](https://github.com/Reginleif86/huion-note-x10-ble) by Reginleif86
-  * **Date:** April 2026
-  * **Platform:** Linux
-  * **OTD relationship:** No - reverse-engineered Bluetooth Low Energy protocol
-  * **Target tablets:** Huion Note X10 (Bluetooth)
-  * **Tech stack:** Kotlin, Python, uinput
-  * **License:** MIT
-  * **AI assistance:** Disclosed (Claude Code - disclosed in README)
-  * **Notes:** Supports live pen/pressure/tilt input and exporting stored pages.
-* [**Huion HS611 HID-BPF**](https://github.com/DenpaBorisu/Driver_HS611) by DenpaBorisu
-  * **Date:** July 2026
-  * **Platform:** Linux (KDE)
-  * **OTD relationship:** No - works with existing Linux HID drivers via HID-BPF rather than replacing the input engine
-  * **Target tablets:** Huion HS611 (`256c:006f`)
-  * **Tech stack:** C, HID-BPF (no kernel patch, no DKMS)
-  * **License:** Custom / non-standard (`NOASSERTION`)
-  * **AI assistance:** Not disclosed
-  * **Notes:** Fixes pen button-3 eraser hijack and exposes the 10 frame buttons and touch strip in KDE System Settings.
-* [**Starcom GC-422 driver patch**](https://github.com/sudoeren/starcom-gc422-driver) by sudoeren
-  * **Date:** September 2026
-  * **Platform:** Linux (including CachyOS / Arch)
-  * **OTD relationship:** No - DKMS patch for the existing Linux `hid-letsketch` kernel driver
-  * **Target tablets:** Starcom GC-422 (LetSketch WP9620C)
-  * **Tech stack:** C, DKMS, Linux HID / evdev
-  * **License:** GPL-2.0
-  * **AI assistance:** Not disclosed
-  * **Notes:** Extends the existing kernel HID driver rather than replacing the input engine.
-* [**osuKernel**](https://github.com/Shxvi/osuKernel) by Shxvi
-  * **Date:** September 2026
-  * **Platform:** Windows
-  * **OTD relationship:** No - experimental kernel-level driver
-  * **Target tablets:** Wacom CTL-472 (only model confirmed by author)
-  * **Tech stack:** C#, C++, C
-  * **License:** MIT
-  * **AI assistance:** Not disclosed
-  * **Notes:** Narrow proof of concept for osu!; author describes it as experimental.
+| Project | Platforms | Target tablets | Date | Notes |
+| --- | --- | --- | --- | --- |
+| [**Huion Note X10 BLE**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/reginleif86.software.huionnotex10ble) by Reginleif86 ([GitHub](https://github.com/Reginleif86/huion-note-x10-ble)) | Linux | Huion Note X10 (Bluetooth) | April 2026 | Supports live pen/pressure/tilt input and exporting stored pages. |
+| [**huion_driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/caellian.software.huiondriver) by Caellian ([GitHub](https://github.com/Caellian/huion_driver)) | Linux | [Huion Kamvas 13 Gen 3 (GS1333)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.gs1333) | May 2026 | Minimal FOSS userspace driver. |
+| [**NextTabletDriver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/nexttabletdriver.software.nexttabletdriver) by iSweat and contributors ([GitHub](https://github.com/Next-Tablet-Driver/NextTabletDriver)) | Windows, Linux | Multi-brand (osu! focus) | May 2026 | Plugins and a local data feed. Current project docs say Linux sends pressure and tilt; Windows output is mouse-like. |
+| [**Huion HS611 HID-BPF**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/denpaborisu.software.huionhs611hidbpf) by DenpaBorisu ([GitHub](https://github.com/DenpaBorisu/Driver_HS611)) | Linux | [Huion HS611](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.hs611) | July 2026 | Fixes pen button-3 eraser hijack and exposes the 10 frame buttons and touch strip in KDE System Settings. |
+| [**OpenCTL 460**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/nullmagic2.software.openctl460) by NullMagic2 ([GitHub](https://github.com/NullMagic2/OpenCTL-460)) | Windows | [Wacom Bamboo CTL-460](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl460) | September 2026 | Per-app WinTab/Windows Ink and smoothing controls; virtual HID and handwriting assistance are experimental. |
+| [**osuKernel**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/shxvi.software.osukernel) by Shxvi ([GitHub](https://github.com/Shxvi/osuKernel)) | Windows | [Wacom CTL-472](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl472) | September 2026 | Narrow proof of concept for osu!; author describes it as experimental. |
+| [**Starcom GC-422 driver patch**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/sudoeren.software.starcomgc422driverpatch) by sudoeren ([GitHub](https://github.com/sudoeren/starcom-gc422-driver)) | Linux | Starcom GC-422 (LetSketch WP9620C) | September 2026 | Extends the existing kernel HID driver rather than replacing the input engine. |
+| [**HuionHS64-Wayland**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/nirusakimalaal.software.huionhs64wayland) by nirusaki ([GitHub](https://github.com/Nirusaki-Malaal/HuionHS64-Wayland)) | Linux | [Huion HS64](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.hs64) | October 2026 | Includes a GTK4 settings app focused on Wayland and matching the tablet's controls. |
+| [**simple-wacom-driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/eriksimonic.software.simplewacomdriver) by Erik Simonič ([GitHub](https://github.com/eriksimonic/simple-wacom-driver)) | Windows | [Wacom Intuos Medium Bluetooth (CTL-6100WL)](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl6100wl) | October 2026 | Supports Windows Ink pressure and per-app curves; no tilt, Bluetooth, or multi-monitor mapping. |
+| [**Gotop T501 Linux driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/sawabs.software.gotopt501linuxdriver) by SawabS ([GitHub](https://github.com/SawabS/gotop-t501-tablet-linux)) | Linux | VINSA 1060 Plus, 10moons G10/1060 Plus (untested), Multilaser MX002 (untested), Gotop T501 (untested) | November 2026 | 8192-level pressure, express keys, and media strip. |
+| [**VEIKK S640 Linux Driver**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/arnb7.software.veikks640linuxdriver) by arnb7 ([GitHub](https://github.com/arnb7/veikk-s640-linux)) | Linux | VEIKK S640 | November 2026 | Exposes separate pen and button devices for remapping, plus different motion scaling in hover vs. contact. |
+| [**Inkdeck**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/subhaan0804.software.inkdeck) by subhaan0804 ([GitHub](https://github.com/subhaan0804/huion-hs611-linux-driver)) | Linux | [Huion HS611](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.hs611) | December 2026 | Supports pen, express keys, touch strip, media keys, and profiles. |
 
 ## Older projects
 
-* [Hawku TabletDriver](https://github.com/hawku/TabletDriver/releases) on Windows
-* [TabletMagic](tabletmagic.md) for serial Wacom tablets on Mac
-* [Linux Wacom](https://linuxwacom.github.io/) and [DIGImend](https://digimend.github.io/) on Linux
+* [DIGImend](https://digimend.github.io/) by DIGImend - Linux. Linux kernel drivers for non-Wacom tablets. ([Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digimend.software.digimend))
+* [Linux Wacom](https://linuxwacom.github.io/) by Linux Wacom Project - Linux. The Linux wacom kernel driver, X driver and libwacom. ([Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/linuxwacom.software.linuxwacom))
+* [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) by OpenTabletDriver - Windows, macOS, Linux. Open-source, cross-platform, user-mode tablet driver. The established community driver that many projects here build on. ([Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/opentabletdriver.software.opentabletdriver))
+* [TabletDriver](https://github.com/hawku/TabletDriver) by hawku - Windows. Older Windows community driver popular with osu! players; superseded by OpenTabletDriver. ([Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/hawku.software.tabletdriver))
+* [TabletMagic](tabletmagic.md) by Thinkyhead - macOS. Driver for serial Wacom tablets on Mac. ([Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/thinkyhead.software.tabletmagic))
