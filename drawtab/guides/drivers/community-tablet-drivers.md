@@ -67,6 +67,15 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
   * **License:** LGPL-3.0
   * **AI assistance:** Not disclosed
   * **Notes:** Adds live themes, draggable mapping-area corners, and multi-monitor snapping.
+* [**OpenTabletArtist-RTM500-RTP700**](https://github.com/somewhat69/OpenTabletArtist-RTM500-RTP700) by somewhat69
+  * **Date:** December 2026
+  * **Platform:** Windows (x64, ARM64), Linux (`.deb`, `.rpm`, glibc and musl `.tar.gz`), and macOS (Apple silicon and Intel)
+  * **OTD relationship:** Yes (fork / packaged) - fork of OpenTabletArtist bundling a patched [OpenTabletDriver-RTM500-RTP700](https://github.com/somewhat69/OpenTabletDriver-RTM500-RTP700) daemon
+  * **Target tablets:** Huion Inspiroy RTM-500 and RTP-700 focus; keeps support for all OTD-supported tablets
+  * **Tech stack:** C#, Avalonia
+  * **License:** GPL-3.0 (bundled OTD fork is LGPL-3.0)
+  * **AI assistance:** Not disclosed (fork of OpenTabletArtist; public commits include a Claude-credited contribution)
+  * **Notes:** Adds 8-step Huion RTM-500/RTP-700 touch strip support (motion-based scrolling, glide, and mode cycling), per-app preset auto-switching, left-handed mode, Linux Wayland stylus button routing, and self-contained cross-platform packages.
 * [**Trazo**](https://github.com/jdswe/trazo) by jdswe
   * **Date:** October 2026
   * **Platform:** Linux (maintainer tested GNOME Wayland)
