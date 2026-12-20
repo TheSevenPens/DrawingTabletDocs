@@ -13,5 +13,6 @@ redirects:
   guides/general/adjusting-to-a-pen-tablet-additional: guides/general/adjusting-to-a-pen-tablet.md
   guides/drivers/community-tablet-drivers-2026: guides/drivers/community-tablet-drivers.md
   guides/maintain/removing-broken-nib: guides/maintain/removing-nib.md
+  guides/maintain/etched-glass: guides/pen-displays/etched-glass.md
   recs/comparisons/2024-22inch-pen-displays-compared: recs/pen-display-recs-large.md
   misc/deprecated: misc/README.md
