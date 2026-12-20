@@ -2,12 +2,7 @@
 
 ## Overview
 
-osu! players use drawing tablets very differently from digital artists. You'll find some interesting differences in:
 
-* which tablets they use
-* how big their tablets are
-* how they manage their active area
-* [how they use their pen](using-drawtabs-with-osu.md)
 
 Here are some key findings:
 
@@ -21,18 +16,42 @@ Here are some key findings:
 
 **osuconfigs data source** - Note that this data is based on the `2026-12-20` snapshot of [osuconfigs.com/tablets](https://osuconfigs.com/tablets), which includes data across 667 players.
 
+## Drivers
+
+* Players often do not use manufacturer **drivers**. Instead, they use [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) because:
+  * OTD avoids the extra software smoothing and pipeline overhead that many manufacturer drivers add (note: OTD cannot remove hardware/firmware smoothing built into the tablet itself, which is why players are picky about specific tablet models)
+  * OTD is highly customizable through its plug-in system
+  * OTD works across many tablet models
+  * OTD works on Windows, macOS, and Linux
+* **osu!lazer note**: Modern `osu!lazer` includes OpenTabletDriver built directly into the game. If you use `osu!lazer`, either use its built-in tablet driver _or_ an external driver (standalone OTD or a manufacturer driver) - running both at the same time causes conflicts.
+
+## Drag vs hover
+
+* **Drag** players play with the pen touching the surface of the tablet. Dragging wears down nibs and tablet surfaces quickly, so many drag players use protective tablet covers.
+* **Hover** players don't let the pen touch the tablet surface.
+
+## Clicking
+
+There are various **clicking** styles used by osu! players:
+
+* click by using the keyboard (the most common style - typically two keys, such as Z and X, while aiming with the pen)
+* click by tapping the pen on the tablet
+* click by alternating between pen tapping and keyboard presses
+
+Most players who click with the keyboard disable mouse/pen-tip buttons inside osu! (for example, pressing `F10` in osu! stable) so dragging the pen on the tablet doesn't trigger accidental clicks.
+
 ## Tablets used
 
 NOTE: based on `osuconfigs.com` data
 
-| Rank | Tablet model | Players | % of 667 players |
-| --- | --- | --- | --- |
-| 1 | [**One by Wacom Small (`CTL-472`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl472) | 285 | 42.7% |
-| 2 | [**Wacom Intuos Pen & Touch Small (`CTH-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth480) | 64 | 9.6% |
-| 3 | [**One by Wacom Medium (`CTL-672`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl672) | 54 | 8.1% |
-| 4 | [**Wacom Intuos Pen Small (`CTL-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl480) | 43 | 6.4% |
-| 5 | **Gaomon S620** | 31 | 4.6% |
-| 6 | [**Wacom Intuos Pro Small 2025 (`PTK-470`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ptk470) | 28 | 4.2% |
+| Rank | Tablet model                                                                                                                    | Players | % of 667 players |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------- |
+| 1    | [**One by Wacom Small (`CTL-472`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl472)             | 285     | 42.7%            |
+| 2    | [**Wacom Intuos Pen & Touch Small (`CTH-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth480) | 64      | 9.6%             |
+| 3    | [**One by Wacom Medium (`CTL-672`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl672)            | 54      | 8.1%             |
+| 4    | [**Wacom Intuos Pen Small (`CTL-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl480)         | 43      | 6.4%             |
+| 5    | **Gaomon S620**                                                                                                                 | 31      | 4.6%             |
+| 6    | [**Wacom Intuos Pro Small 2025 (`PTK-470`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ptk470)    | 28      | 4.2%             |
 
 <figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-top6-tablets.png" alt="Horizontal bar chart of the top 6 drawing tablets used by osu! players plus other 46 models combined, showing One by Wacom Small (CTL-472) at 42.7% and the top 6 at 75.7% of 667 players"><figcaption><p>Share of the top 6 drawing tablets (plus the remaining 46 models combined) across 667 players with a tablet model on record on osuconfigs.com (2026-12-20).</p></figcaption></figure>
 
@@ -40,14 +59,14 @@ NOTE: based on `osuconfigs.com` data
 
 osu! players rarely use 100% of the active area. In fact, it's quite common for them to use less than 30%, or sometimes even less than 20% of the active area. And this is with tablets that are small in the first place.
 
-| Tablet model | Full active area (mm) | Recorded areas | Median width × height (mm) | Product % of full area |
-| --- | --- | --- | --- | --- |
-| [**One by Wacom Small (`CTL-472`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl472) | 152 × 95 | 213 | **67.0 × 44.4** | 20.6% |
-| [**Wacom Intuos Pen & Touch Small (`CTH-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth480) | 152 × 95 | 47 | **89.8 × 56.1** | 34.9% |
-| [**One by Wacom Medium (`CTL-672`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl672) | 216 × 135 | 44 | **82.4 × 50.7** | 14.3% |
-| [**Wacom Intuos Pen Small (`CTL-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl480) | 152 × 95 | 27 | **70.0 × 39.4** | 19.1% |
-| **Gaomon S620** | 165.1 × 101.6 | 24 | **67.0 × 41.4** | 16.5% |
-| [**Wacom Intuos Pro Small 2025 (`PTK-470`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ptk470) | 187 × 105 | 22 | **66.3 × 45.4** | 15.3% |
+| Tablet model                                                                                                                    | Full active area (mm) | Recorded areas | Median width × height (mm) | Product % of full area |
+| ------------------------------------------------------------------------------------------------------------------------------- | --------------------- | -------------- | -------------------------- | ---------------------- |
+| [**One by Wacom Small (`CTL-472`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl472)             | 152 × 95              | 213            | **67.0 × 44.4**            | 20.6%                  |
+| [**Wacom Intuos Pen & Touch Small (`CTH-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.cth480) | 152 × 95              | 47             | **89.8 × 56.1**            | 34.9%                  |
+| [**One by Wacom Medium (`CTL-672`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl672)            | 216 × 135             | 44             | **82.4 × 50.7**            | 14.3%                  |
+| [**Wacom Intuos Pen Small (`CTL-480`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ctl480)         | 152 × 95              | 27             | **70.0 × 39.4**            | 19.1%                  |
+| **Gaomon S620**                                                                                                                 | 165.1 × 101.6         | 24             | **67.0 × 41.4**            | 16.5%                  |
+| [**Wacom Intuos Pro Small 2025 (`PTK-470`)**](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ptk470)    | 187 × 105             | 22             | **66.3 × 45.4**            | 15.3%                  |
 
 To better understand these numbers and put them into human scale, consider that a standard credit card is about 85.6 × 54 mm. So many osu! players are using an active area that's smaller than a credit card.
 
@@ -63,17 +82,17 @@ Looking across the distribution of active areas for the most popular osu! tablet
 
 Here are some examples from well-known top-ranked osu! players. These numbers give you a realistic range of the kind of active areas that are actually being used.
 
-| Player | Tablet model | Full active area (mm) | Mapped area (mm) | % of full area |
-| --- | --- | --- | --- | --- |
-| **mrekk** | Wacom Intuos Pro Small 2025 (`PTK-470`) | 187 × 105 | **58 × 45.24** | 13.4% |
-| **lifeline** | One by Wacom Small (`CTL-472`) | 152 × 95 | **67 × 50.8** | 23.6% |
-| **chocomint** (Cookiezi) | Wacom Intuos Pen Small (`CTL-480`) | 152 × 95 | **74.5 × 62.5** | 32.2% |
-| **WhiteCat** | Wacom Intuos Pen & Touch Small (`CTH-480`) | 152 × 95 | **89.8 × 60.75** | 37.8% |
-| **Mathi** | One by Wacom Small (`CTL-472`) | 152 × 95 | **110 × 61.88** | 47.1% |
+| Player                   | Tablet model                               | Full active area (mm) | Mapped area (mm) | % of full area |
+| ------------------------ | ------------------------------------------ | --------------------- | ---------------- | -------------- |
+| **mrekk**                | Wacom Intuos Pro Small 2025 (`PTK-470`)    | 187 × 105             | **58 × 45.24**   | 13.4%          |
+| **lifeline**             | One by Wacom Small (`CTL-472`)             | 152 × 95              | **67 × 50.8**    | 23.6%          |
+| **chocomint** (Cookiezi) | Wacom Intuos Pen Small (`CTL-480`)         | 152 × 95              | **74.5 × 62.5**  | 32.2%          |
+| **WhiteCat**             | Wacom Intuos Pen & Touch Small (`CTH-480`) | 152 × 95              | **89.8 × 60.75** | 37.8%          |
+| **Mathi**                | One by Wacom Small (`CTL-472`)             | 152 × 95              | **110 × 61.88**  | 47.1%          |
 
 Below, we compare the smallest active area in this table to the largest. Even among elite players, there's quite a difference in size.
 
-<figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-top-players-comparison.png" alt="Side-by-side to-scale comparison of mrekk's Wacom PTK-470 (187 x 105 mm active area with 58 x 45.24 mm mapped area) and Mathi's One by Wacom Small CTL-472 (152 x 95 mm active area with 110 x 61.88 mm mapped area)"><figcaption><p>mrekk's setup (smallest in the table: 58 × 45.24 mm on a PTK-470) vs. Mathi's setup (largest in the table: 110 × 61.88 mm on a CTL-472), drawn to the same physical mm scale.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/osu-drawtab-usage-analysis-top-players-comparison.png" alt="Side-by-side to-scale comparison of mrekk&#x27;s Wacom PTK-470 (187 x 105 mm active area with 58 x 45.24 mm mapped area) and Mathi&#x27;s One by Wacom Small CTL-472 (152 x 95 mm active area with 110 x 61.88 mm mapped area)"><figcaption><p>mrekk's setup (smallest in the table: 58 × 45.24 mm on a PTK-470) vs. Mathi's setup (largest in the table: 110 × 61.88 mm on a CTL-472), drawn to the same physical mm scale.</p></figcaption></figure>
 
 ## Active area aspect ratio
 
@@ -117,14 +136,14 @@ It is widely believed, as stated on the [osu! Wiki](https://osugame.fandom.com/w
 
 ## Data sources and methodology
 
-| Source | What it measures | Sample / scope | Known biases & caveats | Snapshot date |
-| --- | --- | --- | --- | --- |
-| [osuconfigs.com](https://osuconfigs.com/tablets) & [/stats](https://osuconfigs.com/stats) | Recorded tablet models, mapped areas, tablet/mouse split, passed-score feed | 1,337 tablet/mouse setups; 667 tablet models; 212 individual `CTL-472` areas | Very small relative to total playerbase; built from Twitch `!area` commands, Liquipedia, community submissions, and an older 2024 database (some entries stale). Skews heavily toward top/streaming players. | 2026-12-20 |
-| [stats.osuck.net](https://stats.osuck.net/) | Daily, weekly, and monthly unique players | `osu!lazer` client only | Excludes `osu!stable`; current-month figure is month-to-date. | 2026-12-20 |
-| [stats.circleclickers.com](https://stats.circleclickers.com/) | Daily, weekly, and monthly unique players | `osu!stable` client only | Excludes `osu!lazer`. | 2026-12-20 |
-| [osu.ppy.sh/home](https://osu.ppy.sh/home) | Lifetime registered accounts | All modes, all-time | Vast majority are dormant accounts. | 2026-12-20 |
-| [Analysis of monitor aspect ratios and resolutions](../../core/active-area/monitor-aspect-ratios-and-resolutions.md) | General desktop & PC gaming display aspect ratios | Steam Hardware Survey & StatCounter Worldwide | General PC context; does not directly measure osu! players' monitors. | 2026-11 |
-| [DrawTabResearch: osu-drawtab-usage](https://github.com/TheSevenPens/DrawTabResearch/tree/main/investigations/osu-drawtab-usage) | Raw snapshot CSVs, formulas, and chart scripts | Reproducible archive for this page | Preserves the exact `2026-12-20` inputs so figures can be audited or refreshed. | 2026-12-20 |
+| Source                                                                                                                           | What it measures                                                            | Sample / scope                                                               | Known biases & caveats                                                                                                                                                                                       | Snapshot date |
+| -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
+| [osuconfigs.com](https://osuconfigs.com/tablets) & [/stats](https://osuconfigs.com/stats)                                        | Recorded tablet models, mapped areas, tablet/mouse split, passed-score feed | 1,337 tablet/mouse setups; 667 tablet models; 212 individual `CTL-472` areas | Very small relative to total playerbase; built from Twitch `!area` commands, Liquipedia, community submissions, and an older 2024 database (some entries stale). Skews heavily toward top/streaming players. | 2026-12-20    |
+| [stats.osuck.net](https://stats.osuck.net/)                                                                                      | Daily, weekly, and monthly unique players                                   | `osu!lazer` client only                                                      | Excludes `osu!stable`; current-month figure is month-to-date.                                                                                                                                                | 2026-12-20    |
+| [stats.circleclickers.com](https://stats.circleclickers.com/)                                                                    | Daily, weekly, and monthly unique players                                   | `osu!stable` client only                                                     | Excludes `osu!lazer`.                                                                                                                                                                                        | 2026-12-20    |
+| [osu.ppy.sh/home](https://osu.ppy.sh/home)                                                                                       | Lifetime registered accounts                                                | All modes, all-time                                                          | Vast majority are dormant accounts.                                                                                                                                                                          | 2026-12-20    |
+| [Analysis of monitor aspect ratios and resolutions](../../core/active-area/monitor-aspect-ratios-and-resolutions.md)             | General desktop & PC gaming display aspect ratios                           | Steam Hardware Survey & StatCounter Worldwide                                | General PC context; does not directly measure osu! players' monitors.                                                                                                                                        | 2026-11       |
+| [DrawTabResearch: osu-drawtab-usage](https://github.com/TheSevenPens/DrawTabResearch/tree/main/investigations/osu-drawtab-usage) | Raw snapshot CSVs, formulas, and chart scripts                              | Reproducible archive for this page                                           | Preserves the exact `2026-12-20` inputs so figures can be audited or refreshed.                                                                                                                              | 2026-12-20    |
 
 ## Related
 

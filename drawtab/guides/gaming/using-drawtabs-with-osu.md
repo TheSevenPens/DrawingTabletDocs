@@ -10,35 +10,17 @@ While creatives tend to use their drawing tablets in standard ways, osu! players
 
 osu! players overwhelmingly use screenless **pen tablets** rather than pen displays. A screenless tablet lets you look at a high-refresh-rate gaming monitor without your hand blocking the view, and works naturally with very small active areas.
 
-## Active area size
+## Osu players use drawing tablets very differently from artists
 
-* Players use tablets of various sizes: Small, Medium, and Large. Small is the most popular based on the videos I've seen.
-* Players often customize the active area to be surprisingly small - **much smaller** than even the default active area. In the video above, notice how the player moved the pen only in a tiny region of that tablet.
-* For real-world data on the most popular tablets, active area sizes, top-player examples, and aspect ratios, see [Analysis of drawing tablet usage with osu!](osu-drawtab-usage-analysis.md).
+See: [Analysis of drawing tablet usage with osu!](osu-drawtab-usage-analysis.md).
 
-## Drivers
+osu! players use drawing tablets very differently from digital artists. You'll find some interesting differences in:
 
-* Players often do not use manufacturer **drivers**. Instead, they use [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) because:
-  * OTD avoids the extra software smoothing and pipeline overhead that many manufacturer drivers add (note: OTD cannot remove hardware/firmware smoothing built into the tablet itself, which is why players are picky about specific tablet models)
-  * OTD is highly customizable through its plug-in system
-  * OTD works across many tablet models
-  * OTD works on Windows, macOS, and Linux
-* **osu!lazer note**: Modern `osu!lazer` includes OpenTabletDriver built directly into the game. If you use `osu!lazer`, either use its built-in tablet driver *or* an external driver (standalone OTD or a manufacturer driver) - running both at the same time causes conflicts.
-
-## Drag vs hover
-
-* **Drag** players play with the pen touching the surface of the tablet. Dragging wears down nibs and tablet surfaces quickly, so many drag players use protective tablet covers.
-* **Hover** players don't let the pen touch the tablet surface.
-
-## Clicking
-
-There are various **clicking** styles used by osu! players:
-
-* click by using the keyboard (the most common style - typically two keys, such as Z and X, while aiming with the pen)
-* click by tapping the pen on the tablet
-* click by alternating between pen tapping and keyboard presses
-
-Most players who click with the keyboard disable mouse/pen-tip buttons inside osu! (for example, pressing `F10` in osu! stable) so dragging the pen on the tablet doesn't trigger accidental clicks.
+* which tablets they use
+* how big their tablets are
+* how they manage their active area
+* how they use their pen
+* which drivers they use
 
 ## Tablet expertise
 
