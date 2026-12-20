@@ -4,64 +4,55 @@
 
 This is a list of things to check when you (a) first set up your drawing tablet or (b) have an opportunity to inspect a tablet before purchasing it.
 
-Checking these things will save you a lot of headaches and disappointment later on.
+Checking these things — ideally well within your return window — will save you a lot of headaches and disappointment later on.
 
 ## Testing before you set up the tablet
 
 * Tablets usually come with a list of included items - things like cables, cleaning cloths, pen nibs, etc. This list may be printed on the box, on a paper inside the box, or on the tablet brand's website. Verify that you have everything you're supposed to have.
+* Verify the model number on the tablet itself matches what you ordered (especially for used or refurbished units). More here: [Finding the model number of your drawing tablet](../guides/general/finding-tablet-model-number.md).
 * Examine the surface carefully with your eyes. You're looking for scratches or areas where the surface is worn. If it's a new tablet, you shouldn't see anything like that.
 * Scratches can sometimes be hard to see, so try shining a bright light across the surface at an angle to reveal them.
+* Check the pen itself: make sure the side buttons click cleanly (not stuck or overly loose), the nib sits securely without unusual wobble or rattle, and (on used tablets) a broken nib isn't jammed inside.
 
 ## Getting prepared for functional testing
 
 To test that the tablet actually works, you'll need to set it up. Follow this guide: [Getting started with a drawing tablet](../basics/getting-started.md).
 
-Then install any applications you need. I strongly suggest installing Krita from Krita.org. It's free and behaves consistently, making it an ideal application for testing drawing tablet functionality. Even if you don't plan to use Krita regularly, it's a very useful troubleshooting tool.
+Then install any applications you need. I strongly suggest installing [Krita](../catalog/apps/krita.md) from [krita.org](https://krita.org). It's free and behaves consistently, making it an ideal application for testing drawing tablet functionality. Even if you don't plan to use Krita regularly, it's a very useful troubleshooting tool (its built-in **Tablet Tester** under *Settings > Configure Krita > Tablet Settings* shows raw pressure and tilt values directly).
 
 Keep mobile phones away - they can interfere with tablet operation.
 
-Make sure there isn't anything magnetic underneath the tablet. Some stands use magnets. Don't place the tablet on top of an electronic device like a laptop.
+Make sure there isn't anything magnetic underneath the tablet. Some stands use magnets. Don't place the tablet on top of an electronic device like a laptop. More here: [Electromagnetic Interference](../guides/general/electromagnetic-interference.md).
 
-## **Basic functional testing**
+## Basic functional testing
 
-### Connectivity
+### Connectivity and ports
 
 * Conduct the tests with a wired connection first.
-* Then verify they work with a wireless connection.
+* Gently wiggle the plugged-in cable(s) near the tablet's ports to make sure the ports aren't loose and don't cause disconnects or display flicker.
+* If your tablet supports wireless, verify it works over a wireless connection as well, and confirm that the battery charges properly.
 
-### Drawing
+### Drawing, pressure, and hover
 
+* Check hover tracking: move the pen just above the surface without touching it. The pointer should track smoothly and should **not** register clicks or draw strokes while hovering. If it does, see [TSG: Pen draws while hovering](../troubleshoot/tsg-pen-draws-while-hovering.md).
 * Check if the pen can draw in all locations on the active area.
-  * Draw lots of lines all over the surface. Make sure there are no gaps where you can't draw and that the pen position is accurately tracked.
+  * Draw lots of lines all over the surface. Make sure there are no dead zones or gaps where you can't draw and that the pen position is accurately tracked.
 * Check if pressure goes from 0% to 100%.
   * First do this in the driver - it usually has a region where you can test pressure.
-  * Then do this in an application. I suggest using Krita.
+  * Then do this in an application. I suggest using Krita with a pressure-sensitive brush (or Krita's Tablet Tester).
   * Make sure the pen isn't "stuck" at 0% or 100% pressure.
-  * You may notice that pressure is "jumpy" at low pressure - this is normal for EMR pens. You can use pressure curves to control this.
-* Check that tilt works in all directions.
-  * Draw some strokes and tilt the pen in different directions.
+  * You may notice that pressure is "jumpy" right at the start of a stroke - this is normal for EMR pens due to [Initial Activation Force (IAF)](../core/pressure/iaf.md). You can use [pressure curves](../core/pressure/pressure-curves/README.md) to adjust how strokes feel, though a curve cannot eliminate the physical minimum activation force. More here: [Drawing at low physical pressure](../core/pressure/drawing-low-pressure.md).
+* If your tablet supports [tilt](../core/tilt/README.md), check that it works in all directions.
+  * Use a tilt-enabled brush (or Krita's Tablet Tester), draw some strokes, and tilt the pen in different directions.
   * Do this in multiple locations across the active area.
 
-## Pen display pen tracking accuracy
+### Pen buttons, express keys, and touch
 
-* With the pen held vertically and not moving, check that the pointer is close to the tip of the pen.
-* With the pen held at a 45-degree angle and not moving, check that tilt compensation is working. As you tilt the pen, make sure the pointer doesn't deviate too far from the tip. A little drift is normal. Keeping the pen at 45 degrees, rotate it in a full circle.
-* Check that the pen position is tracked accurately over the entire surface of the tablet.
+* Test the [pen buttons](../guides/pens/pen-buttons.md) (and the tail eraser, if your pen has one) to make sure each registers reliably.
+* Check if all [auxiliary inputs](../core/expresskeys/README.md) (express keys, dials, touch rings, or remotes) work. A quick way to test buttons is to map them to keypresses, then open a notepad app and press them to see if they type the expected characters.
+* If your tablet supports [touch](../guides/touch/README.md), test multi-touch gestures (pinch to zoom, pan, rotate), verify any physical touch on/off switch works, and check that palm rejection behaves reasonably.
 
-## **Express keys**
-
-* Check if all buttons and dials work. A quick way to test this is to map the buttons to keypresses, then open a notepad app and press the express keys to see if they type the expected characters.
-
-## **Pen display features**
-
-* Check for stuck or dead pixels.
-* Check for basic color and brightness.
-* All tablets have some pointer lag - it's usually very noticeable on pen displays. Verify that you're OK with the amount this display has.
-* All pen displays have some minor edge and corner inaccuracy in pen tracking. Check how much there is and whether you're OK with it.
-* Verify that you're OK with the anti-glare sparkle on the screen. Some people are very sensitive to this.
-* Verify that the display does not have a color tint on the edges. More here: [Color tint on edges of display](../guides/pen-displays/color-tint-on-edges.md).
-
-## **Surface**
+## Surface
 
 Take your pen and move it around the surface.
 
@@ -69,3 +60,22 @@ There should be no rough patches and no cuts or scratches deep enough to feel th
 
 * [Surface wear on pen tablets](../guides/maintain/surface-wear-pen-tablets.md)
 * [Surface wear on pen displays](../guides/maintain/surface-wear-pen-displays.md)
+
+## Pen display features
+
+### Pen tracking accuracy
+
+* Look straight down at the pen tip (to avoid viewing-angle [parallax](../guides/pen-displays/parallax.md)) with the pen held vertically and not moving, and check that the pointer is close to the tip of the pen. If there is a consistent offset across the whole screen, try running [pen position calibration](../guides/customizing/calibrate-pen-position.md) in the driver first.
+* With the pen held at a 45-degree angle and not moving, check that [tilt compensation](../core/tilt/tilt-compensation.md) is working. As you tilt the pen, make sure the pointer doesn't deviate too far from the tip. A little drift is normal. Keeping the pen at 45 degrees, rotate it in a full circle.
+* All pen displays have some minor edge and corner inaccuracy in pen tracking. Check how much there is across the edges and corners and whether you're OK with it.
+
+### Display quality and hardware
+
+* Check for stuck or [dead pixels](../guides/pen-displays/dead-pixels.md).
+* Check for basic color, brightness, and backlight uniformity (view a solid dark screen to spot heavy backlight bleed, and inspect for any dust or debris trapped under the glass).
+* All tablets have some [pointer lag](../core/pointer-lag.md) - it's usually very noticeable on pen displays. Verify that you're OK with the amount this display has.
+* Verify that you're OK with the [anti-glare sparkle](../guides/pen-displays/ag-sparkle.md) on the screen. Some people are very sensitive to this.
+* Verify that the display does not have a color tint on the edges. More here: [Color tint on edges of display](../guides/pen-displays/color-tint-on-edges.md).
+* If the display has built-in fold-out legs or an included stand, make sure the hinges hold firmly under drawing pressure.
+* Let the display run for a while to confirm that screen warmth and any fan noise are acceptable to you.
+
