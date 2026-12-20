@@ -9,11 +9,10 @@
 
 ## Full list of apps
 
-I've collected a list of apps here: [List of apps](list-of-apps.md)
+The full list of apps is in the [Apps list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/apps). More here: [List of apps](list-of-apps.md)
 
-* They are organized by category (painting, note-taking, etc.)
-* Free apps are highlighted
-* For each app, the platform is identified (MacOS, Windows, Android, iOS, etc.)
+* You can filter it by category (painting, note-taking, etc.), platform (macOS, Windows, Android, iOS, etc.) and pricing (free, one-time, subscription)
+* Each app has a page with links to its site and to my notes on it
 
 ## Applications that come with a drawing tablet
 
