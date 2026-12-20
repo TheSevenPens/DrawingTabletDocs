@@ -9,20 +9,24 @@ We would all like to have brand-new equipment. However, used tablets can be a go
 I have bought and worked with MANY used drawing tablets - 26 used tablets as of April 2024. You can see the full list here: [Tablet inventory](../about/inventory.md)
 
 * **pen tablets** - Pen tablets are generally very reliable devices and are fine to buy used. I own many used pen tablets, some over 25 years old, that still work.
-* **pen displays** - I have purchased four used pen displays.
-* **standalone** - I have no experience with used standalone tablets.
+* **pen displays** - I have purchased four used pen displays. Pen displays are noticeably riskier to buy used than pen tablets because they have more components that can degrade or be damaged in shipping - dead or stuck pixels, backlight yellowing or bleed, edge color tint, loose video/USB-C ports, and scratched anti-glare coatings. Inspect carefully and make sure you have a return window.
+* **standalone** - I have no experience with used standalone tablets, though like any used mobile device, battery health is a major concern.
+
+## Battery health on wireless and standalone tablets
+
+If you buy an older wireless pen tablet or standalone tablet, be aware that lithium-ion batteries degrade over time and can eventually swell. On some older Wacom Intuos Pro models (`PTH-x51` / `PTH-x60`), the internal battery is removable or replaceable (and the tablet still works wired if removed), while on other models a swollen battery is harder to service.
 
 ## Tablet age
 
-Because used tablets might be older models, you should be prepared for issues that may arise due to their age. More here: [Using older drawing tablets](../guides/general/older-drawtabs.md)
+Because used tablets might be older models, you should be prepared for issues that may arise due to their age. More here: [Using older drawing tablets](../guides/general/older-drawtabs.md).
 
 ## Older drivers
 
-In particular, you may need to use older drivers. This comes with its own set of complications. More here: [Using older tablet drivers](../guides/drivers/older-tablet-drivers.md)
+In particular, you may need to use older drivers. This comes with its own set of complications. More here: [Using older tablet drivers](../guides/drivers/older-tablet-drivers.md).
 
 ## Which brands to buy used
 
-Wacom products have always been the most reliable and highest quality. Even going back many years, their models hold up well. Because Wacom professional pen tablets are the highest quality, they make great choices to buy used. More here: [Brands](../brands/)
+Wacom products have always been the most reliable and highest quality. Even going back many years, their models hold up well. Because Wacom professional pen tablets are the highest quality, they make great choices to buy used. Older non-Wacom tablets (such as older Huion or XP-Pen models) are usually less attractive used because their older pen technology lags behind modern budget models, and proprietary 3-in-1 cables for older pen displays can be hard to replace. More here: [Brands](../brands/).
 
 ## Used Wacom Intuos professional tablets
 
@@ -50,16 +54,18 @@ Sometimes, though, the tablets are filthy. For example, they may:
 * Have stickers attached
 * Have adhesive residue on the surface from removed stickers
 
-It may be worth asking the seller how clean the tablet is.
+It may be worth asking the seller how clean the tablet is. See [Maintaining your drawing tablet](../guides/maintain/README.md) for safe cleaning tips.
 
 ## Notes on Wacom drivers
 
-* As of Wacom Driver 6.4.0, released in October 2022, Wacom has dropped support for Intuos 5 tablets and older Intuos tablets - except for the Wacom Intuos 4 XL, which is still supported. ([https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows\_6.4.0.html](https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html))
+* Starting with Wacom Driver 6.4.0 (released in October 2022), Wacom dropped support for Intuos5 and older Intuos tablets - at that release, the Intuos4 XL remained supported, though newer Wacom driver releases have continued dropping older generations. ([Wacom 6.4.0 release notes](https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html))
+* Always check the current driver support status for the exact model before buying: [Wacom final driver notices](../catalog/drawtabs/wacom/wacom-final-driver-notices.md) and [Using older Wacom drivers](../guides/drivers/older-wacom-drivers.md).
 
 ## Alternative to Wacom drivers for older tablets
 
-* If you have an older tablet and need a driver, check out [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver)
-* For creative work in Windows, see [Install OpenTabletDriver on Windows](https://docs.sevenpens.com/opentabletdriver/otd-windows-install)
+* If you have an older tablet and need a driver, check out [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver).
+* For creative work in Windows, see [Install OpenTabletDriver on Windows](https://docs.sevenpens.com/opentabletdriver/otd-windows-install).
+* **Caveat:** Check OpenTabletDriver's supported-tablets list before relying on it - touch input, ExpressKeys/dials, and some pen displays have limited or no support compared to official drivers.
 
 ## Testing a tablet before you buy
 
@@ -70,6 +76,7 @@ If you have the opportunity to examine the tablet before deciding to buy it, her
 You can find many tablets on eBay. I've had a good experience with the 25+ tablets I've bought there.
 
 * All but one worked out of the box.
+* Check the listing's condition carefully: avoid listings marked **"For parts or not working"** unless you specifically want a project, and make sure you understand the platform's buyer protection and return policy (eBay's Money Back Guarantee covers items that arrive damaged or not as described, even when a seller says "no returns").
 * When reading the item description, I made sure:
   * The surface didn't have any visible signs of wear
   * The tablet came with a pen

@@ -15,3 +15,15 @@ One thing I often hear is that people find it feels strange or unnatural to draw
 Many times, the cause is that the pen tablet hasn't been configured correctly for the monitor's aspect ratio. More here: [Matching aspect ratios with Force Proportions](../guides/customizing/force-proportions.md).
 
 If your tablet is feeling weird, try matching the aspect ratios and give it a few more days. You might find that after this change you enjoy using your pen tablet much more.
+
+## What actually changes when you switch
+
+If you do decide to move to a pen display, expect more than just "the same thing with a screen":
+
+* **Cabling and setup:** Unlike a pen tablet (one USB cable or wireless), a pen display needs both video and pen data - and often external power. Make sure your computer has the right ports beforehand, and be ready to troubleshoot "NO SIGNAL" issues if they come up. See [Connecting a pen display](../guides/connecting/connecting-pen-display/README.md).
+* **Posture and ergonomics:** Because you look down at the screen, it is easy to hunch over and develop neck or back strain. Most people benefit from an angled stand or a VESA monitor arm. See [Body posture when using drawing tablets](../guides/ergonomics/posture.md).
+* **Desk space and screen warmth:** Pen displays are heavier, thicker, and take up more room on your desk (especially 16" and larger models). The screen will also get mildly warm during long sessions.
+* **Hand obstruction and keyboard access:** Your drawing hand now physically blocks part of the canvas, and a large pen display can push your keyboard farther away - many artists add a compact shortcut remote or macro keypad.
+* **Screen quirks:** Pen displays introduce things you never had to think about with a pen tablet, such as [parallax](../guides/pen-displays/parallax.md), [anti-glare sparkle](../guides/pen-displays/ag-sparkle.md), and [matching colors across displays](../guides/customizing/matching-colors-across-displays.md).
+* **Short adjustment period:** Even though drawing directly on the screen feels intuitive, give yourself a week or two to dial in your desk angle, shortcut placement, and display scaling.
+* **You can still use it as a pen tablet:** Most pen displays let you turn off the screen and use the surface as a regular pen tablet mapped to your main monitor whenever you want a break for your neck. See [Using a pen display as a pen tablet](../guides/customizing/pen-display-as-pen-tablet.md).
