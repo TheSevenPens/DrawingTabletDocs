@@ -2,39 +2,41 @@
 
 ## Dead pixels vs. stuck pixels
 
-People often call any defective dot on a screen a "dead pixel," but there are two different types:
+People often call any defective dot on a screen a "dead pixel," but what you see falls into two main categories:
 
-* **Dead pixel:** Permanently dark/black because the pixel's transistor has failed and isn't receiving power.
-* **Stuck (or hot/bright) pixel:** Permanently lit in one color (red, green, blue, or white) because one or more subpixels are stuck on.
+* **Dark (dead) pixel:** A dot that stays permanently black on a solid white screen. (On most pen displays, which use IPS "normally black" panels, a failed pixel transistor stays dark; on older TN "normally white" panels, it can stay bright.)
+* **Bright (stuck) pixel or subpixel:** A dot that stays permanently lit in one color (red, green, blue, or white) on a solid black screen. A single failed subpixel (for example, red) can also look dark on solid red and cyan on solid white.
 
 ## Frequency of occurrence
 
-Dead or stuck pixels occur on a small percentage of monitors and pen displays.
+In my own experience, dead or stuck pixels have not been very common on pen displays from any manufacturer - none of my pen displays from Wacom, Huion, or XP-Pen have had any dead pixels.
 
-I have not seen them be very common on pen displays from any manufacturer, and none of my pen displays from Wacom, Huion, or XP-Pen have had any dead pixels.
+## Checking for dead or stuck pixels (vs. dust)
 
-## Checking for dead or stuck pixels
+Before assuming you have a dead pixel, **clean the screen first** and check whether the dot stays in the exact same physical spot when you move an image. Also look closely at an angle: on pen displays, a tiny speck of **dust or debris trapped under the glass or screen protector** is a common complaint that looks similar to a dark pixel, except it often looks slightly blurred and does not change color across test screens.
 
 When you first set up a new pen display (see [Inspecting a drawing tablet](../../buying/inspecting-drawtab.md)), view fullscreen solid **red, green, blue, white, and black** images:
 
-* Dead (black) pixels stand out on solid white and colored screens.
-* Stuck (bright/colored) pixels stand out on a solid black screen.
+* Dark pixels stand out on solid white and colored screens.
+* Bright/stuck pixels stand out on a solid black screen.
 * Individual faulty subpixels stand out on pure red, green, and blue screens.
+
+If you find a defect, take a clear photo of it against the solid test colors right away in case you need it for a return or warranty claim.
 
 ## Fixing
 
-* A true **dead pixel** (permanently black) almost never can be fixed in software.
-* A **stuck pixel** (colored) can *sometimes* be unstuck using rapid color-flashing tools (such as JScreenFix).
+* A true **dark/dead pixel** can almost never be fixed in software.
+* For a **stuck (bright/colored) pixel**, some people anecdotally report success using browser-based rapid color-flashing tools such as [JScreenFix](https://www.jscreenfix.com/) (*warning: flashing content - avoid if you are sensitive to flashing lights*). There is no guaranteed success rate, so do not let fix attempts eat up your return window.
 
 See this video: [ThioJoe - Dead & Stuck Pixels: Causes and How to Fix Them](https://www.youtube.com/watch?v=5pvtiV3B_nE) 2021-02-20
 
-*Caution:* Avoid pressing hard on the screen to try to "massage" a stuck pixel out, especially on laminated pen displays - excessive pressure can damage the LCD panel underneath the glass.
+*Caution:* Avoid pressing on the screen to try to "massage" a stuck pixel out, especially on laminated pen displays - pressure can damage the LCD panel underneath the glass.
 
 ## Returning your tablet or getting a refund
 
 It helps to distinguish between a **retailer return window** and a **manufacturer warranty claim**:
 
-* **Retailer return window:** If you bought from a retailer with a standard 14 to 30 day return policy (like Amazon, Best Buy, or B&H), you can usually return or exchange a new display for any reason - even for a single dead pixel.
-* **Manufacturer warranty policy:** Under a manufacturer warranty, a single dead pixel is usually not enough to qualify for a replacement. Most brands require multiple dead/bright pixels (often 3 to 5+) or a cluster before approving a warranty claim.
+* **Retailer return window:** Depending on the seller, region, and item condition, many retailers offer a return window (for example, 14 days for online purchases in the EU/UK, 15 days at Best Buy, or 30 days at Amazon and B&H - though some retailers charge restocking fees on opened displays). Returning or exchanging within that window is usually the easiest path if a single dead pixel bothers you.
+* **Manufacturer warranty policy:** Under a manufacturer warranty, a single dead or stuck pixel is usually not enough to qualify for a replacement. Manufacturers publish specific pixel policies (often modeled on ISO 9241-307 Class II) that set separate thresholds for bright vs. dark subpixels and clusters. For example, see [Wacom's pixel quality standards](https://support.wacom.com/hc/en-us/articles/4420660378135-What-are-the-quality-standards-pixel-policies-for-Pen-display-tablet).
 
-In either case, there is no harm in checking the seller's or manufacturer's policy early.
+In either case, check the seller's and manufacturer's policies promptly after your tablet arrives.

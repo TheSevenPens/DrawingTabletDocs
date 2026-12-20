@@ -12,13 +12,22 @@ Let me set expectations before you get frustrated: in most cases, two displays w
 
 ## Why don't displays look the same?
 
-* **Different color gamuts and color management:** Many modern pen displays have wide color gamuts (such as 140% sRGB or Display P3). Next to a standard sRGB monitor - especially on unmanaged Windows - a wide-gamut pen display will look dramatically more saturated unless you clamp or color-manage it. See [Clamping wide-gamut displays to sRGB](clamping-to-srgb.md).
-* **Different panel technologies and light spectra:** IPS LCD, QLED, and OLED panels emit light differently. Even after calibration, two panels with different backlight spectra can still look slightly different to human eyes.
-* **Different factory white points and brightness:** Out of the box, one display may be tuned cooler (bluer, e.g., 7500K) while another is warmer (e.g., 6500K / D65), and brightness levels often don't match.
+* **Different color gamuts and OS color management:** Many modern pen displays advertise wide color gamuts (such as Display P3, or marketing figures like "140% sRGB" - which measure relative gamut area/volume rather than guaranteeing 100% sRGB coverage). Next to a standard sRGB monitor, unmanaged sRGB content sent straight to a wide-gamut display can look noticeably oversaturated. This is mainly a Windows issue because macOS color-manages the entire desktop, whereas Windows only offers system-wide Auto Color Management on supported hardware. See [Clamping wide-gamut displays to sRGB](clamping-to-srgb.md).
+* **Different panel technologies and light spectra:** IPS LCD, quantum-dot LCD (QLED), and OLED panels produce light using different mixes of wavelengths. Even after calibration, two panels with different light spectra can still look slightly different to human eyes.
+* **Different contrast and black levels:** An OLED screen (such as a Wacom Movink 13 or OLED laptop) produces true blacks, while an IPS LCD has a glowing backlight behind dark tones. Shadows and dark values will never look identical between OLED and IPS panels regardless of calibration.
+* **Different factory white points and brightness:** Out of the box, one display may be tuned cooler (bluer, e.g., 7500 K) while another is warmer (e.g., D65, about 6500 K), and brightness levels often don't match.
 * **Different surface treatments:** Anti-glare films and etched glass scatter ambient light, which slightly softens blacks and contrast compared to glossy phone or tablet screens.
-* **Viewing angles and desk lighting:** Pen displays sit tilted low on a desk while desktop monitors sit upright at eye level, so they catch room light differently and are viewed from different angles.
+* **Viewing angles and desk lighting:** Pen displays sit tilted low on a desk while desktop monitors sit upright at eye level, so they catch room light differently and are viewed from different angles (IPS panels also shift slightly in contrast when viewed off-axis).
 
-In limited cases, two displays can look very close - both need to cover the same target color gamut (such as sRGB or Display P3) and be calibrated to the same target (white point, gamma, and brightness) using a colorimeter.
+## Getting a fair comparison first
+
+Before tweaking settings, do a quick sanity check:
+
+1. Open the same sRGB-tagged artwork in a **color-managed** app on both screens.
+2. Turn off adaptive color features (Windows Night Light, macOS True Tone / Night Shift, or dynamic contrast modes).
+3. Match the white brightness of both displays by eye under the same room lighting.
+
+To get two displays looking genuinely close, both need to fully cover the same target gamut (for example, sRGB), both need to be calibrated to the same white point, gamma, and brightness (ideally with a colorimeter, which creates an ICC profile describing each display to color-managed apps), and you need to view your work in a color-managed app.
 
 ## Options for tweaking the color
 
