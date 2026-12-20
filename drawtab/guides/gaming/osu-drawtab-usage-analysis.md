@@ -14,7 +14,7 @@ There is no single official osu! telemetry source covering player counts, input 
   * **Important caveat on sample size:** Compared to the overall osu! playerbase (roughly a million monthly active players), the `osuconfigs.com` setup dataset is **very small** - at the time of collection it covered **1,294 players** with a tablet-or-mouse setup on record, **646 players** with a specific tablet model, and **468 players** with recorded active area dimensions. It is also heavily skewed toward top-ranked, tournament, and streaming `osu!standard` players rather than casual players. We should be careful not to overgeneralize these figures to the entire osu! playerbase; nonetheless, it is currently the only structured public dataset available for real-world osu! tablet hardware and active areas.
 * **[stats.osuck.net](https://stats.osuck.net/)** - real-time unique player tracking (daily, weekly, and monthly) for the **`osu!lazer` client only**. Because `osu!stable` players are not included, total cross-client figures have to be estimated using the `osu!lazer` share of overall play.
 * **[arewelazeryet.chiffa.moe/history](https://arewelazeryet.chiffa.moe/history)** - historical concurrent player counts dating back to 2008, built from data provided by osu! creator Dean "peppy" Herbert.
-* **[Steam Hardware & Software Survey (November 2026)](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam)** - Valve's monthly opt-in survey of PC gaming hardware, used here as a baseline for what monitor aspect ratios PC gamers actually use.
+* **[Analysis of monitor aspect ratios and resolutions](../../core/active-area/monitor-aspect-ratios-and-resolutions.md)** - baseline display data from the Steam Hardware & Software Survey and StatCounter Global Stats (November 2026), used to contrast real-world monitor shapes against osu! tablet active areas.
 * **Community API analyses and reference pages** - including an April 2026 osu! API `playstyle` profile analysis of the top 10,000 `osu!standard` players ([mbalsdon/random-osu-scripts](https://github.com/mbalsdon/random-osu-scripts/tree/main/osu-playstyle-dist)), leaderboard and account-counter analyses on `r/osugame`, [Wikipedia](https://en.wikipedia.org/wiki/Osu!), and the [Osu! Wiki](https://osugame.fandom.com/wiki/Play_style).
 
 ## Size of the osu! community
@@ -102,27 +102,11 @@ Comparing the smallest and largest mapped areas in that table side by side at th
 
 Another detail that surprises creative users: artists almost always enable [Force Proportions](../customizing/force-proportions.md) so the tablet's active area matches their monitor's aspect ratio and circles don't stretch into ovals.
 
-### Baseline: what monitor aspect ratios do PC gamers actually use?
+In the real world, desktop monitors are overwhelmingly **`16:9` (`1.78:1`)**. Across both PC gaming displays (Steam Hardware Survey, Nov 2026) and general desktop web traffic (StatCounter, Nov 2026), **~81% of displays are `16:9`**, **~10% - 12% are `16:10`**, and about **4.4%** of gaming displays are ultrawide (`21:9` or `32:9`) - while squarer monitors (`< 1.50:1`) have essentially disappeared. Direct replay measurements on [osuconfigs.com/stats](https://osuconfigs.com/stats) confirm osu! players use the same `16:9`-heavy monitors (75% of 60,343 replays are `1080 px` or `1440 px` tall). For the full breakdown of monitor aspect ratios and resolutions across gamers and general desktop users, see [Analysis of monitor aspect ratios and resolutions](../../core/active-area/monitor-aspect-ratios-and-resolutions.md).
 
-To see how unusual osu! tablet aspect ratios are, it helps to first look at the displays PC gamers actually play on. Grouping every primary display resolution in Valve's [Steam Hardware & Software Survey (November 2026)](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam) by aspect ratio shows how overwhelmingly **16:9** desktop gaming displays are:
+If osu! players matched their tablet areas to their monitors, we would expect a massive spike at **16:9 (`1.78:1`, ~81%)**, a smaller bump at **16:10 (`1.60:1`, ~10%)**, and almost nothing squarer than `1.50:1`. Looking at the actual aspect ratios (`width ÷ height`) of the **206 Wacom CTL-472 players** with recorded areas, the distribution looks completely different:
 
-| Monitor aspect ratio | Ratio | Share of Steam PCs (Nov 2026) | Main resolutions included |
-| --- | --- | --- | --- |
-| **16:9** | `1.78:1` | **80.7%** | `1920×1080` (49.9%), `2560×1440` (22.3%), `3840×2160` (5.1%), `1366×768` (2.2%), `1600×900` (0.7%), `1360×768` (0.4%), `1280×720` (0.2%) |
-| **16:10** (and near-16:10 laptops) | `1.60:1` (`1.54:1`) | **10.3%** (11.1% w/ notched MacBooks) | `2560×1600` (5.4%), `1920×1200` (3.1%), `1440×900` (0.7%), `2880×1800` (0.5%), `1680×1050` (0.4%), `1280×800` (0.3%); plus MacBook `1470×956` / `1512×982` (0.8%) |
-| **21:9 ultrawide** | `~2.38:1` | **3.9%** | `3440×1440` (3.3%), `2560×1080` (0.7%) |
-| **32:9 super-ultrawide** | `3.56:1` | **0.4%** | `5120×1440` (0.4%) |
-| **Portrait handheld / Other** | various | **3.8%** | `800×1280` (0.5%), Other unlisted (3.3%) |
-
-Direct measurements from osu! replays point to the same 16:9-heavy reality: across **60,343 measured replays** on [osuconfigs.com/stats](https://osuconfigs.com/stats), `1080 px` tall (63.5%) and `1440 px` tall (11.4%) account for three-quarters of all plays.
-
-### What osu! players actually configure on the `CTL-472`
-
-If osu! players matched their tablet areas to their monitors the way creative users do, we would expect a massive spike at **16:9 (`1.78:1`, ~81%)**, a smaller bump at **16:10 (`1.60:1`, ~10%)**, and almost nothing squarer than `1.50:1`.
-
-Looking at the actual aspect ratios (`width ÷ height`) of the **206 Wacom CTL-472 players** with recorded areas, the distribution looks completely different:
-
-* **Only 28.6% (59 players)** sit within ±3% of **16:9 (`1.78:1`)** - a clear spike on the right of the chart below, but nowhere near the ~81% share of 16:9 monitors.
+* **Only 28.6% (59 players)** sit within ±3% of **16:9 (`1.78:1`)** - a clear spike on the right of the chart below, but nowhere near the ~81% share of `16:9` monitors.
 * **69.9% (144 players)** use an area **squarer than 16:9** (`< 1.72:1`), with a **median of `1.52:1`** and a broad plateau between `1.25:1` and `1.65:1` - a shape range that barely exists among modern desktop monitors. (A squarer area makes horizontal movement faster relative to vertical movement, which many players prefer for wide jumps.)
 * **13.6% (28 players)** sit near **16:10 (`1.60:1`, ±3%)**, which is both a common laptop display ratio and the `CTL-472`'s own native active area ratio.
 * Only **1.5% (3 players)** use an area wider than 16:9 (`> 1.83:1`) - even though ~4.4% of gaming monitors are ultrawide - while a few players even use exact `1:1` squares or portrait ratios (`< 1.0:1`).
@@ -134,3 +118,4 @@ Looking at the actual aspect ratios (`width ÷ height`) of the **206 Wacom CTL-4
 * [Using a drawing tablet with osu!](using-drawtabs-with-osu.md)
 * [osu! recommendations](../../recs/scenario-recs/osu-recs.md)
 * [Gaming with a drawing tablet](../../basics/scenarios/gaming.md)
+* [Analysis of monitor aspect ratios and resolutions](../../core/active-area/monitor-aspect-ratios-and-resolutions.md)
