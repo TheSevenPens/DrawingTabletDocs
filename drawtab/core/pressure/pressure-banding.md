@@ -2,65 +2,65 @@
 
 ## Overview
 
-Pressure banding features sudden dips or harsh transitions in pressure in very regular horizontal and vertical bands, especially when drawing at lower pressure.
+Pressure banding features sudden dips or harsh transitions in pressure in very regular horizontal and vertical bands, especially when drawing at lower pressure. See also [Drawing at low pressure](drawing-low-pressure.md).
 
 ## Prevalence
 
 This is very rarely seen.
 
-I have only encountered it in two tablets:
+I have only encountered it in two 2023 Wacom One pen tablets (not the Wacom One pen displays):
 
-* Wacom One M (CTC-6110WL)
-* Wacom One S (CTC-4110WL)
+* [Wacom One M (CTC-6110WL) and Wacom One S (CTC-4110WL) notes](../../catalog/drawtabs/wacom/wacom-one/wacom-ctcx110wl-notes.md)
 
 I do not recommend buying those two tablets for this reason.
 
 ## Cause
 
-* The pen is NOT the problem
+* **The pen is NOT the problem:** Swapping in a different compatible pen produces the same banding in the same spots, which points to the tablet's digitizer grid rather than the pen.
 * I suspect it is a problem with the firmware in combination with the digitizer.
+* **Not the same as dead zones or EMI:** Pressure banding causes subtle, periodic dips in reported pressure across a regular grid, whereas a damaged digitizer causes completely dead horizontal or vertical bands where strokes drop out entirely (see [TSG: Skipping bands](../../troubleshoot/tsg-skipping-bands.md)), and electromagnetic interference (EMI) tends to cause erratic cursor wobble or jitter rather than uniform pressure bands.
 
 ## Examples
 
-All the examples below are from the Wacom One M (CTC-6110WL) pen tablet that was released in 2023. With the original firmware (v 1.5.0.0) of the tablet, significant pressure banding occurred. Later firmware updates significantly reduced the effect, but did not eliminate it.
+All the examples below are from the Wacom One M (CTC-6110WL) pen tablet that was released in 2023. With the original firmware (`v1.5.0.0`) of the tablet, significant pressure banding occurred. Later firmware updates significantly reduced the effect, but did not eliminate it.
 
-## Pressure to stroke width
+### Pressure to stroke width
 
 Here are 7 strokes drawn in Krita on the CTC-6110WL.
 
-<figure><img src="../../.gitbook/assets/pressure-banding-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-1.png" alt="Seven Krita strokes on a Wacom One M showing subtle periodic pinching in stroke width"><figcaption></figcaption></figure>
 
 Even now, you may detect some regular pattern in the width of the strokes.
 
 Looking carefully, you'll see that the strokes appear pinched in regular horizontal bands.
 
-<figure><img src="../../.gitbook/assets/pressure-banding-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-2.png" alt="Close-up of strokes showing regular horizontal pinching bands"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pressure-banding-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-3.png" alt="Annotated view highlighting the horizontal pressure banding intervals"><figcaption></figcaption></figure>
 
-## Pressure to stroke opacity
+### Pressure to stroke opacity
 
 The effect is more clearly shown when pressure controls opacity and you apply a little image processing.
 
 You might be able to make out some banding in the original image.
 
-<figure><img src="../../.gitbook/assets/pressure-banding-4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-4.png" alt="Opacity-mapped strokes on a Wacom One M before contrast enhancement"><figcaption></figcaption></figure>
 
 Performing some contrast enhancement makes it much more obvious.
 
-<figure><img src="../../.gitbook/assets/pressure-banding-sample-1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-sample-1.png" alt="Contrast-enhanced opacity strokes showing clear regular horizontal pressure banding"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pressure-banding-5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-5.png" alt="Additional contrast-enhanced example showing horizontal and vertical pressure banding"><figcaption></figcaption></figure>
 
 ## What normal strokes should look like
 
 These examples were created with a Wacom Intuos Pro Medium (2017) tablet.
 
-<figure><img src="../../.gitbook/assets/pressure-banding-6.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-6.png" alt="Normal reference strokes on a Wacom Intuos Pro Medium without banding"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pressure-banding-7.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-7.png" alt="Normal reference opacity strokes on a Wacom Intuos Pro Medium"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pressure-banding-8.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pressure-banding-8.png" alt="Contrast-enhanced reference strokes on a Wacom Intuos Pro Medium showing smooth pressure transitions"><figcaption></figcaption></figure>
 
 ## Testing
 

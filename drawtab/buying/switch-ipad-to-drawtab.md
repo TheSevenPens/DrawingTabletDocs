@@ -57,6 +57,10 @@ It really depends on what you need. There is no one right answer.
 
 For many people, an iPad is the ideal drawing device. For others, it's just not enough. And for some, it might be enough in certain circumstances - for example, if they need to draw on the go - but when they need to sit down and focus on drawing, it might be much better for them to use a dedicated drawing tablet.
 
+## Try your iPad as a pen display first
+
+Before buying a new pen display, remember that you can test-drive desktop drawing software using the iPad you already own - via Apple Sidecar (on macOS) or apps like Astropad Studio, EasyCanvas, or Duet Display. It is not identical to a dedicated pen display, but it is a low-cost way to see how you like desktop apps and workflows before spending money. See [Using an iPad as a pen display](../catalog/drawtabs/apple/ipad-as-pen-display.md).
+
 ## What changes
 
 ### The drawing experience is different
@@ -69,17 +73,17 @@ My view is that the drawing tablet experience is better overall, primarily becau
 
 Below are highlights to keep in mind if you're going to move from an iPad to a drawing tablet. This is a distilled version of the key points I cover in [Apple iPad vs drawing tablets](../catalog/drawtabs/apple/ipad-vs-drawtab.md).
 
-### The pen: Apple Pencil vs Drawing tablet pen
+### The pen: Apple Pencil vs drawing tablet pen
 
-The Apple Pencil uses Apple's own technology, but true drawing tablets use EMR, which stands for Electromagnetic Resonance.
+The Apple Pencil uses Apple's own active stylus technology, while most dedicated drawing tablets use EMR, which stands for Electromagnetic Resonance.
 
 Key things to note about EMR pens:
 
 * They don't have a battery. They get power just by being near the tablet, usually within about 10 mm.
 * Some come with an eraser end, but most do not. This is a premium feature.
-* All drawing tablet pens have buttons. Almost all have 2 buttons. A few have 3 buttons. And a small number of older consumer pens have 1 button.
-* All drawing tablets come with 1 pen. A few "pro" models come with 2 pens.
-* IAF (Initial activation force). Lower IAF is better.
+* Almost all drawing tablet pens have side buttons - typically 2 buttons, a few have 3 buttons, and some older or entry-level pens have 1 button (or occasionally none).
+* All dedicated pen tablets and pen displays come with 1 pen. A few "Pro" models come with 2 pens.
+* [IAF (Initial activation force)](../core/pressure/iaf.md) - lower IAF is better.
   * The Apple Pencil appears to have a very low IAF. People estimate it at under 1 gf. Some Wacom professional and consumer pens are also under 1 gf. Non-professional pens are usually around 3 gf, which works for most people. This means you will have to press a little harder with these pens to draw a stroke.
 * Maximum pressure - Generally, we want a pen to support a relatively high maximum pressure. 350 gf is good, and 500 gf is great. In my measurements, the Apple Pencil models consistently support a maximum pressure of about 500 gf. For a drawing tablet pen, it varies by the exact pen model. Some models are very consistent unit to unit, while others vary quite a bit.
 * The best drawing tablet pens are the Wacom Pro Pen 2 and the Wacom Pro Pen 3. So if you are looking for the best drawing tablets, get tablets that are compatible with those pens. The Huion PW600 is also very close to a Wacom Pro Pen 2 or 3.
@@ -96,15 +100,19 @@ As you move your pen on the screen of a drawing tablet, the pointer will lag beh
 
 Some people are incredibly sensitive to the amount of pointer lag, so you should make sure you know what you're getting into with regard to pointer lag. I'd highly suggest that you find someone who has a pen display and just try using it for a few minutes, so you can understand what it would actually feel like and see the pointer lag for yourself.
 
+### Display look and feel (brightness, sharpness, refresh rate)
+
+iPad screens (especially iPad Pro) are unusually bright, very sharp (high PPI), glossy, and run at 120 Hz. Most pen displays are dimmer, use a matte anti-glare surface, have lower pixel density, and run at 60 Hz (with only a handful of newer 120 Hz models). The difference can be jarring on day one, even though a matte screen is generally nicer to draw on.
+
 ### Parallax (pen displays and standalone)
 
-Parallax is a visual separation between where the tip of the pen is and where you see your pointer or brush stroke. Less parallax is better.
+Parallax is a visual separation between where the tip of the pen is and where you see your pointer or brush stroke. Less parallax is better. See [Parallax](../guides/pen-displays/parallax.md).
 
 As of 2026, the iPad still has the least amount of parallax I've ever seen in any device with a screen. Modern drawing tablets are getting close, but I think the average person would notice that a drawing tablet has a little more parallax than an iPad. In some cases, it's much more noticeable. This is another reason it would be good to try a drawing tablet before you buy one.
 
 ### Anti-glare sparkle (pen displays and standalone)
 
-Pen displays have treatments to reduce glare, and these create an effect called anti-glare sparkle. It's a rainbow-like sparkle effect that you see on the glass. Some pen displays have very little of it, and some have a lot. iPads have almost none of this, so this is something you are likely to encounter with a pen display. How much depends on the specific pen display you're considering. This is another case where trying a pen display before you buy is a very good idea. More here: [Anti-glare sparkle](../guides/pen-displays/ag-sparkle.md)
+Pen displays have treatments to reduce glare, and these create an effect called anti-glare sparkle. It's a rainbow-like sparkle effect that you see on the glass. Some pen displays have very little of it, and some have a lot. iPads have almost none of this, so this is something you are likely to encounter with a pen display. How much depends on the specific pen display you're considering. This is another case where trying a pen display before you buy is a very good idea. More here: [Anti-glare sparkle](../guides/pen-displays/ag-sparkle.md).
 
 ### Applications
 
@@ -112,58 +120,58 @@ Whether you're using macOS or a Windows PC with a pen display, the ecosystem of 
 
 And in general, you should be clear on which apps are going to be available on the operating system you're going to use a pen display with.
 
-Go here to explore what apps are available: [Apps](../apps/)
+Go here to explore what apps are available: [Apps](../apps/).
 
 ### Procreate
 
-Procreate deserves special attention
+Procreate deserves special attention.
 
 The most common specific thing that iPad users tend to want is to use Procreate on their desktop computer.
 
-**Procreate on MacOS**
+**Procreate on macOS**
 
-* As of 2026, Procreate is only available on iPads, though we do expect Procreate to be available on macOS in 2027 or 2028. We have no expectation or timeline for Procreate being available on Windows.
+* As of 2026, Procreate is only available on iPads. While there has been ongoing speculation and interest around a future macOS version, there is no official release date for macOS, and no expectation or timeline for Procreate on Windows.
 
-**Procreate Alternatives for MacOS**
+**Procreate Alternatives for macOS**
 
-* I've never tried it, but some people like Art Studio Pro
+* I've never tried it, but some people like Artstudio Pro.
 
 **Procreate Alternatives for Windows**
 
-If you're going to use Windows, there is an application called [StylusX](../catalog/apps/procreate.md), which is a Procreate clone for Windows - you should definitely investigate this if Procreate is important for you.
+If you're going to use Windows, there is an application called [StylusX](../catalog/apps/stylusx.md), which is a Procreate-inspired app for Windows - you should definitely investigate this if Procreate is important for you.
 
-Procreate Alternatives for Android
+**Procreate Alternatives for Android**
 
-* [HiPaint](../catalog/apps/hipaint.md) - very very similar to Procreate
-* [Infinite painter](../catalog/apps/infinite-painter.md) - somewhat similar
+* [HiPaint](../catalog/apps/hipaint.md) - very, very similar to Procreate
+* [Infinite Painter](../catalog/apps/infinite-painter.md) - somewhat similar
 
-## Touch
+### Touch
 
 iPads and iPad apps have terrific touch support - the best in the industry, in my opinion.
 
-Naturally you will want to understand if touch is supported if you switch to a drawing tablet.
+Naturally you will want to understand if touch is supported if you switch to a drawing tablet. See [Touch support](../guides/touch/README.md).
 
 Touch support is not as widespread in drawing tablets:
 
-* pen tablets (screenless tablets) - touch is extremely rare, and when it exists, it usually does not work very well
-* pen displays (screen tablets) - somewhat common on modern professional pen displays. However, the hardware is not enough. How well touch works depends on the OS.
-  * Windows has GREAT touch support
-  * macOS - touch does not work well. It is not as good as Windows, and if you were hoping for an iPad-like experience, you are not going to get it.
+* pen tablets (screenless tablets) - touch is extremely rare, and when it exists, it usually does not work very well.
+* pen displays (screen tablets) - somewhat common on modern professional pen displays. However, the hardware is not enough. How well touch works depends on the OS:
+  * Windows has very good native touch support (though still not as touch-first as iPadOS).
+  * macOS does not have native touchscreen support - touch gestures rely on driver emulation and will not feel like an iPad.
 
 ### Included pens
 
-iPads do not come with a pen, which is the Apple Pencil. The good news is that drawing tablets come with a pen.
+iPads do not come with a pen (the Apple Pencil is sold separately). Dedicated drawing tablets, on the other hand, include a pen in the box:
 
 * pen tablets - always come with a pen
 * pen displays - always come with a pen
-* standalone - almost always come with a pen
+* standalone - varies by device (Samsung Galaxy Tab S and Wacom MovinkPad include a pen, whereas iPads and Microsoft Surface devices generally sell the pen separately)
 
 ### Connecting the drawing tablet to a computer
 
 You have to use pen tablets and pen displays with a computer.
 
 * For a pen tablet, it's easy - you connect a USB cable from the tablet to the computer. Some pen tablets even also work wirelessly.
-* For a pen display, sometimes it is easy, but most of the time it is more complex and may require multiple cables, carefully chosen ports on your computer, and more. People who have never used a pen display are often not prepared for how complex this can get. See: [Connecting a pen display](../guides/connecting/connecting-pen-display/)
+* For a pen display, sometimes it is easy, but most of the time it is more complex and may require multiple cables, carefully chosen ports on your computer, and more. People who have never used a pen display are often not prepared for how complex this can get. See: [Connecting a pen display](../guides/connecting/connecting-pen-display/).
 
 ### Switching to a pen tablet
 
@@ -171,27 +179,27 @@ I think this is an unlikely transition for most people, because many will not en
 
 A good summary of the general issues when moving from screen to non-screen is here: [Pen tablets vs pen displays](pen-tablets-vs-pen-displays.md). Although that article talks about drawing tablets, much of it applies to iPads versus pen tablets.
 
-Key things to keep in mind
+Key things to keep in mind:
 
 * Pen tablets can really vary in how big their active area is. You have a lot of flexibility in size.
-* Pen tablets have to be configured to work with your monitor. See: [Matching aspect ratios with Force Proportions](../guides/customizing/force-proportions.md)
-* Many people find that they hunch over when drawing with an iPad. Your lower back might feel less stress when using a pen tablet because the posture doesn't require you to "shrimp".
+* Pen tablets have to be configured to work with your monitor. See: [Matching aspect ratios with Force Proportions](../guides/customizing/force-proportions.md).
+* Many people find that they hunch over when drawing with an iPad. Your lower back might feel less stress when using a pen tablet because the posture doesn't require you to "shrimp."
 
 ### Switching to a standalone drawing tablet
 
-There are 3 kinds of standalone drawing tablets.
+There are 3 kinds of standalone drawing tablets:
 
-* pen-enabled mobile devices - these are typically Android devices like a Samsung Galaxy Tab S or a Wacom MovinkPad. If you already have an iPad, I'm not sure these would be enough of an upgrade from what you already have.
+* pen-enabled mobile devices - these are typically Android devices like a Samsung Galaxy Tab S or a Wacom MovinkPad / MovinkPad Pro. While the MovinkPad line offers a better pen/drawing experience than an iPad, moving from an iPad to another mobile tablet is still a similar form factor and may not solve desktop-software or screen-size limits.
 * pen-enabled 2-in-1 laptops - these are Windows laptops such as the Microsoft Surface Pro or the Samsung Galaxy Book 4 Pro 360. They can be great devices, but the drawing experience is not great and is better suited for note-taking or light diagramming. They make good choices when you need a Windows laptop that you occasionally draw with.
 * pen computers - I don't recommend these at all. See: [The case against pen computers](pen-computers-bad.md).
 
 ## You can continue to use your iPad
 
-There's no reason to stop using your iPad. It's still a great device. You might use your iPad while travelling and your drawing tablet in your office.
+There's no reason to stop using your iPad. It's still a great device. You might use your iPad while traveling and your drawing tablet in your office.
 
 In these situations, here are some considerations:
 
-* Some applications, not many, work on both iPads and Windows/macOS. A great example is Clip Studio Paint.
+* Several popular drawing apps work on both iPadOS and Windows/macOS - for example, Clip Studio Paint, Adobe Photoshop/Fresco, Affinity, and Rebelle/ibisPaint workflows - though licensing and features can differ by platform.
 * If you want to work on the same files on different devices, see [Transferring files between devices](../guides/general/transferring-files.md).
 
 ## Need help buying?
