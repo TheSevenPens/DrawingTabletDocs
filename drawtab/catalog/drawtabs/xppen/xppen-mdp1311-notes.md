@@ -8,34 +8,34 @@ As of November 2026, this is the most versatile standalone drawing tablet availa
 
 ### Why this tablet is important
 
-When Wacom released the MovinkPad Pro 14 In 2025. This finally gave us a standalone Android tablet with a truly great drawing experience. And it had at the time no competition from any other drawing type of brand.&#x20;
+When Wacom released the MovinkPad Pro 14 in 2025, it finally gave us a standalone Android tablet with a truly great drawing experience - and at the time it had no competition from any other drawing tablet brand.
 
-Although Wacom has the superior drawing experience and the superior pen, the XP Pen Magic Pro 13 isn't far behind, and it also delivers features that I originally wanted with the MovinkPad Pro 14. It has:
+Although Wacom has the superior drawing experience and the superior pen, the XP-Pen Magic Pro 13 isn't far behind, and it also delivers features that I originally wanted with the MovinkPad Pro 14. It has:
 
 * A native hardware **DP-IN** pen display for Mac and Windows (at full native resolution and 120Hz)
 * Native **DP-OUT** mirroring to an external monitor
 
-This means you can use the XP Pen Magic Pro 13 in three ways:
+This means you can use the XP-Pen Magic Pro 13 in three ways:
 
 * a standalone Android drawing tablet
-* an external monitor
-* a normal pen display - just like any other XP pen pen display
+* a normal pen display - just like any other XP-Pen pen display (via hardware DP-IN)
+* mirrored out to an external monitor (via DP-OUT)
 
 ### How to think about this tablet
 
-* This flexibility of being able to use the device in 3 separate ways. sets a new standard for the kinds of things we should expect out of a standalone Android-based drawing tablet.
-* This is a true hybrid standalone device. Hybrid here means that it works as both a standalone Android drawing tablet and a 13-inch high-resolution 120 Hz refresh rate pen display.
-* and displays at 13 inches don't really have advanced specs. They're almost always 1920 by 1080, though there are a few at 2560 by 1440, and the refresh rate is stuck at 60 Hz. But this device has a very high resolution, about 3K, supports a 120 hertz refresh rate, and also has a convenient 13:2 aspect ratio. These are specs that are unheard of for a 30-inch pen display in 2026. So there is a compelling case for buying this device solely for use as a pen display.
+* This flexibility of being able to use the device in 3 separate ways sets a new standard for what we should expect out of a standalone Android-based drawing tablet.
+* This is a true hybrid standalone device. Hybrid here means that it works as both a standalone Android drawing tablet and a 13-inch high-resolution 120Hz pen display.
+* Pen displays at 13 inches don't really have advanced specs. They're almost always 1920×1080, though there are a few at 2560×1440, and the refresh rate is stuck at 60Hz. But this device has a very high resolution (`3096×2064`, ~3K), supports a 120Hz refresh rate, and also has a convenient **3:2** aspect ratio. These are specs that are unheard of for a **13-inch** pen display in 2026. So there is a compelling case for buying this device solely for use as a pen display.
 
 ### Price/Performance
 
-While not cheap, you get substantially more for your money here than with the Wacom MovinkPad Pro 14 (\~$1,100 USD / \~$1,500 CAD). I bought mine on discount for $900 USD, and creator discount codes (such as one shared by Teoh on Tech) brought the price down to $750 USD. Given everything it does, this is a great value.
+While not cheap, you get substantially more for your money here than with the Wacom MovinkPad Pro 14 (~$1,100 USD / ~$1,500 CAD). Standard MSRP is $899.99 USD, and creator discount codes (such as one shared by Teoh on Tech) brought the price down to $750 USD. Given everything it does, this is a great value.
 
 ### Android OS version
 
 * The tablet comes with Android 16
-* XP-Pen announced on Nov 16, that Android 17 is planned as an upgrade to the Magic Pro 13 sometime in 2027.
-  * See announcement on X here: [https://x.com/XPPEN/status/2125922781833351182](https://x.com/XPPEN/status/2125922781833351182?a=dqAb4USEgEriy0xIA_U\&s=20)
+* XP-Pen announced on Nov 16, 2026 that Android 17 is planned as an upgrade to the Magic Pro 13 sometime in 2027.
+  * See announcement on X here: [https://x.com/XPPEN/status/2125922781833351182](https://x.com/XPPEN/status/2125922781833351182)
 
 ### What would make this tablet even better
 
@@ -46,15 +46,11 @@ While not cheap, you get substantially more for your money here than with the Wa
 * Tap-to-wake support enabled out of the box
 * Smoother file handoff/syncing when moving an active drawing between desktop pen display mode and standalone Android mode
 
-### Links
-
-* [Seven Pens - XP-Pen Magic Pro 13: Unboxing and testing](https://www.youtube.com/watch?v=7pi0qknqPuw) 2026-11-17
-
 ## Core links
 
 * DrawTabData Explorer: [Magic Pro 13 specs](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tablet.mdp1311)
 * [Product page](https://www.xp-pen.com/product/magic-pro-13.html)
-* Store page: TBD
+* [Store page (US)](https://www.xp-pen.com/store/buy/magic-pro-13.html)
 
 ## Other links
 
@@ -69,23 +65,25 @@ While not cheap, you get substantially more for your money here than with the Wa
 
 * Model number: `MDP1311`
 * Color: White (true white, not off-white)
-* Weight: TBD _(not weighed on my scale yet; in hand it felt similar or very slightly heavier than the MovinkPad Pro 14, and heavier than a 13-inch iPad Pro)_
+* Weight: **655 g** (official spec; not weighed on my scale yet - in hand it felt similar to or very slightly heavier than the MovinkPad Pro 14, and heavier than a 13-inch iPad Pro)
 * Size and aspect ratio:
-  * 13-inch screen with a **3:2** aspect ratio (noticeably more square than the 16:10 Wacom MovinkPad Pro 14 - 3:2 is one of my favorite aspect ratios)
+  * 12.95-inch (13-inch class) screen with a **3:2** aspect ratio (noticeably more square than the 16:10 Wacom MovinkPad Pro 14 - 3:2 is one of my favorite aspect ratios)
   * Physically slightly shorter and narrower than the Wacom MovinkPad Pro 14
   * Slightly shorter, wider, and heavier than a 13-inch Apple iPad Pro
 
 ### Standalone
 
 * CPU: MediaTek Dimensity 8300
-* RAM: TBD _(not listed on the retail box)_
-* Storage: 256 GB
-* Cameras: YES (has a rear camera)
+* RAM: **8 GB**
+* Storage: **256 GB** (supports microSD expansion)
+* Battery: **10,200 mAh** (45W PD charging)
+* Cameras: YES (8MP front, 13MP rear camera)
 
 ### Display
 
-* Resolution: \~3K class (`3000×2000` class 3:2 panel - pixel density is high enough that at native resolution on macOS, the menu bar is tiny until UI scaling is enabled)
-* Refresh rate: **120Hz** (confirmed 120Hz in macOS display settings)
+* Resolution: **`3096×2064`** (3K, 287 PPI, 3:2 LCD panel - pixel density is high enough that at native resolution on macOS, the menu bar is tiny until UI scaling is enabled)
+* Brightness: **650 nits** (typical)
+* Refresh rate: **120Hz** (adaptive 60/90/120Hz; confirmed 120Hz in macOS display settings)
 * Color gamut (box spec): 100% sRGB, 96% DCI-P3
 
 ### What's in the box
@@ -99,13 +97,13 @@ While not cheap, you get substantially more for your money here than with the Wa
 
 ### Pens
 
-* Included pen: [**XP-Pen X4 Pen**](../../pens/xppen-pens/xppen-x4pen-notes.md) **(`PD52`)** - white finish, two configurable side buttons, no tail eraser (16,000 pressure levels advertised on box)
+* Included pen: [**XP-Pen X4 Pen**](../../pens/xppen-pens/xppen-x4pen-notes.md) **(`PD52`)** - white finish, two configurable side buttons, no tail eraser (16,384 / 16K pressure levels advertised on box)
 
 #### Compatible Pens
 
-* [**XP-Pen X3 Pro Pen**](../../pens/xppen-pens/xppen-x3propen-notes.md) - XP-Pen does not specifically list the X3 Pro pen series as compatible. I tested the tablet with these pens merely out of curiosity to see what would happen. And I found that they do work to some degree.&#x20;
-  * when I press down with the X3 Pro pen, the pen only reported a maximum 50% pressure. It did not go all the way to 100% pressure, as reported to the tablet.
-  * the driver does not distinguish it from the X4 Pen, and **X3 Pro–specific features such as the tail eraser do NOT work** (and specialty controls like the X3 Pro Roller wheel likely will not work either).
+* [**XP-Pen X3 Pro Pen**](../../pens/xppen-pens/xppen-x3propen-notes.md) - XP-Pen does not specifically list the X3 Pro pen series as compatible. I tested the tablet with these pens merely out of curiosity to see what would happen, and I found that they do work to some degree:
+  * When I press down with the X3 Pro pen, it only reported a maximum of **50% pressure** - it did not go all the way to 100% pressure as reported to the tablet.
+  * The driver does not distinguish it from the X4 Pen, and **X3 Pro-specific features such as the tail eraser do NOT work** (and specialty controls like the X3 Pro Roller wheel likely will not work either).
 
 #### Incompatible Pens
 
@@ -136,7 +134,7 @@ Apps I installed or tested without issue:
 
 ## Device experience
 
-## Build quality
+### Build quality
 
 EXCELLENT. Even the packaging looks great, and the tablet itself has a clean, attractive all-white design that feels solid and premium. _(One viewer raised a fair question about whether the white plastic finish might stain over time - long-term wear is TBD.)_
 
@@ -150,17 +148,17 @@ Unlike the Wacom MovinkPad Pro 14, this tablet includes a rear camera. While it 
 
 ### Tap to wake
 
-not supported. I tested tapping the sleeping screen with both my finger and the pen - **tap-to-wake did not turn the screen on** (at least by default). You have to press the physical power button on the top-left edge.
+Not supported. I tested tapping the sleeping screen with both my finger and the pen - **tap-to-wake did not turn the screen on** (at least by default). You have to press the physical power button on the top-left edge.
 
 ### Biometric login
 
-Not supported. This device does not have a fingerprint sensor or a face detect feature.
+Not supported. This device does not have a fingerprint sensor or a face unlock feature.
 
 ## Display experience
 
 ### Pixel sharpness and colors
 
-* Pixels are very sharp thanks to the \~3K resolution on a 13-inch panel.
+* Pixels are very sharp thanks to the `3096×2064` (3K) resolution on a 13-inch panel.
 * Default colors look vibrant, elegant, and slightly saturated out of the box.
 
 ### Refresh rate
@@ -173,14 +171,14 @@ NONE OBSERVED. At a viewer's request, I tested the screen using my phone camera 
 
 ## Drawing performance
 
-OVERALL: VERY GOOD - very close to the Wacom MovinkPad Pro 14.&#x20;
+OVERALL: VERY GOOD - very close to the Wacom MovinkPad Pro 14.
 
 Remember that much of the drawing experience comes from the pen that you use. So while I would classify this device as overall very good, definitely the Wacom Pro Pen 3 is a much better pen than the pen that comes with this tablet. I would rank the X4 pen that comes with this tablet as better than something like the Samsung S Pen, but definitely not as good as the Pro Pen 2 or Pro Pen 3.
 
 ### Customizing tablet behavior
 
 * **In standalone Android mode:** Like other Android standalone tablets, pressure curves are configured inside individual drawing apps (such as Clip Studio Paint or Infinite Painter).
-* **In DP-IN pen display mode:** Uses the desktop **XP-Pen driver** (tested on macOS with driver **v4.0.2**, released October 29). It exposes standard XP-Pen options including work-area/monitor mapping, pressure curve adjustment, and configuring the two pen side buttons.
+* **In DP-IN pen display mode:** Uses the desktop **XP-Pen driver** (tested on macOS with driver **v4.0.2**, released October 29, 2026). It exposes standard XP-Pen options including work-area/monitor mapping, pressure curve adjustment, and configuring the two pen side buttons.
   * _macOS driver mapping quirk:_ Right after installing the driver, my pen cursor moved off the tablet onto my MacBook screen even though the driver already showed the correct display mapped. Toggling the target monitor to the other display and switching it back immediately fixed the mapping.
 
 ### Tilt
@@ -269,17 +267,17 @@ There are **four rubber feet** on the back. It is not slippery in normal drawing
 
 In pure standalone drawing feel - surface texture, responsiveness, and brush lag in Clip Studio Paint and Infinite Painter - these two tablets are remarkably close.
 
-**pick the XP-Pen Magic Pro 13 if:**
+**Pick the XP-Pen Magic Pro 13 if:**
 
-* you want **one device for three roles**: standalone Android drawing tablet, native **120Hz \~3K hardware DP-IN pen display**, and **DP-OUT** external display mirroring
-* you want significantly more versatility and better value for your money (\~$750–$900 USD vs. \~$1,100 USD / \~$1,500 CAD)
+* you want **one device for three roles**: standalone Android drawing tablet, native **120Hz 3K hardware DP-IN pen display**, and **DP-OUT** external display mirroring
+* you want significantly more versatility and better value for your money (~$750-$900 USD vs. ~$1,100 USD / ~$1,500 CAD)
 * you prefer a **3:2** screen aspect ratio at 13 inches
-* you already use XP-Pen X3 Pro pens as backups (basic drawing and two side buttons work, minus the eraser)
+* you want basic emergency backup support from older XP-Pen X3 Pro pens (note: they are capped at **50% max pressure** and the tail eraser does not work)
 
-**pick the Wacom MovinkPad Pro 14 if:**
+**Pick the Wacom MovinkPad Pro 14 if:**
 
 * you want the lowest possible Initial Activation Force (**Wacom Pro Pen 3**) and very slightly grippier etched-glass texture
-* you want a slightly larger **14-inch 16:10 OLED** panel with no rear camera and firmer desk grip
+* you want a slightly larger **14-inch 16:10 OLED** panel, **12 GB of RAM** (vs. 8 GB on the Magic Pro 13), no rear camera, and firmer desk grip
 * you only need a standalone Android drawing tablet (or are fine with software-based Wacom Instant Pen Display) and prefer the Wacom ecosystem
 
 ### Versus Apple iPad + Apple Pencil Pro
