@@ -8,30 +8,24 @@ As of November 2026, this is the most versatile standalone drawing tablet availa
 
 ### Why this tablet is important
 
-When Wacom released the MovinkPad Pro 14 In 2025. This finally gave us a standalone Android tablet with a truly great drawing experience. And it had at the time no competition from any other drawing type of brand.
+When Wacom released the MovinkPad Pro 14 In 2025. This finally gave us a standalone Android tablet with a truly great drawing experience. And it had at the time no competition from any other drawing type of brand.&#x20;
 
-But even though it had the best strong experience available and still has the best strong experience available identified some things that weren't necessarily shortcomings but that would have really elevated the Movink Pad Pro 14 into a completely different level.
-
-* I wanted it to have a USB-C port that natively supported DP-IN and DP-OUT
-* I wished it could be used as a pen display like a Wacom Cintiq in a straightforward native way instead of requiring wacom's instant pen display software which works but does introduce a little bit of lag.
-
-The XP-Pen Magic Pro 13 delivers what I originally wanted with the MovinkPad Pro 14. It has:
+Although Wacom has the superior drawing experience and the superior pen, the XP Pen Magic Pro 13 isn't far behind, and it also delivers features that I originally wanted with the MovinkPad Pro 14. It has:
 
 * A native hardware **DP-IN** pen display for Mac and Windows (at full native resolution and 120Hz)
 * Native **DP-OUT** mirroring to an external monitor
 
-This means:
+This means you can use the XP Pen Magic Pro 13 in three ways:
 
-* you get a standalone Android tablet that can use an external monitor
-* you get a device that can be used just like a normal pen display - just like any other XP pen pen display
-
-This actually sets a new standard for what we should expect out of standalone Android drawing tablets. This is the feature set we should demand going forward because it just gives you more value for your money out of these devices.
+* a standalone Android drawing tablet
+* an external monitor
+* a normal pen display - just like any other XP pen pen display
 
 ### How to think about this tablet
 
-Think of this as a true hybrid standalone device: both a standalone Android drawing tablet and a 13-inch ultra-high-resolution, 120Hz pen display.
-
-If you _only_ need a desk pen display, a dedicated pen display is normally less expensive. However, almost all 13-inch pen displays are 1920×1080 (with a few at 2560×1440) and 60Hz. If you want a super-high-resolution (\~3K class), **120Hz**, **3:2** 13-inch pen display - or want to draw at your desk connected to a computer and also take the tablet away as a standalone device - this is currently in a class of its own.
+* This flexibility of being able to use the device in 3 separate ways. sets a new standard for the kinds of things we should expect out of a standalone Android-based drawing tablet.
+* This is a true hybrid standalone device. Hybrid here means that it works as both a standalone Android drawing tablet and a 13-inch high-resolution 120 Hz refresh rate pen display.
+* and displays at 13 inches don't really have advanced specs. They're almost always 1920 by 1080, though there are a few at 2560 by 1440, and the refresh rate is stuck at 60 Hz. But this device has a very high resolution, about 3K, supports a 120 hertz refresh rate, and also has a convenient 13:2 aspect ratio. These are specs that are unheard of for a 30-inch pen display in 2026. So there is a compelling case for buying this device solely for use as a pen display.
 
 ### Price/Performance
 
@@ -44,8 +38,6 @@ While not cheap, you get substantially more for your money here than with the Wa
   * See announcement on X here: [https://x.com/XPPEN/status/2125922781833351182](https://x.com/XPPEN/status/2125922781833351182?a=dqAb4USEgEriy0xIA_U\&s=20)
 
 ### What would make this tablet even better
-
-I hope future updates or generations address a few things:
 
 * Report the tablet's battery percentage inside the XP-Pen desktop driver (or via an indicator) when running in hardware DP-IN pen display mode, and expose a battery usage history graph in Android settings
 * Enough power delivery over a single laptop USB-C connection so the battery does not slowly trickle down during long pen display sessions
@@ -111,8 +103,9 @@ I hope future updates or generations address a few things:
 
 #### Compatible Pens
 
-* [**XP-Pen X3 Pro Pen**](../../pens/xppen-pens/xppen-x3propen-notes.md) - WORKS for drawing, pressure, and the two configurable side buttons.
-  * However, the driver does not distinguish it from the X4 Pen, and **X3 Pro–specific features such as the tail eraser do NOT work** (and specialty controls like the X3 Pro Roller wheel likely will not work either).
+* [**XP-Pen X3 Pro Pen**](../../pens/xppen-pens/xppen-x3propen-notes.md) - XP-Pen does not specifically list the X3 Pro pen series as compatible. I tested the tablet with these pens merely out of curiosity to see what would happen. And I found that they do work to some degree.&#x20;
+  * when I press down with the X3 Pro pen, the pen only reported a maximum 50% pressure. It did not go all the way to 100% pressure, as reported to the tablet.
+  * the driver does not distinguish it from the X4 Pen, and **X3 Pro–specific features such as the tail eraser do NOT work** (and specialty controls like the X3 Pro Roller wheel likely will not work either).
 
 #### Incompatible Pens
 
@@ -157,7 +150,11 @@ Unlike the Wacom MovinkPad Pro 14, this tablet includes a rear camera. While it 
 
 ### Tap to wake
 
-I tested tapping the sleeping screen with both my finger and the pen - **tap-to-wake did not turn the screen on** (at least by default). You have to press the physical power button on the top-left edge.
+not supported. I tested tapping the sleeping screen with both my finger and the pen - **tap-to-wake did not turn the screen on** (at least by default). You have to press the physical power button on the top-left edge.
+
+### Biometric login
+
+Not supported. This device does not have a fingerprint sensor or a face detect feature.
 
 ## Display experience
 
@@ -176,7 +173,9 @@ NONE OBSERVED. At a viewer's request, I tested the screen using my phone camera 
 
 ## Drawing performance
 
-OVERALL: EXCELLENT - very close to the Wacom MovinkPad Pro 14.
+OVERALL: VERY GOOD - very close to the Wacom MovinkPad Pro 14.&#x20;
+
+Remember that much of the drawing experience comes from the pen that you use. So while I would classify this device as overall very good, definitely the Wacom Pro Pen 3 is a much better pen than the pen that comes with this tablet. I would rank the X4 pen that comes with this tablet as better than something like the Samsung S Pen, but definitely not as good as the Pro Pen 2 or Pro Pen 3.
 
 ### Customizing tablet behavior
 
@@ -292,4 +291,3 @@ In general, see:
 * [Apple iPad notes](../apple/apple-ipad-notes.md)
 * [Apple iPad vs drawing tablets](../apple/ipad-vs-drawtab.md)
 * [Apple Pencil notes](../../pens/apple-pencil/apple-pencil-notes.md)
-
