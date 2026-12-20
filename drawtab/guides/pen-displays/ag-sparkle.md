@@ -25,7 +25,7 @@ The treatment comes in two forms:
 
 The physics of the anti-glare treatment produces an effect called **anti-glare sparkle** (AG sparkle).
 
-AG sparkle is hard to describe in words, but overall it looks grainy or like fine "rainbow noise" that shimmers slightly as you move your head.
+AG sparkle is hard to describe in words, but overall it looks like fine light/dark grain or "rainbow noise" that shimmers slightly as you move your head.
 
 ## What it looks like
 
@@ -73,42 +73,42 @@ I found this in a Reddit post. The AG sparkle is everywhere but is most noticeab
 
 ## Buying a tablet
 
-You MUST research AG sparkle for any tablet you intend to buy.
+You should **always research AG sparkle** for any pen display you intend to buy.
 
 I see many people buy tablets and not realize AG sparkle might be present. Then they get very frustrated with their purchase.
 
-DO NOT rely on photos provided by the manufacturer. These photos never show AG sparkle. It's probably not even deliberate that AG sparkle isn't shown because it is very tricky to photograph.
+**Do not rely on photos provided by the manufacturer.** Product photos rarely or never show AG sparkle, and they cannot reliably rule it out - even unintentionally, because sparkle is very tricky to photograph.
 
-You need to ask people who use the tablet if the tablet exhibits the effect and how much the effect is visible.
+Ask people who use the tablet how noticeable the sparkle is, and when you get a display, inspect a white or pale gray canvas at your normal drawing distance.
 
 ## Prevalence
 
-AG sparkle varies depending on the pen display model.
+AG sparkle varies widely depending on the pen display model.
 
-Nearly all pen displays will have some amount of it because they have some kind of anti-glare treatment.
+Most pen displays exhibit at least some amount of it because they use an anti-glare surface treatment.
 
 ## Contributing factors
 
-Your perception of AG sparkle will be affected by several factors:
+Your perception of AG sparkle is affected by several factors:
 
 * **The anti-glare treatment itself:** Some tablet models use a more aggressive AG texture, while others have a much milder treatment.
 * **Viewing distance:** What looks strongly noticeable a few inches away may be barely visible at a normal drawing distance.
-* **Pixel density (PPI):** Higher-PPI displays tend to make sparkle more noticeable (see below).
+* **Pixel density (PPI) and subpixel layout:** Higher-PPI displays tend to make sparkle more noticeable (see below).
 * **On-screen content:** Sparkle stands out most on bright, uniform solid colors (especially white, light gray, and bright greens) and is much less noticeable on dark UIs or busy artwork.
-* **Distance between the AG surface and the pixels:** A smaller gap between the AG layer and the display panel (such as on a [laminated](lamination.md) display) generally reduces sparkle compared to a thicker air gap.
+* **Optical distance between the AG surface and the pixels:** Reducing the gap (such as on a [laminated](lamination.md) display) can help, though the relationship isn't purely linear and cover-glass thickness accounts for most of that distance, so lamination alone doesn't eliminate sparkle.
 
 ## High pixel density (PPI) displays
 
-Higher pixel density means more pixels per inch (PPI) — and a smaller physical distance between pixels (smaller pixel pitch).
+Higher pixel density means more pixels per inch (PPI) - and a smaller physical distance between pixels (smaller pixel pitch).
 
-For example:
+For example (at 16:9 4K, 3840 × 2160):
 
 * 4K on a 27" pen display is about 163 PPI
-* 4K on a 15.6" pen display is about 282 PPI (or about 275 PPI on a 16" display)
+* 4K on a 15.6" pen display is about 282 PPI (or about 275 PPI on a 16" 16:9 display)
 
-AG sparkle tends to appear more noticeable on high-PPI displays. When the individual red, green, and blue subpixels are very small (closer in scale to the microscopic bumps in the AG surface), each tiny bump refracts the RGB light unevenly, creating stronger rainbow sparkle.
+AG sparkle tends to be more noticeable on higher-PPI displays. Each microscopic bump in the AG surface acts like a tiny lens that magnifies some RGB subpixels while hiding others, and that pattern shifts as your eye moves (creating the shimmering effect). When subpixels are very small relative to those bumps, the effect tends to stand out more.
 
-If the exact same AG treatment is used on both displays above, you will notice it more on the 15.6"–16" display than on the 27" display.
+All else being equal (same AG texture and viewing conditions), sparkle is generally more noticeable on a higher-PPI 15.6" - 16" 4K display than on a 27" 4K display.
 
 ## Reddit threads
 

@@ -33,43 +33,38 @@ Unlike backlight bleed, the tint is often visible even on a very bright or pure 
 
 ## Causes
 
-This is a hardware issue inside the display panel — not a driver or software setting. It isn't limited to laminated pen displays either (it also shows up on non-laminated TVs and monitors).
+This is a hardware issue inside the display panel - not a driver or software setting. It isn't limited to laminated pen displays either (it also shows up on non-laminated TVs and monitors).
 
-There are two main hardware causes behind it:
+Looking at the tint alone doesn't prove which exact internal layer failed on a given unit, since different panel defects can look similar. Two well-known hardware mechanisms can produce edge tinting:
 
-### Quantum dot film (QDEF) edge ingress
+### Quantum dot film (QDEF) edge effects
 
-For displays that use a **Quantum Dot Enhancement Film (QDEF)** backlight (often marketed as "QLED" — including models like the Huion Kamvas 22 Plus, Kamvas 24 Plus, and Kamvas Pro 16 2.5K, as well as many QLED TVs), the best-documented cause of a smooth tint on all four edges is **edge ingress**:
+On displays that use a **Quantum Dot Enhancement Film (QDEF)** backlight (often marketed as "QLED" on wide-gamut pen displays and TVs), edge tint can happen in two ways:
 
-* A quantum dot LCD shines a blue LED backlight through a film containing red and green quantum dots to produce white light.
-* The front and back faces of that film are sealed with barrier layers, but the cut perimeter edges are vulnerable to oxygen and moisture slowly diffusing inward over time (accelerated by heat and humidity).
-* As the quantum dots near the perimeter degrade — often unevenly between red and green — the backlight's white point shifts around all four edges, creating a smooth purple/magenta or yellow/orange border that shows up most clearly on bright or white backgrounds.
+* **Over time (edge ingress):** A quantum dot LCD shines a blue LED backlight through a film containing red and green quantum dots to produce white light. The front and back faces of that film are sealed with barrier layers, but the cut perimeter edges can allow oxygen and moisture to slowly diffuse inward over time (accelerated by heat and humidity). As quantum dots near the perimeter degrade - for example, losing green emission faster than red - the white point can shift toward purple/magenta along the edges.
+* **Out of the box:** If blue backlight leaks slightly past the unconverted edge of the quantum dot film at the perimeter, a faint bluish or purplish border can be visible from day one.
 
 ### Polarizer or lamination adhesive issues
 
-On any LCD (including non-QLED displays), discoloration near the edges can also come from the **polarizer layer** or, on laminated displays (see: [Lamination](lamination.md)), the **optically clear adhesive (OCA)** between the glass and the panel.
+On any LCD (including non-QLED displays), discoloration near the edges - including yellow or orange casts - can also come from the **polarizer layer** or, on laminated displays (see: [Lamination](lamination.md)), the **optically clear adhesive (OCA)** between the glass and the panel:
 
-The polarizer or adhesive might:
+* The **polarizer** can delaminate, be misaligned, or degrade from heat, moisture, or pressure around the bezel.
+* The **OCA adhesive** can yellow, delaminate, or experience uneven stress along the edges.
 
-* delaminate (separate from the rest of the display)
-* be oriented incorrectly
-* be damaged by heat or moisture
-* be stressed by pressure around the bezel
-
-Severe polarizer failure often looks more patchy or uneven, though milder aging or stress around the edges can appear smoother.
+Severe polarizer failure often looks patchy or uneven, though milder aging or stress around the bezel can appear smoother.
 
 ## How often it occurs
 
 Overall it is uncommon.
 
-Out of 30+ pen displays I own, only one — a Huion Kamvas 22 Plus — has developed a slight purple edge tint, and it didn't appear until 3+ years after I bought it.
+In my own collection of 30+ pen displays, only one - a Huion Kamvas 22 Plus - has developed a slight purple edge tint, and it didn't appear until 3+ years after I bought it.
 
 ## What you can do
 
-* **Check for it early:** View a solid white screen when you first set up a new pen display (see [Inspecting a drawing tablet](../../buying/inspecting-drawtab.md)).
-* **Don't expect an ICC profile to fix it:** Huion's support articles suggest importing a custom ICC profile to reduce saturation. Because an ICC profile adjusts colors globally across the entire screen, it cannot truly fix a localized edge tint (at best, it may make it slightly less noticeable).
+* **Confirm it's the panel:** View a solid white or neutral gray window, move it around, and check from different viewing angles (or test a second video source). If the tint stays fixed to the same physical edge of the screen, it is panel hardware nonuniformity. Check for this early when setting up a new display (see [Inspecting a drawing tablet](../../buying/inspecting-drawtab.md)).
+* **Don't expect a standard ICC profile to fix it:** Huion's support articles suggest importing a color gamut (ICC) profile. A standard ICC profile describes global color rendering across the entire display and has no separate per-edge correction, so it cannot truly eliminate a localized edge tint (at best, lower saturation may make it slightly less noticeable).
 * **Return or contact support:** If a new display has a noticeable edge tint out of the box, return or exchange it within your return window rather than accepting a claim that it is "normal." If it develops while still under warranty, reach out to the manufacturer (see [Contacting support](../../basics/support.md)).
-* **If it's mild and out of warranty:** When it develops years later and stays subtle, it's mostly a cosmetic annoyance near the outer edges on bright backgrounds — many people simply live with it.
+* **If it's mild and out of warranty:** When it develops years later and stays subtle, it's mostly a cosmetic annoyance near the outer edges on bright backgrounds - many people simply live with it.
 
 ## Manufacturer pages
 

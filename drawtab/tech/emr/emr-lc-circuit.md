@@ -2,17 +2,17 @@
 
 ## Overview
 
-A passive EMR pen has no battery and no wire, yet it still powers itself, sends a signal back to the tablet, and reports button presses and pressure. This page explains the basic physics behind how that works — without getting too deep into electrical engineering.
+A passive EMR pen has no battery and no wire, yet it still powers itself, sends a signal back to the tablet, and reports button presses and pressure. This page explains the basic physics behind how that works - without getting too deep into electrical engineering.
 
 For the visual walkthrough of these ideas, see the companion video on the [EMR overview](README.md) page.
 
 ## Wireless power without a battery
 
-The tablet and the pen transfer energy through **electromagnetic induction** — the same basic idea behind wireless phone charging:
+The tablet and the pen transfer energy through **electromagnetic induction** - the same basic idea behind wireless phone charging:
 
-* Underneath the drawing surface, the tablet's digitizer has a grid of wire loops (coils).
-* When the tablet sends an alternating electrical current through those coils, it creates a rapidly changing magnetic field just above the surface.
-* When you bring the EMR pen near the tablet (within its [hover](../../core/hover/README.md) range), that changing magnetic field passes through a tiny coil inside the pen and **induces** an electrical current in the pen — no wires or battery required.
+* Underneath the drawing surface, the tablet's digitizer has a grid of printed wire loops (coils).
+* When the tablet drives an alternating electrical current through those loops, it creates a rapidly changing magnetic field above the surface.
+* When you bring the EMR pen close enough to the tablet (within its [hover](../../core/hover/README.md) range), that changing magnetic field passes through a tiny coil inside the pen and **induces a voltage**, which drives current through the pen's closed circuit - no wires or battery required. (The magnetic field doesn't suddenly stop at the hover height; it simply gets too weak beyond that distance for the tablet to reliably detect the pen.)
 
 ## Inductors and the LC resonant circuit
 
@@ -22,29 +22,29 @@ The pen connects this inductor to a **capacitor** (symbol **C**), which stores e
 
 An LC circuit behaves a lot like a **pendulum** (or a tuning fork):
 
-* Push a pendulum once and let go, and it swings back and forth at its own natural rhythm.
-* "Push" an LC circuit with a brief electromagnetic pulse from the tablet, and electrical energy bounces back and forth between the inductor and the capacitor at a specific **resonant frequency** (typically in the hundreds of kilohertz, such as 250–750 kHz depending on the brand and model).
-* As the energy oscillates in the pen's coil, the pen radiates its own weak electromagnetic signal back out into the space around it.
+* Push a pendulum repeatedly in rhythm with its natural swing, and it builds up energy.
+* Drive an LC circuit with a brief burst of alternating magnetic waves at (or near) its **resonant frequency** (typically in the hundreds of kilohertz, such as 500 kHz on Wacom Feel EMR or 750 kHz on older Wacom Bamboo tablets), and electrical energy bounces back and forth between the inductor and capacitor.
+* When the tablet's burst stops, the pen's LC circuit keeps ringing briefly, radiating its own fading electromagnetic field back out into the space around it.
 
-That natural resonance is where **Electromagnetic Resonance (EMR)** gets its name. In fact, a bare inductor and capacitor tuned to the right frequency is the simplest possible EMR pen — even with no chips or buttons, a tablet can detect its position and tilt!
+That natural resonance is where **Electromagnetic Resonance (EMR)** gets its name. In principle, a bare inductor and capacitor tuned to the right frequency is the simplest possible EMR pen - on some tablets it produces a detectable response that lets the tablet sense position, though many modern tablets also expect specific coil geometry and digital protocol handshakes before recognizing a valid pen.
 
 ## The alternating power and listen cycle
 
-Because the tablet's own strong transmit pulse would drown out the pen's much weaker reply, the tablet and pen take turns:
+Because the tablet's own strong transmit burst would drown out the pen's much weaker reply, one common EMR design alternates between powering and listening:
 
-1. **Power (transmit) phase:** The tablet energizes its coils for a brief burst, sending out an electromagnetic field that "pumps" energy into the pen's LC circuit.
-2. **Listen (receive) phase:** The tablet switches its coils off and listens. The pen's LC circuit keeps ringing briefly like a struck tuning fork, sending back an electromagnetic signal that the tablet's coils pick up.
+1. **Power (transmit) phase:** The tablet energizes its loops for a brief burst, pumping energy into the pen's LC circuit.
+2. **Listen (receive) phase:** The tablet stops driving the loop and listens for the fading magnetic field ringing back from the pen.
 
-This back-and-forth cycle happens **thousands of times per second** — fast enough for the tablet to scan coils, measure position and tilt, decode pressure and button data, and still report updates to your computer at 200–300+ times per second.
+This back-and-forth cycle happens **thousands of times per second** (for example, Wacom patent US4878553A describes a 15.625 kHz switching cycle, and [Project Patchouli](https://patchouli.readthedocs.io/en/latest/) captures show transmit pulses lasting tens to hundreds of microseconds) - fast enough for the tablet to scan coils, measure position and tilt, decode pressure and button data, and still report smooth updates to your computer.
 
-## How pen buttons are communicated
+## How pen buttons and tool IDs are communicated
 
-Position and [tilt](emr-tilt-detection.md) can be inferred purely from the strength and shape of the signal received across the tablet's coil grid. **Pen buttons** (and [pressure](emr-pressure-detection.md)) require the pen to actively change its signal so the tablet knows a button is being held down.
+Position and [tilt](emr-tilt-detection.md) are inferred from the strength and shape of the signal received across the tablet's coil grid. **Pen buttons** (and [pressure](emr-pressure-detection.md)) require the pen to actively alter its signal so the tablet knows what you're doing.
 
 Manufacturers handle this in two main ways:
 
-* **Analog frequency shifting (older / simpler designs):** Pressing a side button switches an extra capacitor into (or out of) the LC circuit. Changing the capacitance shifts the pen's **resonant frequency** to a specific frequency that the tablet recognizes as "Button 1" or "Button 2."
-* **Digital encoding (modern designs):** Modern EMR pens include a tiny, ultra-low-power chip (powered by the energy harvested from the tablet's field). That chip reads the side buttons and pressure sensor and encodes them as digital bits — typically by briefly damping or modulating the pen's resonant signal during each cycle — which the tablet decodes.
+* **Analog tuning shift:** Pressing a side button switches an extra capacitor into (or out of) the LC circuit, changing its tuning. The tablet can detect this as a shift in resonant frequency or as a phase shift at a fixed drive frequency (as described in Wacom patent US4786765A).
+* **Two-way digital encoding:** Many pens (including Wacom Graphire/Intuos/Pro Pens and newer digital pens like XP-Pen X3) contain a tiny, ultra-low-power chip powered by the energy harvested from the tablet's field. The tablet sends timed pulse patterns to request the pen's **Tool ID** (tip vs. eraser vs. airbrush) or **Serial Number** (used for per-pen settings), and then switches to a running mode where the pen digitally encodes pressure and button states - for example, by modulating or damping its resonant signal across transmission frames.
 
 ## Where to go next
 
