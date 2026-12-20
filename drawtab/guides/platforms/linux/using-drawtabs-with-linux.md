@@ -67,6 +67,7 @@ Things to know about OTD on Linux:
 * OTD runs as a user service. To start it automatically: `systemctl --user enable opentabletdriver.service --now`.
 * To get pen pressure, switch the output mode to **Artist Mode**.
 * With multiple monitors, set the display area to **Virtual Display** in OTD, and map the tablet to all screens in your desktop's tablet settings.
+* On **Wayland**, multi-monitor mapping and desktop behavior with OTD's virtual tablet can differ from X11 depending on the desktop environment, so check the FAQ below if mapping feels off.
 
 For troubleshooting, see the [OpenTabletDriver Linux FAQ](https://opentabletdriver.net/Wiki/FAQ/Linux).
 
@@ -175,6 +176,7 @@ These command-line tools show whether Linux receives input from the pen, includi
 
 ### Known issues
 
+* **Flatpak / Snap sandboxing** - Sandboxed packages of drawing apps (such as Krita or GIMP installed via Flatpak or Snap) can occasionally have tablet detection, pressure, or Wayland/XWayland issues compared to native packages. For Krita, the official **AppImage** from krita.org is often the easiest way to get a recent build with fewer packaging issues.
 * **Ubuntu 26.04: Krita ignores the pen** (May 2026) - the pen works in other apps but not in Krita. Users traced it to Xwayland 24.1.10, and downgrading to 24.1.9 fixed it. See the [Krita Artists thread](https://krita-artists.org/t/krita-5-3-on-ubuntu-26-04-wacom-not-working/183761).
 * **Huion driver on Wayland** - a second cursor can appear in mouse mode, and some features may stop working after a reboot until you restart the driver. See [Huion driver for Linux (Wayland) FAQ](https://support.huion.com/en/support/solutions/articles/44002812104-huion-driver-for-linux-wayland-frequently-asked-questions).
 
