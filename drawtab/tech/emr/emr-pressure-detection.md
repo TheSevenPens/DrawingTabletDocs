@@ -2,33 +2,37 @@
 
 ## Pressure detection
 
-There are two main designs used to measure pressure in EMR pens. Both have two things in common:
+When you draw, the pen senses **force** pushing on the nib and sends a value to the tablet that drawing apps report as "pressure."
 
-* The pressure is measured inside the pen.
-* That pressure information is transmitted to the tablet.
+There are two main mechanical designs used to measure nib force in EMR pens. Both have two things in common:
 
-Their difference is in the physical mechanism used to detect pressure.
+* The force is sensed inside the pen.
+* That reading is transmitted wirelessly to the tablet.
 
-## Modern design
+The difference is in how the nib's force is converted into an electrical change - and separately, whether the pen transmits that value in an **analog** or **digital** way.
 
-In the **modern technique**, the nib passes through the hollow ferrite rod and pushes against a separate pressure sensor deeper inside the pen. The ferrite rod itself does **not** move.
+## Separate force-sensor design (stationary ferrite core)
 
-Depending on the pen, the pressure reading is then sent to the tablet in one of two ways:
+In this design, the nib passes through the hollow ferrite rod and pushes against a separate force/pressure sensor (often a variable capacitor) deeper inside the pen. The ferrite rod itself does **not** move.
 
-* **Digital encoding (most common in modern pens):** A tiny low-power chip inside the pen reads the pressure sensor and digitally encodes the pressure (along with button presses) into the electromagnetic signal from the coil, which the tablet decodes.
-* **Analog frequency shift:** A variable-capacitor pressure sensor directly alters the LC circuit's resonant frequency as you press harder — still without moving the ferrite core.
+Depending on the pen, the sensor reading is then sent to the tablet in one of two ways:
 
-## Old design
+* **Digital encoding:** A tiny low-power chip inside the pen (such as a custom Wacom ASIC or a low-power microcontroller like the TI MSP430 documented in Wacom Intuos 3 and XP-Pen X3 teardowns) reads the pressure sensor and digitally encodes the pressure (along with button presses) into the pen's electromagnetic signal. Digitizing the reading inside the pen makes it much less sensitive to hover distance, temperature drift, and analog tuning drift.
+* **Analog resonance shift:** A variable-capacitor sensor directly shifts the LC circuit's resonant frequency (or phase) as you press harder - still without moving the ferrite core. (Wacom patented variable-capacitor pressure sensors behind a stationary core as early as the mid-1990s, e.g., US5576502.)
 
-In the **older technique**, the nib goes into the hollow ferrite rod but does not come out the other side — it is firmly embedded in the ferrite rod. As the nib moves, so does the ferrite rod. Moving the ferrite rod inside the coil changes the coil's inductance and therefore shifts the resonant frequency of the LC circuit. That change in frequency is sensed by the tablet and translated into pressure.
+## Moving magnetic core design (variable inductance)
+
+In this design, the nib goes into the hollow ferrite rod and does not come out the other side - it is firmly coupled to the ferrite rod. As you press on the nib, the ferrite rod moves inside the coil, which changes the coil's inductance and shifts the resonant frequency of the LC circuit. That frequency shift is sensed by the tablet and translated into pressure.
+
+Because the pressure reading relies directly on analog frequency tuning, moving-core and purely analog FM pens can be more prone to zero-point drift and temperature sensitivity over time compared to digitally encoded designs.
 
 ## Video
 
-In a video I published in 2022 ([**How do EMR pens work**](https://www.youtube.com/watch?v=Vv668I4LEdg) 2022-02-14), I showed this older moving-ferrite-core technique, where moving the ferrite core alters the resonant frequency of the LC circuit.
+In a video I published in 2022 ([**How do EMR pens work**](https://www.youtube.com/watch?v=Vv668I4LEdg) 2022-02-14), I illustrated the **moving-core (variable inductance)** technique, where moving the ferrite core alters the resonant frequency of the LC circuit.
 
-Modern designs use a dedicated pressure sensor with a stationary ferrite core, which is much more reliable and consistent.
+Many EMR pens instead use a separate force sensor with a stationary ferrite core, which is generally considered more consistent.
 
 <figure><img src="../../.gitbook/assets/emr-pressure-detection-1.png" alt=""><figcaption></figcaption></figure>
 
-An example of the older moving-ferrite-core EMR pen design can be seen in [Huion PEN80 teardown](../../guides/pens/pen-teardown-huion-pen80.md).
+An example of a moving-core EMR pen design can be seen in [Huion PEN80 teardown](../../guides/pens/pen-teardown-huion-pen80.md).
 

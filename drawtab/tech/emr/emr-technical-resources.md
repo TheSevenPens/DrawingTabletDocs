@@ -1,5 +1,9 @@
 # EMR technical resources
 
+## Project Patchouli
+
+* [Project Patchouli](../../resources/project-patchouli.md) ([official documentation](https://patchouli.readthedocs.io/en/latest/)) - An open-source EMR drawing tablet hardware implementation and deep technical documentation project led by Yukidama. Covers coil locating math, back-side ferrite shielding, scan-rate optimization, and reverse-engineered protocols for Wacom Graphire, Intuos 3, Intuos 4 / Pro Pen Gen 1, analog FM EMR, and XP-Pen X3.
+
 ## General resources
 
 * Electronics
@@ -18,21 +22,25 @@
 * [Wacom: EMR Stylus (Electro-magnetic Resonance): How Wacom Pens work](https://community.wacom.com/us/emr-stylus-electro-magnetic-resonance-how-wacom-pens-work/)
 * [Wacom: EMR (Electro-Magnetic Resonance) Technology (archived)](https://archive.is/mhHkP)
 * [Wacom: How the Wacom cordless, batteryless pen works (PDF)](https://quietpc.sk/instructions/wacom/tech_bam_en.pdf)
-* Wacom Patents: [US4786765A](https://patents.google.com/patent/US4786765A/en), [US4878553B1](https://patents.google.com/patent/US4878553B1/en)
+* Wacom Patents:
+  * [US4786765A](https://patents.google.com/patent/US4786765A/en) (early cordless EMR position & phase/switch detection)
+  * [US4878553A](https://patents.google.com/patent/US4878553A/en) / [US4878553B1](https://patents.google.com/patent/US4878553B1/en) (digitizer loop array, circuit & timing diagrams)
+  * [US5576502A](https://patents.google.com/patent/US5576502A/en) (variable-capacitor pressure sensor behind stationary core)
+  * [US5748110A](https://patents.google.com/patent/US5748110A/en) (tilt detection from loop signal peaks)
 * [Wacom: Wacom feel EMR datasheet (PDF)](https://wcm-cdn.wacom.com/-/media/graveyard/wacomdotcom/archived%20images/enterprise/technology-solutions/2015-12-21/f_emr_datasheet_12192015.pdf?la=en&rev=5973a6a064ce4f57b20a049410aed106&hash=A479EA340EE48BD510113192CCC3D271)
 
 ## Scanlime resources
 
-* The Scanlime videos are the deepest examination of drawing tablet tech I have found.
+* The Scanlime videos are among the deepest examinations of drawing tablet tech available.
 * **Scanlime: Your Wacom pen is an Electric Pendulum** ([scanlime - Your Wacom pen is an Electric Pendulum](https://youtu.be/oKVCwPn6OPI) 2016-08-10)
   * 1:10 a tuned LC circuit can act as an EMR pen
 * **Scanlime 012: Graphics Tablet Primer for Hackers** ([scanlime - Graphics Tablet Primer for Hackers - scanlime:012](https://youtu.be/nPab7pbOhBY) 2016-07-23)
   * This video shows a Huion H610PRO tablet and a Huion PEN80 (rechargeable) battery-powered pen.
   * Key points at around 24:20
     * 24:22 buttons lower the frequency of the oscillation
-    * 24:41 the nib is plastic and does not affect the inductance of the coil
-    * 24:44 the nib moves a small ferrite core that changes the inductance of the coil.
-    * 24:50 Pressure decreases inductance which decreases energy stored in the magnetic field and slightly increases the oscillation
+    * 24:41 the plastic nib itself is non-magnetic and does not directly affect the coil's inductance
+    * 24:44 pressing the plastic nib mechanically moves a small ferrite core inside the coil
+    * 24:50 in this PEN80 example, pressing the nib lowers the coil's inductance; with capacitance fixed, the oscillation frequency rises
   * Other points
     * 25:35 Shielding from electromagnetic interference
 * **Scanlime 013: Wacom Teardown and Schematic** ([scanlime - Wacom Teardown and Schematic - scanlime:013](https://youtu.be/j4AKwJERxOw) 2016-08-07)

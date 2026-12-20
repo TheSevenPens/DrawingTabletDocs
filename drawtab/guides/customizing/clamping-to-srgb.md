@@ -2,9 +2,11 @@
 
 These days many monitors and pen displays support very wide color gamuts (such as Display P3 or Adobe RGB).
 
-While these can look amazing, many people find that they look too intensely saturated — especially reds, purples, and greens. This happens because most everyday content (the web, Windows desktop, games, and non-color-managed apps) is designed for **sRGB**. Without color management, those sRGB colors get stretched across the display's full native gamut.
+While these can look amazing, many people find that they look too intensely saturated - especially reds, purples, and greens. This happens because most everyday content (the web, Windows desktop, games, and non-color-managed apps) is designed for **sRGB**. Without color management, those sRGB colors get stretched across the display's full native gamut.
 
 Often changing saturation levels or brightness won't properly fix this. Instead, there are several ways to clamp or manage the color gamut so sRGB content looks normal.
+
+*Important before you clamp:* Avoid **stacking clamps** or leaving a native wide-gamut ICC profile active after turning on a hardware/GPU sRGB clamp - doing so can double-clamp color-managed artwork and make it look washed out. Match your OS display profile to the active mode (and keep your document's color profile separate from your monitor profile).
 
 ## Option 1: Use the display's sRGB emulation mode
 
@@ -12,35 +14,39 @@ Many monitors and pen displays have an "sRGB emulation mode" in their on-screen 
 
 This is the first option you should try.
 
-A possible downside is that sRGB mode on some displays reduces brightness or locks out brightness and color temperature controls. If that doesn't work for you, try one of the options below.
+A possible downside is that sRGB mode on some displays reduces brightness or locks out brightness and color temperature controls. If you use a color-managed app, make sure Windows or macOS isn't still applying a wide-gamut ICC profile on top of sRGB mode. If sRGB mode doesn't work for you, try one of the options below.
 
 ## Option 2: Use OS-level color management
 
 ### Windows 11 (Auto Color Management)
 
-Windows 11 (22H2 and later) includes built-in system-level color management that works across **AMD, NVIDIA, and Intel GPUs** without needing third-party tools:
+Windows 11 includes built-in system-level color management (**Auto Color Management / ACM**) for SDR displays (when **HDR is turned off**):
 
 * Open **Settings > System > Display**.
 * Select your display, then open **Color profile** (Windows 11 24H2 and later) or **Advanced display** (earlier Windows 11 builds).
-* Turn on **Automatically manage color for apps**.
+* If supported on your setup, turn on **Automatically manage color for apps**.
 
-This clamps unmanaged SDR apps to sRGB while still letting color-aware apps use wider gamuts.
+This treats unmanaged SDR apps as sRGB while still letting color-aware apps use wider gamuts. (Note: some traditional ICC-based creative apps may need **Use legacy display ICC color management** enabled under the app's *Properties > Compatibility* tab to access the full gamut.)
 
-*Note:* If you calibrate your display with a hardware colorimeter, turn **Automatically manage color for apps** off while running the calibration software, as it can interfere with some calibration tools.
+**Hardware and driver requirements:** Simply running Windows 11 does not guarantee the toggle will appear. Microsoft requires a WDDM 3.0+ graphics driver and supported GPUs: AMD RX 400 series or newer / Ryzen with Radeon graphics, **Intel 12th-gen (Alder Lake) or newer** / DG1, or NVIDIA GTX 10-series or newer. Older Intel laptops won't see the toggle.
+
+*Note on calibration:* Follow your calibration software's Windows 11 instructions - many colorimeter tools require turning **Automatically manage color for apps** off while calibrating.
 
 ### macOS
 
-macOS manages color system-wide through ColorSync, so sRGB content is normally mapped accurately on wide-gamut displays without needing GPU clamping. Make sure an appropriate profile is selected for your display in **System Settings > Displays**.
+macOS manages color system-wide through ColorSync, so color-managed apps normally map sRGB content accurately on wide-gamut displays without needing GPU clamping (though some games and untagged apps may still look oversaturated). Make sure an appropriate display profile or reference mode is selected in **System Settings > Displays**.
 
 ## Option 3: Use the GPU to clamp the gamut to sRGB (Windows)
 
-If you're on Windows 10 — or prefer not to use Windows 11's Auto Color Management — you can clamp the output at the GPU level.
+If you're on Windows 10, on hardware that doesn't support Windows 11 ACM, or prefer not to use ACM, you can clamp SDR output at the GPU level.
 
-Keep in mind that display-level and GPU-level clamping restrict the *entire* screen to sRGB. If you intentionally work in a wider gamut (such as Display P3 or Adobe RGB) inside a color-managed app like Photoshop or Krita, turn clamping off while doing that work (or use Windows 11 Auto Color Management instead).
+Keep in mind that display-level and GPU-level clamping restrict the *entire* screen to sRGB. If you intentionally work in a wider gamut (such as Display P3 or Adobe RGB) inside a color-managed app like Photoshop or Krita, turn clamping off (and restore your native display profile) while doing that work.
+
+*Note on EDID:* Windows ACM, the AMD workaround, and `novideo_srgb` all rely on **EDID** (the display's built-in description of its capabilities and color primaries). Some budget pen displays ship with inaccurate or generic EDID data, which can leave colors slightly off - if that happens, use an ICC profile measured with a colorimeter instead.
 
 ### AMD GPUs
 
-This method relies on the display reporting accurate color primaries via EDID:
+This is a driver-dependent workaround (menu locations can vary between Adrenalin versions, and it may shift white point slightly on some displays):
 
 * Launch **AMD Software: Adrenalin Edition**
 * Click **Settings**
@@ -50,12 +56,16 @@ This method relies on the display reporting accurate color primaries via EDID:
 
 ### NVIDIA GPUs
 
-You can use the **novideo\_srgb** tool, which clamps the display using its EDID color primaries (or an ICC profile you supply):
+You can use the third-party **novideo\_srgb** utility (for SDR use), which clamps the selected display using its EDID primaries or an ICC profile you supply:
 
-* Download the **release.zip** file from here: [https://github.com/ledoge/novideo\_srgb/releases](https://github.com/ledoge/novideo_srgb/releases)
+* Download **release.zip** from here: [https://github.com/ledoge/novideo\_srgb/releases](https://github.com/ledoge/novideo_srgb/releases)
 * Extract the files in **release.zip**
 * Launch **novideo\_srgb.exe**
-* Click **Clamped**
+* Select the intended display and check **Clamped** (recheck after GPU driver updates)
+
+### Intel GPUs
+
+There is no equivalent Intel driver toggle for sRGB clamping - Intel users should use **Windows 11 Auto Color Management** (on 12th-gen or newer) or the display's built-in **sRGB emulation mode**.
 
 ## Related pages
 

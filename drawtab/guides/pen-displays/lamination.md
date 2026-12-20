@@ -2,7 +2,7 @@
 
 ## Overview
 
-Lamination in the context of a display is the removal of the air gap between the display panel and the sheet of glass above it. The main benefits of lamination are reduced [parallax](parallax.md), better contrast under room lighting, and preventing things from getting between the glass and the display.
+Lamination in the context of a display is bonding the cover glass to the display panel underneath with optically clear adhesive (OCA), which removes the air gap between them. The main benefits are reduced [parallax](parallax.md), better contrast under room lighting, and keeping debris out from between the glass and the panel.
 
 ## The air gap
 
@@ -10,35 +10,32 @@ Especially in older or very budget models of pen displays and pen computers, the
 
 <figure><img src="../../.gitbook/assets/lamination-1.png" alt=""><figcaption></figcaption></figure>
 
-A laminated display removes the air gap and replaces it with a layer of optically clear adhesive (OCA). Because this OCA layer is thinner than the air gap it replaces and closely matches the optical properties of glass, it noticeably reduces parallax.
+A laminated display fills that air gap with a layer of optically clear adhesive (OCA). Even at the same physical thickness, light bends at a smaller angle inside glass-like adhesive than in air, and the bonded stack can also be thinner - both of which reduce apparent parallax when viewing at an angle.
 
 <figure><img src="../../.gitbook/assets/lamination-2.png" alt=""><figcaption></figcaption></figure>
 
-Note that lamination **reduces** parallax — it does not eliminate it completely, because the cover glass itself still has physical thickness between your pen tip and the pixels underneath.
+Note that lamination **reduces** parallax - it does not eliminate it completely, because the cover glass itself still has physical thickness between your pen tip and the pixels underneath.
 
 Lamination is now standard on most modern pen displays, and it is almost always preferable to buy a drawing tablet that has a laminated display.
 
 ## Benefits of lamination
 
-* **Reduced parallax:** The pen tip sits much closer to the pixels underneath, making cursor alignment feel more natural.
-* **Better contrast and less internal reflection:** Removing the air gap eliminates two internal air-to-glass reflective surfaces, which reduces internal haze and improves contrast under room lighting.
+* **Reduced parallax:** The pen tip looks much closer to the pixels underneath, making cursor alignment feel more natural.
+* **Better contrast and less internal reflection:** Matching the refractive indices removes two internal air-to-glass reflective surfaces, reducing internal haze and improving contrast under room lighting.
 * **More solid drawing feel:** Without an air gap underneath, the glass feels more solid and less "hollow" when you tap or press with the pen.
-* **Keeps debris out:** Bonding the glass to the panel prevents things from getting between the glass and the display panel, such as:
-  * moisture
-  * dust and other particles
-  * small insects (more here: [TSG: Insects in a pen display](../../troubleshoot/tsg-pen-display-insects.md))
+* **Keeps debris out of the optical gap:** Bonding the glass to the panel prevents dust, condensation, or small insects from getting between the glass and the display panel (more here: [TSG: Insects in a pen display](../../troubleshoot/tsg-pen-display-insects.md)). Note that this seals the glass-to-panel gap, not necessarily the rest of the tablet's housing.
 
 ## Tradeoffs
 
-* **Repairability:** Because the glass and display panel are permanently bonded together with OCA, you generally cannot replace just the cover glass if it cracks or gets deeply scratched — the entire bonded glass + panel assembly has to be replaced, which is expensive. More here: [Surface wear on pen displays](../maintain/surface-wear-pen-displays.md).
+* **Repairability:** Because the glass and display panel are bonded together with OCA, you generally cannot replace just the cover glass if it cracks or gets deeply scratched (outside specialist rebonding, the entire glass + panel assembly is typically replaced, which is expensive). More here: [Surface wear on pen displays](../maintain/surface-wear-pen-displays.md).
+* **Assembly quality and cost:** Lamination adds slightly to manufacturing cost, and poor lamination can occasionally introduce defects like bubbles, uneven pressure (mura), edge tint, or adhesive yellowing over many years.
 
 ## Lamination is NOT the same as having a screen protector
 
 This is a persistent point of confusion for people.
 
-* **Lamination** is the removal of an air gap that is UNDER the glass.
-  * You CANNOT remove the lamination.
-  * You CANNOT replace the lamination.
+* **Lamination** is bonding the glass to the panel UNDER the glass.
+  * You cannot peel off or replace lamination like a screen protector.
 * **A screen protector** (or [anti-glare film](anti-glare-film.md)) is a layer of plastic (or sometimes tempered glass) that sits ON TOP OF the glass.
   * You might be able to remove a screen protector. Some are easy to remove, while others are stuck on quite strongly.
   * If you can remove a screen protector, you can buy a replacement either from the manufacturer (if they sell one) or from a third-party manufacturer. See [Screen protectors](../../catalog/accessories/surface-protectors/screen-protectors/README.md).
