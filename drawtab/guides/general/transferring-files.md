@@ -2,52 +2,62 @@
 
 ## Overview
 
-These days we may be doing our digital art on multiple devices. For example we could be working most of the day on our desktop computer and then want to continue our work on a laptop or on a mobile device like an iPad or Samsung Galaxy Tab.
+These days we may be doing our digital art on multiple devices. For example, we could be working most of the day on our desktop computer and then want to continue our work on a laptop or on a mobile device like an iPad or Samsung Galaxy Tab.
 
-To make this work we need to make sure our digital art files are available on these devices. And there are different options we have each with their own advantages and disadvantages.
+To make this work, we need to make sure our digital art files are available on these devices. There are different options, each with its own advantages and disadvantages.
 
-This document provides a few options that I am familiar with or have used.&#x20;
+This document covers several options that I am familiar with or have used.
 
 ## Cloud-based sync
 
-This method involves a “cloud-based drive” - a folder that lives in the cloud that is synched to your devices.
+This method involves a "cloud-based drive" - a folder that lives in the cloud and is synced across your devices.
 
-The most popular ones these days are
+Popular options include:
 
 * Google Drive
 * Microsoft OneDrive
+* iCloud Drive (especially convenient between Mac and iPad)
+* Dropbox
 
-## Direct file transfer
+*Tip for large art files:* Let cloud sync finish completely before opening a large working file (`.clip`, `.psd`, `.kra`) on another device, and avoid editing the same file simultaneously on two devices - sync conflicts can create duplicate copies or occasionally corrupt large project files.
 
-if you're looking for an easy way to send files between devices without having to sign up for any sort of account or cloud based storage there are a few options.
+## Direct file transfer (local network)
 
-My favorite is LocalSend ([https://localsend.org/](https://localsend.org/)).
+If you're looking for an easy way to send files between devices on the same network without signing up for an account or cloud storage, there are a few great options.
 
-* It is free!
-* It is very popular
-* It works on many different operating systems (Windows, MacOS, Linux, Android, iOS/iPadOS)
-* It's extremely fast
-* it's extremely simple
+My favorite cross-platform option is **LocalSend** ([https://localsend.org/](https://localsend.org/)):
+
+* It is free and open-source.
+* It is very popular.
+* It works across many operating systems (Windows, macOS, Linux, Android, iOS/iPadOS).
+* It's extremely fast.
+* It's extremely simple.
+
+If all of your devices are in the same ecosystem, built-in tools like **AirDrop** (macOS / iPadOS / iOS) or **Quick Share** (Android / Windows) are also very convenient.
+
+## USB flash drive or external SSD
+
+For very large multi-gigabyte files (like huge PSDs, animations, or 3D projects), a fast USB-C flash drive or external SSD is often the quickest zero-setup option. Formatting the drive as **exFAT** allows it to work across Windows, macOS, Linux, iPadOS, and Android.
 
 ## NAS-based shared folders
 
-All NAS devices offer “shared folders” - folders that everyone in your home or workplace can access given the right permissions. &#x20;
+All NAS devices offer "shared folders" - folders that devices on your home or workplace network can access directly given the right permissions.
 
-## NAS-based sync&#x20;
+## NAS-based sync
 
-Effectively this is like a "Google Drive" except your devices are not syncing with anything in the cloud but rather with your NAS. This keeps your data in your hands.&#x20;
+Effectively this is like a "Google Drive," except your devices sync with your own NAS rather than a third-party cloud. This keeps your data in your hands.
 
-Some NAS devices offer their own “drive” software. I use a Synology NAS and use Synology Drive.
+Some NAS devices offer their own "drive" software. I use a Synology NAS with Synology Drive.
 
-## Peer-to-peer sync
+## Peer-to-peer and folder sync
 
-Peer-to-peer sync works like the other other sync methods - except that there isn't a special location in the cloud or a locally (NAS server). The files are simply synced between every computer participating in the sync.
+Peer-to-peer sync works like other sync methods - except there isn't a central cloud server or NAS. Files are synced directly between participating devices.
 
-* Many people use SyncThing ([https://syncthing.net/](https://syncthing.net/)) for this purpose. It runs on Windows, MacOS, and Linux.
-* Another option is FreeFileSync ([https://freefilesync.org/](https://freefilesync.org/)). I runs on Windows, MacOS, Linux.
+* **Syncthing** ([https://syncthing.net/](https://syncthing.net/)) runs continuously in the background to keep folders synced across Windows, macOS, Linux, and Android (and iOS via third-party clients like Mobius Sync).
+* **FreeFileSync** ([https://freefilesync.org/](https://freefilesync.org/)) is a manual or scheduled folder-comparison and sync tool (useful for syncing between computers or to/from external drives and network shares). It runs on Windows, macOS, and Linux.
 
 ## App-based sync
 
-Some applications have their own system for syncing content across devices.
+Some applications have their own built-in cloud sync for projects across devices.
 
-Clip Studio Paint has this feature. And many people use it, but I prefer to to use syncing that is not tied to a specific apps.
+Clip Studio Paint has this feature and many people use it, though I prefer syncing methods that are not tied to a specific app.
