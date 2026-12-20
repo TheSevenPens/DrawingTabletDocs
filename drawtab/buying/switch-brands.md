@@ -15,25 +15,25 @@ Wacom tablets will come up in this discussion a lot. The key thing to keep in mi
 
 ## Moving from Wacom professional tablets
 
-If you already have a Wacom professional tablet, switching to another brand is unlikely to give you a better drawing experience.
+If you already have a Wacom professional tablet, switching to another brand is unlikely to give you a better drawing experience (though you might still switch for a newer/higher-resolution screen, lower price, or better value).
 
 ### Physical pressure range (IAF and max pressure)
 
-As of 2026, Wacom professional pens still have the lowest IAF in the industry, meaning they can detect extremely light pressure. Other brands have gotten closer over the years, but they still do not match what Wacom professional pens offer in terms of sensitivity.
+In my DrawTabData measurements, Wacom's professional pens (Pro Pen 2 and Pro Pen 3) still stand out for their **overall pressure range, high maximum pressure (medians around 626 to 750 gf), and unit-to-unit consistency**. Other brands have caught up closely on Initial Activation Force (IAF) - for example, Xencelabs v2 pens and XP-Pen X3 Pro Slim/Roller measure slightly lower on IAF in my tests (~2.5 to 2.9 gf vs. ~3.6 to 3.7 gf for Pro Pen 2/3) - but their maximum physical pressure is generally lower (~250 to 505 gf).
 
-If having a pen that is extremely sensitive to pressure is important to you - one that detects very light strokes - you may not enjoy the transition to another brand.
+If having a very wide, controllable pressure range is important to you, you may notice the difference when moving to another brand.
 
-More here: [2025 Professional pens compared](../recs/comparisons/2025-pro-pens-compared.md)
+More here: [2025 Professional pens compared](../recs/comparisons/2025-pro-pens-compared.md) and [Initial Activation Force (IAF)](../core/pressure/iaf.md).
 
 ## Old Wacom vs new non-Wacom
 
-Wacom has been in the industry for 40 years and has released many tablets over that time.
+Wacom has been in the industry for over 40 years and has released many tablets over that time.
 
 In terms of pen performance and pen tablets, Wacom's older professional models still hold up remarkably well against the newest tablets from other brands, though the gap has shrunk significantly and many people would not be able to tell the difference. (For pen displays, however, newer non-Wacom models often have much better screens - laminated, higher resolution, and thinner - than older non-laminated 1080p Cintiqs.)
 
 ## Some Wacom consumer tablets are not great
 
-There are some Wacom consumer pen tablets I really do NOT recommend. These include:
+There are some Wacom consumer pen tablets I really do NOT recommend (due to [pressure banding](../core/pressure/pressure-banding.md) and high IAF):
 
 * Wacom One S (CTC-4110WL)
 * Wacom One M (CTC-6110WL)
@@ -44,20 +44,17 @@ If you have these tablets, you might get a better experience with a newer non-Wa
 
 At any given moment, Wacom produces only a small number of tablets and doesn't release new products very often. This makes their lineup relatively simple to understand.
 
-Wacom tablets have a support lifetime of about a decade and can often be used even longer. Some people are still using Wacom tablets from two decades ago - for example, the Intuos 3, a professional series released in 2004 (though very old models require legacy drivers or OpenTabletDriver).
+Wacom tablets often remain supported in official drivers for roughly a decade (though exact cutoffs vary by model), and the hardware can often be used even longer. Some people are still using Wacom tablets from two decades ago - for example, the Intuos 3, a professional series released in 2004 (though very old models require legacy drivers or OpenTabletDriver).
 
 Non-Wacom brands release a lot of products, and you can find a confusing mix of older and newer models available for sale at the same time. This creates a risk of purchasing an older tablet that will not be as good as a newer one.
 
-The easiest way to know you're getting a newer non-Wacom tablet is to check when YouTube reviews started appearing and verify that they feature the brand's latest pen models.
+The easiest way to know you're getting a newer non-Wacom tablet is to check its release year and included pen in the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/) (and check recent YouTube reviews).
 
-For non-Wacom brands, here are the pens that indicate a tablet uses the latest technology:
+For non-Wacom brands, here are recent pen families to look for (see also [Picking tablets with more recent tech](./#picking-tablets-with-more-recent-tech)):
 
-* Huion PW550, PW550S
-* Huion PW600 series
-* XP-Pen X3 Pro series
-* XP-Pen X3 Elite
-* XP-Pen X4
-* Xencelabs pens (3-Button Pen v2, Thin Pen v2)
+* **Huion:** PW600 series (PenTech 4.0 - best), PW550S / PW550 (PenTech 3.0+)
+* **XP-Pen:** X3 Pro series (very good), X4 and X3 Elite (good)
+* **Xencelabs:** v2 pens (3-Button Pen v2, Thin Pen v2 - note that v2 pens are not interchangeable with first-generation Xencelabs tablets)
 
 For how the XP-Pen pens compare, see [2026 XP-Pen pens compared](../recs/comparisons/2026-xppen-pens-compared.md).
 
@@ -73,7 +70,7 @@ The same can be said for any other brand.
 
 So if you're hoping for better drivers by switching brands, it's certainly possible - but don't assume it.
 
-When switching brands, always cleanly uninstall the old brand's driver before installing the new one so leftover files don't cause conflicts. See [Uninstalling tablet drivers](../guides/drivers/uninstalling-tablet-drivers.md) and [Tablet Driver Cleanup Tool](../guides/drivers/tablet-driver-cleanup-tool.md).
+When switching brands, screenshot or back up your curves and shortcuts first, then cleanly uninstall the old brand's driver (using the vendor's uninstaller first before reaching for a cleanup utility) so leftover files don't cause conflicts. See [Uninstalling tablet drivers](../guides/drivers/uninstalling-tablet-drivers.md) and [Tablet Driver Cleanup Tool](../guides/drivers/tablet-driver-cleanup-tool.md).
 
 ## Mixing tablets and drivers on the same machine
 
@@ -83,9 +80,9 @@ Many people hope to use both tablets with the same computer - not literally draw
 
 However, having drivers from different brands installed on the same computer may not work. See [Using multiple tablet drivers](../guides/drivers/multiple-tablet-drivers.md).
 
-On Windows, it almost certainly will not work. It's best to have only one tablet driver running at a time on Windows, as tablet drivers from different brands tend to conflict with each other. Some people work around this by installing both drivers and manually disabling one when they want to use the other tablet.
+On Windows, mixing drivers from different brands frequently causes conflicts (manufacturers themselves recommend uninstalling other tablet drivers first). It's best to have only one tablet driver running at a time on Windows; some people work around this by installing both drivers and manually disabling one when they want to use the other tablet.
 
-On macOS, my experience has been quite different - tablet drivers tend to coexist much more reliably. My own experience with this has been very good. However, some people find that mixing tablet drivers on macOS also causes problems.
+On macOS, my own experience with the combinations I tested has been much smoother - tablet drivers have tended to coexist more reliably, though some people still run into conflicts on macOS too.
 
 ## Workflow adjustments when switching
 

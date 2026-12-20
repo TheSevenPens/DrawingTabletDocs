@@ -16,8 +16,8 @@ If you prefer watching a video, see this playlist: [Drawing tablet buying guides
 
 The most fundamental choice is the kind of drawing tablet you want:
 
-* **pen tablet** - does NOT have a screen and requires a computer to use
-* **pen display** - has a screen and requires a computer to use
+* **pen tablet** - does NOT have a screen and requires a compatible host device (usually a computer, or a supported Android device)
+* **pen display** - has a screen and requires a compatible host device (usually a computer, or a supported Android device)
 * **standalone tablet** - has a screen and can be used by itself without being connected to a computer. There are several distinct types of standalone tablets.
 
 Before you continue, read this: [Types of drawing tablets](../basics/drawtab-types/). It will help you understand the options and how much they cost.
@@ -63,18 +63,18 @@ If you decide on Wacom and want a pen tablet, read this guide: [Wacom pen tablet
 ## Core features
 
 * **Tablet size** - Size has a BIG impact on the ergonomics of using the tablet, and different sizes serve different user needs. This guide on [Choosing the right size for a drawing tablet](choosing-size.md) will help you find a size that works for you.
-* **The pen** (also called a stylus) is how you provide input to the tablet. All drawing tablets come with a pen. Some pro tablets come with two pens. You have to PAY ATTENTION TO THE PEN - the pen (along with the tablet's digitizer and firmware) largely determines how well pressure works.
-* **Pen pressure handling** - The pen can detect how much pressure you are applying to its tip. All drawing tablet pens sense pressure. More info: [Pen pressure](../core/pressure/). There are some aspects of pressure you need to be aware of.
+* **The pen** (also called a stylus) is how you provide input to the tablet. Dedicated pen tablets and pen displays almost always include a pen (watch out for a few configurable Wacom One bundles where the pen or cables can be omitted; standalone devices like iPads and Surface tablets typically sell the pen separately). Some tablets (such as Xencelabs models and select Huion/XP-Pen displays) even include two pens. You have to PAY ATTENTION TO THE PEN - the pen (along with the tablet's digitizer and firmware) largely determines how well pressure works.
+* **Pen pressure handling** - Drawing tablet pens sense how much pressure you are applying to the tip (note that the Apple Pencil USB-C does *not* support pressure sensitivity). More info: [Pen pressure](../core/pressure/). There are some aspects of pressure you need to be aware of.
   * **Initial Activation Force (IAF)** is the smallest pressure that activates the pen. In general, you want a pen with a low IAF. For details on what IAF values are good or bad, go here: [IAF](../core/pressure/iaf.md)
   * The **Maximum Physical Pressure** is the most pressure the pen can detect.
   * The **Physical Pressure Range** is the difference between the maximum pressure and the IAF. You want a wide enough pressure range because it makes pressure easier to control.
-  * **Pressure levels** - the physical pressure range is divided into segments. Each segment is a pressure level. They go from 0 to some number like 8192. Despite what marketing says, I believe you only need 2048 pressure levels. All modern tablets have at least 4096 levels, and 99.9% have 8192 or more. You do not need to worry about the number of pressure levels when selecting a tablet. Every tablet on the market has enough. More here: [How many pressure levels do you really need?](how-many-pressure-levels.md)
-* **Pen tilt detection** - the tablet can detect the tilt of the pen to adjust brush strokes, which can be very useful for certain kinds of artwork. But some people do not use tilt at all, and tilt is not useful for note-taking or whiteboarding. Almost all modern tablets support tilt, with fewer than a handful of exceptions. More here: [Pen tilt](../core/tilt/).
-* **Digitizer resolution** - This is how accurately the tablet can sense different pen positions - in other words, its ability to detect very tiny position changes. Most tablets have a reported resolution of 5080 LPI (lines per inch), which translates to 200 lines per mm. Wacom tech is superior here, but if you are drawing you will not notice the difference. You don't need to worry about this spec. All modern tablets have enough resolution.
+  * **Pressure levels** - the physical pressure range is divided into digital steps (for example, 8,192 levels go from 0 to 8,191). Despite what marketing says, I believe you only need about 2,048 levels. Current tablets on the market range from 2,048 levels (such as the One by Wacom `CTL-472` / `CTL-672`) and 4,096 levels (such as the Wacom One line) up to 8,192 and 16,384 levels. You do not need to worry about the number of pressure levels when selecting a tablet - prioritize light-stroke control and pressure range instead. More here: [How many pressure levels do you really need?](how-many-pressure-levels.md)
+* **Pen tilt detection** - the tablet can detect the tilt of the pen to adjust brush strokes, which can be very useful for certain kinds of artwork. But some people do not use tilt at all, and tilt is not useful for note-taking or whiteboarding. Most modern tablets support tilt, though a few current beginner models (notably the One by Wacom `CTL-472` and `CTL-672`) do not. More here: [Pen tilt](../core/tilt/).
+* **Digitizer resolution** - Most modern tablets report a nominal resolution of 5,080 LPI (lines per inch, or 200 lines per mm), while some consumer models report 2,540 LPI. Keep in mind that nominal LPI is not the same as real-world positional accuracy (which is typically specified separately in mm). You don't need to worry about this spec - all modern tablets have plenty of resolution for drawing.
 
 ## Things to watch out for
 
-* **Diagonal wobble** - All drawing tablets have some wobble when moving the pen at an angle. It is strongest at 45 degrees. Some have a lot, and some have very little or almost none. You may be sensitive to wobble, so make sure the tablet you buy does not have too much. More here: [Diagonal wobble](../core/diagonal-wobble.md).
+* **Diagonal wobble** - All drawing tablets have some wobble when moving the pen slowly at an angle (often most noticeable around 45 degrees). Some have a lot, and some have very little or almost none. You may be sensitive to wobble, so make sure the tablet you buy does not have too much. More here: [Diagonal wobble](../core/diagonal-wobble.md).
 * **Anti-glare sparkle** - To prevent glare, pen displays have an anti-glare treatment applied to them, which produces a kind of sparkle effect. Some pen displays have a lot of it, and some have very little. Some people can tolerate it. Others find it distracting. More here: [Anti-glare sparkle](../guides/pen-displays/ag-sparkle.md).
 * **NO SIGNAL** - The most common pen display problem is the NO SIGNAL message. If you are interested in pen displays, you should be prepared to troubleshoot it. The issue usually is not the tablet itself, but how your computer ports work and which ones you are trying to use. More here: [TSG: Pen display shows NO SIGNAL message](../troubleshoot/tsg-no-signal.md).
 
@@ -100,7 +100,7 @@ Read more here:
 
 * **Display resolution** - Learn how to choose the [display resolution](choosing-pendisplay-resolution.md).
 * **Brightness** - Pen displays are bright but not as bright as some other displays you may be familiar with. More here: [Brightness](../guides/pen-displays/brightness.md).
-* **Parallax** - Parallax is the apparent gap between the physical tip of the pen and where the computer thinks the tip is. Some people are more sensitive to this than others. Learn more here: [Parallax](../guides/pen-displays/parallax.md).
+* **Parallax** - Parallax is the apparent offset between the physical tip of the pen and the image beneath the glass, which shifts as your viewing angle changes. (A constant offset that doesn't change with angle is usually a calibration or mapping issue rather than parallax.) Some people are more sensitive to parallax than others. Learn more here: [Parallax](../guides/pen-displays/parallax.md).
 * **Lamination** - Lamination reduces parallax. I highly recommend getting a pen display that has lamination. Learn more here: [Lamination](../guides/pen-displays/lamination.md)
 * Even though a pen display is meant for drawing, you can use it exactly like a normal monitor. Learn more here: [Using a pen display as a monitor](../guides/customizing/pen-display-as-monitor.md).
 * **Display panel tech** - Most pen displays use an IPS display panel, though a handful use OLED. I currently recommend sticking with IPS panels because it is unclear how long OLED displays will last under typical drawing tablet use. More here: [Display panel technology](../tech/display-panel-tech.md).
@@ -109,8 +109,8 @@ Read more here:
 
 ### Cables that come with the tablet
 
-* Pen tablets - always come with a USB cable to connect your computer to your tablet. Usually it is a USB-A to USB-C cable.
-* Pen displays - there are different ways to connect a pen display. A pen display will come with cables to support at least one of these methods, but if you want to connect a different way you may need to buy additional cables.
+* Pen tablets - usually come with a USB cable to connect your computer to your tablet (commonly USB-A to USB-C).
+* Pen displays - there are different ways to connect a pen display. Most pen displays come with cables to support at least one of these methods (double-check configurable bundles like Wacom One where cables may be optional), and if you want to connect a different way you may need to buy additional cables.
 
 ### Wireless
 
@@ -118,9 +118,11 @@ Read more here:
 
 **All pen displays** require at least one cable connected to your computer.
 
-### <mark style="color:red;">Understand connection options BEFORE YOU BUY</mark>
+### Understand connection options before you buy
 
-It is a common mistake to buy a pen display and then realize you have no way to connect it to your computer. <mark style="color:red;">**So please invest time understanding connection options BEFORE you make a purchase**</mark>.
+{% hint style="warning" %}
+It is a common mistake to buy a pen display and then realize you have no way to connect it to your computer. **Please invest time understanding connection options BEFORE you make a purchase.**
+{% endhint %}
 
 To keep it simple:
 
@@ -138,7 +140,7 @@ More here:
 
 ## Compatibility with operating systems
 
-Pen tablets and pen displays must be connected to a computer to work, and how well they work depends on the computer's operating system.
+Pen tablets and pen displays must be connected to a compatible host device to work, and how well they work depends on the operating system.
 
 In my experience, tablets work BEST with Windows and macOS. Linux (where support depends on kernel drivers, OpenTabletDriver, or vendor drivers) and Android (where only select models work over USB-C, often with mapped-area quirks) are more challenging, as are ChromeOS, iPadOS, and iOS.
 
@@ -153,7 +155,7 @@ More here: [Operating systems](../guides/platforms/)
 * **Legs** - Many pen displays (but not all) have foldable legs on the back, which lets you prop the display at a slight angle on your desk for easier viewing and drawing. Pen tablets do not have legs; if you want to angle one, you will need to find another solution.
 * **Right-handed vs left-handed use** - All drawing tablets work for both right-handed and left-handed users. In some cases, usually due to the layout of the tablet buttons, you may need to configure the tablet for left-handed use. See [Handedness of drawing tablets](../guides/ergonomics/handedness.md).
 * **Noise** - You may have strong preferences about **noise**. Drawing tablets are generally very quiet, and some are completely silent. More here: [Noise](../guides/ergonomics/noise.md)
-* **Heat** - Drawing tablets run at roughly room temperature or slightly warm, depending on the type. More here: [Heat](../guides/ergonomics/heat.md)
+* **Heat** - Pen tablets stay at room temperature, while pen displays (especially larger or high-refresh-rate ones) get mildly warm during long sessions. More here: [Heat](../guides/ergonomics/heat.md)
 
 ## Use cases
 
@@ -170,7 +172,7 @@ Tablet names are confusing and often misleading. Make sure you base your decisio
 
 ## Applications
 
-Most apps work with drawing tablets as a basic pointer even before installing drivers, and once you install the tablet driver, creative apps can take full advantage of pressure and tilt sensitivity (on Windows, you may occasionally need to toggle Windows Ink in the driver or app so pressure works properly).
+Most apps work with drawing tablets as a basic pointer even before installing drivers, and once you install the tablet driver, creative apps can take full advantage of pressure and tilt sensitivity (on Windows, check both your driver and app tablet-API settings together if pressure doesn't work - toggling Windows Ink is a common fix).
 
 More here:
 
@@ -198,18 +200,18 @@ Some tablets are labelled "PRO" - for example, Wacom Cintiq Pro or Wacom Intuos 
 
 Drawing tablets have been released over many years, so when you shop online you will see many models both old and new, which can be confusing.
 
-* **Wacom** - Wacom models from any year are good quality. However, keep in mind that their latest drivers will eventually drop support for older models.
+* **Wacom** - Wacom's **professional** models from any era are high quality (some consumer models, such as the 2023 Wacom One `CTC-4110WL` / `CTC-6110WL` pen tablets, are ones I do not recommend). Keep in mind that Wacom's latest drivers eventually drop support for older models.
 * **Xencelabs** - Xencelabs is a newer brand with a small, modern lineup, so you generally do not have to worry about accidentally buying legacy pen tech.
-* **Huion & XP-Pen** - Huion and XP-Pen have many models, and some that use older pen tech are released in the same year as tablets with newer pen tech. The easiest way to know whether you are getting a truly modern tablet is to look at the pen it uses.
-  * XP-Pen: Look for tablets that come with an X3 or X4 pen
+* **Huion & XP-Pen** - Huion and XP-Pen have many models, and some that use older pen tech are sold alongside tablets with newer pen tech. The easiest way to know whether you are getting a truly modern tablet is to look at the pen it uses.
+  * XP-Pen: Look for tablets that come with an X3 or X4 pen:
     * X3 Pro series (X3 Pro, X3 Pro Roller, X3 Pro Slim) - very good
     * X3 Elite and X4 - good
     * Avoid older pens such as the P05 if you plan to draw
     * More here: [2026 XP-Pen pens compared](../recs/comparisons/2026-xppen-pens-compared.md)
   * Huion: Look for tablets that use more recent Huion PenTech versions:
-    * PenTech 3.0: PW517, PW515, PW110
-    * PenTech 3.0+: PW550, PW550S - in my research, these are clearly better pens than PenTech 3.0, and in terms of pressure range they are as good as PenTech 4.0.
-    * PenTech 4.0: PW600, PW600S, PW600L. The PenTech 4.0 pens are better than the PenTech 3.0 pens.
+    * PenTech 3.0: PW517, PW110
+    * PenTech 3.0+: PW550, PW550S (note that in DrawTabData measurements, the PW550S has a much wider maximum pressure range than the PW550, closer to PenTech 4.0)
+    * PenTech 4.0: PW600, PW600S, PW600L - Huion's best and most consistent pen generation so far
     * More here: [Huion pens](../catalog/pens/huion-pens/)
 
 ## Preparing for a drawing tablet

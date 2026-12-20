@@ -54,7 +54,7 @@ You can read more about these brands here: [Drawing tablet brands vs digitizers]
 
 ## Community size
 
-In my experience with tech products, when a user has a question or needs help, more than 50% of the time they get their answer not from customer support but from other users in the online community.
+In my experience with tech products, when a user has a question or needs help, they often get their answer not from customer support but from other users in the online community.
 
 In other words, the community around a drawing tablet brand has a big impact on your satisfaction with that tablet.
 
@@ -82,7 +82,10 @@ The user manual will show diagrams like these indicating how pen displays may co
 
 <figure><img src="../.gitbook/assets/image (68).png" alt="Pen display connection diagram example 3" width="375"><figcaption></figcaption></figure>
 
-In addition to understanding how the cables connect, you also need to make sure your computer has all the required ports and that they meet the necessary specifications.
+In addition to understanding how the cables connect, you also need to make sure your computer has the right ports - two of the most common pitfalls are:
+
+* Single-cable USB-C video requires a port (and cable) that supports [USB-C DisplayPort Alt Mode](../guides/pen-displays/usbc-dp-alt-mode.md) or Thunderbolt.
+* Some laptops (such as base M1 and M2 MacBooks) only support **one** external display at a time, so check your total monitor count if you already use an external monitor.
 
 To help you understand this, I recommend watching this video on connecting a pen display.
 
@@ -92,11 +95,9 @@ To help you understand this, I recommend watching this video on connecting a pen
 
 Once you know how the connection should work, confirm that the ports on your computer will work as intended - even before you order the tablet.
 
-For a pen tablet, you can verify a USB port works by testing it with a mouse or similar input device.
+For a pen tablet, you can verify basic USB data on a port by testing it with a mouse or similar input device.
 
-For a pen display, you should verify that any ports used to transmit a display signal work correctly.
-
-In particular, connecting a pen display is essentially the same as adding another monitor to your computer. Make sure your computer can support as many simultaneous displays as you need, accounting for both your existing monitor and the pen display.
+For a pen display, a mouse test isn't enough - test the actual video port (or dock) with a regular monitor at the resolution and refresh rate you plan to use, and verify how the pen display will be powered. Connecting a pen display is essentially the same as adding another monitor to your computer, so make sure your computer can drive both your existing monitor and the pen display at the same time.
 
 ## Check what's in the box
 
@@ -109,7 +110,7 @@ Before ordering, check the product listing or user manual to see exactly what is
 
 Many tablets are on the market right now, and many have confusingly similar names. I've seen people order the wrong tablet just because the names were close.
 
-For example, Wacom has one series called "Wacom One" and another called "One by Wacom." They differ significantly in quality, type, and age. If you rely on the name alone, you're likely to buy the wrong tablet.
+For example, Wacom sells both the "Wacom One" series (which includes both pen displays like the `DTC-133` / `DTH-134` and pen tablets like the `CTC-6110WL`) and the older "One by Wacom" pen tablets (`CTL-472` / `CTL-672`). They differ significantly in quality, features, and age. If you rely on the name alone, you're likely to buy the wrong tablet.
 
 <figure><img src="../.gitbook/assets/buying-tips-5.png" alt="Comparison of confusingly similar Wacom One and One by Wacom product names" width="375"><figcaption></figcaption></figure>
 
@@ -124,13 +125,13 @@ See this page for all the reasons why you should not rely on the model name: [Mo
 
 ## Do not stress about the number of pressure levels
 
-These days it's fashionable for drawing tablets to advertise 8,000 or 16,000 levels of pressure. In my analysis, the vast majority of users only need about 2,000 levels and could get by with far less. Almost every tablet on the market today has more than 8,000 levels, and only a handful have as few as 4,000. Any tablet you buy will have enough.
+These days it's fashionable for drawing tablets to advertise 8,192 or 16,384 levels of pressure. In my analysis, the vast majority of users only need about 2,048 levels and could get by with far less. Current tablets on the market range from 2,048 levels (such as the One by Wacom `CTL-472` / `CTL-672`) and 4,096 levels (such as the Wacom One line) up to 8,192 and 16,384 levels. Prioritize light-stroke control and pressure range rather than advertised level counts - any modern drawing tablet you buy will have enough levels.
 
 More here: [How many pressure levels do you really need?](how-many-pressure-levels.md)
 
 ## Choose the right size (and simulate it first)
 
-Tablet size has a huge impact on comfort, desk space, and how you draw. Don't just guess from the product photos - check the actual physical dimensions (including bezels, not just the active area) against your desk space.
+Tablet size has a huge impact on comfort, desk space, and how you draw. Don't just guess from the product photos - check the actual physical dimensions (including bezels and cable clearance, not just the active area) against your desk space.
 
 * See [Choosing the right size for a drawing tablet](choosing-size.md) for general sizing guidance.
 * Cut out a piece of paper or cardboard to the tablet's dimensions and place it on your desk so you can physically experience the size before buying. See [Simulating tablet size](simulating-size.md).
@@ -154,8 +155,8 @@ Drawing tablets go on sale frequently (especially around major shopping holidays
 
 ## Know the return policy and inspect on arrival
 
-* Check the return window, restocking fees, and warranty terms before you buy (retailers like Amazon often have easier returns than buying direct from a manufacturer).
-* As soon as the tablet arrives, test everything thoroughly - cables, ports, pen pressure, buttons, and (for pen displays) dead pixels and color uniformity - while you are still inside the return window. See [Inspecting a drawing tablet](inspecting-drawtab.md).
+* Check the return window, restocking fees, and warranty terms for the specific seller and where you live before you buy (retailers like Amazon sold-by-Amazon often have easier returns than third-party sellers or buying direct from a manufacturer).
+* Mark the return deadline on your calendar, and as soon as the tablet arrives, test everything thoroughly - cables, ports, pen pressure, buttons, and (for pen displays) dead pixels and color uniformity - while you are still inside the return window. See [Inspecting a drawing tablet](inspecting-drawtab.md).
 
 ## Be prepared to handle common problems
 
@@ -172,11 +173,12 @@ Drawing tablets go on sale frequently (especially around major shopping holidays
 
 Some reviewers to explore:
 
-* **Teoh on Tech** [https://www.youtube.com/@teohontech](https://www.youtube.com/@teohontech) - Teoh has the most in-depth reviews of tablets.
-* **Create Now Sleep Later** [https://www.youtube.com/c/Createnowsleeplater](https://www.youtube.com/c/Createnowsleeplater)
-* **Brad Colbow** [https://www.youtube.com/c/thebradcolbow](https://www.youtube.com/c/thebradcolbow)
-* **Aaron Rutten** [https://www.youtube.com/c/aaronrutten](https://www.youtube.com/c/aaronrutten)
-* **Adam Duff** [https://www.youtube.com/@AdamDuffArt](https://www.youtube.com/@AdamDuffArt)
+* **Teoh on Tech** ([YouTube](https://www.youtube.com/@teohontech)) and **Parka Blogs** ([parkablogs.com](https://www.parkablogs.com/)) - Both are run by Teoh, who does some of the most in-depth tablet reviews around; most of his YouTube video reviews have a matching written article on Parka Blogs.
+* **David Revoy** ([davidrevoy.com](https://www.davidrevoy.com/)) - Detailed, artist-focused tablet reviews (especially thorough for Linux and open-source art workflows).
+* **Brad Colbow** ([YouTube](https://www.youtube.com/@thebradcolbow))
+* **Aaron Rutten** ([YouTube](https://www.youtube.com/@aaronrutten))
+* **Create Now Sleep Later** ([YouTube](https://www.youtube.com/@Createnowsleeplater))
+* **Adam Duff** ([YouTube](https://www.youtube.com/@AdamDuffArt))
 
 ## Make sure your working environment is suitable
 

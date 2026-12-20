@@ -4,8 +4,8 @@
 
 Whether touch support is available on a drawing tablet is first highly dependent on the kind of tablet.
 
-* Pen tablets (screenless) - touch support is rare and mostly limited to older Wacom models. Wacom supported touch on its Intuos Pro PTH-x51 and PTH-x60 models (as well as older discontinued Bamboo and Intuos CTH-x60/x70/x80/x90 and Intuos5 PTH-x50 models), though Wacom dropped touch support on the 2025 Intuos Pro (PTK-670 / PTK-870).
-* Pen displays - Wacom has supported touch for many years now, mostly in its Cintiq Pro series, along with newer models like the Movink 13 and Cintiq 24 touch. Huion and XP-Pen also have a few models that support touch.
+* Pen tablets (screenless) - touch support is rare and mostly limited to older Wacom models. Wacom supported touch on its Intuos Pro PTH-x51 and PTH-x60 models (as well as older discontinued Bamboo and Intuos models like CTT-460, CTH-300/301, CTH-x60/x70/x80/x90, and Intuos5 PTH-x50), though Wacom dropped touch support across the 2025 Intuos Pro line (PTK-470 / PTK-670 / PTK-870). Note that on older used Intuos Pro models, `PTH` indicates touch support while `PTK` does not.
+* Pen displays - Wacom has supported touch for many years, mostly in its Cintiq Pro series, along with the Wacom One 13 touch (DTH-134), Movink 13, and Cintiq 24 touch. Huion and XP-Pen also offer several current touch pen displays (such as Huion Kamvas Pro 19/24 Gen3/27 and XP-Pen Artist Ultra 16 / Artist Pro 19 & 27 Gen 2).
 
 How well touch works also depends strongly on the device - and on the operating system being used.
 
@@ -17,9 +17,9 @@ Here is a list of all the tablets I know of that support touch: [Tablets that su
 
 This is the thing to understand before anything else on this page.
 
-The touch hardware in a modern pen display is very good, and not far off what is in an iPad. What lags is the software stack it plugs into. Windows has excellent support for touch displays, far better than macOS currently - but even on Windows it will never feel exactly like an iPad, because an iPad is a device where the hardware, the operating system, and the applications were all built around touch from the start.
+The touch hardware in a modern pen display is very good, though not always identical to an iPad. What lags most is the software stack it plugs into. Windows has strong support for touch displays, far better than macOS currently - but even on Windows it will never feel exactly like an iPad, because an iPad is a device where the hardware, the operating system, and the applications were all built around touch from the start.
 
-So if you own an iPad and you are wondering why touch on a pen display is not the same, the answer is not that the hardware is worse. The answer is that the operating system underneath it is different.
+So if you own an iPad and you are wondering why touch on a pen display is not the same, the biggest reason is that the operating system underneath it is different.
 
 ## Overall satisfaction with touch
 
@@ -29,17 +29,17 @@ So if you own an iPad and you are wondering why touch on a pen display is not th
 
 ## How often is touch used in drawing tablets
 
-In practice, it seems that most people disable touch support on pen tablets and pen displays.
+In my experience and in the community threads below, it seems that many people end up disabling touch support while drawing on pen tablets and pen displays.
 
-However I do turn it on more often with a pen display than a pen tablet - mostly when I'm not really using the pen display as a drawing tablet but rather as a touch-sensitive monitor, because sometimes it is just so useful to be able to close a window or click a button with my hand rather than picking up the pen.
+I do turn it on more often with a pen display than a pen tablet - mostly when I'm not actively drawing and am using the pen display as a touch-sensitive monitor, because sometimes it is handy to close a window or click a button with my hand rather than picking up the pen.
 
 ## Operating system support
 
 ### Windows
 
-Microsoft has been deeply integrating touch into its Windows operating system starting with the release of the first Surface device in 2012. And Microsoft has been continually improving how the operating system works with touch ever since.
+Microsoft has invested heavily in touch since Windows 7 (2009) introduced multitouch, and especially since Windows 8 and the first Surface device (2012) made Windows touch-first.
 
-For this reason using a pen display that supports touch with a Windows device will give you an experience that seems just like a Microsoft Surface device. Every gesture you are used to on a Microsoft Surface will work the same way on a touch-supporting pen display attached to a Windows device.
+For this reason, using a pen display that supports touch with a Windows device gives you an experience similar to a Microsoft Surface, and most standard Windows touch gestures work well. Keep in mind that on multi-monitor setups, Windows may map touch input to the wrong screen until you run **Tablet PC Settings > Setup** to identify the touch display, and tablet drivers (such as Wacom's) can also override or customize certain gestures.
 
 ### macOS
 
@@ -57,9 +57,9 @@ These devices are typically better at palm rejection than a typical pen display 
 
 ## Should touch be a requirement?
 
-It is worth questioning. Making touch a hard requirement eliminates most of the good pen displays at any price, and most buyers stop using it anyway.
+It is worth questioning. Making touch a hard requirement eliminates many great pen displays at any price, and many people end up turning it off while drawing anyway.
 
-If you do want touch and the budget supports it, the answer is Wacom. All four of these are very high quality for touch:
+If you do want touch and the budget supports it, Wacom is the safest pick among the touch displays I have tested (I haven't tested touch on all of the newer Huion and XP-Pen touch displays). All four of these are very high quality for touch:
 
 * [Wacom Cintiq Pro 17 (DTH-172) notes](../../catalog/drawtabs/wacom/wacom-cintiq-pro/wacom-dth172-notes.md) (2023)
 * [Wacom Cintiq Pro 22 (DTH-227) notes](../../catalog/drawtabs/wacom/wacom-cintiq-pro/wacom-dth227-notes.md) (2023)
@@ -68,14 +68,15 @@ If you do want touch and the budget supports it, the answer is Wacom. All four o
 
 ## Disabling touch support
 
-All tablets that have touch allow a user to disable touch support.
+Tablets that support touch generally give you a way to disable it:
 
 * Some tablets have a physical switch to enable and disable touch.
-* Drivers also tend to allow you to disable touch.
+* Drivers (such as Wacom's) also usually let you toggle touch off.
+* On Windows, if a display lacks a hardware switch or driver toggle, you can also disable the **HID-compliant touch screen** device in Device Manager.
 
 ## Palm rejection
 
-On most touch-enabled drawing tablets, palm rejection relies heavily on pen hover - touch input is suppressed while the pen tip is within hover range, and turns back on as soon as you lift the pen away from the screen. If your hand touches the surface before the pen enters hover range, it can still trigger unintended touch input.
+On many touch-enabled drawing tablets (including several Wacom models), palm rejection relies on pen proximity - touch input is suppressed while the pen tip is within hover range. Because this varies by model and driver, lifting the pen or touching the screen before the pen enters hover range can still trigger unintended touch input.
 
 **Pen tablets** - my experience with palm rejection on pen tablets has been poor. Because I place the pen tablet between me and the keyboard, my wrists and forearms tend to rest on the tablet. If touch is enabled, even though I'm only touching with my wrists and forearms, that is enough to trigger the tablet.
 
@@ -83,17 +84,17 @@ On most touch-enabled drawing tablets, palm rejection relies heavily on pen hove
 
 ### Drawing gloves to help with palm rejection
 
-Because a drawing tablet with touch may not reject the palm as well as an iPad, consider using a drawing glove. They can help substantially with palm rejection. I've noticed though that some gloves seem to be better than others. More here: [Drawing gloves](../../catalog/accessories/drawing-gloves.md).
+Because a drawing tablet with touch may not reject the palm as well as an iPad, consider using a drawing glove. They can help substantially with palm rejection, though thin low-friction gloves can still occasionally register as a finger - thicker palm-rejection gloves work better. More here: [Drawing gloves](../../catalog/accessories/drawing-gloves.md).
 
 ## My own use of touch
 
-The very first thing I do with my tablets that support touch is disable the touch feature.
+I disable touch right away on pen tablets. On pen displays, I leave touch off while drawing and only occasionally turn it on when using the display as a secondary monitor.
 
 ## Notes on Wacom models
 
-Wacom's newer touch pen displays - including the Cintiq Pro 16 (2021), Cintiq Pro 27 (2022), Cintiq Pro 17 and 22 (2023), [Wacom Movink 13 (DTH-135)](../../catalog/drawtabs/wacom/wacom-movink/wacom-dth135-notes.md) (2024), and Cintiq 24 touch (2025) - have much better touch than older Wacom models, though it is still not quite as seamless as an iPad.
+Wacom's newer touch pen displays - including the Cintiq Pro 16 (2021), Cintiq Pro 27 (2022), Cintiq Pro 17 and 22 (2023), Wacom One 13 touch (DTH-134, 2023), [Wacom Movink 13 (DTH-135)](../../catalog/drawtabs/wacom/wacom-movink/wacom-dth135-notes.md) (2024), and Cintiq 24 touch (2025) - have much better touch than older Wacom models, though it is still not quite as seamless as an iPad.
 
-Likewise, I have heard that touch support improved with the Wacom Intuos Pro PTH-x60 over the older Wacom Intuos Pro PTH-x51 series.
+Likewise, users generally report that touch support improved on the Wacom Intuos Pro PTH-x60 compared to the older Wacom Intuos Pro PTH-x51 series.
 
 ## Resources
 

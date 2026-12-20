@@ -2,7 +2,7 @@
 
 ## Overview
 
-A LARGE pen tablet typically has an active area diagonal of around 13 to 16 inches (33 to 41 cm). For example, the 2025 Wacom Intuos Pro Large (PTK-870) is about 15.9 inches.
+A LARGE pen tablet typically has an active area diagonal of around 13 to 16 inches (33 to 41 cm). For example, the 2025 Wacom Intuos Pro Large (PTK-870) has an active area of 349 x 195 mm, or about 15.7 inches diagonally.
 
 ## Large size versus other tablets
 
@@ -23,7 +23,7 @@ In this video I go through a lot of detail about what it's like to actually use 
 Generally I advise against getting a LARGE pen tablet unless one of these is true:
 
 * You already have experience using one.
-* You are confident that your art style will benefit from the size and you are ready to deal with the ergonomic and desk-space tradeoffs that come from using one (including needing a deep desk and giving up easy portability).
+* You are confident that your art style will benefit from the size and you are ready to deal with the ergonomic and desk-space tradeoffs that come from using one (including needing a deep desk and giving up easy portability). Before buying, try tracing both the outer case and active area on paper and testing how easily you can reach the far corners and your keyboard.
 
 ## Large pen tablets in the market
 
@@ -35,13 +35,13 @@ LARGE pen tablets are my favorite size to use, and I have described the experien
 
 ## Potential benefits
 
-* **Smoother Lines and More Control:** For illustration, especially with styles involving a lot of long lines, the large tablet helps me have smoother lines and more control.
-* **Encourages Larger Gestures:** The larger active area naturally encourages drawing gestures to get a bit larger, which in turn leads to smoother lines and more control.
+* **Smoother lines and more control:** At full-area mapping, a larger active area requires more physical hand travel per screen pixel - so tiny hand tremors become a smaller fraction of each stroke, which helps produce smoother, more controlled lines (especially for long illustration strokes).
+* **Encourages larger gestures:** The larger active area naturally encourages drawing from the arm and shoulder rather than just the wrist (though results depend on your posture, zoom level, and mapping).
 
 ## When large sized pen tablets may be unhelpful
 
 * Using the tablet as a mouse replacement
-* Photo editing - no benefit from the size
+* Little benefit for most everyday photo editing (though fine masking and retouching can still benefit from extra precision)
 * Shallow desks or mobile setups where portability matters
 
 ## Adjustments and tactics for optimal use
@@ -52,7 +52,7 @@ Despite the benefits, maximizing a large tablet's value requires conscious effor
 
 Some tactics I applied:
 
-* **Conscious Arm/Shoulder Movement:** I tried to stay very conscious about using more of my arm and shoulder to draw with instead of just my wrist.
+* **Conscious arm/shoulder movement:** I tried to stay very conscious about using more of my arm and shoulder to draw with instead of just my wrist.
 * **Application configuration:** Rearranging palettes in drawing software (e.g., Clip Studio Paint) to create more canvas space for drawing can psychologically influence me to draw in a larger way.
 * **Larger display:** Switching from a 27-inch 4K display to a 32-inch 4K display had a psychological impact on me. When I saw my drawing shown large on the screen, it helped remind me to use large gestures. See [Matching pen tablet size to monitor size](pen-tablet-monitor-size.md).
 
@@ -88,4 +88,4 @@ In my initial phase of using the tablet, I felt that my hand was moving a larger
 
 ## What if the active area feels too big?
 
-If the active area is too big for you, keep in mind that you can always scale down the active area to any size you want. For example, you can shrink the active area to match a medium-sized tablet. See [Shrinking active area](../customizing/shrinking-active-area.md).
+If the active area is too big for you, most tablet drivers let you scale down the mapped active area (for example, to match a medium-sized tablet) - though keep in mind that shrinking the active area in software does not shrink the physical tablet's desk footprint. See [Shrinking active area](../customizing/shrinking-active-area.md).

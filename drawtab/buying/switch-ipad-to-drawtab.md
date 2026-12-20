@@ -69,24 +69,24 @@ A lot of people come to this question of switching to a drawing tablet with a ve
 
 Some of them will be minor, and either won't matter to you or you'll quickly adjust. And some of them you'll need to pay closer attention to.
 
-My view is that the drawing tablet experience is better overall, primarily because of how a drawing tablet pen handles pressure.
+My view is that the drawing tablet experience is better overall, primarily because good drawing tablet pens offer a wider, more controllable pressure range (higher maximum pressure and comfortable physical feel).
 
 Below are highlights to keep in mind if you're going to move from an iPad to a drawing tablet. This is a distilled version of the key points I cover in [Apple iPad vs drawing tablets](../catalog/drawtabs/apple/ipad-vs-drawtab.md).
 
 ### The pen: Apple Pencil vs drawing tablet pen
 
-The Apple Pencil uses Apple's own active stylus technology, while most dedicated drawing tablets use EMR, which stands for Electromagnetic Resonance.
+The Apple Pencil uses Apple's own active stylus technology (note that the **Apple Pencil USB-C** does *not* support pressure sensitivity, unlike the 1st-gen, 2nd-gen, and Apple Pencil Pro), while most dedicated drawing tablets use EMR, which stands for Electromagnetic Resonance.
 
 Key things to note about EMR pens:
 
 * They don't have a battery. They get power just by being near the tablet, usually within about 10 mm.
 * Some come with an eraser end, but most do not. This is a premium feature.
 * Almost all drawing tablet pens have side buttons - typically 2 buttons, a few have 3 buttons, and some older or entry-level pens have 1 button (or occasionally none).
-* All dedicated pen tablets and pen displays come with 1 pen. A few "Pro" models come with 2 pens.
+* Dedicated pen tablets and pen displays almost always come with 1 pen (watch out for a few configurable Wacom One bundles where the pen can be omitted); some tablets (such as Xencelabs models and select Huion/XP-Pen displays) come with 2 pens.
 * [IAF (Initial activation force)](../core/pressure/iaf.md) - lower IAF is better.
-  * The Apple Pencil appears to have a very low IAF. People estimate it at under 1 gf. Some Wacom professional and consumer pens are also under 1 gf. Non-professional pens are usually around 3 gf, which works for most people. This means you will have to press a little harder with these pens to draw a stroke.
-* Maximum pressure - Generally, we want a pen to support a relatively high maximum pressure. 350 gf is good, and 500 gf is great. In my measurements, the Apple Pencil models consistently support a maximum pressure of about 500 gf. For a drawing tablet pen, it varies by the exact pen model. Some models are very consistent unit to unit, while others vary quite a bit.
-* The best drawing tablet pens are the Wacom Pro Pen 2 and the Wacom Pro Pen 3. So if you are looking for the best drawing tablets, get tablets that are compatible with those pens. The Huion PW600 is also very close to a Wacom Pro Pen 2 or 3.
+  * Pressure-sensitive Apple Pencil models feel very light to activate (often estimated around 1 gf). For drawing tablet pens, my DrawTabData measurements put Wacom Pro Pen 2 and Pro Pen 3 medians around 3.6 to 3.7 gf, Xencelabs v2 and XP-Pen X3 Pro Slim/Roller pens around 2.5 to 2.9 gf, Huion PW600 series around 4 to 5.4 gf, and Wacom consumer pens higher (around 7 to 12 gf). (Different testing rigs produce different absolute numbers - see [IAF](../core/pressure/iaf.md).)
+* Maximum pressure - Generally, we want a pen to support a comfortably high maximum pressure (around 350 gf is good, and 500 to 750 gf is excellent). Pressure-sensitive Apple Pencil models are often estimated around 500 gf; for drawing tablet pens, it varies by model (for example, Wacom Pro Pen 2 averages around 750 gf and Pro Pen 3 around 626 gf in DrawTabData).
+* The best drawing tablet pens in my testing are the Wacom Pro Pen 2 and the Wacom Pro Pen 3 (especially for overall pressure range and consistency). Xencelabs v2 pens, XP-Pen X3 Pro pens, and the Huion PW600 series are also strong modern options.
 * Generally users of drawing tablets like the shape, size, and weight of a drawing tablet pen over the Apple Pencil.
 * Drawing tablet pens can be "slim" like the Apple Pencil, but mostly they are noticeably thicker. Many find them easier to hold.
 
@@ -102,7 +102,7 @@ Some people are incredibly sensitive to the amount of pointer lag, so you should
 
 ### Display look and feel (brightness, sharpness, refresh rate)
 
-iPad screens (especially iPad Pro) are unusually bright, very sharp (high PPI), glossy, and run at 120 Hz. Most pen displays are dimmer, use a matte anti-glare surface, have lower pixel density, and run at 60 Hz (with only a handful of newer 120 Hz models). The difference can be jarring on day one, even though a matte screen is generally nicer to draw on.
+iPad Pro screens are unusually bright, very sharp (high PPI), glossy by default (with an optional matte nano-texture glass on some configurations), and feature adaptive ProMotion up to 120 Hz (standard iPad, iPad Air, and iPad mini screens are 60 Hz). Most pen displays are dimmer, use a matte anti-glare surface, have lower pixel density, and run at 60 Hz (with only a growing minority of 90 to 165 Hz models). The difference can be jarring on day one, even though a matte screen is generally nicer to draw on.
 
 ### Parallax (pen displays and standalone)
 
@@ -128,19 +128,19 @@ Procreate deserves special attention.
 
 The most common specific thing that iPad users tend to want is to use Procreate on their desktop computer.
 
-**Procreate on macOS**
+#### Procreate on macOS
 
-* As of 2026, Procreate is only available on iPads. While there has been ongoing speculation and interest around a future macOS version, there is no official release date for macOS, and no expectation or timeline for Procreate on Windows.
+* Procreate is only available on iPadOS (and Procreate Pocket on iOS). There is no official macOS or Windows version.
 
-**Procreate Alternatives for macOS**
+#### Procreate alternatives for macOS
 
 * I've never tried it, but some people like Artstudio Pro.
 
-**Procreate Alternatives for Windows**
+#### Procreate alternatives for Windows
 
 If you're going to use Windows, there is an application called [StylusX](../catalog/apps/stylusx.md), which is a Procreate-inspired app for Windows - you should definitely investigate this if Procreate is important for you.
 
-**Procreate Alternatives for Android**
+#### Procreate alternatives for Android
 
 * [HiPaint](../catalog/apps/hipaint.md) - very, very similar to Procreate
 * [Infinite Painter](../catalog/apps/infinite-painter.md) - somewhat similar
@@ -160,10 +160,10 @@ Touch support is not as widespread in drawing tablets:
 
 ### Included pens
 
-iPads do not come with a pen (the Apple Pencil is sold separately). Dedicated drawing tablets, on the other hand, include a pen in the box:
+iPads do not come with a pen (the Apple Pencil is sold separately). Dedicated drawing tablets, on the other hand, almost always include a pen in the box:
 
-* pen tablets - always come with a pen
-* pen displays - always come with a pen
+* pen tablets - almost always come with a pen (double-check configurable Wacom One bundles)
+* pen displays - almost always come with a pen (double-check configurable Wacom One bundles)
 * standalone - varies by device (Samsung Galaxy Tab S and Wacom MovinkPad include a pen, whereas iPads and Microsoft Surface devices generally sell the pen separately)
 
 ### Connecting the drawing tablet to a computer
@@ -189,8 +189,8 @@ Key things to keep in mind:
 
 There are 3 kinds of standalone drawing tablets:
 
-* pen-enabled mobile devices - these are typically Android devices like a Samsung Galaxy Tab S or a Wacom MovinkPad / MovinkPad Pro. While the MovinkPad line offers a better pen/drawing experience than an iPad, moving from an iPad to another mobile tablet is still a similar form factor and may not solve desktop-software or screen-size limits.
-* pen-enabled 2-in-1 laptops - these are Windows laptops such as the Microsoft Surface Pro or the Samsung Galaxy Book 4 Pro 360. They can be great devices, but the drawing experience is not great and is better suited for note-taking or light diagramming. They make good choices when you need a Windows laptop that you occasionally draw with.
+* pen-enabled mobile devices - these are typically Android devices like a Samsung Galaxy Tab S or a Wacom MovinkPad / MovinkPad Pro. While the MovinkPad line offers a better pen/pressure-range experience than an iPad, moving from an iPad to another mobile tablet is still a similar form factor and may not solve desktop-software or screen-size limits.
+* pen-enabled 2-in-1 laptops - these are Windows laptops such as the Microsoft Surface Pro or the Samsung Galaxy Book5 Pro 360. They can be great devices, though in my experience the drawing experience on most 2-in-1 laptops is better suited for note-taking or light diagramming than serious illustration. They make good choices when you need a Windows laptop that you occasionally draw with.
 * pen computers - I don't recommend these at all. See: [The case against pen computers](pen-computers-bad.md).
 
 ## You can continue to use your iPad
@@ -199,7 +199,7 @@ There's no reason to stop using your iPad. It's still a great device. You might 
 
 In these situations, here are some considerations:
 
-* Several popular drawing apps work on both iPadOS and Windows/macOS - for example, Clip Studio Paint, Adobe Photoshop/Fresco, Affinity, and Rebelle/ibisPaint workflows - though licensing and features can differ by platform.
+* Several popular drawing apps work across both iPadOS and desktop - for example, **Clip Studio Paint**, **Photoshop**, **ibisPaint**, and **Adobe Fresco** (note that Fresco runs on iPadOS and Windows, with no native macOS version) - though licensing and features can differ by platform. Before switching, test opening a copy of a real layered project on both devices to check masks, blend modes, and fonts.
 * If you want to work on the same files on different devices, see [Transferring files between devices](../guides/general/transferring-files.md).
 
 ## Need help buying?

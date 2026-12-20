@@ -2,7 +2,7 @@
 
 ## Overview
 
-Pen pressure information is always sent from the tablet to the tablet driver, then to the operating system, and then to pen-aware applications. This pressure information is used to draw strokes by varying the width or opacity, and it is also used to tell the operating system that a "click" or "drag" is happening.
+A pressure-aware brush can use the pressure values sent from your tablet and driver to vary stroke width or opacity, while contact/tip-switch input (usually tied to a pressure threshold) tells the operating system that a "click" or "drag" is happening.
 
 There are several options you can pursue depending on which tablet you have and what you want to accomplish.
 
@@ -10,12 +10,19 @@ There are several options you can pursue depending on which tablet you have and 
 
 People usually mean one of two different things when they ask how to "turn off pressure":
 
-* **Disable tip clicking/drawing completely:** Some people want to draw or click ONLY when they press a button on the pen (for example, when using the pen as a mouse replacement or if hovering is tiring). For this, you need to disable the pen tip itself in the driver. See also [Controlling pen tip behavior](../../guides/customizing/controlling-pen-tip-behavior.md).
-* **Disable pressure variation (keep drawing/clicking):** Other people still want the pen tip to click and draw normally, just with a constant stroke width and opacity instead of varying with pressure.
+* **Disable pressure variation (keep drawing/clicking):** You still want the pen tip to click and draw normally, just with a constant stroke width and opacity instead of varying with pressure.
+* **Disable tip clicking/drawing completely:** You want to draw or click ONLY when you press a button on the pen (for example, when using the pen as a mouse replacement or if hovering is tiring). For this, you need to disable the pen tip itself in the driver - make sure another pen button is mapped to left-click first! See also [Controlling pen tip behavior](../../guides/customizing/controlling-pen-tip-behavior.md).
 
-## Option 1 - Turn off pressure or tip input in the tablet driver
+## Option 1 - Disable pressure in your drawing app (easiest for uniform strokes)
 
-**Some** tablet drivers let you disable pressure variation or disable the pen tip entirely.
+If you still want to draw with the pen tip but want uniform strokes without pressure variation, changing it in your app is the least invasive option:
+
+* **Brush settings:** Most drawing apps let you turn off pressure sensitivity for width or opacity on individual brushes (for example, in **Photoshop**, open **Brush Settings** and set **Shape Dynamics > Size Jitter > Control** and **Transfer > Opacity/Flow Jitter > Control** to **Off**, and make sure the toolbar's pressure override buttons are turned off; Clip Studio Paint and Krita have similar per-brush settings).
+* **Global app toggles:** In **Krita**, you can toggle the **Use Pen Pressure** button in the top toolbar (add it via **Settings > Configure Toolbars** if it isn't visible).
+
+## Option 2 - Turn off pressure or tip input in the tablet driver
+
+**Some** tablet drivers let you disable pressure variation or disable the pen tip entirely (exact menu labels can vary by driver version and OS).
 
 ### XP-Pen (disables pressure variation)
 
@@ -30,9 +37,9 @@ XP-Pen drivers let you turn off pressure variation while still allowing the pen 
 ### Huion (disables tip click and drawing)
 
 * Launch the **HuionTablet** app.
-* Navigate to **Digital Pen > Pressure Sensitivity Adjustment**.
+* Navigate to **Digital Pen > Pressure Sensitivity Adjustment** (or **Pen Nib Activity**).
 * Change the tip setting from **Valid** to **Invalid**.
-* This prevents the pen tip from clicking, drawing, and registering pressure.
+* This keeps cursor hover movement working while preventing the pen tip from clicking, drawing, and registering pressure.
 
 ### Wacom (disables tip click and drawing)
 
@@ -42,18 +49,12 @@ XP-Pen drivers let you turn off pressure variation while still allowing the pen 
 
 ### OpenTabletDriver
 
-If you use OpenTabletDriver (popular for osu! and basic pointer use), you can unbind the tip action in the pen bindings tab so touching the tip does not click or draw.
-
-## Option 2 - Disable pressure in your drawing app
-
-If you still want to draw with the pen tip but want uniform strokes without pressure variation:
-
-* **Brush settings:** Most drawing apps (such as Clip Studio Paint, Krita, and Photoshop) let you turn off pressure sensitivity for width or opacity on individual brushes.
-* **Global app toggles:** Some apps also have a quick toolbar toggle for pressure (for example, Krita's **Use Pen Pressure** button in the top toolbar, or Photoshop's pressure-for-size and pressure-for-opacity toggles in the brush options bar).
+* By default on Windows, OpenTabletDriver's **Absolute Mode** already does not send pen pressure to drawing apps (pressure only activates if you enable a Windows Ink / VMulti plugin or **Artist Mode** on Linux).
+* To stop the pen tip from clicking altogether, unbind the tip action in the pen bindings tab.
 
 ## Option 3 - Use a flat pressure curve
 
-In some tablet drivers and drawing apps, you can completely flatten the pressure curve so that any touch outputs a constant pressure value. See [Pressure curves](pressure-curves/README.md).
+In some tablet drivers and drawing apps, you can flatten the pressure curve so that any pen contact outputs a constant **nonzero** pressure value (while keeping pen-up at 0 so the pen still lifts properly). See [Pressure curves](pressure-curves/README.md).
 
 <figure><img src="../../.gitbook/assets/disable-pen-pressure-1.png" alt="Example of a flat pressure curve outputting constant pressure"><figcaption></figcaption></figure>
 
