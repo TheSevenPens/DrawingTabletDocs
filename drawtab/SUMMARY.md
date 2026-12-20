@@ -80,6 +80,7 @@
   * [Active area](core/active-area/README.md)
     * [Active area size](core/active-area/active-area-size.md "Size")
     * [Active area aspect ratio](core/active-area/active-area-aspect-ratio.md "Aspect ratio")
+      * [Analysis of monitor aspect ratios and resolutions](core/active-area/monitor-aspect-ratios-and-resolutions.md "Monitor aspect ratios")
     * [Active area mapping](core/active-area/active-area-mapping.md "Mapping")
     * [Display toggle](core/active-area/display-toggle.md)
     * [Absolute versus relative positioning](core/active-area/absolute-versus-relative-positioning.md)
