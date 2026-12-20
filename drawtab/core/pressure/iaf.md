@@ -11,6 +11,7 @@ In general, people want lower IAF.
 ## Details
 
 * IAF is measured in gram-force units (`gf`). You will often see it described as grams.
+* IAF values assume the driver's **default (linear) pressure curve** with no dead zone.
 * IAF can vary between units of the same pen model. Even the same physical pen can give a different result on another tablet. See [Why the same pen can feel different on another tablet](pressure-varies-by-tablet.md).
 * Pen tilt and nib type can also slightly change how much force it takes to activate the pen. See [Tilt affects pressure](tilt-affects-pressure.md).
 * Related: [Pen pressure](./), [Maximum physical pressure](maximum-physical-pressure.md), [Drawing at low pressure](drawing-low-pressure.md).
@@ -19,19 +20,19 @@ In general, people want lower IAF.
 
 {% embed url="https://www.youtube.com/watch?v=ADirKEMoczU" %}
 
-## Initial activation force (IAF) Ranking
+## Initial activation force (IAF) ranking
 
-A lower IAF is good because it makes fine details easier to draw. To give you a better sense of these values, I have ranked IAF below based on feedback I have received and pens I have measured. You can see that the IAF for a specific model of pen will vary per unit.
+A lower IAF is good because it makes fine details easier to draw. To give you a better sense of these values, I have ranked IAF below based on pens I have measured (see the live measurements in [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/)). You can see that the IAF for a specific model of pen will vary per unit.
 
 <figure><img src="../../.gitbook/assets/image (55).png" alt="Ranking chart of initial activation force (IAF) in gram-force across drawing tablet pens"><figcaption></figcaption></figure>
 
-Note that some people have much stronger opinions about IAF. For example, some people think any IAF greater than 2gf is bad.
+Note that some people have much stronger opinions about IAF and want the lowest activation force possible.
 
 ## The importance of low IAF
 
-Some people really need a low IAF of <1gf.
+Some people really want an IAF as low as possible (for example, 1 to 2 gf).
 
-Others, myself included, work fine with a 3gf IAF. I definitely notice the difference, but it does not affect the kind of art I create.
+Others, myself included, work fine with a 3 to 4 gf IAF. I definitely notice the difference, but it does not affect the kind of art I create.
 
 ## Variability in IAF
 
@@ -39,9 +40,9 @@ Different models of pens can have different IAF values.
 
 However, different units of the same pen model can vary in IAF.
 
-Suppose a pen model is advertised as having a 3gf IAF. If you measured many units of this model, you would find that some are slightly below 3gf and some are above it. This unit-to-unit variability is normal for pens.
+Suppose a pen model is advertised as having a 3 gf IAF. If you measure many units of that model, you will find noticeable unit-to-unit spread (plus tablet-to-tablet differences).
 
-How much variability can you expect? It depends on the specific pen model. In my tests, some pen models show very little variation, such as +/- 0.5gf. Other pen models show greater variation, such as +/- 2gf.
+How much variability can you expect? It depends on the specific pen model. In my tests, some pen models show tight unit-to-unit spread (such as +/- 0.5 gf), while others vary by several gf or more (and occasional consumer pen units can be far higher).
 
 Lower unit-to-unit IAF variation is very desirable. Low variation means that, if you replace your pen with another unit of the same model, it is likely to behave similarly.
 
@@ -52,7 +53,7 @@ Lower unit-to-unit IAF variation is very desirable. Low variation means that, if
 
 ## Effectively increasing IAF with pressure curves
 
-A pressure curve cannot make the setup report pressure below its native activation threshold, but it can raise the force required to start a stroke. See [Increasing IAF](../../guides/customizing/raising-iaf.md).
+A pressure curve cannot make the setup report pressure below its native activation threshold, but it can raise the force required to start a stroke by adding a **dead zone** (the first part of a press that the driver ignores). See [Increasing IAF](../../guides/customizing/raising-iaf.md).
 
 Sometimes tablets are preconfigured to raise the IAF artificially. If that is the case, you can remove the artificial increase to get back to the native IAF. More here: [Pressure curve dead zones](pressure-curves/pressure-curve-deadzone.md).
 
@@ -62,35 +63,34 @@ Given how much focus there is on low IAF, it is natural to think that lower is a
 
 ### False pressure detection
 
-As the pressure sensing mechanism in a pen becomes more sensitive to enable very low IAF, it can have unintended effects. For example, pens with super-low IAF may report pressure even when they are clearly not touching the tablet. Sometimes this appears as spurious pressure readings. In other cases, the pen can effectively draw while hovering.
+As the pressure sensing mechanism in a pen becomes more sensitive to enable very low IAF, it can be more prone to unintended activation - such as spurious light pressure readings or drawing while hovering (note that persistent drawing while hovering can also indicate a sticking nib or faulty pen).
 
 ### Wispy tails on strokes
 
-Another effect of very low initial activation force is that it can affect the shape of strokes at the very beginning or end. For example, it can leave little wispy tails at the beginning or end of a stroke. In some cases, you may want to create a small dead zone in your driver to avoid those wispy tails.
+Another effect of very low initial activation force is that it can affect the shape of strokes at the very beginning or end. For example, it can leave little wispy tails at the beginning or end of a stroke. Before adding a dead zone, compare a raw driver pressure test against an unsmoothed brush stroke to make sure it isn't just brush smoothing extending the rendered stroke.
 
-I have also noticed that, in some pens, an extremely low IAF can cause the pen to register pressure for a moment longer after you lift it off the tablet. This can happen because of friction on the moving nib, mechanical spring or sensor hysteresis, or stroke smoothing in the drawing app - as you lift off the tablet, the sensitive pressure mechanism may still briefly register light pressure, creating the same wispy-tail effect.
+I have also noticed that, in some pens, an extremely low IAF can cause the pen to register pressure for a moment longer after you lift it off the tablet. This can happen because of friction on the moving nib or mechanical spring/sensor hysteresis - as you lift off the tablet, the sensitive pressure mechanism may still briefly register light pressure, creating the same wispy-tail effect.
 
-## Is Wacom's <1gf IAF real?
+## Is Wacom's <1 gf IAF real?
 
-It is commonly accepted that some of Wacom's pens (including the Grip Pen, Pro Pen 2, and Pro Pen 3) have the lowest IAF in the industry: <1gf.
+No single Wacom IAF number holds across every measurement setup - different measuring techniques produce different numbers:
 
-But how sure are we that this is real? There are two pieces of evidence.
-
-1. Wacom has explicitly mentioned this before, dating back to the 2009 Intuos4 Grip Pen. Below is the original Japanese version and an English AI-translated version.
+1. **Wacom's specification:** Dating back to the 2009 Intuos4 Grip Pen, Wacom published a "1gON" specification (indicating 1 gf of activation load). Below is the original Japanese version and an English AI-translated version.
 
 <div align="left"><figure><img src="../../.gitbook/assets/Wacom_intuos_4_IAF_JP.png" alt="Wacom Japan Intuos4 marketing material mentioning 1gON activation force" width="375"><figcaption></figcaption></figure></div>
 
 <div align="left"><figure><img src="../../.gitbook/assets/Wacom_intuos_4_IAF_EN2.png" alt="English translation of Wacom Intuos4 marketing material mentioning 1gON activation force" width="375"><figcaption></figcaption></figure></div>
 
-The phrase "1gON" indicates that 1 gf of physical force will trigger the pen to draw or click.
-
 <figure><img src="../../.gitbook/assets/Wacom_intuos_4_IAF_EN - focus.jpg" alt="Close-up of Wacom 1gON activation force specification"><figcaption></figcaption></figure>
 
-2. Independent community measurements (including tests by tablet researcher Kuuube) have measured many Wacom professional pens, including Pro Pen 2 and Pro Pen 3 units, and confirmed an IAF around or below 1gf.
+2. **Kuuube's measurements:** Tablet researcher Kuuube measured Wacom professional pens at under 1 gf using a different test setup and method.
+3. **My measurements (DrawTabData):** Across 100+ readings with my own consistent measurement technique, I have never measured any pen below 1 gf - my lowest Wacom readings are around 1.5 gf, and my medians for Wacom Pro Pen 2 and Pro Pen 3 are around 3.6 to 3.7 gf. I am still working out what accounts for the difference between my method and Kuuube's.
+
+Across these docs, I use my own DrawTabData numbers by default. Even if absolute values vary between measuring rigs, comparing pens measured with the **same** method still reliably shows how pens rank against each other.
 
 ## How IAF is measured
 
-This video from XP-Pen demonstrates the measurement process: [XPPen - The IAF testing of the X3 Smart Chip Pen](https://www.youtube.com/watch?v=QLmkI2vgfBg) 2021-09-10
+This video from XP-Pen demonstrates one measurement process: [XPPen - The IAF testing of the X3 Smart Chip Pen](https://www.youtube.com/watch?v=QLmkI2vgfBg) 2021-09-10
 
 ## Resources
 

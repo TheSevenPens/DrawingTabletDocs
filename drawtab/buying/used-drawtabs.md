@@ -14,7 +14,11 @@ I have bought and worked with MANY used drawing tablets - 26 used tablets as of 
 
 ## Battery health on wireless and standalone tablets
 
-If you buy an older wireless pen tablet or standalone tablet, be aware that lithium-ion batteries degrade over time and can eventually swell. On some older Wacom Intuos Pro models (`PTH-x51` / `PTH-x60`), the internal battery is removable or replaceable (and the tablet still works wired if removed), while on other models a swollen battery is harder to service.
+If you buy an older wireless pen tablet or standalone tablet, be aware that lithium-ion batteries degrade over time and can eventually swell.
+
+* On the 2013 Wacom Intuos Pro (`PTH-x51`), there is **no built-in battery** - wireless requires the optional Wacom Wireless Accessory Kit (a receiver module plus a removable battery), so check whether a used listing includes it.
+* On the 2017 Wacom Intuos Pro (`PTH-x60`), Bluetooth and the battery are built in and **not** user-replaceable per Wacom's guidance.
+* **Safety note:** If a used tablet's casing is bulging from a swollen battery, stop using and charging it immediately and follow manufacturer or local lithium-ion battery disposal guidance - do not try to open or test a swollen device.
 
 ## Tablet age
 
@@ -58,8 +62,14 @@ It may be worth asking the seller how clean the tablet is. See [Maintaining your
 
 ## Notes on Wacom drivers
 
-* Starting with Wacom Driver 6.4.0 (released in October 2022), Wacom dropped support for Intuos5 and older Intuos tablets - at that release, the Intuos4 XL remained supported, though newer Wacom driver releases have continued dropping older generations. ([Wacom 6.4.0 release notes](https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html))
-* Always check the current driver support status for the exact model before buying: [Wacom final driver notices](../catalog/drawtabs/wacom/wacom-final-driver-notices.md) and [Using older Wacom drivers](../guides/drivers/older-wacom-drivers.md).
+Wacom gradually drops older generations from current driver releases. Key cutoffs for popular used models include:
+
+* **Driver 6.3.42-2:** Dropped Intuos4 S/M/L (`PTK-440` / `640` / `840`, `PTK-540WL`).
+* **Driver 6.4.0-8 (2022-09-28):** Dropped Intuos5 (`PTK`/`PTH-x50`) and 2013 Intuos (`CTL`/`CTH-480` / `680`). ([Wacom 6.4.0 release notes](https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html))
+* **Driver 6.4.4-2:** Dropped Intuos4 XL (`PTK-1240`; last supported in 6.4.3).
+* **Driver 6.4.11-1:** Dropped Intuos Pro 2013 (`PTH-451` / `651` / `851`) and Cintiq 13HD (`DTK-1300`; last supported in 6.4.10-3).
+
+Always check the current driver support status for the exact model before buying: [Wacom final driver notices](../catalog/drawtabs/wacom/wacom-final-driver-notices.md), [Using older Wacom drivers](../guides/drivers/older-wacom-drivers.md), and the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/).
 
 ## Alternative to Wacom drivers for older tablets
 
@@ -76,11 +86,12 @@ If you have the opportunity to examine the tablet before deciding to buy it, her
 You can find many tablets on eBay. I've had a good experience with the 25+ tablets I've bought there.
 
 * All but one worked out of the box.
-* Check the listing's condition carefully: avoid listings marked **"For parts or not working"** unless you specifically want a project, and make sure you understand the platform's buyer protection and return policy (eBay's Money Back Guarantee covers items that arrive damaged or not as described, even when a seller says "no returns").
+* Check the listing's condition carefully: avoid listings marked **"For parts or not working"** unless you specifically want a project, and check the platform's buyer protection rules and reporting deadlines (eBay's Money Back Guarantee can cover eligible items that arrive damaged or not as described, even if a seller lists "no returns").
 * When reading the item description, I made sure:
   * The surface didn't have any visible signs of wear
   * The tablet came with a pen
   * The tablet came with the cables it needed - this is very important if the tablet uses proprietary cables
+* Ask the seller for clear photos of the rear model-number label, the included pen, and the cable ends (and if possible, a quick light-to-heavy stroke test).
 * Listings on sites like eBay let the seller provide photos. Sometimes the initial photo is the official product photo pulled from the manufacturer's website.
   * Remember - the seller may have used the image for the wrong tablet.
   * Some people advise being very cautious when you see an official product photo in a listing, as it may not match the actual product being sold.
@@ -134,7 +145,7 @@ Some people hold their pens in their mouths and lightly chew on them. You can so
 
 Below is a used Intuos 1 pen (GP-300E) I bought on eBay with what I believe are bite marks near the eraser.
 
-<figure><img src="../.gitbook/assets/used-drawtabs-1.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/used-drawtabs-1.jpg" alt="A used Wacom Intuos 1 pen (GP-300E) with bite marks near the eraser"><figcaption></figcaption></figure>
 
 This is a reminder to thoroughly clean any used equipment you purchase.
 

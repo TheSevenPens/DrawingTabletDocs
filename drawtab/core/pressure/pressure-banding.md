@@ -6,7 +6,7 @@ Pressure banding features sudden dips or harsh transitions in pressure in very r
 
 ## Prevalence
 
-This is very rarely seen.
+Across the tablets I have tested, this is very rarely seen.
 
 I have only encountered it in two 2023 Wacom One pen tablets (not the Wacom One pen displays):
 
@@ -16,13 +16,13 @@ I do not recommend buying those two tablets for this reason.
 
 ## Cause
 
-* **The pen is NOT the problem:** Swapping in a different compatible pen produces the same banding in the same spots, which points to the tablet's digitizer grid rather than the pen.
-* I suspect it is a problem with the firmware in combination with the digitizer.
-* **Not the same as dead zones or EMI:** Pressure banding causes subtle, periodic dips in reported pressure across a regular grid, whereas a damaged digitizer causes completely dead horizontal or vertical bands where strokes drop out entirely (see [TSG: Skipping bands](../../troubleshoot/tsg-skipping-bands.md)), and electromagnetic interference (EMI) tends to cause erratic cursor wobble or jitter rather than uniform pressure bands.
+* **Not an individual pen defect:** The banding pattern stayed in the exact same physical spots on the tablet when I swapped in a different compatible pen.
+* I suspect it is a problem with the tablet's firmware in combination with the digitizer.
+* **Not the same as skipping bands or EMI:** Pressure banding causes subtle, periodic dips in reported pressure across a regular grid, whereas a damaged digitizer causes dead/skipping bands where tracking drops out entirely (see [TSG: Skipping bands](../../troubleshoot/tsg-skipping-bands.md)), and electromagnetic interference (EMI) tends to cause irregular jitter or noise rather than a regular grid pattern.
 
 ## Examples
 
-All the examples below are from the Wacom One M (CTC-6110WL) pen tablet that was released in 2023. With the original firmware (`v1.5.0.0`) of the tablet, significant pressure banding occurred. Later firmware updates significantly reduced the effect, but did not eliminate it.
+All the examples below are from the Wacom One M (CTC-6110WL) pen tablet that was released in 2023. With the original firmware (`v1.5.0.0`) of the tablet, significant pressure banding occurred. A later firmware update (`v1.7.0.0`) significantly reduced the effect, but did not eliminate it.
 
 ### Pressure to stroke width
 
