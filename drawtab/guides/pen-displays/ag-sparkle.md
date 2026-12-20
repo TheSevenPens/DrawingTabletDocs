@@ -20,12 +20,12 @@ To prevent reflections and room lighting from interfering with your drawing expe
 
 The treatment comes in two forms:
 
-* anti-glare etched glass
-* anti-glare film
+* [anti-glare etched glass](etched-glass.md)
+* [anti-glare film](anti-glare-film.md)
 
 The physics of the anti-glare treatment produces an effect called **anti-glare sparkle** (AG sparkle).
 
-AG sparkle is hard to describe in words, but overall it looks grainy.
+AG sparkle is hard to describe in words, but overall it looks grainy or like fine "rainbow noise" that shimmers slightly as you move your head.
 
 ## What it looks like
 
@@ -34,7 +34,7 @@ Photographing it or filming it is very tricky.
 Depending on the camera settings...
 
 * the effect can disappear
-* the sparkle can look very different from what your eyes see.
+* the sparkle can look very different from what your eyes see
 * you might notice it more with some colors than others
 
 ### Example 1
@@ -53,7 +53,7 @@ It could also look like this - this is a very close-up view.
 
 ### Example 3
 
-I found this in a reddit post. The AG sparkle is everywhere but is most noticeable in the green area.
+I found this in a Reddit post. The AG sparkle is everywhere but is most noticeable in the green area.
 
 ![](../../.gitbook/assets/ag-sparkle-1.png)
 
@@ -85,33 +85,34 @@ You need to ask people who use the tablet if the tablet exhibits the effect and 
 
 AG sparkle varies depending on the pen display model.
 
-All pen displays that I know of will have some amount of it because they all have some kind of anti-glare treatment.
+Nearly all pen displays will have some amount of it because they have some kind of anti-glare treatment.
 
 ## Contributing factors
 
-Your perception of AG sparkle will be affected by several factors.
+Your perception of AG sparkle will be affected by several factors:
 
-* The nature of the anti-glare treatment. Some tablet models seem to use a very intense AG treatment, while others have a much milder treatment.
-* The distance between your eyes and the tablet. What might be strongly noticeable at a few inches away might be essentially invisible at a normal drawing distance.
-* The pixels-per-inch (PPI) of the display.
+* **The anti-glare treatment itself:** Some tablet models use a more aggressive AG texture, while others have a much milder treatment.
+* **Viewing distance:** What looks strongly noticeable a few inches away may be barely visible at a normal drawing distance.
+* **Pixel density (PPI):** Higher-PPI displays tend to make sparkle more noticeable (see below).
+* **On-screen content:** Sparkle stands out most on bright, uniform solid colors (especially white, light gray, and bright greens) and is much less noticeable on dark UIs or busy artwork.
+* **Distance between the AG surface and the pixels:** A smaller gap between the AG layer and the display panel (such as on a [laminated](lamination.md) display) generally reduces sparkle compared to a thicker air gap.
 
-## High Pitch (PPI) displays
+## High pixel density (PPI) displays
 
-High-pitch means lots of pixels per inch (PPI).
+Higher pixel density means more pixels per inch (PPI) — and a smaller physical distance between pixels (smaller pixel pitch).
 
 For example:
 
-* 4K on a 27" pen display has a pitch of 163.7 PPI
-* 4K on 16" pen display gives a pitch of 281.4 PPI
+* 4K on a 27" pen display is about 163 PPI
+* 4K on a 15.6" pen display is about 282 PPI (or about 275 PPI on a 16" display)
 
-AG Sparkle will appear more on high-pitch displays
+AG sparkle tends to appear more noticeable on high-PPI displays. When the individual red, green, and blue subpixels are very small (closer in scale to the microscopic bumps in the AG surface), each tiny bump refracts the RGB light unevenly, creating stronger rainbow sparkle.
 
-If the same exact AG treatment is used on those two displays you will notice it more on the 16" display.
+If the exact same AG treatment is used on both displays above, you will notice it more on the 15.6"–16" display than on the 27" display.
 
 ## Reddit threads
 
-* r/huion - [https://www.reddit.com/r/huion/comments/13ikmph/](https://www.reddit.com/r/huion/comments/13ikmph/) - This deleted Reddit post has a video that perfectly demonstrates the shimmering effect of the sparkle.
-* r/huion - [Is this normal? Possible display issue? noisy output?](https://www.reddit.com/r/huion/comments/z2gfsx/is_this_normal_possible_display_issue_noisy_output/) 11/23/2022
+* [**r/huion - Is this normal? Possible display issue? noisy output?**](https://www.reddit.com/r/huion/comments/z2gfsx/is_this_normal_possible_display_issue_noisy_output/) 2022-11-23
 
 ## References
 
@@ -119,3 +120,4 @@ If the same exact AG treatment is used on those two displays you will notice it 
 * [Radiant Vision Systems - Defining a Sparkle Measurement Standard for Quality Control of Anti-Glare Displays](https://www.youtube.com/watch?v=8iTGUNAxPOc) 2020-10-08
 * [Gollier et al. - Display Sparkle Measurement and Human Response](https://jamesferwerda.com/wp-content/uploads/2015/06/r23_gollier13_sid.pdf)
 * [Ferwerda et al. - Perception of sparkle in anti-glare display screens](https://jamesferwerda.com/wp-content/uploads/2015/06/j18_ferwerda14_jsid.pdf)
+
