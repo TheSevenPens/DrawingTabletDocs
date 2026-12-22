@@ -8,7 +8,9 @@ Most drawing tablets support these rotations:
 * Some only support two orientations
 * Some support only a single orientation
 
-<figure><img src="../../.gitbook/assets/rotating-drawtab-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (141).png" alt=""><figcaption></figcaption></figure>
+
+
 
 ## **Summary of steps**
 
