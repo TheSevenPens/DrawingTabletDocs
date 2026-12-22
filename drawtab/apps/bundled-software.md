@@ -24,8 +24,8 @@ This is newer, and it applies mostly to standalone tablets - the ones that are a
 
 On these, the bundled app is frequently a selling point. Here are some examples:
 
-* Wacom moving pad devices include a simple app called Wacom Canvas, which is optimized for basic quick sketching. And if basic quick sketching is what you want to do, it's really good at that.
-* The XP-Pen Magic Note Pad (MNP1095) is the clearest example: it is sold as a note-taking device, and the note-taking is done by **XP-Pen Notes app**. XP-Pen Notes is a white-labelled version of JNotes, and it has a paywall - some of the functionality requires a paid tier.
+* Wacom moving pad devices include a simple app called **Wacom Canvas**, which is optimized for basic quick sketching. And if basic quick sketching is what you want to do, it's really good at that.
+* The XP-Pen Magic Note Pad (MNP1095) is sold as a note-taking device and it comes with the **XP-Pen Notes app**. XP-Pen Notes is a white-labelled version of JNotes, and it has a paywall - some of the functionality requires a paid tier.
 
 Here are some things to consider when you're buying a standalone tablet in relation to the software that comes with it.
 
