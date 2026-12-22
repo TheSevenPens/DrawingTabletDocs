@@ -1,17 +1,17 @@
 # Pen buttons
 
-## Number of buttons
+## Overview
 
-* The vast majority of drawing tablet pens have two buttons.
-* Some consumer Wacom models have only a single button.
-* A few pens have three buttons, for example, a Wacom Pro Pen 3.
+The vast majority of drawing tablet pens have two buttons. Though Some consumer Wacom models have only a single button. And A few pens have three buttons, for example, a Wacom Pro Pen 3.
 
-## Default button actions
+You can map the buttons to perform an action when pressed or even to do nothing.&#x20;
 
-These are the default settings for Wacom pens with two buttons.
+Typically the buttons will be mapped like this:
 
-* **lower button** (the one closer to the nib) - set to perform a **mouse right-click**
-* **upper button** (the one farther from the nib) - set to perform a **mouse left double-click**
+* **lower button** -> set to perform a **mouse right-click**
+* **upper button** -> set to perform a **mouse left double-click**
+
+<figure><img src="../../.gitbook/assets/image (167).png" alt=""><figcaption></figcaption></figure>
 
 ## Customizing button actions
 
@@ -19,9 +19,6 @@ The actions taken by the buttons can be customized, usually to perform a mouse a
 
 ## Common button customizations
 
-Other things people configure their buttons to do:
-
-*
 * **MOUSE DOUBLE CLICK** - because some apps use a double-click
 * **UNDO -** keypress to perform undo (often **CTRL-Z)**
 * **REDO** - keypress to perform redo (often SHIFT-CTRL-Z or something similar)
