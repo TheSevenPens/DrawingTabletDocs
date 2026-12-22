@@ -8,11 +8,17 @@ The aspect ratio of your drawing tablet's [active area](./) can have a big impac
 
 Any rectangular area has an aspect ratio, which is the relationship between its width and height. Usually, we express it as a ratio such as `16:9` or `16:10`.
 
-<div align="left"><figure><img src="../../.gitbook/assets/active-area-aspect-ratio-1.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/image (157).png" alt=""><figcaption></figcaption></figure>
 
-Displays tend to have aspect ratios such as `16:9` and `16:10`. `16:9` is the most common.
+Monitors tend to have aspect ratios such as `16:9` and `16:10`. `16:9` is the most common.
 
-<div align="left"><figure><img src="../../.gitbook/assets/active-area-aspect-ratio-2.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/image (158).png" alt=""><figcaption></figcaption></figure>
+
+## Pen tablet aspect ratios
+
+Pen tablets are often NOT 16:9 and thus do not match most monitors. They are more likely 16:10 or close to it.
+
+<figure><img src="../../.gitbook/assets/image (160).png" alt=""><figcaption></figcaption></figure>
 
 ## Aspect ratio mismatches with pen tablets (IMPORTANT)
 
@@ -24,12 +30,13 @@ This creates a weird and unpleasant drawing feel. You can fix it by forcing the 
 
 The active area of a pen display and the display panel inside it are equivalent. So they always match.
 
-## Reference
+Unlike pen tablets, pen displays are much more consistent and almost always 16:9 (the vast majority) or 16:10.
 
-### A survey of aspect ratios of Wacom pen tablets
+<figure><img src="../../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
 
-As of 2023, NONE of Wacom's pen tablets have an exact 16:9 aspect ratio.
+## 16:9 is relatively new for Wacom pen tablets
 
-<figure><img src="../../.gitbook/assets/active-area-aspect-ratio-3.jpg" alt=""><figcaption></figcaption></figure>
+Wacom really started adopting 16:9 in 2025. Before then, most Wacom pen tablets were 16:10.
 
-##
+<figure><img src="../../.gitbook/assets/image (162).png" alt=""><figcaption></figcaption></figure>
+

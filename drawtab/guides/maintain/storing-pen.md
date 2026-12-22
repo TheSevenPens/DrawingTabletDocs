@@ -20,4 +20,4 @@ Below are three ways to store a pen vertically.
 * The one on the far left places the entire weight of the pen on the pressure sensor
 * The one in the middle places only the weight of the nib on the pressure sensor. This is the way I store my pens.
 
-<figure><img src="../../.gitbook/assets/storing-pen-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (163).png" alt=""><figcaption></figcaption></figure>
