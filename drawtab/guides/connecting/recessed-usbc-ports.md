@@ -2,13 +2,15 @@
 
 If the ports are recessed, usually only specific cables from the manufacturer will fit them.
 
-<figure><img src="../../.gitbook/assets/image (164).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (168).png" alt=""><figcaption></figcaption></figure>
 
-In cases where both USB-C ports are recessed, the recessed areas may be different sizes. One cable might fit one port, but not the other.
+For some pen displays, both ports are recessed. In the diagram below, note that both recessed ports have the same sized well.
 
-<figure><img src="../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (170).png" alt=""><figcaption></figcaption></figure>
 
+In some cases where both USB-C ports are recessed, the recessed areas may be different sizes. One cable might fit one port, but not the other.
 
+<figure><img src="../../.gitbook/assets/image (169).png" alt=""><figcaption></figcaption></figure>
 
 ## Related
 

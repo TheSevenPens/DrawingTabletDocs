@@ -42,11 +42,15 @@ Even if the cable meets the requirements - there are some issues you should be a
 
 Sometimes the USB-C port on the tablet sits inside a recessed opening, and the manufacturer cable is designed to fit it.
 
-<figure><img src="../../../.gitbook/assets/3rd-party-cables-for-drawtab-1.jpg" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (171).png" alt=""><figcaption></figcaption></figure>
+
+
 
 **Longer connectors**
 
 Sometimes the USB-C port is not recessed, but it expects the metal part of the connector to be slightly longer. The manufacturer cable works correctly, but a 3rd-party cable may not insert as deeply. The connection may work, but feel loose and disconnect if the cable moves.
+
+<figure><img src="../../../.gitbook/assets/image (172).png" alt=""><figcaption></figcaption></figure>
 
 **Random issues**
 
