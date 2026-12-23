@@ -81,17 +81,21 @@ As always, confirm which pen a tablet ships with before you buy, and check compa
 ### How to read the numbers
 
 * All numbers are in gram-force (gf), from my own measurements in [DrawTabData](https://github.com/TheSevenPens/DrawTabData).
-* I have measured many of these pens multiple times over the past few years.&#x20;
+* I have measured many of these pens multiple times over the past few years. Each pen unit gets one value: the median of all its measurements. The ranges below are across units.
 * A tight range across units matters. If you lose your pen and buy a replacement, you want the replacement to behave like the pen you replaced.
 
-| Tier | IAF (lower is better) | Max pressure (higher is better) |
-| ---- | --------------------- | ------------------------------- |
-| S    | under 1 gf            | 500 gf to 900 gf                |
-| A    | 1 gf to 2 gf          | 400 gf to 500 gf                |
-| B    | 2 gf to 4 gf          | 300 gf to 400 gf                |
-| C    | 4 gf to 6 gf          | 200 gf to 300 gf                |
-| D    | 6 gf to 10 gf         | 100 gf to 200 gf                |
-| F    | 10 gf or more         | under 100 gf                    |
+| Tier | IAF (lower is better) | Max pressure (higher is better, up to 900 gf) |
+| ---- | --------------------- | --------------------------------------------- |
+| S+   | under 1 gf            | not used                                      |
+| S    | 1 gf to 2 gf          | 500 gf to 900 gf                              |
+| A    | 2 gf to 4 gf          | 400 gf to 500 gf                              |
+| B    | 4 gf to 6 gf          | 300 gf to 400 gf                              |
+| C    | 6 gf to 10 gf         | 200 gf to 300 gf                              |
+| D    | 10 gf to 13 gf        | 100 gf to 200 gf                              |
+| F    | 13 gf or more         | under 100 gf                                  |
+| X    | not used              | 900 gf or more (takes too much force)         |
+
+A value on a boundary belongs to the tier that starts there: an IAF of 4 gf is in the B tier. These are the same tiers the DrawTabData Explorer uses for [IAF](https://thesevenpens.github.io/DrawTabDataExplorer/reference#piaf-ranking) and [max pressure](https://thesevenpens.github.io/DrawTabDataExplorer/reference#pmax-ranking).
 
 ### Understand the Wacom baseline
 
@@ -100,8 +104,8 @@ Wacom is the industry leader, so set your expectations with Wacom's pens first. 
 In short:
 
 * **Wacom Pro Pen 2, Pro Pen 3 and Art Pen 2** -&#x20;
-  * IAF in the B and C tiers, tightly clustered
-  * Maximum pressure solidly in the S tier.&#x20;
+  * IAF in the A and B tiers, tightly clustered
+  * Maximum pressure mostly in the S tier.&#x20;
   * A pen that comes close to the Wacom Pro Pen tiers should be considered excellent.
 * **Wacom One Pen (CP-913) and Wacom One 2023 Standard Pen (CP-923)**&#x20;
   * Higher IAF that varies a lot by unit. Okay at best.
@@ -110,23 +114,23 @@ In short:
 
 | Pen                  | Units | IAF range (gf) | IAF median (gf) | IAF tiers | Max pressure range (gf) | Max median (gf) | Max tiers |
 | -------------------- | ----- | -------------- | --------------- | --------- | ----------------------- | --------------- | --------- |
-| X3 Pro               | 6     | 2.5 to 5.8     | 4.0             | B to C    | 380 to 760              | 470             | B to S    |
-| X3 Pro Roller        | 1     | 2.5            | 2.5             | B         | 290                     | 290             | C         |
-| X3 Pro Slim          | 4     | 2.5 to 2.9     | 2.8             | B         | 290 to 420              | 367             | C to A    |
-| X3 Elite             | 4     | 3.7 to 9.3     | 5.2             | B to D    | 340 to 391              | 389             | B         |
-| X4 Smart Chip Stylus | 4     | 3.8 to 8.5     | 5.8             | B to D    | 360 to 440              | 395             | B to A    |
-| P05                  | 4     | 6.1 to 8.0     | 6.6             | D         | 250 to 335              | 259             | C to B    |
+| X3 Pro               | 6     | 2.5 to 5.8     | 4.0             | A to B    | 275 to 490              | 390             | C to A    |
+| X3 Pro Roller        | 1     | 2.5            | 2.5             | A         | 250                     | 250             | C         |
+| X3 Pro Slim          | 4     | 2.5 to 2.9     | 2.8             | A         | 280 to 415              | 334             | C to A    |
+| X3 Elite             | 4     | 3.7 to 9.3     | 5.1             | A to C    | 345 to 398              | 394             | B         |
+| X4 Smart Chip Stylus | 4     | 3.8 to 8.5     | 5.8             | A to C    | 360 to 440              | 395             | B to A    |
+| P05                  | 4     | 6.1 to 8.0     | 6.6             | C         | 255 to 340              | 263             | C to B    |
 
 ### IAF
 
-* **X3 Pro series** - Surprisingly good. All three models land in the B and C tiers, very comparable to the Wacom professional pens.
-* **X3 Elite and X4** - Higher IAF and much more variable across units. They start at the high end of the B tier, go into the C tier, and about half of them are in the D tier. Not as good as the X3 Pro series.
-* **P05** - Not great, but at least tightly clustered: all my units are in the D tier. On average that's a little better than the Wacom One Pen (CP-913) and the Wacom One 2023 Standard Pen (CP-923).
+* **X3 Pro series** - Surprisingly good. All three models land in the A and B tiers, very comparable to the Wacom professional pens.
+* **X3 Elite and X4** - Higher IAF and much more variable across units. The best units are just inside the A tier, others are in the B tier, and about half of them are in the C tier. Not as good as the X3 Pro series.
+* **P05** - Not great, but at least tightly clustered: all my units are in the C tier. On average that's better than the Wacom One Pen (CP-913) and the Wacom One 2023 Standard Pen (CP-923).
 
 ### Max pressure
 
-* **X3 Pro** - Good to excellent. Every unit is at least in the B tier and some reach the S tier. I'd like it to be more consistent - ideally all in the S tier - but I have no real complaints.
-* **X3 Pro Roller and X3 Pro Slim** - Not quite as good as the X3 Pro, between the C and A tiers. Not bad at all. I have measured fewer of these pens, so this data may be incomplete.
+* **X3 Pro** - Good. Most units are in the B and A tiers, and one is in the C tier. It also varies between measuring sessions: in my November 2026 session the same units ranged from 380 to 760 gf. I'd like it to be higher and more consistent - ideally all in the S tier - but I have no real complaints.
+* **X3 Pro Roller and X3 Pro Slim** - Not quite as good as the X3 Pro. The Roller is in the C tier and the Slim units are spread from C to A. Not bad at all. I have measured fewer of these pens, so this data may be incomplete.
 * **X3 Elite and X4** - These look very similar to each other and land in the B and A tiers. They are pretty good pens in terms of maximum pressure.
 * **P05** - Okay. Mostly C tier, with one of my units in the B tier.
 
