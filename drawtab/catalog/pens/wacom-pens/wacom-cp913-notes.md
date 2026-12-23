@@ -12,18 +12,34 @@ My overall verdict on both Wacom One pens - this one and the newer CP-923 - is t
 
 ## Pressure range
 
-Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 4 (4 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 8.5 ← **10.7** → 12.9 gf (4 units, 28 measurements)
-* **Max pressure (overall):** 428.3 ← **471.3** → 532.5 gf (4 units, 24 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 8.5 | **10.7** | 12.9 | 4 | 28 |
+| Max pressure | 428.3 | **471.3** | 532.5 | 4 | 24 |
 
 Both IAF and max pressure vary dramatically depending on which tablet the CP-913 is paired with — on the Intuos Pro 2025 Small and Medium, IAF jumps to 35–56 gf, while on the Wacom One 13 touch 2023 it drops to a 6.4 gf median with a 650.8 gf max median:
 
-* **Wacom One 13 touch 2023 (DTH-134):** IAF 5.1 ← **6.4** → 8.7 gf; Max 607.4 ← **650.8** → 700.0 gf (4 units, 4 measurements)
-* **Wacom One M 2023 (CTC-6110WL):** IAF 8.5 ← **9.9** → 12.9 gf (4 units, 12 measurements); Max 302.5 ← **326.3** → 350.0 gf (4 units, 8 measurements)
-* **Intuos Pro 2025 Large (PTK-870):** IAF 8.1 ← **10.7** → 12.7 gf; Max 495.0 ← **525.0** → 590.0 gf (4 units, 4 measurements)
-* **Intuos Pro 2025 Small (PTK-470):** IAF 30.3 ← **35.3** → 37.4 gf; Max 361.6 ← **417.5** → 475.0 gf (4 units, 4 measurements)
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 40.8 ← **56.0** → 69.8 gf; Max 550.0 ← **632.5** → 686.0 gf (4 units, 4 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Wacom One 13 touch 2023 (DTH-134) | 5.1 | **6.4** | 8.7 | 4 | 4 |
+| Wacom One M 2023 (CTC-6110WL) | 8.5 | **9.9** | 12.9 | 4 | 12 |
+| Intuos Pro 2025 Large (PTK-870) | 8.1 | **10.7** | 12.7 | 4 | 4 |
+| Intuos Pro 2025 Small (PTK-470) | 30.3 | **35.3** | 37.4 | 4 | 4 |
+| Intuos Pro 2025 Medium (PTK-670) | 40.8 | **56.0** | 69.8 | 4 | 4 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Wacom One 13 touch 2023 (DTH-134) | 607.4 | **650.8** | 700.0 | 4 | 4 |
+| Wacom One M 2023 (CTC-6110WL) | 302.5 | **326.3** | 350.0 | 4 | 8 |
+| Intuos Pro 2025 Large (PTK-870) | 495.0 | **525.0** | 590.0 | 4 | 4 |
+| Intuos Pro 2025 Small (PTK-470) | 361.6 | **417.5** | 475.0 | 4 | 4 |
+| Intuos Pro 2025 Medium (PTK-670) | 550.0 | **632.5** | 686.0 | 4 | 4 |
 
 With a Samsung Galaxy Tab S device, the IAF feels much lighter and closer to a typical \~3 gf EMR pen, though still not as light as a Wacom Pro Pen.
 

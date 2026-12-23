@@ -20,17 +20,32 @@ See the [Wacom Pro Pen 2 (KP-504E) page in DrawTabData Explorer](https://theseve
 
 ## Pressure range
 
-Units owned: 10 (9 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 10 (9 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 2.9 ← **3.5** → 4.0 gf (9 units, 26 measurements)
-* **Max pressure (overall):** 680.0 ← **750.0** → 1118.8 gf (9 units, 18 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 2.9 | **3.5** | 4.0 | 9 | 26 |
+| Max pressure | 680.0 | **750.0** | 1118.8 | 9 | 18 |
 
 Behavior was consistent across the tablets tested:
 
-* **Intuos Pro 2017 Medium (PTH-660):** IAF 2.9 ← **3.6** → 4.1 gf (8 units, 13 measurements); Max 710.0 ← **735.0** → 885.0 gf (5 units, 5 measurements)
-* **Intuos Pro 2017 Large (PTH-860):** IAF 3.1 ← **3.4** → 4.1 gf; Max 680.0 ← **725.0** → 845.0 gf (6 units, 6 measurements)
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 2.9 ← **3.4** → 4.4 gf; Max 645.0 ← **750.0** → 1118.8 gf (6 units, 6 measurements)
-* **Intuos Pro 2025 Large (PTK-870):** IAF **4.0** gf; Max **805.0** gf (1 unit, 1 measurement)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2017 Medium (PTH-660) | 2.9 | **3.6** | 4.1 | 8 | 13 |
+| Intuos Pro 2017 Large (PTH-860) | 3.1 | **3.4** | 4.1 | 6 | 6 |
+| Intuos Pro 2025 Medium (PTK-670) | 2.9 | **3.4** | 4.4 | 6 | 6 |
+| Intuos Pro 2025 Large (PTK-870) | — | **4.0** | — | 1 | 1 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2017 Medium (PTH-660) | 710.0 | **735.0** | 885.0 | 5 | 5 |
+| Intuos Pro 2017 Large (PTH-860) | 680.0 | **725.0** | 845.0 | 6 | 6 |
+| Intuos Pro 2025 Medium (PTK-670) | 645.0 | **750.0** | 1118.8 | 6 | 6 |
+| Intuos Pro 2025 Large (PTK-870) | — | **805.0** | — | 1 | 1 |
 
 **IAF notes:** Like many other Wacom Pro Pens, it has a very low IAF of <1 gf as measured by Kuuube. In my own measurements I have not recorded <1 gf, with units clustering around ~3.5 gf.
 

@@ -76,15 +76,28 @@ Unlike the slim body of the Pro Pen 2, the ACP-700 has a more standard body that
 
 ## Pressure range
 
-Units owned: 3 (3 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 3 (3 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 3.2 ← **3.3** → 3.4 gf (3 units, 9 measurements)
-* **Max pressure (overall):** 585.0 ← **588.0** → 595.9 gf (3 units, 6 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 3.2 | **3.3** | 3.4 | 3 | 9 |
+| Max pressure | 585.0 | **588.0** | 595.9 | 3 | 6 |
 
 Behavior was consistent across the two tablets tested:
 
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.3 ← **3.3** → 3.4 gf (3 units, 6 measurements); Max 566.0 ← **590.0** → 631.7 gf (3 units, 3 measurements)
-* **Intuos Pro 2025 Large (PTK-870):** IAF 3.2 ← **3.5** → 3.5 gf; Max 560.0 ← **580.0** → 610.0 gf (3 units, 3 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2025 Medium (PTK-670) | 3.3 | **3.3** | 3.4 | 3 | 6 |
+| Intuos Pro 2025 Large (PTK-870) | 3.2 | **3.5** | 3.5 | 3 | 3 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2025 Medium (PTK-670) | 566.0 | **590.0** | 631.7 | 3 | 3 |
+| Intuos Pro 2025 Large (PTK-870) | 560.0 | **580.0** | 610.0 | 3 | 3 |
 
 My measurements are very similar to the Pro Pen 3, and the ~3.3 gf IAF matches what tablet expert Kuuube found as well.
 

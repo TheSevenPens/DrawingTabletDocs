@@ -6,10 +6,12 @@ See the [Wacom Intuos3 Grip Pen (ZP-501E) page in DrawTabData Explorer](https://
 
 ## Pressure range
 
-Units owned: 6 (6 measured for IAF, tested on Intuos3 6x11 / PTZ-631W). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 6 (6 measured for IAF, tested on Intuos3 6x11 / PTZ-631W). Values are from DrawTabData (across measured units):
 
-* **IAF:** 4.5 ← **6.8** → 10.0 gf (6 units, 6 measurements)
-* **Max pressure:** not measured yet
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 4.5 | **6.8** | 10.0 | 6 | 6 |
+| Max pressure | — | not measured yet | — | 0 | 0 |
 
 ## Photos
 

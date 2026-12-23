@@ -22,15 +22,28 @@ See the [XP-Pen P05 page in DrawTabData Explorer](https://thesevenpens.github.io
 
 ## Pressure range
 
-Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 4 (4 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 6.1 ← **6.6** → 8.0 gf (4 units, 11 measurements)
-* **Max pressure (overall):** 255.0 ← **262.5** → 340.0 gf (4 units, 7 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 6.1 | **6.6** | 8.0 | 4 | 11 |
+| Max pressure | 255.0 | **262.5** | 340.0 | 4 | 7 |
 
 Max pressure differs noticeably depending on which tablet the P05 is paired with — the Deco 01 V3 reaches higher max pressure than the Deco 01 V2:
 
-* **Deco 01 V2 (DECO01V2):** IAF 6.1 ← **7.0** → 7.2 gf; Max 210.0 ← **225.0** → 235.0 gf (3 units, 3 measurements)
-* **Deco 01 V3 (DECO01V3):** IAF 6.2 ← **6.6** → 8.3 gf (4 units, 8 measurements); Max 290.0 ← **300.0** → 340.0 gf (4 units, 4 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deco 01 V2 (DECO01V2) | 6.1 | **7.0** | 7.2 | 3 | 3 |
+| Deco 01 V3 (DECO01V3) | 6.2 | **6.6** | 8.3 | 4 | 8 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deco 01 V2 (DECO01V2) | 210.0 | **225.0** | 235.0 | 3 | 3 |
+| Deco 01 V3 (DECO01V3) | 290.0 | **300.0** | 340.0 | 4 | 4 |
 
 The IAF is higher than I would typically recommend, though it may be OK for beginners, and max pressure is okay.
 

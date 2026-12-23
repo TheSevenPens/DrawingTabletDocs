@@ -20,10 +20,12 @@ See the [Wacom Pen 2K (LP-190K) page in DrawTabData Explorer](https://thesevenpe
 
 ## Pressure range
 
-Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on One by Wacom Medium / CTL-672). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on One by Wacom Medium / CTL-672). Values are from DrawTabData (across measured units):
 
-* **IAF:** 3.2 ← **5.2** → 10.5 gf (4 units, 4 measurements)
-* **Max pressure:** 415.0 ← **450.0** → 450.0 gf (3 units, 3 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 3.2 | **5.2** | 10.5 | 4 | 4 |
+| Max pressure | 415.0 | **450.0** | 450.0 | 3 | 3 |
 
 **IAF notes:**
 

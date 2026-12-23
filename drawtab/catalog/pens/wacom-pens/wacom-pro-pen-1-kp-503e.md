@@ -15,15 +15,27 @@ See the [Wacom Pro Pen 1 (KP-503E) page in DrawTabData Explorer](https://theseve
 
 ## Pressure range
 
-Units owned: 2 (2 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 2 (2 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 2.9 ← **3.0** → 3.0 gf (2 units, 4 measurements)
-* **Max pressure (overall):** 465.0 ← **500.0** → 535.0 gf (2 units, 2 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 2.9 | **3.0** | 3.0 | 2 | 4 |
+| Max pressure | 465.0 | **500.0** | 535.0 | 2 | 2 |
 
 IAF differed noticeably between the two tablets tested (max pressure was measured on the Intuos Pro 2025 Medium):
 
-* **Intuos Pro 2017 Medium (PTH-660):** IAF 1.5 ← **2.0** → 2.5 gf (2 units, 2 measurements)
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.6 ← **3.9** → 4.2 gf; Max 465.0 ← **500.0** → 535.0 gf (2 units, 2 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2017 Medium (PTH-660) | 1.5 | **2.0** | 2.5 | 2 | 2 |
+| Intuos Pro 2025 Medium (PTK-670) | 3.6 | **3.9** | 4.2 | 2 | 2 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2025 Medium (PTK-670) | 465.0 | **500.0** | 535.0 | 2 | 2 |
 
 ## Photos
 

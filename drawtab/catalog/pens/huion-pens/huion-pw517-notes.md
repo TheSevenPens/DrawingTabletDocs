@@ -12,16 +12,30 @@ See the [Huion PW517 page in DrawTabData Explorer](https://thesevenpens.github.i
 
 ## Pressure range
 
-Units owned: 7 (7 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 7 (7 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 5.7 ← **6.4** → 7.4 gf (7 units, 36 measurements)
-* **Max pressure (overall):** 150.0 ← **220.7** → 441.3 gf (7 units, 36 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 5.7 | **6.4** | 7.4 | 7 | 36 |
+| Max pressure | 150.0 | **220.7** | 441.3 | 7 | 36 |
 
 Pressure IAF and max pressure vary significantly depending on which tablet the PW517 is paired with — on the Inspiroy Frego M, max pressure is roughly double what the same units reach on the Inspiroy 2 L or Inspiroy Dial 2, with a slightly higher IAF:
 
-* **Inspiroy 2 L (H1061P):** IAF 4.7 ← **5.9** → 7.0 gf; Max 150.0 ← **220.7** → 441.3 gf (7 units, 23 measurements)
-* **Inspiroy Dial 2 (Q630M):** IAF 5.9 ← **6.7** → 7.6 gf; Max 145.0 ← **202.5** → 405.0 gf (6 units, 6 measurements)
-* **Inspiroy Frego M (L610):** IAF 5.8 ← **7.7** → 8.3 gf; Max 245.0 ← **404.4** → 866.5 gf (7 units, 7 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Inspiroy 2 L (H1061P) | 4.7 | **5.9** | 7.0 | 7 | 23 |
+| Inspiroy Dial 2 (Q630M) | 5.9 | **6.7** | 7.6 | 6 | 6 |
+| Inspiroy Frego M (L610) | 5.8 | **7.7** | 8.3 | 7 | 7 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Inspiroy 2 L (H1061P) | 150.0 | **220.7** | 441.3 | 7 | 23 |
+| Inspiroy Dial 2 (Q630M) | 145.0 | **202.5** | 405.0 | 6 | 6 |
+| Inspiroy Frego M (L610) | 245.0 | **404.4** | 866.5 | 7 | 7 |
 
 Like other PenTech 3.0 pens, there is also a lot of variation between individual units.
 

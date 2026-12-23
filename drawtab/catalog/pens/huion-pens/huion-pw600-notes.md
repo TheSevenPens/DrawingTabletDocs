@@ -29,21 +29,41 @@ GOOD. The buttons on these pens have a nicer, crisper click than the buttons on 
 
 ## Pressure range
 
-Units owned: 11 across the PW600 series (6 PW600, 2 PW600S, 3 PW600L, 0 PW600C; 11 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 11 across the PW600 series (6 PW600, 2 PW600S, 3 PW600L, 0 PW600C; 11 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (series overall):** 3.2 ← **4.9** → 13.3 gf (11 units, 20 measurements)
-  * **PW600:** 3.2 ← **5.2** → 13.3 gf (6 units, 11 measurements)
-  * **PW600S:** 3.7 ← **5.6** → 7.4 gf (2 units, 4 measurements)
-  * **PW600L:** 4.1 ← **4.9** → 5.3 gf (3 units, 5 measurements)
-* **Max pressure (series overall):** 400.0 ← **500.0** → 510.0 gf (11 units, 23 measurements)
-  * **PW600:** 400.0 ← **485.0** → 505.0 gf (6 units, 12 measurements)
-  * **PW600S:** **500.0** gf (2 units, 4 measurements)
-  * **PW600L:** 505.0 ← **505.0** → 510.0 gf (3 units, 7 measurements)
+### IAF
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 3.2 | **4.9** | 13.3 | 11 | 20 |
+| PW600 | 3.2 | **5.2** | 13.3 | 6 | 11 |
+| PW600S | 3.7 | **5.6** | 7.4 | 2 | 4 |
+| PW600L | 4.1 | **4.9** | 5.3 | 3 | 5 |
+
+### Max pressure
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 400.0 | **500.0** | 510.0 | 11 | 23 |
+| PW600 | 400.0 | **485.0** | 505.0 | 6 | 12 |
+| PW600S | 500.0 | **500.0** | 500.0 | 2 | 4 |
+| PW600L | 505.0 | **505.0** | 510.0 | 3 | 7 |
 
 Unlike earlier PenTech 3.0/3.0+ pens, the PW600 series behaved consistently across the two tablets tested:
 
-* **Kamvas 13 GEN3 (GS1333):** IAF 3.9 ← **4.7** → 5.6 gf (6 units, 9 measurements); Max 455.0 ← **516.3** → 535.0 gf (6 units, 12 measurements)
-* **Inspiroy Dial 2 V2 (Q640M):** IAF 3.2 ← **4.9** → 13.3 gf; Max 400.0 ← **490.0** → 510.0 gf (11 units, 11 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kamvas 13 GEN3 (GS1333) | 3.9 | **4.7** | 5.6 | 6 | 9 |
+| Inspiroy Dial 2 V2 (Q640M) | 3.2 | **4.9** | 13.3 | 11 | 11 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kamvas 13 GEN3 (GS1333) | 455.0 | **516.3** | 535.0 | 6 | 12 |
+| Inspiroy Dial 2 V2 (Q640M) | 400.0 | **490.0** | 510.0 | 11 | 11 |
 
 **IAF notes:** GOOD. Huion states 2 gf for these pens. My measured median is slightly higher (around 5 gf, with a couple of higher PW600 units), though this may partly be a measurement artifact because the pens feel like they have very low IAF — hard to distinguish from the Wacom Pro Pen 3 in practice, and subjectively lower than the previous-generation PW517.
 

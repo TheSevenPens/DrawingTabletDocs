@@ -25,14 +25,23 @@ See the [Xencelabs Pen V2 series in DrawTabData Explorer](https://thesevenpens.g
 
 ## Pressure range
 
-Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measured, tested on Pen Tablet Medium V2 / BPH1212W-V2). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measured, tested on Pen Tablet Medium V2 / BPH1212W-V2). Values are from DrawTabData (across measured units):
 
-* **IAF (series overall):** 2.3 ← **2.8** → 3.1 gf (6 units, 6 measurements)
-  * **3-Button Pen V2:** 2.4 ← **2.9** → 3.0 gf (3 units, 3 measurements)
-  * **Thin Pen V2:** 2.3 ← **2.6** → 3.1 gf (3 units, 3 measurements)
-* **Max pressure (series overall):** 355.0 ← **470.0** → 510.0 gf (6 units, 6 measurements)
-  * **3-Button Pen V2:** 355.0 ← **355.0** → 470.0 gf (3 units, 3 measurements)
-  * **Thin Pen V2:** 470.0 ← **470.0** → 510.0 gf (3 units, 3 measurements)
+### IAF
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 2.3 | **2.8** | 3.1 | 6 | 6 |
+| 3-Button Pen V2 | 2.4 | **2.9** | 3.0 | 3 | 3 |
+| Thin Pen V2 | 2.3 | **2.6** | 3.1 | 3 | 3 |
+
+### Max pressure
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 355.0 | **470.0** | 510.0 | 6 | 6 |
+| 3-Button Pen V2 | 355.0 | **355.0** | 470.0 | 3 | 3 |
+| Thin Pen V2 | 470.0 | **470.0** | 510.0 | 3 | 3 |
 
 **IAF notes:** GOOD — consistent around \~2.8 gf.
 

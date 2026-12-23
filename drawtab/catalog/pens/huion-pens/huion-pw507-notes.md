@@ -8,10 +8,12 @@ See the [Huion PW507 page in DrawTabData Explorer](https://thesevenpens.github.i
 
 ## Pressure range
 
-Units owned: 2 (1 measured, tested on Inspiroy Dial 2 / Q630M). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 2 (1 measured, tested on Inspiroy Dial 2 / Q630M). Values are from DrawTabData (across measured units):
 
-* **IAF:** **6.0** gf (1 unit, 1 measurement)
-* **Max pressure:** **210.0** gf (1 unit, 1 measurement)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | — | **6.0** | — | 1 | 1 |
+| Max pressure | — | **210.0** | — | 1 | 1 |
 
 ## Photos
 
