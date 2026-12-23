@@ -12,19 +12,14 @@ A tablet with NO buttons is symmetric across its vertical axis. In other words, 
 
 <figure><img src="../../.gitbook/assets/image (138).png" alt=""><figcaption></figcaption></figure>
 
-
-
 ## Case 2: A tablet with Buttons that are symmetric from left to right
 
 If the buttons are symmetric from left-to-right - for example if the buttons are on top, then also this kind of tablet automatically works for left-handed and right-handed people.
 
 <figure><img src="../../.gitbook/assets/image (139).png" alt=""><figcaption></figcaption></figure>
 
-
-
 ## Case 3: A tablet with buttons that are on one side
 
 If a tablet has buttons on one side, it is almost always the left side. This means a right-handed person can use the tablet easily. But a left-handed person must [rotate the drawing tablet](rotating-drawtab.md) if they want to avoid accidentally hitting the buttons. Alternatively, they could disable the buttons in the driver so that the buttons are inactive.
 
-<figure><img src="../../.gitbook/assets/image (140).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>

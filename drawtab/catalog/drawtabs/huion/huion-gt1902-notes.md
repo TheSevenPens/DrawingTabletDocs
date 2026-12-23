@@ -167,7 +167,7 @@ I tried a Cable Matters USB-C Thunderbolt cable. It did work, however sometimes 
 
 Upon closer examination, the Huion USB-C cable plug is slightly longer than the CableMatters cable. So there is a slight difference on how some third party cables can connect.
 
-<figure><img src="../../../.gitbook/assets/image (173).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (172).png" alt=""><figcaption></figcaption></figure>
 
 For this reason I recommend using the supplied Huion USB-C cable.
 
