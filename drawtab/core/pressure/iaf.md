@@ -24,7 +24,7 @@ In general, people want lower IAF.
 
 A lower IAF is good because it makes fine details easier to draw. To give you a better sense of these values, I have ranked IAF below based on pens I have measured (see the live measurements in [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/)). You can see that the IAF for a specific model of pen will vary per unit.
 
-<figure><img src="../../.gitbook/assets/image (55).png" alt="Ranking chart of initial activation force (IAF) in gram-force across drawing tablet pens"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/iaf-1.png" alt="Initial activation force (IAF) in gram-force of the Wacom Pro Pen 2, Huion PW517 and Huion PW600 series, one dot for each measurement, on tiers from S+ (under 1 gf) to F (13 gf and over)"><figcaption></figcaption></figure>
 
 Note that some people have much stronger opinions about IAF and want the lowest activation force possible.
 
