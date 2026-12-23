@@ -16,14 +16,6 @@ As of July 2025, the Huion PW600 series is the best non-Wacom pen I've seen. It 
 
 See the [Huion PW600 pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.penfamily.huion_pw600) (or individual model pages: [PW600](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600), [PW600S](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600s), [PW600L](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600l), [PW600C](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600c)) for the full list of compatible tablets.
 
-Pen compatibility as of 2026-02-06 from Huion's website:
-
-<figure><img src="../../../.gitbook/assets/huion-pw600-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/huion-pw600-notes-2.png" alt="" width="563"><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/huion-pw600-notes-3.png" alt="" width="563"><figcaption></figcaption></figure>
-
 ## **Pen buttons**
 
 * PW600 has 3 buttons

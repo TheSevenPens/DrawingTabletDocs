@@ -15,10 +15,6 @@ In my testing, the PW110 has been cross-compatible with the PW517 pen:
 * Tablets that use the PW517 pen can also use the PW110
 * Tablets that use the PW110 pen can also use the PW517
 
-Pen compatibility as of 2026-02-06 from Huion's website:
-
-<figure><img src="../../../.gitbook/assets/huion-pw110-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
-
 ## Photos
 
 <figure><img src="../../../.gitbook/assets/huion-pw110-notes-2.jpg" alt=""><figcaption></figcaption></figure>

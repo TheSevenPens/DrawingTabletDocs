@@ -11,10 +11,6 @@ See the [Huion PW100 page in DrawTabData Explorer](https://thesevenpens.github.i
 * My experience: I was also able to use this pen with an HS611 (pressure, tilt, and buttons all worked).
 * PenTech: 2.0
 
-Pen compatibility as of 2026-02-06 from Huion's website:
-
-<figure><img src="../../../.gitbook/assets/huion-pw100-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
-
 ## Pressure range
 
 Units owned: 3 (1 measured, tested on H640P). Values are from DrawTabData (min ← **median** → max across measured units):

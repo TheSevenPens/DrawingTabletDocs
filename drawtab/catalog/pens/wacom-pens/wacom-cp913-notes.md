@@ -25,11 +25,7 @@ Both IAF and max pressure vary dramatically depending on which tablet the CP-913
 * **Intuos Pro 2025 Small (PTK-470):** IAF 30.3 ← **35.3** → 37.4 gf; Max 361.6 ← **417.5** → 475.0 gf (4 units, 4 measurements)
 * **Intuos Pro 2025 Medium (PTK-670):** IAF 40.8 ← **56.0** → 69.8 gf; Max 550.0 ← **632.5** → 686.0 gf (4 units, 4 measurements)
 
-With a Samsung Galaxy Tab S device, the IAF feels much lighter and closer to a typical ~3 gf EMR pen, though still not as light as a Wacom Pro Pen.
-
-## Pressure response
-
-<figure><img src="../../../.gitbook/assets/wacom-cp913-notes-1.png" alt=""><figcaption></figcaption></figure>
+With a Samsung Galaxy Tab S device, the IAF feels much lighter and closer to a typical \~3 gf EMR pen, though still not as light as a Wacom Pro Pen.
 
 ## Buttons
 

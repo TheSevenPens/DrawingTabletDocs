@@ -26,12 +26,9 @@ Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on One b
 * **Max pressure:** 415.0 ← **450.0** → 450.0 gf (3 units, 3 measurements)
 
 **IAF notes:**
+
 * Tablet expert Kuuube measures the IAF of this pen to be <1 gf — which is excellent.
-* Others have told me that, in practice, this pen has low IAF around ~3 gf. Subjectively the IAF is good, though it does not quite match the Pro Pen 2, and it varies a little from unit to unit.
-
-**Max pressure notes:** Max pressure is good and consistent across the units tested (415–450 gf). **Ignore IAF** in the chart below — that earlier test was not designed for accurate IAF measurements.
-
-<figure><img src="../../../.gitbook/assets/wacom-lp190k-notes-2.png" alt=""><figcaption></figcaption></figure>
+* Others have told me that, in practice, this pen has low IAF around \~3 gf. Subjectively the IAF is good, though it does not quite match the Pro Pen 2, and it varies a little from unit to unit.
 
 ## **Feeling**
 

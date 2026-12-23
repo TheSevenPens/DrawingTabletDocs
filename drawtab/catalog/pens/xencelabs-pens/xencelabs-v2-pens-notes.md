@@ -34,10 +34,6 @@ Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measure
   * **3-Button Pen V2:** 355.0 ← **355.0** → 470.0 gf (3 units, 3 measurements)
   * **Thin Pen V2:** 470.0 ← **470.0** → 510.0 gf (3 units, 3 measurements)
 
-**IAF notes:** GOOD — consistent around ~2.8 gf.
+**IAF notes:** GOOD — consistent around \~2.8 gf.
 
 **Max pressure notes:** GOOD to VERY GOOD. Xencelabs specifies 500 gf max pressure; the Thin Pen V2 units clustered near 470–510 gf while the 3-Button Pen V2 units ranged from 355 to 470 gf.
-
-## Pressure response charts
-
-<figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-3.png" alt=""><figcaption></figcaption></figure>

@@ -10,10 +10,6 @@ Store link: [https://store.huion.com/products/battery-free-pen-pw500](https://st
 
 See the [Huion PW500 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw500) for the full list of compatible tablets.
 
-Pen compatibility as of 2026-02-06 from Huion's website:
-
-<figure><img src="../../../.gitbook/assets/huion-pw500-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
-
 ## Design
 
 The pen is a little "plastic-feeling" and does not have a premium feeling.

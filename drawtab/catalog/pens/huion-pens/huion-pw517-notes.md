@@ -10,12 +10,6 @@ Huion store link: [https://store.huion.com/products/battery-free-pen-pw517](http
 
 See the [Huion PW517 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw517) for the full list of compatible tablets.
 
-<figure><img src="../../../.gitbook/assets/huion-pw517-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
-
-## Use the PW550 pen instead
-
-If you have a tablet that is compatible with the PW517 pen, I strongly urge you to consider getting a PW550 pen, which is also compatible but generally has a much better pressure range. [Huion PW550 series pens notes](huion-pw550-notes.md).
-
 ## Pressure range
 
 Units owned: 7 (7 measured). Values are from DrawTabData (min ← **median** → max across measured units):

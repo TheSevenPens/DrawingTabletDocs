@@ -14,12 +14,6 @@ If your tablet uses a PW517 pen, consider getting the PW550 pen or PW550S pen in
 
 See the [Huion PW550 pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.penfamily.huion_pw550) (or individual model pages: [PW550](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550), [PW550S](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550s)) for the full list of compatible tablets. It is compatible with the same tablets that support the PW517 pen.
 
-Pen compatibility as of 2026-02-06 from Huion's website:
-
-<figure><img src="../../../.gitbook/assets/huion-pw550-notes-4.png" alt="" width="563"><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/huion-pw550-notes-5.png" alt="" width="563"><figcaption></figcaption></figure>
-
 ## Photos
 
 <figure><img src="../../../.gitbook/assets/huion-pw550-notes-6.jpg" alt=""><figcaption></figcaption></figure>

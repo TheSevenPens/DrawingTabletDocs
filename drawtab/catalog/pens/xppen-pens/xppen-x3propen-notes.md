@@ -50,22 +50,3 @@ Behavior was consistent across the two tablets tested:
 * **Deco Pro MW GEN2 (MT0962B):** IAF 1.4 ← **3.0** → 6.6 gf; Max 270.0 ← **373.8** → 592.5 gf (12 units, 24 measurements)
 * **Deco Pro XLW GEN2 (MT1592B):** IAF 1.7 ← **2.7** → 5.8 gf; Max 245.0 ← **370.0** → 490.0 gf (10 units, 10 measurements)
 
-**IAF notes:** XP-Pen specifies an IAF of 3 gf. My measurements show it can vary by unit, with a series median right at 2.9 gf.
-
-<figure><img src="../../../.gitbook/assets/image (132).png" alt=""><figcaption></figcaption></figure>
-
-**Max pressure notes:** XP-Pen states the X3 Pro pens should have a max pressure of 400 gf (from their marketing materials below), and my measurements cluster around a ~374 gf median across units with noticeable unit-to-unit variance.
-
-<figure><img src="../../../.gitbook/assets/xppen-x3propen-notes-3.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/image (133).png" alt=""><figcaption></figcaption></figure>
-
-## **Pen pressure levels**
-
-Specifications say 16K. Ignore this. It is hype. All you need is 2K pressure levels. More important than this is the wide pressure range, from IAF to max pressure. More here: [Pen pressure](../../../core/pressure/)
-
-This is what it shows in the driver when the pen is at full pressure.
-
-![](../../../.gitbook/assets/xppen-x3propen-notes-1.png)
-
-*

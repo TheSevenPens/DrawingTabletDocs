@@ -10,5 +10,4 @@ Units owned: 2 across the V1 series (1 3-Button Pen V1, 1 Thin Pen V1; 1 measure
 
 * **IAF (3-Button Pen V1):** **2.1** gf (1 unit, 1 measurement)
 * **Max pressure (3-Button Pen V1):** **365.0** gf (1 unit, 1 measurement)
-
-<figure><img src="../../../.gitbook/assets/xencelabs-v1-pens-notes-1.png" alt=""><figcaption></figcaption></figure>
+*
