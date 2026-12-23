@@ -8,13 +8,14 @@ Huion lists this pen as using PenTech 3.0.
 
 ## Compatible tablets
 
-Huion lists the compatible tablets as:
+See the [Huion PW110 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw110) for the full list of compatible tablets.
 
-* Inspiroy 2 S
-* Inspiroy 2 M
-* Inspiroy 2 L
+In my testing, the PW110 has been cross-compatible with the PW517 pen:
 
-Pen Compatibility as of 2026-02-06 from Huion's website
+* Tablets that use the PW517 pen can also use the PW110
+* Tablets that use the PW110 pen can also use the PW517
+
+Pen compatibility as of 2026-02-06 from Huion's website:
 
 <figure><img src="../../../.gitbook/assets/huion-pw110-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -26,23 +27,17 @@ Pen Compatibility as of 2026-02-06 from Huion's website
 
 <figure><img src="../../../.gitbook/assets/huion-pw110-notes-4.jpg" alt=""><figcaption></figcaption></figure>
 
-## Compatibility
-
-Huion lists these as compatible tablets:
-
-* Huion Inspiroy 2 M
-* Huion Inspiroy 2 L
-
-In my testing, the PW110 has been cross-compatible with the PW517 pen.
-
-* Tablets that use the PW517 pen can also use the PW110
-* Tablets that use the PW110 pen can also use the PW517
-
 ## Pressure range
 
-I only have two units, and based on my testing:
+Units owned: 2 (2 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-* The IAF is about 8 gf
-* The maximum pressure is highly variable - spanning from 175gf to 470gf depending on the unit
+* **IAF (overall):** 7.5 ← **7.8** → 8.1 gf (2 units, 10 measurements)
+* **Max pressure (overall):** 175.0 ← **348.8** → 522.5 gf (2 units, 10 measurements)
 
-These numbers are typical of PenTech 3.0 pens such as the PW517.
+Pressure IAF and max pressure vary significantly depending on which tablet the PW110 is paired with — in particular, max pressure drops sharply on the Inspiroy Frego M:
+
+* **Inspiroy 2 L (H1061P):** IAF 7.2 ← **7.6** → 8.1 gf; Max 175.0 ← **348.8** → 522.5 gf (2 units, 6 measurements)
+* **Inspiroy Dial 2 (Q630M):** IAF 8.0 ← **8.8** → 9.6 gf; Max 190.0 ← **377.5** → 565.0 gf (2 units, 2 measurements)
+* **Inspiroy Frego M (L610):** IAF 9.2 ← **9.6** → 10.0 gf; Max 69.7 ← **84.8** → 100.0 gf (2 units, 2 measurements)
+
+Max pressure is also highly variable between units — typical of PenTech 3.0 pens such as the PW517.

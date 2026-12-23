@@ -14,7 +14,9 @@ As of July 2025, the Huion PW600 series is the best non-Wacom pen I've seen. It 
 
 ## **Pen compatibility**
 
-Pen Compatibility as of 2026-02-06 from Huion's website
+See the [Huion PW600 pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.penfamily.huion_pw600) (or individual model pages: [PW600](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600), [PW600S](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600s), [PW600L](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600l), [PW600C](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600c)) for the full list of compatible tablets.
+
+Pen compatibility as of 2026-02-06 from Huion's website:
 
 <figure><img src="../../../.gitbook/assets/huion-pw600-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -33,30 +35,27 @@ Pen Compatibility as of 2026-02-06 from Huion's website
 
 GOOD. The buttons on these pens have a nicer, crisper click than the buttons on the PW517, which feel a bit soft and mushy in comparison.
 
-## **Pen IAF**
+## Pressure range
 
-GOOD. Huion says 2gf for these pens.
+Units owned: 11 across the PW600 series (6 PW600, 2 PW600S, 3 PW600L, 0 PW600C; 11 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-My numbers seem little higher - around \~4 - but honestly I do think this may be a measurement issue on my part because the pens do feel like they have very low IAF. I found it hard to distinguish from the Wacom Pro Pen 3 in terms of IAF.
+* **IAF (series overall):** 3.2 ← **4.9** → 13.3 gf (11 units, 20 measurements)
+  * **PW600:** 3.2 ← **5.2** → 13.3 gf (6 units, 11 measurements)
+  * **PW600S:** 3.7 ← **5.6** → 7.4 gf (2 units, 4 measurements)
+  * **PW600L:** 4.1 ← **4.9** → 5.3 gf (3 units, 5 measurements)
+* **Max pressure (series overall):** 400.0 ← **500.0** → 510.0 gf (11 units, 23 measurements)
+  * **PW600:** 400.0 ← **485.0** → 505.0 gf (6 units, 12 measurements)
+  * **PW600S:** **500.0** gf (2 units, 4 measurements)
+  * **PW600L:** 505.0 ← **505.0** → 510.0 gf (3 units, 7 measurements)
 
-Subjectively it did feel like these pens have a lower IAF than the Huion PW517 pens from the previous generation.
+Unlike earlier PenTech 3.0/3.0+ pens, the PW600 series behaved consistently across the two tablets tested:
 
-<table data-search="false"><thead><tr><th>Pen Model ID</th><th>Inventory ID</th><th>IAF (gf)</th></tr></thead><tbody><tr><td>PW600S</td><td>HUP.0010</td><td>3.7</td></tr><tr><td>PW600</td><td>HUP.0017</td><td>3.8</td></tr><tr><td>PW600</td><td>HUP.0028</td><td>4.0</td></tr><tr><td>PW600L</td><td>HUP.0020</td><td>4.0</td></tr><tr><td>PW600L</td><td>HUP.0030</td><td>4.5</td></tr><tr><td>PW600</td><td>HUP.0016</td><td>4.9</td></tr><tr><td>PW600L</td><td>HUP.0018</td><td>5.2</td></tr><tr><td>PW600</td><td>HUP.0014</td><td>5.5</td></tr><tr><td>PW600S</td><td>HUP.0029</td><td>7.2</td></tr></tbody></table>
+* **Kamvas 13 GEN3 (GS1333):** IAF 3.9 ← **4.7** → 5.6 gf (6 units, 9 measurements); Max 455.0 ← **516.3** → 535.0 gf (6 units, 12 measurements)
+* **Inspiroy Dial 2 V2 (Q640M):** IAF 3.2 ← **4.9** → 13.3 gf; Max 400.0 ← **490.0** → 510.0 gf (11 units, 11 measurements)
 
-## **Pen maximum pressure**
+**IAF notes:** GOOD. Huion states 2 gf for these pens. My measured median is slightly higher (around 5 gf, with a couple of higher PW600 units), though this may partly be a measurement artifact because the pens feel like they have very low IAF — hard to distinguish from the Wacom Pro Pen 3 in practice, and subjectively lower than the previous-generation PW517.
 
-VERY GOOD.
-
-Huion states 500 gf and that's about what my measurements show.
-
-| Pen Model ID | Inventory ID | MAX (gf) |
-| ------------ | ------------ | -------- |
-| PW600        | HUP.0016     | 453.0    |
-| PW600        | HUP.0017     | 471.6    |
-| PW600S       | HUP.0010     | 502.0    |
-| PW600        | HUP.0014     | 515.9    |
-| PW600L       | HUP.0020     | 519.7    |
-| PW600L       | HUP.0018     | 527.7    |
+**Max pressure notes:** VERY GOOD. Huion states 500 gf, and my measurements line up closely around a 500.0 gf median.
 
 ## PW600 series compatibility with older tablets
 
