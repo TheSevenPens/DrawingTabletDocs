@@ -14,9 +14,7 @@ Wacom released the Intuos series of professional pen tablets in 1998.
 * Intuos Pro generation: 1st gen
 * User manual:
   * [Intuos1 User manual](https://101.wacom.com/productsupport/manual/IntuosUserManual.pdf)
-* Last supported driver:
-  * Windows: 6.1.7-3 released on 2011-09-13
-  * MacOS: 6.1.6-4 released on 2010-11-22
+* Specs and driver support: [Wacom Intuos1 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos1_1998)
 
 ## Models
 

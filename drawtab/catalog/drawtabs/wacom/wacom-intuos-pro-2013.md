@@ -10,9 +10,7 @@ description: PTH-x51 series
 * Intuos pro generation: 6th gen
 * Preceded by: [Wacom Intuos5](wacom-intuos5.md)
 * Succeeded by: [Wacom Intuos Pro 2017](wacom-intuos-pro-2017/)
-* Last supported driver
-  * Windows: 6.4.10-3 released on 2025-06-04
-  * MacOS: 6.4.10-3 released 2025-06-04
+* Specs and driver support: [Wacom Intuos Pro 2013 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuospro_2013)
 
 ## Models
 

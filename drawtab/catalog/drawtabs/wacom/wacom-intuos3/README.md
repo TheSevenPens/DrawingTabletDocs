@@ -12,9 +12,7 @@ description: PTZ-x30 series
 * Succeeded by: [Wacom Intuos4](../wacom-intuos4/)
 * User manual
   * [Intuos 3 User Manual](https://cdn.wacom.com/u/productsupport/manuals/intuos3/user's%20manual.pdf) ([archive.org](https://archive.org/details/manualzilla-id-5708085))
-* Last supported driver
-  * Windows: 6.3.15-3 released 2015-12-22
-  * MacOS: 6.3.15-3 released on 2015-12-21
+* Specs and driver support: [Wacom Intuos3 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos3_2004)
 
 ## Models
 

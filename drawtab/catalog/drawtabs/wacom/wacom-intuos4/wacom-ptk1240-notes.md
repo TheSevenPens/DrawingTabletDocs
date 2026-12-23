@@ -38,10 +38,7 @@ The PTK-1240 is the last in the series of extra-large Pen tablets released by Wa
 
 ## Driver support
 
-The last supported driver:
-
-* Windows: version 6.4.3-1, released in August 09 2023
-* MacOS: version 6.4.3-2, released for macOS on August 09 2023.
+See the [PTK-1240 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.ptk1240) for supported driver versions.
 
 ## Availability
 
