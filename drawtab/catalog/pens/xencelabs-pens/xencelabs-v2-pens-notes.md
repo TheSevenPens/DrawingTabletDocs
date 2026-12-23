@@ -15,14 +15,6 @@ See the [Xencelabs Pen V2 series in DrawTabData Explorer](https://thesevenpens.g
 
 * These V2 pens do not work with the earlier Xencelabs pen tablet model (BPH1212W-A) that came with the V1 pens.
 
-## Appearance
-
-* These V2 pens are slightly different from the previous V1 pens. The thing that visually distinguishes them most is a small yellow Xencelabs logo near the eraser. This is a nice branding touch. I wish other tablet manufacturers followed this pattern.
-
-<figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-1.jpg" alt=""><figcaption><p>Thin Pen + Eraser v2</p></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-2.jpg" alt="" width="375"><figcaption><p>Thin Pen + Eraser v2</p></figcaption></figure>
-
 ## Pressure range
 
 Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measured, tested on Pen Tablet Medium V2 / BPH1212W-V2). Values are from DrawTabData (across measured units):
@@ -46,3 +38,11 @@ Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measure
 **IAF notes:** GOOD — consistent around \~2.8 gf.
 
 **Max pressure notes:** GOOD to VERY GOOD. Xencelabs specifies 500 gf max pressure; the Thin Pen V2 units clustered near 470–510 gf while the 3-Button Pen V2 units ranged from 355 to 470 gf.
+
+## Appearance
+
+* These V2 pens are slightly different from the previous V1 pens. The thing that visually distinguishes them most is a small yellow Xencelabs logo near the eraser. This is a nice branding touch. I wish other tablet manufacturers followed this pattern.
+
+<figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-1.jpg" alt=""><figcaption><p>Thin Pen + Eraser v2</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-2.jpg" alt="" width="375"><figcaption><p>Thin Pen + Eraser v2</p></figcaption></figure>

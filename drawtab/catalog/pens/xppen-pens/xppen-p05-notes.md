@@ -8,14 +8,6 @@ The pen is from an slightly older generation of pen technology, with a bit highe
 
 EMR
 
-## Buttons
-
-2
-
-## Eraser
-
-NO
-
 ## Compatible tablets
 
 See the [XP-Pen P05 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.p05) for the full list of compatible tablets (for example, the [XP-Pen Deco 01 V3](../../drawtabs/xppen/xppen-deco01v3-notes.md)).
@@ -46,6 +38,14 @@ Max pressure differs noticeably depending on which tablet the P05 is paired with
 | Deco 01 V3 (DECO01V3) | 290.0 | **300.0** | 340.0 | 4 | 4 |
 
 The IAF is higher than I would typically recommend, though it may be OK for beginners, and max pressure is okay.
+
+## Buttons
+
+2
+
+## Eraser
+
+NO
 
 ## Versus other XP-Pen pens
 

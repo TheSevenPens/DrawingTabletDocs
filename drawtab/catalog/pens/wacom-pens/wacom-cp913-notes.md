@@ -10,6 +10,10 @@ This is a very "consumer" pen, and it has **OK pressure performance**.
 
 My overall verdict on both Wacom One pens - this one and the newer CP-923 - is that they are OK-ish. I don't typically recommend them for artists, but for non-creative use they may be fine. How the two compare: [Wacom One 2023 Standard Pen (CP-923) notes](wacom-cp923-notes.md)
 
+## Compatible tablets
+
+See the [Wacom One Pen (CP-913) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp913) for the full list of compatible tablets (it also works with Samsung Galaxy Tab S series devices).
+
 ## Pressure range
 
 Units owned: 4 (4 measured). Values are from DrawTabData (across measured units):
@@ -59,10 +63,6 @@ Two things separate this pen from Wacom's Pro Pens:
 ## Wacom CP-923 pen
 
 This successor pen, CP-923, is awful. See my notes: [Wacom One 2023 Standard Pen (CP-923) notes](wacom-cp923-notes.md).
-
-## Compatible tablets
-
-See the [Wacom One Pen (CP-913) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp913) for the full list of compatible tablets (it also works with Samsung Galaxy Tab S series devices).
 
 ## Versus other Wacom pens
 

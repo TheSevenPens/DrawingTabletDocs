@@ -1,5 +1,9 @@
 # Wacom Intuos4 Airbrush Pen (KP-400E)
 
+## Compatible tablets
+
+See the [Wacom Intuos4 Airbrush Pen (KP-400E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp400e) for the full list of compatible tablets.
+
 ## Inputs
 
 * 1 wheel
@@ -12,10 +16,6 @@
 * Detents: none
 * Clickable: no
 * Value range: 0 to 1024
-
-## Compatible tablets
-
-See the [Wacom Intuos4 Airbrush Pen (KP-400E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp400e) for the full list of compatible tablets.
 
 ## Photos
 

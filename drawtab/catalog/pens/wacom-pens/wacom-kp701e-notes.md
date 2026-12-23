@@ -12,14 +12,6 @@ See: [Wacom Art Pen 2 (ACP-700) vs Art Pen 1 (KP-701E)](wacom-acp700-vs-kp701e.m
 
 This pen is often called the "Intuos 4 Art Pen".
 
-## Eraser
-
-This pen does have an eraser.
-
-## Buttons
-
-This model has 2 buttons in a rocker configuration.
-
 ## Compatible tablets
 
 See the [Wacom Art Pen (KP-701E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp701e) for the full list of compatible tablets.
@@ -47,6 +39,14 @@ IAF was consistent across the two tablets tested (max pressure was measured on t
 | Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Intuos Pro 2025 Medium (PTK-670) | 285.0 | **377.5** | 470.0 | 2 | 6 |
+
+## Buttons
+
+This model has 2 buttons in a rocker configuration.
+
+## Eraser
+
+This pen does have an eraser.
 
 ## Photos
 

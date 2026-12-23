@@ -16,16 +16,9 @@ As of July 2025, the Huion PW600 series is the best non-Wacom pen I've seen. It 
 
 See the [Huion PW600 pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.penfamily.huion_pw600) (or individual model pages: [PW600](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600), [PW600S](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600s), [PW600L](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600l), [PW600C](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600c)) for the full list of compatible tablets.
 
-## **Pen buttons**
+## PW600 series compatibility with older tablets
 
-* PW600 has 3 buttons
-* PW600S has 2 buttons
-* PW600L has 3 buttons
-* PW600C has 1 button
-
-## **Pen button feel**
-
-GOOD. The buttons on these pens have a nicer, crisper click than the buttons on the PW517, which feel a bit soft and mushy in comparison.
+The new pens are NOT compatible with older Huion tablets.
 
 ## Pressure range
 
@@ -69,9 +62,22 @@ Unlike earlier PenTech 3.0/3.0+ pens, the PW600 series behaved consistently acro
 
 **Max pressure notes:** VERY GOOD. Huion states 500 gf, and my measurements line up closely around a 500.0 gf median.
 
-## PW600 series compatibility with older tablets
+## **Pen buttons**
 
-The new pens are NOT compatible with older Huion tablets.
+* PW600 has 3 buttons
+* PW600S has 2 buttons
+* PW600L has 3 buttons
+* PW600C has 1 button
+
+## **Pen button feel**
+
+GOOD. The buttons on these pens have a nicer, crisper click than the buttons on the PW517, which feel a bit soft and mushy in comparison.
+
+## **Pen eraser**
+
+The PW600 and PW600S pens do have an eraser. I don't use erasers, so I don't have any particular comment on it.
+
+The PW600L does NOT have an eraser.
 
 ## Pen weight
 
@@ -80,12 +86,6 @@ I measured these with a digital scale:
 * PW600 = 16g
 * PW600S = 14g
 * PW517 = 14g
-
-## **Pen eraser**
-
-The PW600 and PW600S pens do have an eraser. I don't use erasers, so I don't have any particular comment on it.
-
-The PW600L does NOT have an eraser.
 
 ## Pen barrel texture
 

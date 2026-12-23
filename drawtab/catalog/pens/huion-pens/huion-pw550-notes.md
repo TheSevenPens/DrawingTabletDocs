@@ -6,21 +6,9 @@ The PW550 series of pens offers some of the improvements that made it into the P
 
 If your tablet uses a PW517 pen, consider getting the PW550 pen or PW550S pen instead. See: [Upgrading from PW517 to PW550](upgrading-pw517-to-pw550.md)
 
-## Links
-
-* [Huion - Introducing Huion PenTech 3.0+ and PW550/PW550S](https://store.huion.com/posts/introducing-huion-pentech3.0+-pw550-pw550s) 2023-03-30
-
 ## Compatible tablets
 
 See the [Huion PW550 pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.penfamily.huion_pw550) (or individual model pages: [PW550](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550), [PW550S](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550s)) for the full list of compatible tablets. It is compatible with the same tablets that support the PW517 pen.
-
-## Photos
-
-<figure><img src="../../../.gitbook/assets/huion-pw550-notes-6.jpg" alt=""><figcaption></figcaption></figure>
-
-## Buttons
-
-These pens have two buttons, which is typical for an EMR pen.
 
 ## Pressure range
 
@@ -72,6 +60,22 @@ Pressure IAF and max pressure vary significantly depending on which tablet the P
 | Inspiroy Frego M (L610) | PW550 | 288.8 | **574.0** | 862.5 | 3 | 6 |
 | Inspiroy Frego M (L610) | PW550S | — | **550.9** | — | 1 | 2 |
 
+## Buttons
+
+These pens have two buttons, which is typical for an EMR pen.
+
+## PW550 versus PW517
+
+The PW550 may be a compelling upgrade to the PW517 pen. See the details in the video below.
+
+## Links
+
+* [Huion - Introducing Huion PenTech 3.0+ and PW550/PW550S](https://store.huion.com/posts/introducing-huion-pentech3.0+-pw550-pw550s) 2023-03-30
+
+## Photos
+
+<figure><img src="../../../.gitbook/assets/huion-pw550-notes-6.jpg" alt=""><figcaption></figcaption></figure>
+
 ## Photos
 
 ![](../../../.gitbook/assets/huion-pw550-notes-1.jpg)
@@ -79,7 +83,3 @@ Pressure IAF and max pressure vary significantly depending on which tablet the P
 ![](../../../.gitbook/assets/huion-pw550-notes-2.jpg)
 
 ![](../../../.gitbook/assets/huion-pw550-notes-3.jpg)
-
-## PW550 versus PW517
-
-The PW550 may be a compelling upgrade to the PW517 pen. See the details in the video below.

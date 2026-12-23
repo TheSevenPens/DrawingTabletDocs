@@ -16,16 +16,6 @@ There are three models:
 
 <figure><img src="../../../.gitbook/assets/xppen-x3propen-notes-2.jpg" alt=""><figcaption></figcaption></figure>
 
-## **Eraser**
-
-Only the X3 Pro has an eraser. The other models do not.
-
-## Roller
-
-The X3 Pro roller has a roller control on it. This could be used for example to control brush size.
-
-However, many people find that they accidentally click it. So it is not unusual that people simply disable the roller.
-
 ## Compatible tablets
 
 See the [XP-Pen X3 Pro pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.penfamily.xppen_x3pro) (or individual model pages: [PD21](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21), [PD51](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd51), [PD22](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd22), [PD04B](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04b)) for the full list of compatible tablets.
@@ -70,3 +60,12 @@ Behavior was consistent across the two tablets tested:
 | Deco Pro MW GEN2 (MT0962B) | 270.0 | **373.8** | 592.5 | 12 | 24 |
 | Deco Pro XLW GEN2 (MT1592B) | 245.0 | **370.0** | 490.0 | 10 | 10 |
 
+## **Eraser**
+
+Only the X3 Pro has an eraser. The other models do not.
+
+## Roller
+
+The X3 Pro roller has a roller control on it. This could be used for example to control brush size.
+
+However, many people find that they accidentally click it. So it is not unusual that people simply disable the roller.

@@ -15,14 +15,6 @@ In my testing, the PW110 has been cross-compatible with the PW517 pen:
 * Tablets that use the PW517 pen can also use the PW110
 * Tablets that use the PW110 pen can also use the PW517
 
-## Photos
-
-<figure><img src="../../../.gitbook/assets/huion-pw110-notes-2.jpg" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/huion-pw110-notes-3.jpg" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../../../.gitbook/assets/huion-pw110-notes-4.jpg" alt=""><figcaption></figcaption></figure>
-
 ## Pressure range
 
 Units owned: 2 (2 measured). Values are from DrawTabData (across measured units):
@@ -51,3 +43,11 @@ Pressure IAF and max pressure vary significantly depending on which tablet the P
 | Inspiroy Frego M (L610) | 69.7 | **84.8** | 100.0 | 2 | 2 |
 
 Max pressure is also highly variable between units — typical of PenTech 3.0 pens such as the PW517.
+
+## Photos
+
+<figure><img src="../../../.gitbook/assets/huion-pw110-notes-2.jpg" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/huion-pw110-notes-3.jpg" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/huion-pw110-notes-4.jpg" alt=""><figcaption></figcaption></figure>
