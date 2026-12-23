@@ -636,6 +636,7 @@
       * [Huion PenTech](catalog/pens/huion-pens/huion-pentech.md)
       * [Huion PW100 notes](catalog/pens/huion-pens/huion-pw100-notes.md "PW100")
       * [Huion PW110 notes](catalog/pens/huion-pens/huion-pw110-notes.md "PW110")
+      * [Huion PW400 notes](catalog/pens/huion-pens/huion-pw400-notes.md "PW400")
       * [Huion PW500 pen notes](catalog/pens/huion-pens/huion-pw500-notes.md "PW500")
       * [Huion PW507 pen notes](catalog/pens/huion-pens/huion-pw507-notes.md "PW507")
       * [Huion PW517 pen notes](catalog/pens/huion-pens/huion-pw517-notes.md "PW517")
