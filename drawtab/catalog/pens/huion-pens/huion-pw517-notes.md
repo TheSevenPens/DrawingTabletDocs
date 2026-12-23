@@ -8,17 +8,7 @@ Huion store link: [https://store.huion.com/products/battery-free-pen-pw517](http
 
 ## Compatible tablets
 
-Huion lists these as compatible tablets:
-
-* Kamvas 12
-* Kamvas 13
-* Kamvas 16 2021
-* Kamvas 22 Series
-* Kamvas 24 Series
-* Kamvas Pro 13 (2.5K)
-* Kamvas Pro 16 (2.5K)
-* Kamvas Pro 16 (4k) series
-* Kamvas Pro 24 (4K), etc.
+See the [Huion PW517 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw517) for the full list of compatible tablets.
 
 <figure><img src="../../../.gitbook/assets/huion-pw517-notes-1.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -28,12 +18,18 @@ If you have a tablet that is compatible with the PW517 pen, I strongly urge you 
 
 ## Pressure range
 
-I have 7 units of this pen.
+Units owned: 7 (7 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-* IAF ranges from 5gf to 9gf
-* Max pressure ranges from 150gf to 500gf
+* **IAF (overall):** 5.7 ← **6.4** → 7.4 gf (7 units, 36 measurements)
+* **Max pressure (overall):** 150.0 ← **220.7** → 441.3 gf (7 units, 36 measurements)
 
-Like other PenTech 3.0 pens, there is a lot of variation in IAF and max pressure.
+Pressure IAF and max pressure vary significantly depending on which tablet the PW517 is paired with — on the Inspiroy Frego M, max pressure is roughly double what the same units reach on the Inspiroy 2 L or Inspiroy Dial 2, with a slightly higher IAF:
+
+* **Inspiroy 2 L (H1061P):** IAF 4.7 ← **5.9** → 7.0 gf; Max 150.0 ← **220.7** → 441.3 gf (7 units, 23 measurements)
+* **Inspiroy Dial 2 (Q630M):** IAF 5.9 ← **6.7** → 7.6 gf; Max 145.0 ← **202.5** → 405.0 gf (6 units, 6 measurements)
+* **Inspiroy Frego M (L610):** IAF 5.8 ← **7.7** → 8.3 gf; Max 245.0 ← **404.4** → 866.5 gf (7 units, 7 measurements)
+
+Like other PenTech 3.0 pens, there is also a lot of variation between individual units.
 
 ## Consider the PW550 series pens as a potential upgrade
 
