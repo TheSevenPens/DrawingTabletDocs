@@ -14,13 +14,7 @@ Wacom launched the Intuos4 in 2009. These are professional pen tablets.
 * Succeeded by: [Wacom Intuos5](../wacom-intuos5.md)
 * User manuals
   * [User manual for PTK-540WL](https://support.wacom.asia/sites/default/files/manuals_brochures/intuos4-wireless-en.pdf) ([archive.org](https://archive.org/details/manualzilla-id-5993373))
-* Last supported driver
-  * PTK-440, PTK-640, PTK-840
-    * Windows: 6.3.41-1 released on 2020-10-06
-    * MacOS: 6.3.41-2 released on 2020-10-06
-  * PTK-1240
-    * Windows: 6.4.3-1 released on 2023-08-09
-    * MacOS: 6.4.3-2 released on 2023-08-09
+* Specs and driver support: [Wacom Intuos4 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos4_2009)
 
 ## Models
 
@@ -42,11 +36,7 @@ The Intuos4 introduced a tablet design with ExpressKeys and the ring on the left
 
 ## Using a Wacom Intuos 4 in 2023 or later
 
-These are still excellent tablets. However, Wacom has dropped support for them in their latest drivers.
-
-For example, none of them are listed in the compatibility list for Wacom Windows driver version 6.4.4-4:
-
-More here: [https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows\_6.4.4-3.html](https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.4-3.html)
+These are still excellent tablets. However, Wacom has dropped support for them in their latest drivers. See [Wacom Intuos4 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos4_2009) for per-model driver support details.
 
 You can still use these tablets with the caveats that come with using older tablets. More here: [Using older drawing tablets](../../../../guides/general/older-drawtabs.md)
 

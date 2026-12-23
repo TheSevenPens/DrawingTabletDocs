@@ -22,7 +22,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 * Display: 21" 4:3, 1600×1200, 60 Hz
 * Included pen: Wacom Intuos3 pen (`ZP-501E`)
 * Weight: ~22.4 lbs (~10.2 kg) with stand
-* Last compatible Wacom driver: Version `6.3.15-3` (usable on Windows, but older Wacom drivers do not work on modern macOS versions such as Sequoia)
+* Driver support: See [DTZ-2100 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.dtz2100) for supported driver versions (usable on Windows, but older Wacom drivers do not work on modern macOS versions such as Sequoia)
 
 ## Physical design and stand
 
@@ -100,7 +100,7 @@ In general, **I do not recommend it** for most buyers - especially beginners on 
 
 Consider one only if you are collecting, or if you want to experiment on a tight budget and are prepared for the trade-offs:
 
-* **Old driver limits:** The last driver (`6.3.15-3`) makes it practical mainly on Windows, not modern macOS (such as Sequoia).
+* **Old driver limits:** Its legacy driver support makes it practical mainly on Windows, not modern macOS (such as Sequoia) — see [DTZ-2100 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tablet.dtz2100) for supported driver versions.
 * **Legacy cabling:** Non-removable 3-in-1 cable with DVI video that requires adapters on modern PCs.
 * **Dated hardware:** Heavy (~22.4 lbs), warm screen, noticeable parallax, and poor diagonal tilt compensation.
 * **Buying used:** Make sure the listing includes the **stand** (standard VESA mounting is not a given) and verify the drawing surface is not scratched.

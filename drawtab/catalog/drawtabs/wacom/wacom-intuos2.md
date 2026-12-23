@@ -15,9 +15,7 @@ This is a professional pen tablet series from 2001.
 * User manual
   * [Intuos2 User Manual for Windows](https://101.wacom.com/productsupport/manual/Intuos2UsersManual.pdf) ([archive.org](https://archive.org/details/manualzilla-id-7368619/page/n1/mode/2up))
   * [Intuos2 User Manual for Mac](https://101.wacom.com/productsupport/mac_manuals/IntuosUserManual.pdf) ([archive.org](https://archive.org/details/manualzilla-id-5860859))
-* Last supported driver
-  * Windows: 6.2.0w5 released on 2012-01-25
-  * MacOS: 6.2.0w4 released on 2012-01-25
+* Specs and driver support: [Wacom Intuos2 in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.tabletfamily.wacom_intuos2_2001)
 
 ## Models
 
