@@ -53,19 +53,11 @@ This pen supports 4096 levels of pressure. Same as the CP-913 pen. As a reminder
 * CP-923 -> supports tilt
 * CP-913 -> does not support tilt
 
-## Compatibility
+## Compatible tablets
 
-### Backwards compatibility
+See the [Wacom One Standard Pen (CP-923) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp923) for the full list of compatible tablets.
 
-Wacom lists these tablets as compatible with the CP-923
-
-* Wacom One 12 (DTC-121)
-* Wacom One 13 touch (DTH-134)
-* Wacom One S (CTC-4110WL)
-* Wacom One M (CTC-6110WL)
-* Wacom One 2019 (DTC-133)
-
-## Note on backwards compatibility with the DTC-133
+### Note on backwards compatibility with the DTC-133
 
 I tested three units of the CP-923, and it works with the DTC-133.
 
@@ -85,15 +77,23 @@ I tested three units of the CP-923, and it works with the DTC-133.
 * In my early testing, the CP-923 pen had issues with low pressure. See this video: [Seven Pens - Pressure problems with new Wacom One (2023/GEN2) drawing tablets](https://youtu.be/415ngQOHiME) 2023-09-11
 * My later IAF measurements across more units are more mixed - see the comparison at the top of this page.
 
-## IAF
+## Pressure range
 
-In my testing across 4 pens I found the IAF to vary between about 7.5gf to 10.5gf.
+Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+
+* **IAF (overall):** 8.1 ← **9.5** → 10.0 gf (4 units, 31 measurements)
+* **Max pressure (overall):** 265.0 ← **341.3** → 395.0 gf (4 units, 27 measurements)
+
+Both IAF and max pressure vary dramatically depending on which tablet the CP-923 is paired with — IAF spikes to 17.5–27.5 gf on the Intuos Pro 2025 Small/Medium, and max pressure spans from ~228–245 gf on the Galaxy Book5 Pro 360 / Wacom One M up to ~550 gf on the Wacom One 13 touch 2023:
+
+* **Wacom One 13 touch 2023 (DTH-134):** IAF 7.6 ← **8.3** → 10.2 gf; Max 382.7 ← **550.0** → 760.0 gf (4 units, 4 measurements)
+* **Wacom One M 2023 (CTC-6110WL):** IAF 8.0 ← **9.2** → 9.7 gf (4 units, 11 measurements); Max 200.0 ← **245.0** → 302.5 gf (4 units, 7 measurements)
+* **Galaxy Book5 Pro 360:** IAF 7.5 ← **9.4** → 9.5 gf; Max 200.0 ← **227.5** → 325.0 gf (4 units, 4 measurements)
+* **Intuos Pro 2025 Large (PTK-870):** IAF 9.1 ← **9.8** → 10.6 gf; Max 350.0 ← **382.5** → 500.0 gf (4 units, 4 measurements)
+* **Intuos Pro 2025 Small (PTK-470):** IAF 14.7 ← **17.5** → 22.5 gf; Max 265.0 ← **326.9** → 395.0 gf (4 units, 4 measurements)
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 18.4 ← **27.5** → 32.0 gf; Max 404.6 ← **528.4** → 725.0 gf (4 units, 4 measurements)
 
 <figure><img src="../../../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
-
-## Max pressure
-
-Max pressure also varied quite a bit - between 200gf to about 500gf depending on the unit and when it was measured.
 
 <figure><img src="../../../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
 

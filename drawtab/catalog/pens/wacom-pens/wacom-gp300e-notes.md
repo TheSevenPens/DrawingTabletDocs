@@ -9,6 +9,17 @@ This was the default pen for the [Wacom Intuos1](../../drawtabs/wacom/wacom-intu
 * Duo switch - Rocker switch that acts as two buttons
 * Eraser
 
+## Compatible tablets
+
+See the [Wacom Intuos1 Pen (GP-300E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.gp300e) for the full list of compatible tablets.
+
+## Pressure range
+
+Units owned: 6 (6 measured for IAF, tested on Intuos 4x5 USB / GD-0405-U). Values are from DrawTabData (min ← **median** → max across measured units):
+
+* **IAF:** 4.5 ← **7.3** → 11.0 gf (6 units, 6 measurements)
+* **Max pressure:** not measured yet
+
 ## Pictures
 
 <figure><img src="../../../.gitbook/assets/wacom-gp300e-notes-1.jpg" alt=""><figcaption></figcaption></figure>

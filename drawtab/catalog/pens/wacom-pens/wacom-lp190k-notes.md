@@ -14,20 +14,22 @@ This pen comes with the One by Wacom (CTL-x72) series of tablets. [One by Wacom 
 
 <figure><img src="../../../.gitbook/assets/wacom-lp190k-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-## Initial Activation Force
+## Compatible tablets
 
-* Tablet expert Kuuube measures the IAF of this pen to be under <1gf - which is excellent.
-* Others have told me that, in practice, this pen has low IAF, but one that feels more normal at around 3gf.
-* I am not very good at measuring IAF with my equipment, but I think the subjective IAF is good. To me, it does not quite match the Pro Pen 2.
-* Keep in mind that even pens of the same model vary a little in IAF from unit to unit.
+See the [Wacom Pen 2K (LP-190K) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.lp190k) for the full list of compatible tablets.
 
-## Pressure response
+## Pressure range
 
-Max pressure is good (>350gf) across the three units of this pen that I tested.
+Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on One by Wacom Medium / CTL-672). Values are from DrawTabData (min ← **median** → max across measured units):
 
-All three are very consistent in their pressure response.
+* **IAF:** 3.2 ← **5.2** → 10.5 gf (4 units, 4 measurements)
+* **Max pressure:** 415.0 ← **450.0** → 450.0 gf (3 units, 3 measurements)
 
-**Ignore IAF** in chart below - my testing was not designed for accurate IAF measurements.
+**IAF notes:**
+* Tablet expert Kuuube measures the IAF of this pen to be <1 gf — which is excellent.
+* Others have told me that, in practice, this pen has low IAF around ~3 gf. Subjectively the IAF is good, though it does not quite match the Pro Pen 2, and it varies a little from unit to unit.
+
+**Max pressure notes:** Max pressure is good and consistent across the units tested (415–450 gf). **Ignore IAF** in the chart below — that earlier test was not designed for accurate IAF measurements.
 
 <figure><img src="../../../.gitbook/assets/wacom-lp190k-notes-2.png" alt=""><figcaption></figcaption></figure>
 

@@ -16,36 +16,23 @@ EMR
 
 NO
 
-## Included with these tablets (partial list)
+## Compatible tablets
 
-* XP-Pen Deco 01 V2
-* XP-Pen Deco 01 V3 - [XP-Pen Deco 01 V3 notes](../../drawtabs/xppen/xppen-deco01v3-notes.md)
+See the [XP-Pen P05 page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.p05) for the full list of compatible tablets (for example, the [XP-Pen Deco 01 V3](../../drawtabs/xppen/xppen-deco01v3-notes.md)).
 
-## IAF
+## Pressure range
 
-Testing several units with the Deco 01 V3, I found the pen's IAF to be around 7gf with some going as low as 6.0gf and one a bit higher at 9gf.
+Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-This is a higher IAF than I would typically recommend but it may be OK for beginners.
+* **IAF (overall):** 6.1 ← **6.6** → 8.0 gf (4 units, 11 measurements)
+* **Max pressure (overall):** 255.0 ← **262.5** → 340.0 gf (4 units, 7 measurements)
 
-| Statistic | IAF (gf) |
-| --------- | -------- |
-| Min       | 6.0      |
-| Median    | 7.0      |
-| Max       | 9.0      |
+Max pressure differs noticeably depending on which tablet the P05 is paired with — the Deco 01 V3 reaches higher max pressure than the Deco 01 V2:
 
-| Inventory ID | Date       | Tablet            | Driver           | IAF (gf) | Source   |
-| ------------ | ---------- | ----------------- | ---------------- | -------- | -------- |
-| XPP.0004     | 2026-06-20 | XP-Pen Deco 01 V3 | OpenTabletDriver | 7.5      | measured |
-| XPP.0005     | 2026-06-20 | XP-Pen Deco 01 V3 | OpenTabletDriver | 9.0      | measured |
-| XPP.0006     | 2026-06-20 | XP-Pen Deco 01 V3 | OpenTabletDriver | 6.5      | measured |
-| XPP.0020     | 2026-06-20 | XP-Pen Deco 01 V3 | OpenTabletDriver | 6.0      | measured |
+* **Deco 01 V2 (DECO01V2):** IAF 6.1 ← **7.0** → 7.2 gf; Max 210.0 ← **225.0** → 235.0 gf (3 units, 3 measurements)
+* **Deco 01 V3 (DECO01V3):** IAF 6.2 ← **6.6** → 8.3 gf (4 units, 8 measurements); Max 290.0 ← **300.0** → 340.0 gf (4 units, 4 measurements)
 
-## Max Pressure
-
-I found the max pressure to be okay.
-
-* Typical: 260gf
-* Range: 250 gf to 340 gf
+The IAF is higher than I would typically recommend, though it may be OK for beginners, and max pressure is okay.
 
 ## Versus other XP-Pen pens
 

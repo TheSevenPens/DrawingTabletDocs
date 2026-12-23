@@ -9,7 +9,9 @@ These are good-performing pens with a good pressure range.
 * 3 Button Pen + Eraser v2 (XMCPH35)
 * Thin Pen + Eraser v2 (XMCPH36)
 
-## Compatibility
+## Compatible tablets
+
+See the [Xencelabs Pen V2 series in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xencelabs.penfamily.xencelabs_penv2) (or individual model pages: [3-Button Pen V2](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xencelabs.pen.3buttonv2), [Thin Pen V2](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xencelabs.pen.thinv2)) for the full list of compatible tablets.
 
 * These V2 pens do not work with the earlier Xencelabs pen tablet model (BPH1212W-A) that came with the V1 pens.
 
@@ -21,26 +23,20 @@ These are good-performing pens with a good pressure range.
 
 <figure><img src="../../../.gitbook/assets/xencelabs-v2-pens-notes-2.jpg" alt="" width="375"><figcaption><p>Thin Pen + Eraser v2</p></figcaption></figure>
 
-## **Min pressure (IAF)**
+## Pressure range
 
-Rating: GOOD. 3gf in my testing.
+Units owned: 6 across the V2 series (3 3-Button Pen V2, 3 Thin Pen V2; 6 measured, tested on Pen Tablet Medium V2 / BPH1212W-V2). Values are from DrawTabData (min ← **median** → max across measured units):
 
-## **Max pressure**
+* **IAF (series overall):** 2.3 ← **2.8** → 3.1 gf (6 units, 6 measurements)
+  * **3-Button Pen V2:** 2.4 ← **2.9** → 3.0 gf (3 units, 3 measurements)
+  * **Thin Pen V2:** 2.3 ← **2.6** → 3.1 gf (3 units, 3 measurements)
+* **Max pressure (series overall):** 355.0 ← **470.0** → 510.0 gf (6 units, 6 measurements)
+  * **3-Button Pen V2:** 355.0 ← **355.0** → 470.0 gf (3 units, 3 measurements)
+  * **Thin Pen V2:** 470.0 ← **470.0** → 510.0 gf (3 units, 3 measurements)
 
-Rating: GOOD to VERY GOOD
+**IAF notes:** GOOD — consistent around ~2.8 gf.
 
-Xencelabs has indicated their max pressure should be 500gf. My measurements found the units to range within 350gf to 500gf.
-
-## Min/Max physical pressure measurements
-
-| BRAND     | PEN       | INVENTORY | MINPHYSICAL | MAXPHYSICAL |
-| --------- | --------- | --------- | ----------- | ----------- |
-| XENCELABS | 3BUTTONV2 | XEP.0002  | 2.9 gf      | 351.8 gf    |
-| XENCELABS | 3BUTTONV2 | XEP.0005  | 2.4 gf      | 349.2 gf    |
-| XENCELABS | 3BUTTONV2 | XEP.0007  | 3.0 gf      | 456.9 gf    |
-| XENCELABS | THINV2    | XEP.0004  | 2.6 gf      | 458.7 gf    |
-| XENCELABS | THINV2    | XEP.0006  | 2.3 gf      | 463.4 gf    |
-| XENCELABS | THINV2    | XEP.0008  | 3.1 gf      | 484.6 gf    |
+**Max pressure notes:** GOOD to VERY GOOD. Xencelabs specifies 500 gf max pressure; the Thin Pen V2 units clustered near 470–510 gf while the 3-Button Pen V2 units ranged from 355 to 470 gf.
 
 ## Pressure response charts
 
