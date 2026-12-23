@@ -6,14 +6,6 @@ Good for a consumer level pen. The IAF could be a little better but not a big pr
 
 <figure><img src="../../../.gitbook/assets/xppen-x3elitepen-notes-1.jpg" alt=""><figcaption></figcaption></figure>
 
-## Buttons
-
-Two buttons on pen. It looks like one button - but it is a rocker switch so acts like two buttons.
-
-## Eraser
-
-No eraser.
-
 ## Compatible tablets
 
 See the [XP-Pen X3 Elite pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.penfamily.xppen_x3elite) (or [X3 Elite / PH10B](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.ph10b)) for the full list of compatible tablets.
@@ -45,6 +37,14 @@ Behavior was fairly consistent across the tablets tested (one high-IAF unit acco
 | Deco MW (IT850B) | 335.0 | **400.0** | 415.0 | 4 | 4 |
 
 Max pressure is clustered near 380–400 gf, which is good.
+
+## Buttons
+
+Two buttons on pen. It looks like one button - but it is a rocker switch so acts like two buttons.
+
+## Eraser
+
+No eraser.
 
 ## Versus other XP-Pen pens
 
