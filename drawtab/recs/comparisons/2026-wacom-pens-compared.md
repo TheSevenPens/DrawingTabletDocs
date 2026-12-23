@@ -11,7 +11,7 @@ Wacom is the industry leader, so I use these pens as the baseline when I judge p
 
 | Category     | Pens                                                                  | My rating | Notes                                                           |
 | ------------ | --------------------------------------------------------------------- | --------- | --------------------------------------------------------------- |
-| Professional | Pro Pen 2 (KP-504E), Pro Pen 3 (ACP-500), Art Pen 2 (ACP-700)         | EXCELLENT | Low, consistent IAF and maximum pressure solidly in the S tier. |
+| Professional | Pro Pen 2 (KP-504E), Pro Pen 3 (ACP-500), Art Pen 2 (ACP-700)         | EXCELLENT | Low, consistent IAF and maximum pressure mostly in the S tier.  |
 | Consumer     | <p>Wacom One Pen (CP-913)<br>Wacom One 2023 Standard Pen (CP-923)</p> | OK        | Higher IAF that varies a lot by unit. I prefer the CP-913.      |
 
 Notes on each pen:
@@ -58,26 +58,31 @@ A value on a boundary belongs to the tier that starts there: an IAF of 4 gf is i
 
 | Pen                                  | Units (IAF / max) | IAF range (gf) | IAF tiers | Max pressure range (gf) | Max tiers |
 | ------------------------------------ | ----------------- | -------------- | --------- | ----------------------- | --------- |
-| Wacom Pro Pen 2 (KP-504E)            | 7 / 7             | 3.1 to 4.1     | A to B    | 690 to 880              | S         |
-| Wacom Pro Pen 3 (ACP-500)            | 12 / 6            | 3.0 to 5.0     | A to B    | 600 to 700              | S         |
-| Wacom Art Pen 2 (ACP-700)            | 3 / 3             | 3.2 to 3.4     | A         | 550 to 600              | S         |
-| Wacom One Pen (CP-913)               | 4 / 4             | 5.5 to 12.7    | B to D    | 330 to 360              | B         |
-| Wacom One 2023 Standard Pen (CP-923) | 4 / 4             | 8.0 to 9.6     | C         | 200 to 310              | C to B    |
+| Wacom Pro Pen 2 (KP-504E)            | 9 / 9             | 2.9 to 4.1     | A to B    | 680 to 1119             | S to X    |
+| Wacom Pro Pen 3 (ACP-500)            | 12 / 12           | 3.0 to 4.6     | A to B    | 485 to 725              | A to S    |
+| Wacom Art Pen 2 (ACP-700)            | 3 / 3             | 3.2 to 3.4     | A         | 585 to 596              | S         |
+| Wacom One Pen (CP-913)               | 4 / 4             | 8.5 to 12.9    | C to D    | 428 to 533              | A to S    |
+| Wacom One 2023 Standard Pen (CP-923) | 4 / 4             | 8.1 to 10.0    | C to D    | 265 to 395              | C to B    |
+
+These numbers combine readings from every tablet I tested each pen on. For the two Wacom One pens, the tablet makes a big difference:
+
+* **Wacom One medium pen tablet (CTC-6110WL)** - Max pressure is lower than the table shows: 275 to 365 gf for the CP-913 and 200 to 305 gf for the CP-923.
+* **2025 Intuos Pro small and medium (PTK-470 and PTK-670)** - IAF is much higher than the table shows: 30 to 70 gf for the CP-913 and 15 to 32 gf for the CP-923.
 
 ### IAF
 
 * **Pro Pen 2, Pro Pen 3 and Art Pen 2** - Low IAF, and the units are very tightly clustered, so they are very consistent. The Pro Pen 2 and Pro Pen 3 behave very similarly.
-* **Wacom One pens** - The IAF is higher and varies a lot depending on the unit you get. For example, some Wacom One Pen (CP-913) units are in the B tier, but some are all the way down in the D tier. This is one reason I tend to shy away from these pens.
+* **Wacom One pens** - The IAF is higher and varies a lot depending on the unit you get. For example, two of my Wacom One Pen (CP-913) units are in the C tier and the other two are in the D tier. This is one reason I tend to shy away from these pens.
 
 **Why are the Wacom professional pens only in the A and B tiers for IAF?**&#x20;
 
-Measuring IAF is complicated, and my scale and methods may change as they improve. For now, treat these pens as the baseline for an excellent IAF in the industry: a pen from another brand that comes close to the Pro Pen 2, Pro Pen 3 or Art Pen 2 has an excellent IAF.
+Measuring IAF is complicated, and my scale and methods may change as they improve. Tablet expert Kuuube gets lower IAF values for some Wacom professional pens than I do, and our methods are not yet reconciled. Comparing pens within my own numbers is still reliable. For now, treat these pens as the baseline for an excellent IAF in the industry: a pen from another brand that comes close to the Pro Pen 2, Pro Pen 3 or Art Pen 2 has an excellent IAF.
 
 ### Max pressure
 
-* **Pro Pen 2, Pro Pen 3 and Art Pen 2** - Every unit lands solidly in the S tier. This is why Wacom's professional pens are the best.
-* **Wacom One Pen (CP-913)** - Not bad. Nicely clustered in the B tier.
-* **Wacom One 2023 Standard Pen (CP-923)** - Very variable: it might land in the B tier, but it can go down to the bottom of the C tier. This is one reason I prefer the CP-913 over the CP-923.
+* **Pro Pen 2, Pro Pen 3 and Art Pen 2** - Almost every unit lands in the S tier. The exceptions are one Pro Pen 3 unit at 485 gf (A tier) and one Pro Pen 2 unit at 1119 gf (X tier), and I have only one max pressure reading for each of those. This is why Wacom's professional pens are the best.
+* **Wacom One Pen (CP-913)** - Good. Three of my units are in the A tier and one is in the S tier, but expect less on the Wacom One pen tablet.
+* **Wacom One 2023 Standard Pen (CP-923)** - Lower and more variable: three of my units are in the B tier and one is in the C tier. This is one reason I prefer the CP-913 over the CP-923.
 
 ## Data
 
