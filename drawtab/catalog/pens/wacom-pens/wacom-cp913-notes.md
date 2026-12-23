@@ -10,25 +10,22 @@ This is a very "consumer" pen, and it has **OK pressure performance**.
 
 My overall verdict on both Wacom One pens - this one and the newer CP-923 - is that they are OK-ish. I don't typically recommend them for artists, but for non-creative use they may be fine. How the two compare: [Wacom One 2023 Standard Pen (CP-923) notes](wacom-cp923-notes.md)
 
-## Pressure > Initial Activation Force
+## Pressure range
 
-The IAF you experience with the CP-913 depends on which device you use it with:
+Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-With a Wacom device, this pen has relatively high IAF for a Wacom pen. It requires more force to register a stroke.
+* **IAF (overall):** 8.5 ← **10.7** → 12.9 gf (4 units, 28 measurements)
+* **Max pressure (overall):** 428.3 ← **471.3** → 532.5 gf (4 units, 24 measurements)
 
-With a Samsung Galaxy Tab S device, the IAF is GOOD and comparable to many other pens, but not as good as a Wacom Pro Pen.
+Both IAF and max pressure vary dramatically depending on which tablet the CP-913 is paired with — on the Intuos Pro 2025 Small and Medium, IAF jumps to 35–56 gf, while on the Wacom One 13 touch 2023 it drops to a 6.4 gf median with a 650.8 gf max median:
 
-| PEN                                                   | IAF   | NOTES     |
-| ----------------------------------------------------- | ----- | --------- |
-| Wacom Pro Pen 2                                       | <1gf  | EXCELLENT |
-| Apple Pencil GEN2                                     | <1gf  | EXCELLENT |
-| Typical non-Wacom EMR pen                             | 3gf   | GOOD      |
-| CP-913 (when used with a Wacom tablet)                | \~5gf | OK        |
-| CP-913 (when used with a Samsung Galaxy Tab S device) | \~3gf | GOOD      |
+* **Wacom One 13 touch 2023 (DTH-134):** IAF 5.1 ← **6.4** → 8.7 gf; Max 607.4 ← **650.8** → 700.0 gf (4 units, 4 measurements)
+* **Wacom One M 2023 (CTC-6110WL):** IAF 8.5 ← **9.9** → 12.9 gf (4 units, 12 measurements); Max 302.5 ← **326.3** → 350.0 gf (4 units, 8 measurements)
+* **Intuos Pro 2025 Large (PTK-870):** IAF 8.1 ← **10.7** → 12.7 gf; Max 495.0 ← **525.0** → 590.0 gf (4 units, 4 measurements)
+* **Intuos Pro 2025 Small (PTK-470):** IAF 30.3 ← **35.3** → 37.4 gf; Max 361.6 ← **417.5** → 475.0 gf (4 units, 4 measurements)
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 40.8 ← **56.0** → 69.8 gf; Max 550.0 ← **632.5** → 686.0 gf (4 units, 4 measurements)
 
-## Pressure > Maximum Pressure
-
-I measured 4 CP-913 units. Their maximum pressures varied between 250gf and 350gf. This puts them in the OK range.
+With a Samsung Galaxy Tab S device, the IAF feels much lighter and closer to a typical ~3 gf EMR pen, though still not as light as a Wacom Pro Pen.
 
 ## Pressure response
 
@@ -51,16 +48,9 @@ Two things separate this pen from Wacom's Pro Pens:
 
 This successor pen, CP-923, is awful. See my notes: [Wacom One 2023 Standard Pen (CP-923) notes](wacom-cp923-notes.md).
 
-## Tablet Compatibility
+## Compatible tablets
 
-The CP-913 can be used with several Wacom and non-Wacom tablets:
-
-* Wacom One (DTC133W0A)
-* Wacom One 12 (DTC121W)
-* Wacom One 13 touch (DTH134W)
-* Wacom One S (CTC4110WL)
-* Wacom One M (CTC6110WL)
-* Samsung Galaxy Tab S series
+See the [Wacom One Pen (CP-913) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp913) for the full list of compatible tablets (it also works with Samsung Galaxy Tab S series devices).
 
 ## Versus other Wacom pens
 

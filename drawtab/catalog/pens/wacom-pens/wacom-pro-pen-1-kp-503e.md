@@ -9,18 +9,21 @@ The KP-503E was the first with the name "Pro Pen" in Wacom's KP series.
 * Barrel rotation: NO
 * Buttons: 2
 
-## IAF
+## Compatible tablets
 
-Btewen 1.5 to 2.5 gf based on the two units I tested.
+See the [Wacom Pro Pen 1 (KP-503E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp503e) for the full list of compatible tablets.
 
-| Inventory ID | Date       | Tablet                                 | Driver | IAF (gf) |
-| ------------ | ---------- | -------------------------------------- | ------ | -------- |
-| WAP.0041     | 2026-06-16 | Wacom Intuos Pro 2017 Medium (PTH-660) | WACOM  | 2.5      |
-| WAP.0042     | 2026-06-16 | Wacom Intuos Pro 2017 Medium (PTH-660) | WACOM  | 1.5      |
+## Pressure range
 
-## Max pressure
+Units owned: 2 (2 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-Not tested yet
+* **IAF (overall):** 2.9 ← **3.0** → 3.0 gf (2 units, 4 measurements)
+* **Max pressure (overall):** 465.0 ← **500.0** → 535.0 gf (2 units, 2 measurements)
+
+IAF differed noticeably between the two tablets tested (max pressure was measured on the Intuos Pro 2025 Medium):
+
+* **Intuos Pro 2017 Medium (PTH-660):** IAF 1.5 ← **2.0** → 2.5 gf (2 units, 2 measurements)
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.6 ← **3.9** → 4.2 gf; Max 465.0 ← **500.0** → 535.0 gf (2 units, 2 measurements)
 
 ## Photos
 

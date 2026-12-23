@@ -50,53 +50,21 @@ I tried it in these scenarios:
     * For example, sudden flicks to end a line in Clip Studio Paint look a little different than the same motion in Photoshop. But this seems normal.
   * For the Pro Pen 3 with the Wacom Cintiq Pro 27, the beginnings and ends of strokes felt as good as they always have.
 
-### Pressure range & maximum pressure
+### Pressure range (IAF & maximum pressure)
 
-Rating: VERY GOOD maximum pressure
+Units owned: 12 (12 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-| Statistic | Pmax (gf) |
-| --------- | --------- |
-| Min       | 595.0     |
-| Median    | 615.9     |
-| Max       | 702.0     |
+* **IAF (overall):** 3.0 ← **3.9** → 4.6 gf (12 units, 31 measurements)
+* **Max pressure (overall):** 485.0 ← **626.3** → 725.0 gf (12 units, 18 measurements)
 
-| Inventory ID | Driver | Highest measured (gf) | Pmax estimate (gf) |
-| ------------ | ------ | --------------------- | ------------------ |
-| WAP.0030     | WACOM  | 649.1                 | 646.4              |
-| WAP.0031     | WACOM  | 634.9                 | 633.8              |
-| WAP.0032     | WACOM  | 600.2                 | 597.2              |
-| WAP.0033     | WACOM  | 707.4                 | 702.0              |
-| WAP.0039     | WACOM  | 602.6                 | 598.0              |
-| WAP.0040     | WACOM  | 597.5                 | 595.0              |
+IAF was slightly higher on the Movink 13 than on the Intuos Pro 2025 Medium, while max pressure stayed consistent:
 
-### Initial activation force
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.0 ← **3.9** → 4.6 gf (12 units, 27 measurements); Max 485.0 ← **626.3** → 745.0 gf (12 units, 14 measurements)
+* **Movink 13 (DTH-135):** IAF 3.1 ← **5.0** → 10.5 gf; Max 605.0 ← **642.5** → 705.0 gf (4 units, 4 measurements)
 
-Rating: GOOD
+**Max pressure notes:** VERY GOOD maximum pressure (median ~626 gf).
 
-Tablet expert Kuuube is very good at measuring IAF, and his initial measurement for 1 PP3 unit is around 3gf or 4gf. Which is clearly higher than the <1gf he finds for the Pro Pen 2.
-
-My numbers agree with Kuuube's data.
-
-| Statistic | IAF (gf) |
-| --------- | -------- |
-| Min       | 3.0      |
-| Median    | 3.6      |
-| Max       | 4.5      |
-
-| Pen             | Inventory ID | IAF (gf) | Source   |
-| --------------- | ------------ | -------- | -------- |
-| Wacom Pro Pen 3 | WAP.0040     | 3.0      | measured |
-| Wacom Pro Pen 3 | WAP.0069     | 3.0      | measured |
-| Wacom Pro Pen 3 | WAP.0030     | 3.5      | measured |
-| Wacom Pro Pen 3 | WAP.0049     | 3.5      | measured |
-| Wacom Pro Pen 3 | WAP.0032     | 3.5      | measured |
-| Wacom Pro Pen 3 | WAP.0070     | 3.5      | measured |
-| Wacom Pro Pen 3 | WAP.0072     | 3.8      | measured |
-| Wacom Pro Pen 3 | WAP.0033     | 4.0      | measured |
-| Wacom Pro Pen 3 | WAP.0053     | 4.0      | measured |
-| Wacom Pro Pen 3 | WAP.0071     | 4.5      | measured |
-| Wacom Pro Pen 3 | WAP.0031     | 4.5      | measured |
-| Wacom Pro Pen 3 | WAP.0039     | 4.5      | measured |
+**IAF notes:** GOOD. Tablet expert Kuuube is very good at measuring IAF, and his initial measurement for 1 PP3 unit is around 3 gf or 4 gf — clearly higher than the <1 gf he finds for the Pro Pen 2. My numbers agree with Kuuube's data.
 
 ## Customizability
 
@@ -187,7 +155,7 @@ Some people have reported that a little bit of the tip can break off, presumably
 
 ## Compatibility with older Wacom tablets
 
-Currently, the Pro Pen 3 can only be used with the Cintiq Pro 27.
+See the [Wacom Pro Pen 3 (ACP-500) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.acp500) for the full list of compatible tablets.
 
 **Possibility of future compatibility.** Wacom mentioned on Twitter and during its demo event that it would release an update to make the Pro Pen 3 work on select older tablets.
 

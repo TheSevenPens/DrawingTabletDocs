@@ -10,60 +10,31 @@ The Wacom Pro Pen 2 is an INCREDIBLE pen. Despite the existence of the Pro Pen 3
 
 Take care of your Pro Pen 2. A replacement typically costs $90 US.
 
+## Compatible tablets
+
+See the [Wacom Pro Pen 2 (KP-504E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp504e) for the full list of compatible tablets.
+
 ## Pressure > Levels
 
 * It supports 8192 levels of pressure
 
-## Pressure > Initial Activation Force
+## Pressure range
 
-* Like many other Wacom pro pens it has an very low IAF of <1gf as measured my Kuuube.
-* IN my own measurements I have been unable to find IAF values of <1gf. My data is summarized below.
+Units owned: 10 (9 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-| Statistic | IAF (gf) |
-| --------- | -------- |
-| Min       | 2.5      |
-| Median    | 3.3      |
-| Max       | 4.0      |
+* **IAF (overall):** 2.9 ← **3.5** → 4.0 gf (9 units, 26 measurements)
+* **Max pressure (overall):** 680.0 ← **750.0** → 1118.8 gf (9 units, 18 measurements)
 
-Here are my readings for individual units
+Behavior was consistent across the tablets tested:
 
-| Pen             | Inventory ID | IAF (gf) |
-| --------------- | ------------ | -------- |
-| Wacom Pro Pen 2 | WAP.0024     | 2.5      |
-| Wacom Pro Pen 2 | WAP.0038     | 3.3      |
-| Wacom Pro Pen 2 | WAP.0005     | 3.3      |
-| Wacom Pro Pen 2 | WAP.0050     | 3.3      |
-| Wacom Pro Pen 2 | WAP.0002     | 3.3      |
-| Wacom Pro Pen 2 | WAP.0004     | 3.5      |
-| Wacom Pro Pen 2 | WAP.0001     | 3.7      |
-| Wacom Pro Pen 2 | WAP.0003     | 3.8      |
-| Wacom Pro Pen 2 | WAP.0047     | 4.0      |
+* **Intuos Pro 2017 Medium (PTH-660):** IAF 2.9 ← **3.6** → 4.1 gf (8 units, 13 measurements); Max 710.0 ← **735.0** → 885.0 gf (5 units, 5 measurements)
+* **Intuos Pro 2017 Large (PTH-860):** IAF 3.1 ← **3.4** → 4.1 gf; Max 680.0 ← **725.0** → 845.0 gf (6 units, 6 measurements)
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 2.9 ← **3.4** → 4.4 gf; Max 645.0 ← **750.0** → 1118.8 gf (6 units, 6 measurements)
+* **Intuos Pro 2025 Large (PTK-870):** IAF **4.0** gf; Max **805.0** gf (1 unit, 1 measurement)
 
-## Pressure Range > Maximum Pressure
+**IAF notes:** Like many other Wacom Pro Pens, it has a very low IAF of <1 gf as measured by Kuuube. In my own measurements I have not recorded <1 gf, with units clustering around ~3.5 gf.
 
-The pressure response is remarkably consistent across multiple units tested. The maximum pressure ranges from about 700gf to 800 gf.
-
-| Statistic | Pmax (gf) |
-| --------- | --------- |
-| Min       | 674.5     |
-| Median    | 722.6     |
-| Max       | 882.8     |
-
-| Inventory ID | Pmax estimate (gf) |
-| ------------ | ------------------ |
-| WAP.0001     | 761.0              |
-| WAP.0001     | 708.0              |
-| WAP.0002     | 882.8              |
-| WAP.0003     | 711.0              |
-| WAP.0003     | 728.8              |
-| WAP.0005     | 710.0              |
-| WAP.0005     | 674.5              |
-| WAP.0024     | 698.8              |
-| WAP.0038     | 722.6              |
-| WAP.0038     | 691.0              |
-| WAP.0047     | 785.1              |
-| WAP.0050     | 838.5              |
-| WAP.0047     | 794.0              |
+**Max pressure notes:** Pressure response is remarkably consistent across units, clustering around ~750 gf.
 
 ## Features
 

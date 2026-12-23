@@ -26,19 +26,37 @@ The X3 Pro roller has a roller control on it. This could be used for example to 
 
 However, many people find that they accidentally click it. So it is not unusual that people simply disable the roller.
 
-## Pen pressure > IAF
+## Compatible tablets
 
-XP-Pen states it should have an IAF of 3gf. My measurements below on all the X3 Pro pens in my collection show it can vary depending on the unit. With about half of the units having a median IAF of <= 3gf.
+See the [XP-Pen X3 Pro pen family in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.penfamily.xppen_x3pro) (or individual model pages: [PD21](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21), [PD51](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd51), [PD22](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd22), [PD04B](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04b)) for the full list of compatible tablets.
+
+## Pressure range
+
+Units owned: 14 across the X3 Pro series (6 PD21, 1 PD21D, 4 PD51, 1 PD51B, 1 PD22, 1 PD04B; 12 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+
+* **IAF (series overall):** 1.5 ← **2.9** → 5.8 gf (12 units, 34 measurements)
+  * **X3 Pro (PD21):** 2.5 ← **4.0** → 5.8 gf (6 units, 17 measurements)
+  * **X3 Pro Slim (PD51):** 2.5 ← **2.8** → 2.9 gf (4 units, 11 measurements)
+  * **X3 Pro Roller (PD22):** **2.5** gf (1 unit, 3 measurements)
+  * **X3 Note Pad Pen (PD04B):** **1.5** gf (1 unit, 3 measurements)
+* **Max pressure (series overall):** 250.0 ← **373.8** → 490.0 gf (12 units, 34 measurements)
+  * **X3 Pro (PD21):** 275.0 ← **390.0** → 490.0 gf (6 units, 17 measurements)
+  * **X3 Pro Slim (PD51):** 280.0 ← **333.8** → 415.0 gf (4 units, 11 measurements)
+  * **X3 Pro Roller (PD22):** **250.0** gf (1 unit, 3 measurements)
+  * **X3 Note Pad Pen (PD04B):** **370.0** gf (1 unit, 3 measurements)
+
+Behavior was consistent across the two tablets tested:
+
+* **Deco Pro MW GEN2 (MT0962B):** IAF 1.4 ← **3.0** → 6.6 gf; Max 270.0 ← **373.8** → 592.5 gf (12 units, 24 measurements)
+* **Deco Pro XLW GEN2 (MT1592B):** IAF 1.7 ← **2.7** → 5.8 gf; Max 245.0 ← **370.0** → 490.0 gf (10 units, 10 measurements)
+
+**IAF notes:** XP-Pen specifies an IAF of 3 gf. My measurements show it can vary by unit, with a series median right at 2.9 gf.
 
 <figure><img src="../../../.gitbook/assets/image (132).png" alt=""><figcaption></figcaption></figure>
 
-## Pen pressure > Max Pressure
-
-XP-Pen says the X3 Pro pens should have a max pressure of 400 gf. Below is a section from their marketing materials on their web site.
+**Max pressure notes:** XP-Pen states the X3 Pro pens should have a max pressure of 400 gf (from their marketing materials below), and my measurements cluster around a ~374 gf median across units with noticeable unit-to-unit variance.
 
 <figure><img src="../../../.gitbook/assets/xppen-x3propen-notes-3.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-There is a ide variance of the max pressure from about 300gf to 800gf - with more than half the pens having a max pressure ≥ 400gf.
 
 <figure><img src="../../../.gitbook/assets/image (133).png" alt=""><figcaption></figcaption></figure>
 

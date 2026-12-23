@@ -48,21 +48,11 @@ The exact firmware installed at the time of testing is shown below:
 * Barrel Rotation - YES
 * Eraser - NO
 
-## Tablet compatibility
+## Compatible tablets
 
-* Compatibility list at time of product launch (May 2026)
-  * Intuos Pro small (PTK470)
-  * Intuos Pro medium (PTK670)
-  * Intuos Pro large (PTK870)
-  * MovinkPad Pro 14 (DTHA140)
-  * Cintiq 16 2025 (DTK168)
-  * Cintiq 24 (DTK246)
-  * Cintiq 24 touch (DTH246)
-* Tablets Wacom identified for future compatibility in 2026
-  * Cintiq Pro 27
-  * Cintiq Pro 22
-  * Cintiq Pro 17
-* Compatibility notes
+See the [Wacom Art Pen 2 (ACP-700) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.acp700) for the full list of compatible tablets.
+
+* Compatibility notes:
   * Compatible Intuos Pro tablets needed a firmware update at the time of launch. I don't recall the Cintiq 16 2025 needing a firmware update.
   * I could not successfully get barrel rotation working with the MovinkPad Pro 14.
 
@@ -84,35 +74,19 @@ Unlike the slim body of the Pro Pen 2, the ACP-700 has a more standard body that
 * Nib storage under the cap can hold 3 nibs
 * The nib holder itself can be removed from the pen
 
-## Pressure > IAF
+## Pressure range
 
-My measurements are very simmilar to what I found with the Pro Pen 3
+Units owned: 3 (3 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-| Statistic | IAF (gf) |
-| --------- | -------- |
-| Min       | 2.9      |
-| Median    | 3.3      |
-| Max       | 3.5      |
+* **IAF (overall):** 3.2 ← **3.3** → 3.4 gf (3 units, 9 measurements)
+* **Max pressure (overall):** 585.0 ← **588.0** → 595.9 gf (3 units, 6 measurements)
 
-| Pen             | Inventory ID | IAF (gf) | Source    |
-| --------------- | ------------ | -------- | --------- |
-| Wacom Art Pen 2 | WAP.0076     | 2.9      | estimated |
-| Wacom Art Pen 2 | WAP.0077     | 3.3      | estimated |
-| Wacom Art Pen 2 | WAP.0075     | 3.5      | estimated |
+Behavior was consistent across the two tablets tested:
 
-## Pressure > Maximum pressure
+* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.3 ← **3.3** → 3.4 gf (3 units, 6 measurements); Max 566.0 ← **590.0** → 631.7 gf (3 units, 3 measurements)
+* **Intuos Pro 2025 Large (PTK-870):** IAF 3.2 ← **3.5** → 3.5 gf; Max 560.0 ← **580.0** → 610.0 gf (3 units, 3 measurements)
 
-| Statistic | Pmax (gf) |
-| --------- | --------- |
-| Min       | 554.3     |
-| Median    | 572.3     |
-| Max       | 602.8     |
-
-| Inventory ID | Driver | Highest measured (gf) | Pmax estimate (gf) |
-| ------------ | ------ | --------------------- | ------------------ |
-| WAP.0075     | WACOM  | 561.4                 | 554.3              |
-| WAP.0076     | WACOM  | 612.0                 | 602.8              |
-| WAP.0077     | WACOM  | 577.6                 | 572.3              |
+My measurements are very similar to the Pro Pen 3, and the ~3.3 gf IAF matches what tablet expert Kuuube found as well.
 
 ## Buttons
 
@@ -148,26 +122,6 @@ Many people find that the ACP-500 feels a bit smooth and slippery in their hand.
   * Not all apps support barrel rotation
   * Even if an app supports barrel rotation, you will normally have to specifically configure barrel rotation on a brush for it to have an effect. Different apps have different ways in which this configuration is done.
   * There are only 360 barrel rotation angles. This is normal for Wacom pens that support barrel rotation.
-
-## IAF
-
-The IAF is about 3.3gf in my testing - matching what tablet expert Kuuube found as well.
-
-| Pen Model ID | Inventory ID | Date       | Tablet                           | Driver           | IAF (gf) | Source   | Defect |
-| ------------ | ------------ | ---------- | -------------------------------- | ---------------- | -------- | -------- | ------ |
-| ACP-700      | WAP.0075     | 2026-06-21 | Intuos Pro 2025 Medium (PTK-670) | OPENTABLETDRIVER | 3.3      | measured |        |
-| ACP-700      | WAP.0076     | 2026-06-21 | Intuos Pro 2025 Medium (PTK-670) | OPENTABLETDRIVER | 3.2      | measured |        |
-| ACP-700      | WAP.0077     | 2026-06-21 | Intuos Pro 2025 Medium (PTK-670) | OPENTABLETDRIVER | 3.3      | measured |        |
-
-## Max Pressure
-
-Wirth thee units the median max pressure I found was \~570gf.
-
-| Pen Model ID | Inventory ID | Date       | Tablet                          | Driver | MAX (gf) | Source    | Defect |
-| ------------ | ------------ | ---------- | ------------------------------- | ------ | -------- | --------- | ------ |
-| ACP-700      | WAP.0075     | 2026-05-23 | Intuos Pro 2025 Large (PTK-870) | WACOM  | 554.3    | estimated |        |
-| ACP-700      | WAP.0076     | 2026-05-23 | Intuos Pro 2025 Large (PTK-870) | WACOM  | 602.8    | estimated |        |
-| ACP-700      | WAP.0077     | 2026-05-23 | Intuos Pro 2025 Large (PTK-870) | WACOM  | 572.3    | estimated |        |
 
 ## Photos
 

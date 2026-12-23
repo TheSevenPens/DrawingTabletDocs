@@ -4,16 +4,18 @@
 
 The X4 pen series was introduced with the X4 Smart Chip Stylus pen that came with the XP-Pen Artist 12 GEN3 released in 2025.
 
+## Compatible tablets
+
+See the [XP-Pen X4 Smart Chip Stylus (PD52) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd52) for the full list of compatible tablets.
+
 ## Pressure range
 
-[XP-Pen specifies](https://www.xp-pen.com/product/artist-12-3rd.html) an initial activation force (IAF) of **2 gf**. It doesn't state how much force is needed to reach maximum reported pressure.
+Units owned: 5 (4 measured, tested on Artist 12 3rd / CD121FH). Values are from DrawTabData (min ← **median** → max across measured units):
 
-On November 27, 2026, I measured four X4 Smart Chip Stylus (PD52) units on the same Artist 12 GEN3 (CD121FH), using the XP-Pen driver on Windows:
+* **IAF:** 3.8 ← **5.8** → 8.5 gf (4 units, 8 measurements)
+* **Max pressure:** 360.0 ← **395.0** → 440.0 gf (4 units, 4 measurements)
 
-* **Initial activation force:** 3.75–8.8 gf across eight readings.
-* **Force to reach maximum reported pressure:** 360–440 gf across four readings.
-
-These are the ranges I recorded on this setup, not manufacturer specifications. The [measurements are in DrawTabData](https://github.com/TheSevenPens/DrawTabData/blob/9f9b60ec3857bf582697c6bcd2783aed45aedf52/data/pressure-range/XPPEN-pressure-range.json#L607).
+[XP-Pen specifies](https://www.xp-pen.com/product/artist-12-3rd.html) an initial activation force (IAF) of **2 gf** and does not state a maximum pressure force. These measurements were recorded on the Artist 12 GEN3 (CD121FH) using the XP-Pen driver on Windows and are stored in [DrawTabData](https://github.com/TheSevenPens/DrawTabData/blob/9f9b60ec3857bf582697c6bcd2783aed45aedf52/data/pressure-range/XPPEN-pressure-range.json#L607).
 
 ## Design
 

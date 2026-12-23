@@ -20,33 +20,21 @@ This pen does have an eraser.
 
 This model has 2 buttons in a rocker configuration.
 
-## IAF
+## Compatible tablets
 
-| Statistic | IAF (gf) |
-| --------- | -------- |
-| Min       | 1.5      |
-| Median    | 1.5      |
-| Max       | 1.5      |
+See the [Wacom Art Pen (KP-701E) page in DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp701e) for the full list of compatible tablets.
 
-| Pen           | Inventory ID | IAF (gf) | Source   |
-| ------------- | ------------ | -------- | -------- |
-| Wacom Art Pen | WAP.0025     | 1.5      | measured |
-| Wacom Art Pen | WAP.0026     | 1.5      | measured |
+## Pressure range
 
-## Maximum physical pressure
+Units owned: 2 (2 measured). Values are from DrawTabData (min ← **median** → max across measured units):
 
-| Statistic | Pmax (gf) |
-| --------- | --------- |
-| Min       | 279.4     |
-| Median    | 354.3     |
-| Max       | 481.6     |
+* **IAF (overall):** **1.6** gf (2 units, 8 measurements)
+* **Max pressure (overall):** 285.0 ← **377.5** → 470.0 gf (2 units, 6 measurements)
 
-| Inventory ID | Driver | Highest measured (gf) | Pmax estimate (gf) |
-| ------------ | ------ | --------------------- | ------------------ |
-| WAP.0025     | WACOM  | 486.9                 | 481.6              |
-| WAP.0026     | WACOM  | 281.0                 | 279.4              |
-| WAP.0025     | WACOM  | 432.2                 | 425.8              |
-| WAP.0026     | WACOM  | 311.0                 | 282.9              |
+IAF was consistent across the two tablets tested (max pressure was measured on the Intuos Pro 2025 Medium):
+
+* **Intuos Pro 2017 Medium (PTH-660):** IAF **1.5** gf (2 units, 2 measurements)
+* **Intuos Pro 2025 Medium (PTK-670):** IAF **1.7** gf; Max 285.0 ← **377.5** → 470.0 gf (2 units, 6 measurements)
 
 ## Photos
 
