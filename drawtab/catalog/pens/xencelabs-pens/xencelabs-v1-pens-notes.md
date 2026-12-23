@@ -6,8 +6,10 @@ See the [Xencelabs Pen V1 series in DrawTabData Explorer](https://thesevenpens.g
 
 ## Pressure range
 
-Units owned: 2 across the V1 series (1 3-Button Pen V1, 1 Thin Pen V1; 1 measured, tested on Pen Tablet Medium V1 / BPH1212W-V1). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 2 across the V1 series (1 3-Button Pen V1, 1 Thin Pen V1; 1 measured, tested on Pen Tablet Medium V1 / BPH1212W-V1). Values are from DrawTabData (across measured units):
 
-* **IAF (3-Button Pen V1):** **2.1** gf (1 unit, 1 measurement)
-* **Max pressure (3-Button Pen V1):** **365.0** gf (1 unit, 1 measurement)
+| Metric | Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 3-Button Pen V1 | — | **2.1** | — | 1 | 1 |
+| Max pressure | 3-Button Pen V1 | — | **365.0** | — | 1 | 1 |
 *

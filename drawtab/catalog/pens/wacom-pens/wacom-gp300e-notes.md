@@ -15,10 +15,12 @@ See the [Wacom Intuos1 Pen (GP-300E) page in DrawTabData Explorer](https://these
 
 ## Pressure range
 
-Units owned: 6 (6 measured for IAF, tested on Intuos 4x5 USB / GD-0405-U). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 6 (6 measured for IAF, tested on Intuos 4x5 USB / GD-0405-U). Values are from DrawTabData (across measured units):
 
-* **IAF:** 4.5 ← **7.3** → 11.0 gf (6 units, 6 measurements)
-* **Max pressure:** not measured yet
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 4.5 | **7.3** | 11.0 | 6 | 6 |
+| Max pressure | — | not measured yet | — | 0 | 0 |
 
 ## Pictures
 

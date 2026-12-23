@@ -10,10 +10,12 @@ See the [Wacom Pen 4K (LP-1100K) page in DrawTabData Explorer](https://thesevenp
 
 ## Pressure range
 
-Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on Intuos Medium Bluetooth / CTL-6100WL). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 4 (4 measured for IAF, 3 measured for max pressure; tested on Intuos Medium Bluetooth / CTL-6100WL). Values are from DrawTabData (across measured units):
 
-* **IAF:** 2.8 ← **6.7** → 12.9 gf (4 units, 7 measurements)
-* **Max pressure:** 410.0 ← **435.0** → 615.0 gf (3 units, 3 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 2.8 | **6.7** | 12.9 | 4 | 7 |
+| Max pressure | 410.0 | **435.0** | 615.0 | 3 | 3 |
 
 Tablet expert Kuuube has measured the IAF of the LP-1100K as <= 1 gf. In my measurements, max pressure spans from 410 to 615 gf — even the low end above 400 gf is very good.
 

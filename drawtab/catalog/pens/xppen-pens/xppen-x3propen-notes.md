@@ -32,21 +32,41 @@ See the [XP-Pen X3 Pro pen family in DrawTabData Explorer](https://thesevenpens.
 
 ## Pressure range
 
-Units owned: 14 across the X3 Pro series (6 PD21, 1 PD21D, 4 PD51, 1 PD51B, 1 PD22, 1 PD04B; 12 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 14 across the X3 Pro series (6 PD21, 1 PD21D, 4 PD51, 1 PD51B, 1 PD22, 1 PD04B; 12 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (series overall):** 1.5 ← **2.9** → 5.8 gf (12 units, 34 measurements)
-  * **X3 Pro (PD21):** 2.5 ← **4.0** → 5.8 gf (6 units, 17 measurements)
-  * **X3 Pro Slim (PD51):** 2.5 ← **2.8** → 2.9 gf (4 units, 11 measurements)
-  * **X3 Pro Roller (PD22):** **2.5** gf (1 unit, 3 measurements)
-  * **X3 Note Pad Pen (PD04B):** **1.5** gf (1 unit, 3 measurements)
-* **Max pressure (series overall):** 250.0 ← **373.8** → 490.0 gf (12 units, 34 measurements)
-  * **X3 Pro (PD21):** 275.0 ← **390.0** → 490.0 gf (6 units, 17 measurements)
-  * **X3 Pro Slim (PD51):** 280.0 ← **333.8** → 415.0 gf (4 units, 11 measurements)
-  * **X3 Pro Roller (PD22):** **250.0** gf (1 unit, 3 measurements)
-  * **X3 Note Pad Pen (PD04B):** **370.0** gf (1 unit, 3 measurements)
+### IAF
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 1.5 | **2.9** | 5.8 | 12 | 34 |
+| X3 Pro (PD21) | 2.5 | **4.0** | 5.8 | 6 | 17 |
+| X3 Pro Slim (PD51) | 2.5 | **2.8** | 2.9 | 4 | 11 |
+| X3 Pro Roller (PD22) | — | **2.5** | — | 1 | 3 |
+| X3 Note Pad Pen (PD04B) | — | **1.5** | — | 1 | 3 |
+
+### Max pressure
+
+| Model | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Series overall** | 250.0 | **373.8** | 490.0 | 12 | 34 |
+| X3 Pro (PD21) | 275.0 | **390.0** | 490.0 | 6 | 17 |
+| X3 Pro Slim (PD51) | 280.0 | **333.8** | 415.0 | 4 | 11 |
+| X3 Pro Roller (PD22) | — | **250.0** | — | 1 | 3 |
+| X3 Note Pad Pen (PD04B) | — | **370.0** | — | 1 | 3 |
 
 Behavior was consistent across the two tablets tested:
 
-* **Deco Pro MW GEN2 (MT0962B):** IAF 1.4 ← **3.0** → 6.6 gf; Max 270.0 ← **373.8** → 592.5 gf (12 units, 24 measurements)
-* **Deco Pro XLW GEN2 (MT1592B):** IAF 1.7 ← **2.7** → 5.8 gf; Max 245.0 ← **370.0** → 490.0 gf (10 units, 10 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deco Pro MW GEN2 (MT0962B) | 1.4 | **3.0** | 6.6 | 12 | 24 |
+| Deco Pro XLW GEN2 (MT1592B) | 1.7 | **2.7** | 5.8 | 10 | 10 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deco Pro MW GEN2 (MT0962B) | 270.0 | **373.8** | 592.5 | 12 | 24 |
+| Deco Pro XLW GEN2 (MT1592B) | 245.0 | **370.0** | 490.0 | 10 | 10 |
 

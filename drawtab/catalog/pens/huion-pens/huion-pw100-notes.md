@@ -13,10 +13,12 @@ See the [Huion PW100 page in DrawTabData Explorer](https://thesevenpens.github.i
 
 ## Pressure range
 
-Units owned: 3 (1 measured, tested on H640P). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 3 (1 measured, tested on H640P). Values are from DrawTabData (across measured units):
 
-* **IAF:** **12.8** gf (1 unit, 2 measurements)
-* **Max pressure:** **252.5** gf (1 unit, 2 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | — | **12.8** | — | 1 | 2 |
+| Max pressure | — | **252.5** | — | 1 | 2 |
 
 ## Photos
 

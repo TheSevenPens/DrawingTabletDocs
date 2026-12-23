@@ -79,19 +79,36 @@ I tested three units of the CP-923, and it works with the DTC-133.
 
 ## Pressure range
 
-Units owned: 4 (4 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 4 (4 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 8.1 ← **9.5** → 10.0 gf (4 units, 31 measurements)
-* **Max pressure (overall):** 265.0 ← **341.3** → 395.0 gf (4 units, 27 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 8.1 | **9.5** | 10.0 | 4 | 31 |
+| Max pressure | 265.0 | **341.3** | 395.0 | 4 | 27 |
 
 Both IAF and max pressure vary dramatically depending on which tablet the CP-923 is paired with — IAF spikes to 17.5–27.5 gf on the Intuos Pro 2025 Small/Medium, and max pressure spans from \~228–245 gf on the Galaxy Book5 Pro 360 / Wacom One M up to \~550 gf on the Wacom One 13 touch 2023:
 
-* **Wacom One 13 touch 2023 (DTH-134):** IAF 7.6 ← **8.3** → 10.2 gf; Max 382.7 ← **550.0** → 760.0 gf (4 units, 4 measurements)
-* **Wacom One M 2023 (CTC-6110WL):** IAF 8.0 ← **9.2** → 9.7 gf (4 units, 11 measurements); Max 200.0 ← **245.0** → 302.5 gf (4 units, 7 measurements)
-* **Galaxy Book5 Pro 360:** IAF 7.5 ← **9.4** → 9.5 gf; Max 200.0 ← **227.5** → 325.0 gf (4 units, 4 measurements)
-* **Intuos Pro 2025 Large (PTK-870):** IAF 9.1 ← **9.8** → 10.6 gf; Max 350.0 ← **382.5** → 500.0 gf (4 units, 4 measurements)
-* **Intuos Pro 2025 Small (PTK-470):** IAF 14.7 ← **17.5** → 22.5 gf; Max 265.0 ← **326.9** → 395.0 gf (4 units, 4 measurements)
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 18.4 ← **27.5** → 32.0 gf; Max 404.6 ← **528.4** → 725.0 gf (4 units, 4 measurements)
+### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Wacom One 13 touch 2023 (DTH-134) | 7.6 | **8.3** | 10.2 | 4 | 4 |
+| Wacom One M 2023 (CTC-6110WL) | 8.0 | **9.2** | 9.7 | 4 | 11 |
+| Galaxy Book5 Pro 360 | 7.5 | **9.4** | 9.5 | 4 | 4 |
+| Intuos Pro 2025 Large (PTK-870) | 9.1 | **9.8** | 10.6 | 4 | 4 |
+| Intuos Pro 2025 Small (PTK-470) | 14.7 | **17.5** | 22.5 | 4 | 4 |
+| Intuos Pro 2025 Medium (PTK-670) | 18.4 | **27.5** | 32.0 | 4 | 4 |
+
+### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Wacom One 13 touch 2023 (DTH-134) | 382.7 | **550.0** | 760.0 | 4 | 4 |
+| Wacom One M 2023 (CTC-6110WL) | 200.0 | **245.0** | 302.5 | 4 | 7 |
+| Galaxy Book5 Pro 360 | 200.0 | **227.5** | 325.0 | 4 | 4 |
+| Intuos Pro 2025 Large (PTK-870) | 350.0 | **382.5** | 500.0 | 4 | 4 |
+| Intuos Pro 2025 Small (PTK-470) | 265.0 | **326.9** | 395.0 | 4 | 4 |
+| Intuos Pro 2025 Medium (PTK-670) | 404.6 | **528.4** | 725.0 | 4 | 4 |
 
 ## Versus other Wacom pens
 

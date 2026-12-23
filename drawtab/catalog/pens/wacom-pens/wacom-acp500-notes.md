@@ -52,15 +52,28 @@ I tried it in these scenarios:
 
 ### Pressure range (IAF & maximum pressure)
 
-Units owned: 12 (12 measured). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 12 (12 measured). Values are from DrawTabData (across measured units):
 
-* **IAF (overall):** 3.0 ← **3.9** → 4.6 gf (12 units, 31 measurements)
-* **Max pressure (overall):** 485.0 ← **626.3** → 725.0 gf (12 units, 18 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 3.0 | **3.9** | 4.6 | 12 | 31 |
+| Max pressure | 485.0 | **626.3** | 725.0 | 12 | 18 |
 
 IAF was slightly higher on the Movink 13 than on the Intuos Pro 2025 Medium, while max pressure stayed consistent:
 
-* **Intuos Pro 2025 Medium (PTK-670):** IAF 3.0 ← **3.9** → 4.6 gf (12 units, 27 measurements); Max 485.0 ← **626.3** → 745.0 gf (12 units, 14 measurements)
-* **Movink 13 (DTH-135):** IAF 3.1 ← **5.0** → 10.5 gf; Max 605.0 ← **642.5** → 705.0 gf (4 units, 4 measurements)
+#### IAF by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2025 Medium (PTK-670) | 3.0 | **3.9** | 4.6 | 12 | 27 |
+| Movink 13 (DTH-135) | 3.1 | **5.0** | 10.5 | 4 | 4 |
+
+#### Max pressure by tablet
+
+| Tablet | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Intuos Pro 2025 Medium (PTK-670) | 485.0 | **626.3** | 745.0 | 12 | 14 |
+| Movink 13 (DTH-135) | 605.0 | **642.5** | 705.0 | 4 | 4 |
 
 **Max pressure notes:** VERY GOOD maximum pressure (median ~626 gf).
 

@@ -10,10 +10,12 @@ See the [XP-Pen X4 Smart Chip Stylus (PD52) page in DrawTabData Explorer](https:
 
 ## Pressure range
 
-Units owned: 5 (4 measured, tested on Artist 12 3rd / CD121FH). Values are from DrawTabData (min ← **median** → max across measured units):
+Units owned: 5 (4 measured, tested on Artist 12 3rd / CD121FH). Values are from DrawTabData (across measured units):
 
-* **IAF:** 3.8 ← **5.8** → 8.5 gf (4 units, 8 measurements)
-* **Max pressure:** 360.0 ← **395.0** → 440.0 gf (4 units, 4 measurements)
+| Metric | Min (gf) | Median (gf) | Max (gf) | Units | Measurements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IAF | 3.8 | **5.8** | 8.5 | 4 | 8 |
+| Max pressure | 360.0 | **395.0** | 440.0 | 4 | 4 |
 
 [XP-Pen specifies](https://www.xp-pen.com/product/artist-12-3rd.html) an initial activation force (IAF) of **2 gf** and does not state a maximum pressure force. These measurements were recorded on the Artist 12 GEN3 (CD121FH) using the XP-Pen driver on Windows and are stored in [DrawTabData](https://github.com/TheSevenPens/DrawTabData/blob/9f9b60ec3857bf582697c6bcd2783aed45aedf52/data/pressure-range/XPPEN-pressure-range.json#L607).
 
