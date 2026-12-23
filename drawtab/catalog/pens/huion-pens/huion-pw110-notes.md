@@ -11,8 +11,8 @@ Huion lists this pen as using PenTech 3.0.
 Huion lists the compatible tablets as:
 
 * Inspiroy 2 S
-* Inspiroy 2 S
-* Inspiroy 2 S
+* Inspiroy 2 M
+* Inspiroy 2 L
 
 Pen Compatibility as of 2026-02-06 from Huion's website
 
@@ -46,5 +46,3 @@ I only have two units, and based on my testing:
 * The maximum pressure is highly variable - spanning from 175gf to 470gf depending on the unit
 
 These numbers are typical of PenTech 3.0 pens such as the PW517.
-
-<figure><img src="../../../.gitbook/assets/huion-pw110-notes-5.png" alt=""><figcaption></figcaption></figure>

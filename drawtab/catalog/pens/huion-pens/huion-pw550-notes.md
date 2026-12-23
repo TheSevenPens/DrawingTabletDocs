@@ -34,8 +34,6 @@ IAF - 7 to 10gf
 
 Max pressure - between 300gf and 800gf, with occasional units around the mid-250s.
 
-<figure><img src="../../../.gitbook/assets/huion-pw550-notes-7.png" alt=""><figcaption></figcaption></figure>
-
 ## Photos
 
 ![](../../../.gitbook/assets/huion-pw550-notes-1.jpg)

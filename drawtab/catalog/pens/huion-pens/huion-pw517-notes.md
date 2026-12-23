@@ -35,8 +35,6 @@ I have 7 units of this pen.
 
 Like other PenTech 3.0 pens, there is a lot of variation in IAF and max pressure.
 
-<figure><img src="../../../.gitbook/assets/huion-pw517-notes-2.png" alt=""><figcaption></figcaption></figure>
-
 ## Consider the PW550 series pens as a potential upgrade
 
 The PW550 series of pens are backward-compatible with tablets that work with the PW517. The PW550 also has improved pressure handling, so consider it as an upgrade option.
