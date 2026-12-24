@@ -52,7 +52,7 @@ The tiers I use:
 | F    | 13 gf or more         | under 100 gf                                  |
 | X    | not used              | 900 gf or more (takes too much force)         |
 
-A value on a boundary belongs to the tier that starts there: an IAF of 4 gf is in the B tier. These are the same tiers the DrawTabData Explorer uses for [IAF](https://thesevenpens.github.io/DrawTabDataExplorer/reference#piaf-ranking) and [max pressure](https://thesevenpens.github.io/DrawTabDataExplorer/reference#pmax-ranking).
+A value on a boundary belongs to the tier that starts there: an IAF of 4 gf is in the B tier. These are the same tiers the DrawTabData Explorer uses for [IAF](https://thesevenpens.github.io/DrawTabDataExplorer/data/reference#piaf-ranking) and [max pressure](https://thesevenpens.github.io/DrawTabDataExplorer/data/reference#pmax-ranking).
 
 ## Pressure
 

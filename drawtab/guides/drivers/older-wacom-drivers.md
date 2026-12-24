@@ -18,7 +18,7 @@ If you click on Older versions, you will find a small list of older driver versi
 {% endtab %}
 
 {% tab title="My list of Wacom drivers" %}
-This is the list I maintain: [https://thesevenpens.github.io/DrawTabDataExplorer/drivers](https://thesevenpens.github.io/DrawTabDataExplorer/drivers)
+This is the list I maintain: [https://thesevenpens.github.io/DrawTabDataExplorer/software/driver-releases](https://thesevenpens.github.io/DrawTabDataExplorer/software/driver-releases)
 
 Notes:
 
