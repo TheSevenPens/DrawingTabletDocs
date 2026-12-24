@@ -314,6 +314,8 @@ Most desktop PCs do not support video over USB-C at all - switching to an HDMI /
 * Connect a DisplayPort cable from your GPU to a DP IN port on the motherboard I/O panel.
 * Restart the computer.
 
+More here: [DisplayPort passthrough to USB-C](../guides/connecting/connecting-pen-display/dp-to-usbc-passthrough.md).
+
 ### USB-C ports on a GPU
 
 These are rare. If you have a GPU with a USB-C port, it can almost always send a video signal. However, it usually sends only a video signal. USB-C ports on a GPU typically do not support data or power. More here: [Connecting a pen display to a USB-C port on a GPU](../guides/connecting/connecting-pen-display/connecting-pen-display-gpu-usbc.md).
