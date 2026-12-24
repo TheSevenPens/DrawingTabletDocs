@@ -34,5 +34,5 @@ If you do have the skills, or you have an expert who can help, these resources m
 
 * [Wacom pen tablet USB-C conversion](https://www.printables.com/model/383535-wacom-pen-tablet-usb-c-conversion)
 * [USB-C conversion on an older Wacom Intuos Pro](https://www.reddit.com/r/wacom/comments/1cz1kgn/usbc_conversion_on_my_old_wacom_intous_pro_i_can/)
-* [USB port replacement video 1](https://www.youtube.com/watch?v=q04QQ6BnO8I) 2025-09-03
-* [USB port replacement video 2](https://www.youtube.com/watch?v=ykocTSUIxK0) 2025-10-05
+* [VK's Channel - NEW Universal USB Type C Mod to Restore your older devices!](https://www.youtube.com/watch?v=q04QQ6BnO8I) 2025-09-03
+* [Mellow_Labs - How to Upgrade Any Old USB Device to USB-C](https://www.youtube.com/watch?v=ykocTSUIxK0) 2025-10-05

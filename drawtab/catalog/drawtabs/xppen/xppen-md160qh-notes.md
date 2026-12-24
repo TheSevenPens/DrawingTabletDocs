@@ -25,7 +25,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | Teoh on Tech | [XPPen Artist Pro 16 (gen 2) review: Huge upgrade over older model](https://youtu.be/sc4tebm4TTw?si=Y18_c25g6BUvzwk3)                              | 2023-09-09 |
 | Grant Abbitt | [My favourite Display Tablet - XPPen Artist Pro 2nd Gen](https://youtu.be/d3Th_HD0tbE?si=5tIvFmxSM2nvS1jh)                                         | 2023-08-20 |
 | Parka Blogs  | [XPPen Artist Pro 16 (gen 2)](https://www.parkablogs.com/content/review-xppen-artist-pro-16-gen-2-pen-display)                                     |            |
-| MossCharmly  | [Huion Kamvas pro16 2.5K vs. XP-pen Artist pro16 GEN2](https://www.youtube.com/watch?v=41pv6STOBhY)                                                |            |
+| MossCharmly  | [Huion Kamvas pro16 2.5K vs. XP-pen Artist pro16 GEN2](https://www.youtube.com/watch?v=41pv6STOBhY)                                                | 2024-08-03 |
 
 ## Notes on specs
 

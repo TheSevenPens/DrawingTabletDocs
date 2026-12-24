@@ -2,7 +2,7 @@
 
 **osu!** is a popular rhythm game where players click circles in time to music, and many of its players use a drawing tablet instead of a mouse. ([Wikipedia](https://en.wikipedia.org/wiki/Osu!))
 
-[**Example of someone playing osu! with a tablet**](https://youtu.be/j3wIf_kWmPM) 2022-12-11 - this video is relatively well known in the osu! community.
+Example of someone playing osu! with a tablet: [mrekk - 1275pp , Through the Fire and Flames DT, 2❌](https://youtu.be/j3wIf_kWmPM) 2022-12-11 — this video is relatively well known in the osu! community.
 
 While creatives tend to use their drawing tablets in standard ways, osu! players do a number of quite surprising things.
 

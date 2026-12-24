@@ -10,4 +10,4 @@ Uncheck **Use pen to select and interact with content by default**.
 
 ## Videos
 
-[ClassPoint - Best Way to Use Wacom Tablet for Online Teaching with PowerPoint \[One by Wacom\]](https://www.youtube.com/watch?v=HV9BVNpwtZs) Dec 2, 2020
+[ClassPoint - Best Way to Use Wacom Tablet for Online Teaching with PowerPoint \[One by Wacom\]](https://www.youtube.com/watch?v=HV9BVNpwtZs) 2020-12-02

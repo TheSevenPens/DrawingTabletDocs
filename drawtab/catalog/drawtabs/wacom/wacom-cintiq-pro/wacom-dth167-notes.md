@@ -19,10 +19,10 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | Source           | Link                                                                                                                                           | Date       |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Gartzia Artz     | [¡¡LA TABLETA MÁS PREMIUM!! CINTIQ 16 PRO ¡Sigue mejorando! / Comparativa modelo de 2021 vs 2017](https://www.youtube.com/watch?v=jdjgIdu7Gik) | 2023-04-30 |
-| Brad Colbow      | [Wacom Cintiq Pro 16 Review](https://www.youtube.com/watch?v=0B8cNzyO4bs)                                                                      |            |
-| MobileTechReview | [Wacom Cintiq Pro 16 Gen 2 (2021) Review](https://www.youtube.com/watch?v=IU-QOOB2AsU)                                                         |            |
-| Aaron Blaise     | [The Wacom Cintiq Pro 16 Unboxing and Review](https://www.youtube.com/watch?v=oROcuvimy18)                                                     |            |
-| Aaron Rutten     | [Wacom CINTIQ PRO 16 Review (2021 Version)](https://www.youtube.com/watch?v=v9pWwWE_vRM)                                                       |            |
+| Brad Colbow      | [Wacom Cintiq Pro 16 Review](https://www.youtube.com/watch?v=0B8cNzyO4bs)                                                                      | 2022-03-07 |
+| MobileTechReview | [Wacom Cintiq Pro 16 Gen 2 (2021) Review](https://www.youtube.com/watch?v=IU-QOOB2AsU)                                                         | 2022-01-12 |
+| Aaron Blaise     | [The Wacom Cintiq Pro 16 Unboxing and Review](https://www.youtube.com/watch?v=oROcuvimy18)                                                     | 2021-12-22 |
+| Aaron Rutten     | [Wacom CINTIQ PRO 16 Review (2021 Version)](https://www.youtube.com/watch?v=v9pWwWE_vRM)                                                       | 2021-10-26 |
 
 * Be aware there is an older model from 2016 also (DTH-1620)
 
