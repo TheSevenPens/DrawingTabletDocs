@@ -4,6 +4,12 @@
 
 This document is for creatives who want to use OpenTabletDriver (OTD) on Windows and need features such as pressure sensitivity and tilt.
 
+## Consider using OpenTabletArtist
+
+OpenTabletDriver (OTD) can be challenging to install and configure, especially on Windows. If you want the simplest possible experience, consider using OpenTabletArtist (OTA). OTA Is not a driver, but a user experience that talks to OTD and just makes it much simpler to use.
+
+More here: [OpenTabletArtist](https://docs.sevenpens.com/opentabletartist)
+
 ### Some expertise is required
 
 Using OTD for artwork is an advanced setup. Try this only if you are confident in your technical skills or can get someone to help you.
@@ -56,7 +62,7 @@ Everyone follows the same steps, whatever their version of Windows:
 * Install **both** of these OTD plugins: **Windows Ink** and **Windows Pen Pointer**.
 * Set each tablet to use **Windows Ink** (the output mode called **Windows Ink Absolute Mode**). This is the recommended setting.
 
-**Windows Pen Pointer** is a newer output mode. It does not need VMulti, and it needs Windows 11 version 24H2 or later. It works well in many apps, but some apps have problems with it. That is why these instructions use Windows Ink as the default, and keep Windows Pen Pointer as something you can try. Because both plugins are installed, you can switch between the two at any time. See [PHASE 4: Try Windows Pen Pointer](#phase-4-try-windows-pen-pointer-optional).
+**Windows Pen Pointer** is a newer output mode. It does not need VMulti, and it needs Windows 11 version 24H2 or later. It works well in many apps, but some apps have problems with it. That is why these instructions use Windows Ink as the default, and keep Windows Pen Pointer as something you can try. Because both plugins are installed, you can switch between the two at any time. See [PHASE 4: Try Windows Pen Pointer](windows-install.md#phase-4-try-windows-pen-pointer-optional).
 
 ## PHASE 1: Preparation
 
@@ -123,7 +129,7 @@ Download and install the runtime yourself:
   * **SDK** -> you don't need this and downloading it will not help
   * **.NET Desktop Runtime** -> this is what you need
 * Find the section called **.NET Desktop Runtime 10.0.x**, where `x` is the latest update number.
-  * Make sure it says **Desktop Runtime**.&#x20;
+  * Make sure it says **Desktop Runtime**.
 * In that section, next to **Windows**, under **Installers**, click **x64**.
   * A download will start for a file with a name like `windowsdesktop-runtime-10.0.16-win-x64.exe`.
 * Once the `.exe` file downloads, run it to install the .NET Runtime.
@@ -239,7 +245,8 @@ You should have already installed VMulti in STEP 1.5.
 5. At the bottom of the OTD app, change the **Mode** dropdown from **Absolute Mode** to **Windows Ink Absolute Mode**.
 6. Click **Apply**, then click **Save**.
 
-Installing Windows Pen Pointer now does not change anything yet. It lets you try it later without going back to the Plugin Manager. See [PHASE 4](#phase-4-try-windows-pen-pointer-optional).
+Installing Windows Pen Pointer now does not change anything yet. It lets you try it later without going back to the Plugin Manager. See [PHASE 4](windows-install.md#phase-4-try-windows-pen-pointer-optional).
+
 {% hint style="danger" %}
 **Did you click Apply, and then Save?** If not, do it now. Your pen pressure will not work without **Apply**, and you will lose your changes without **Save**.
 {% endhint %}
