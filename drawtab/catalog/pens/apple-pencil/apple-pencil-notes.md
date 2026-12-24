@@ -119,7 +119,7 @@ This is an effect that can happen with drawing tablet pens also. It is unclear i
 
 If you watch a high-speed recording of the Apple Pencil, you will notice that drawing starts even BEFORE the tip of the pen hits the glass. The iPad seems to predict contact and start drawing. This makes the Apple Pencil feel more responsive and seem like it has a lower IAF than the physical hardware really does.
 
-You can see this demonstrated in [this video at about 4:38](https://youtu.be/4HWSqbk2qfU?si=OYlzXc76i1_qh3ts\&t=274) 2020-08-20.
+You can see this demonstrated at about 4:38 in [Tech Gear - Apple Pencil vs. Samsung S Pen Buyer's Guide](https://youtu.be/4HWSqbk2qfU?si=OYlzXc76i1_qh3ts\&t=274) 2020-08-20.
 
 This behavior is not an accident. The Apple Pencil and iPad were deliberately designed to behave this way.
 

@@ -44,7 +44,7 @@ It is a more complicated application, so I'm not sure it would be the best for a
 * [Aaron Rutten - Krita Tutorial for Beginners playlist](https://www.youtube.com/playlist?list=PLo_kbikcLfN-4kZjxDr0k4pmFJa147JTd)
 * [Winged Canvas - How to Use KRITA - Digital Art Tutorial for Beginners](https://www.youtube.com/watch?v=2kLoKhyz2KA) 2023-11-01
 * [Jenna Drawing - OW TO PAINT IN KRITA](https://youtu.be/Z06RRp81iDM) 2020-09-12
-* [Skills Factory: Krita - Tutorial for Beginners in 14 MINUTES! \[COMPLETE\]](https://www.youtube.com/watch?v=ZvXw2s1rfHY) Jan 19, 2022
+* [Skills Factory: Krita - Tutorial for Beginners in 14 MINUTES! \[COMPLETE\]](https://www.youtube.com/watch?v=ZvXw2s1rfHY) 2022-01-19
 * [David Revoy - Comic Book Artist - Tutorial: an illustration from A to Z with Krita](https://www.youtube.com/watch?v=uYdEkOyFUn8) 2022-08-15
 * [MossCharmly - Krita Tools Explained (Beginner Tutorial)](https://www.youtube.com/watch?v=W9Gc7Mv0LYA) 2023-11-11
 * [Age of Asparagus - Learn Krita with Bob Ross playlist](https://www.youtube.com/playlist?list=PLaGRTLvEbVzybijtYZRy4EoGrx6Bq_xOG)

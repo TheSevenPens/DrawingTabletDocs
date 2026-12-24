@@ -15,7 +15,7 @@ An easy recommendation if you need what it offers.
 * [Product page](https://www.wacom.com/en-us/products/pen-displays/wacom-movink)
 * [Store page](https://estore.wacom.com/en-us/wacom-movink-dth135k0a.html)
 * [User manual](https://101.wacom.com/userhelp/en/toc/dth135.html)
-* [Product information](https://www.youtube.com/watch?v=VANNNQkPvfg) 2024-07-25
+* [3dvf - Wacom interview: Movink, color science & why software, hardware go hand in hand](https://www.youtube.com/watch?v=VANNNQkPvfg) 2024-07-25
 * [User manual](https://101.wacom.com/UserHelp/en/TOC/DTH135TOC.html)
 
 ## Basics

@@ -46,7 +46,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 | Source     | Link                                                                                                                             | Date |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---- |
-| Seven Pens | [Tablets & Chill: 2026-04-22 - DigiDraw Turing Basic M unboxing and testing + Q\&A](https://www.youtube.com/watch?v=YSzg_U_3Rn0) |      |
+| Seven Pens | [Tablets & Chill: 2026-04-22 - DigiDraw Turing Basic M unboxing and testing + Q\&A](https://www.youtube.com/watch?v=YSzg_U_3Rn0) | 2026-04-22 |
 
 ## Notes on specs
 

@@ -24,4 +24,4 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 | Source | Link | Date |
 | --- | --- | --- |
 | Brad Colbow | [Wacom Cintiq Pro 17 -VS- Huion Kamvas Pro 19](https://www.youtube.com/watch?v=6kh07G_L_qU) | 2024-03-04 |
-| Brad Colbow | [Wacom Cintiq Pro 17 Review](https://www.youtube.com/watch?v=JBn727A9pAc) |  |
+| Brad Colbow | [Wacom Cintiq Pro 17 Review](https://www.youtube.com/watch?v=JBn727A9pAc) | 2023-11-06 |
