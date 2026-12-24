@@ -6,54 +6,33 @@ description: Using drawing tablets with Linux
 
 ## Summary
 
-Drawing tablets work well on Linux for core drawing: pressure, tilt, mapping the tablet to a display, and keeping the aspect ratio. Wacom tablets, and many Huion and XP-Pen tablets, work without installing anything. However, you get fewer settings than the Windows and macOS drivers offer, and how you configure the tablet depends on your desktop environment (GNOME, KDE Plasma, Cinnamon, and so on) rather than on the tablet brand.
+### Baseline linux support for drawing tablets
 
-I recommend Linux for tablet users who are already comfortable with Linux. If you have a very new tablet, expect to need a recent distribution.
+Linux works very well for many drawing tablets by supporting their core features, such as pressure and tilt and mapping their active area to a display, and supporting the "force proportions" feature. However, this baseline level support does not offer all the features you might be used to that would normally come with a drawing tablet driver.
 
-{% hint style="warning" %}
-**TODO (Seven):** Add a sentence or two on your overall impression from your recent testing.
-{% endhint %}
-
-## Drivers
-
-### Built-in support versus manufacturer drivers
-
-On Windows, the built-in tablet support is primitive and you usually install the manufacturer's driver. On Linux it's the opposite: **for most people, the built-in support is the best place to start.**
+You may also notice that the specific steps to configure your tablets will vary depending on the desktop environment, such as GNOME, KDE Plasma, or Cinnamon, etc.
 
 * **Wacom** - the Linux kernel includes Wacom drivers, and many distros come with everything pre-installed. See [Wacom - Are Wacom devices supported under Linux?](https://support.wacom.com/hc/en-us/articles/4418603622295-Are-Wacom-devices-supported-under-Linux) and the [list of Wacom devices supported on Linux](https://github.com/linuxwacom/input-wacom/wiki/Device-IDs).
-* **Huion, XP-Pen, Gaomon, and other UC-Logic based tablets** (UC-Logic is the controller chip used inside many non-Wacom tablets) - many models are supported by the kernel's `hid-uclogic` driver. Most of the DIGImend project's work has been upstreamed into this driver, so you usually do not need to install DIGImend separately on a recent kernel (though a few older or less common models still reference the separate [DIGImend driver package](https://digimend.github.io/drivers/)).
+* **Huion, XP-Pen, Gaomon, and other UC-Logic based tablets** - the Linux kernel's `hid-uclogic` driver supports mant of these tablets. For older or less common tablet models, you may need to install [DIGImend driver package](https://digimend.github.io/drivers/)
 
-Manufacturer drivers are the fallback for models or features the built-in support doesn't cover:
+### Manufacturer drivers&#x20;
+
+Some manufacturers provide specific Linux drivers.The advantage of these drivers is that they may support features that the baseline Linux drivers do not support.
 
 * **Xencelabs** ships a Linux driver. See [Does my pen tablet work with Linux?](https://solutions.xencelabs.com/en/support/solutions/articles/67000412792-does-my-pen-tablet-work-with-linux-). Note that their list of [tested Linux distributions](https://solutions.xencelabs.com/en/support/solutions/articles/67000635098-tested-and-compatible-linux-operating-systems) has not been updated for recent releases.
 * **XP-Pen** ships a Linux driver. See [How to install XPPen Linux driver on Ubuntu (64 bits)](https://www.xp-pen.com/faq/how-to-install-xppen-linux-driver-on-ubuntu-64-bits.html).
 * **Huion** has drivers for some models. See [Does Huion Have a Tablet Driver That Supports Linux?](https://support.huion.com/en/support/solutions/articles/44001769972-does-huion-have-a-tablet-driver-that-supports-linux-) and [Huion driver for Linux (Wayland) FAQ](https://support.huion.com/en/support/solutions/articles/44002812104-huion-driver-for-linux-wayland-frequently-asked-questions).
 
-{% hint style="warning" %}
-**TODO (Seven):** Did you try any Huion, XP-Pen, or Xencelabs tablets? If so, with the built-in support, the manufacturer driver, or OpenTabletDriver, and how did it go?
-{% endhint %}
+I haven't personally tried out manufactured tablet drivers on Linux, so I don't have any direct experience to share.&#x20;
 
-### What to expect from Huion and XP-Pen without a manufacturer driver
+## Community drawing tablet drivers
 
-With only the built-in support, the pen usually works out of the box, including pressure. But:
+Another option you have on Linux is to use community-built tablet drivers.The most popular of these is OpenTabletDriver.
 
-* The buttons on the tablet and on the pen may be fixed to default actions and can't be remapped.
-* On some models, the second pen button acts as an eraser because the pen reports itself to Linux as an eraser button rather than a generic side button.
-* Dials and some tablet buttons may not work at all until support for that model is added.
+See:&#x20;
 
-If a button isn't behaving as expected, first check whether Linux is receiving an event from it (see [Checking whether Linux sees your pen](using-drawtabs-with-linux.md#checking-whether-linux-sees-your-pen)). If it produces an event, check your desktop or app bindings. If the hardware report itself is wrong or missing, [udev-hid-bpf](https://gitlab.freedesktop.org/libevdev/udev-hid-bpf) can apply per-model fixes to what the tablet reports without rebuilding the kernel (note that it fixes device reporting - it won't add a missing button-mapping UI to your desktop). For a detailed walkthrough, see David Revoy's [Huion Inspiroy H610X review on GNU/Linux](https://www.davidrevoy.com/article1072/huion-inspiroy-h610x-review-on-gnulinux) and [Huion Kamvas Pro 19 review on GNU/Linux](https://davidrevoy.com/article1054/huion-kamvas-pro-19-review-on-gnulinux).
-
-### Newer tablets need a newer distribution
-
-Support for a new tablet arrives in several separate pieces: the kernel, libwacom (a database that tells the desktop what buttons and features the tablet has), libinput, and the desktop environment itself. Each one reaches your distribution on its own schedule.
-
-It also helps to separate three different checks: (1) whether the pen produces input events at all, (2) whether the tablet appears in desktop Settings (a missing libwacom entry can hide it from Settings even while the pen still draws), and (3) whether pressure works inside your drawing app.
-
-This means that a tablet that was released recently may not be recognized, or may be only partly supported, on a distribution with older packages. For example, the XP-Pen Artist 22R Pro needed Linux 6.17 and KDE Plasma 6.4 and 6.5 before its buttons and dials worked ([source](https://planet.kde.org/redstrate-2025-07-30-the-xp-pen-artist-22r-pro-works-on-linux-now)).
-
-If you have a tablet that is less than a year or two old, a fast-updating distribution such as Fedora or Arch is usually the smoothest path. If you prefer staying on Ubuntu or Linux Mint, check for supported updates first - Ubuntu's interim (non-LTS) releases or the newer HWE (Hardware Enablement) kernel on Ubuntu LTS / Mint can help, though a newer kernel alone won't solve a missing libwacom entry or older desktop settings panel.
-
-Also see [Why is my tablet unknown?](https://help.gnome.org/gnome-help/wacom-tablet-unknown.html) in the GNOME help.
+* [Community tablet drivers](../../drivers/community-tablet-drivers.md)
+* [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver)
 
 ### Only install one tablet driver
 
@@ -63,21 +42,13 @@ I don't recommend installing two different tablet drivers. On Linux this include
 
 [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) (OTD) is a popular alternative on Linux, especially in the osu! community. Consider it when your tablet isn't supported by the built-in drivers, when you want more control over the mapping, or when you want lower latency for gaming.
 
-Things to know about OTD on Linux:
 
-* OTD blacklists built-in Linux kernel modules (built-in drivers like `wacom`, `hid_uclogic`, and `hid_digimend_uclogic` depending on the package) and installs **udev rules** (system permission rules that let OTD talk directly to the USB device). Because this disables those kernel modules system-wide, **built-in support stops working for every tablet using those modules** while OTD is installed. See [Required Permissions](https://opentabletdriver.net/Wiki/Documentation/RequiredPermissions).
-* OTD runs as a background **user service** (assuming a systemd-based install). To start it automatically: `systemctl --user enable opentabletdriver.service --now`.
-* To get pen pressure, switch the output mode to **Artist Mode**.
-* **With multiple monitors (especially a pen display):** Do not set *both* OTD and your desktop settings to all screens, or your pen may span across the entire desktop. Pick one of the two approaches from the OTD FAQ:
-  * Set OTD's display area to **Virtual Display** and select just the pen display in your desktop's tablet settings; **or**
-  * Map the virtual tablet to **all screens** in your desktop's tablet settings and select just the pen display inside OTD.
-* On **Wayland**, check the [OpenTabletDriver Linux FAQ](https://opentabletdriver.net/Wiki/FAQ/Linux) if multi-monitor mapping behaves unexpectedly.
 
 ## X11 versus Wayland
 
 Linux desktops run on one of two display systems: the older X11, or the newer Wayland. To check which one you are using, open a terminal and run `echo "$XDG_SESSION_TYPE"`.
 
-This matters for tablets because **many older guides and videos use the `xsetwacom` command, which only works on X11 (and also requires the Wacom Xorg driver).**
+many older guides and videos use the `xsetwacom` command, which only works on X11 (and also requires the Wacom Xorg driver).
 
 * **GNOME** removed its X11 session entirely in GNOME 49 (for example, Fedora 43 and Ubuntu 25.10 ship Wayland-only GNOME), so `xsetwacom` will not work on modern GNOME desktops.
 * **KDE Plasma** uses Wayland by default.
@@ -103,10 +74,6 @@ Features:
 * Force proportions - called **Keep aspect ratio**
 * Pressure feel for the pen tip and eraser
 
-{% hint style="warning" %}
-**TODO (Seven):** Check the caption, alt text, and feature list against the five screenshots.
-{% endhint %}
-
 ### KDE Plasma
 
 Open **System Settings** > **Drawing Tablet**. KDE has added tablet features steadily during Plasma 6:
@@ -117,17 +84,9 @@ Open **System Settings** > **Drawing Tablet**. KDE has added tablet features ste
 
 ### Cinnamon (Linux Mint)
 
-{% hint style="warning" %}
-**TODO (Seven):** Describe the Cinnamon tablet settings you used on Mint 22.2.
-{% endhint %}
-
-For step-by-step instructions to keep the aspect ratio on GNOME and KDE, see [Force proportions](../../customizing/force-proportions.md).
+TBD
 
 ## My experience
-
-{% hint style="warning" %}
-**TODO (Seven):** Which desktop(s) did you use: Mint Cinnamon only, plus GNOME on Fedora 43? Any KDE? Were you on X11 or Wayland when you noticed the lower pointer lag?
-{% endhint %}
 
 I tested several Wacom devices with the built-in support of Linux Mint 22.2 Cinnamon:
 
@@ -138,13 +97,9 @@ I tested several Wacom devices with the built-in support of Linux Mint 22.2 Cinn
 
 Linux Mint 22.2 is based on Ubuntu 24.04, so my working hypothesis is that the two newest tablets were not recognized because Mint's kernel and libwacom packages are older than these tablets (see [Newer tablets need a newer distribution](using-drawtabs-with-linux.md#newer-tablets-need-a-newer-distribution)).
 
-{% hint style="warning" %}
-**TODO (Seven):** Did the Movink 13 and PTK-670 work on Fedora 43? If so, say so here; it confirms the explanation above.
-{% endhint %}
-
 Pointer lag: In my own subjective impression during testing, I noticed less pointer lag than on a Windows or macOS system using the Wacom driver.
 
-## What you give up compared to Windows and macOS drivers
+## Features often missing with built-in Linux drivers
 
 With Linux's built-in desktop settings, basic features are available, but many features you might be used to in Windows/macOS manufacturer drivers are missing:
 
@@ -156,10 +111,6 @@ With Linux's built-in desktop settings, basic features are available, but many f
 ## Apps
 
 Krita, GIMP (GIMP 3 improved tablet and Wayland support), Inkscape, MyPaint, Blender, Rnote, and Xournal++ run natively on Linux and support pen pressure.
-
-{% hint style="warning" %}
-**TODO (Seven):** Which apps did you draw in, and did pressure and tilt work?
-{% endhint %}
 
 ### Windows apps through WINE
 
