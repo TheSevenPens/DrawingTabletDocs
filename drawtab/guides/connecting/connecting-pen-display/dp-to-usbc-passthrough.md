@@ -16,7 +16,7 @@ Pass-through like this depends on a specific GPU and motherboard combination. An
 
 ## Step 1: Verify the requirements
 
-<figure><img src="../../../.gitbook/assets/dp-in-shallow-step-0.png" alt="Rear of a desktop PC showing the motherboard I/O panel with DP IN, HDMI, and USB-C ports next to a discrete GPU with DisplayPort and HDMI outputs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
 
 ### Ports
 
@@ -44,13 +44,13 @@ Pass-through like this depends on a specific GPU and motherboard combination. An
 
 Connect a short DisplayPort cable from an available DisplayPort output on your discrete GPU to the `DP IN` port on your motherboard I/O panel.
 
-<figure><img src="../../../.gitbook/assets/dp-in-shallow-step-2.png" alt="Blue DisplayPort loopback cable connecting a DisplayPort output on the discrete GPU to the DP IN port on the motherboard I/O panel"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
 
 ## Step 3: Connect the motherboard USB-C port to your pen display
 
 Connect your USB-C video cable from the paired USB-C port on the motherboard I/O panel to your pen display's video-capable USB-C port. Attach your pen display's external power adapter if required, turn on the display, and select its USB-C input if needed.
 
-<figure><img src="../../../.gitbook/assets/dp-in-shallow-step-4.png" alt="Blue DisplayPort cable connecting the GPU to motherboard DP IN, and an orange USB-C cable running from the motherboard USB-C port toward the pen display"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (184).png" alt=""><figcaption></figcaption></figure>
 
 ## Step 4: Verify the connection (and restart if needed)
 
