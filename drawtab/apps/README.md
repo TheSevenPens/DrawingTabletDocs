@@ -9,7 +9,7 @@
 
 ## Full list of apps
 
-The full list of apps is in the [Apps list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/apps). More here: [List of apps](list-of-apps.md)
+The full list of apps is in the [Apps list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/software/apps). More here: [List of apps](list-of-apps.md)
 
 * You can filter it by category (painting, note-taking, etc.), platform (macOS, Windows, Android, iOS, etc.) and pricing (free, one-time, subscription)
 * Each app has a page with links to its site and to my notes on it

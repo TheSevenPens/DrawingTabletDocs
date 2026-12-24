@@ -22,7 +22,7 @@ Why does OpenTabletDriver have this privileged place? Because it is a well estab
 
 ## The list of projects
 
-The full list of community drivers is in the [Software list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/software). There you can sort and filter by platform, target tablets, license and date, and each project has its own page with what it is built on, tech stack and AI-assistance details.
+The full list of community drivers is in the [Software list in the DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/software/drivers). There you can sort and filter by platform, target tablets, license and date, and each project has its own page with what it is built on, tech stack and AI-assistance details.
 
 The list covers:
 

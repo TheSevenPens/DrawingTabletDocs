@@ -7,7 +7,7 @@ As of Feb 13, 2026 I have:
 * 117 drawing tablets.
 * 141 pens
 
-Browse my inventory: [https://thesevenpens.github.io/DrawTabDataExplorer/tablet-inventory](https://thesevenpens.github.io/DrawTabDataExplorer/tablet-inventory)
+Browse my inventory: [https://thesevenpens.github.io/DrawTabDataExplorer/tablets/inventory](https://thesevenpens.github.io/DrawTabDataExplorer/tablets/inventory)
 
 ## Quick tour
 
