@@ -185,7 +185,7 @@
       * [Connecting a pen display to a USB-C port on a GPU](guides/connecting/connecting-pen-display/connecting-pen-display-gpu-usbc.md "GPU USB-C ports")
       * [Connecting a pen display to a mobile device](guides/connecting/connecting-pen-display/pen-display-with-mobile-device.md "Connecting to a mobile device")
       * [Motherboard HDMI vs GPU HDMI ports](guides/connecting/connecting-pen-display/motherboard-vs-gpu-hdmi.md "Motherboard vs GPU HDMI")
-      * [DisplayPort passthrough to USB-C](guides/connecting/connecting-pen-display/displayport-passthrough-to-usb-c.md)
+      * [DisplayPort to USB-C passthrough](guides/connecting/connecting-pen-display/dp-to-usbc-passthrough.md)
   * [Drawing](guides/drawing/README.md)
     * [Drawing smooth strokes](guides/drawing/drawing-smooth-strokes.md)
     * [How a brush engine uses pen data](guides/drawing/brush-engine.md)
