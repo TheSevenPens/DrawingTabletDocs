@@ -70,7 +70,7 @@ With a drawing tablet, this is much harder. You have to hover the pen over the e
 
 It's easy to avoid accidental clicks with a mouse.
 
-With a pen, you have to hover. If you accidentally touch the surface, it counts as a click.
+With a pen, you have to hover. If you accidentally touch the surface, it counts as a click. If you would rather glide the pen on the surface and only click while holding a button, see [Hold a button to draw](../../guides/customizing/hold-a-button-to-draw.md).
 
 ## Drivers
 
