@@ -14,3 +14,7 @@ Each finding is a card. A small label above its title says how serious it is:
 * **INFORMATION**: nothing is wrong. It is a heads-up about a choice you made that changes how things behave.
 
 Most cards have a button, such as **Review** or **Review and fix**. It either takes you to where the problem can be fixed or fixes it for you.
+
+**Experimental feature is on: hold a button to draw**
+
+This information card shows while the pen of a connected tablet is set to draw only while you hold one of its buttons. If your pen moves the pointer but won't click or draw, this may be why. **Turn off** makes the pen draw normally again, and **Review** opens the [pen buttons tab](pen/buttons-tab.md), where the setting is. The card is marked MISCONFIGURED if the pen doesn't have the chosen button, because then it can't draw at all.

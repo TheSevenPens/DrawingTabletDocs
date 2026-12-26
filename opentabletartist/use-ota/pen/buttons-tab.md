@@ -23,3 +23,20 @@ For this option, you'll be able to set the action to a keyboard shortcut.
 **Disabled**:
 
 The button will do nothing.
+
+## Hold a button to draw
+
+{% hint style="warning" %}
+This feature is experimental. It may change, or be removed in a later version.
+{% endhint %}
+
+Normally the pen draws as soon as it touches the tablet. With this feature on, the pen only moves the pointer, even when it touches the tablet. It clicks and draws only while you hold the pen button you chose.
+
+Under **hold a button to draw** on this tab, choose the button, or **Off** to have the pen draw normally. It is off to begin with, and each tablet has its own setting.
+
+* It works with both Windows Ink and Windows Pen Pointer.
+* The button you choose does only this while the feature is on. Its own setting is greyed out, and works again when you turn the feature off.
+* The eraser needs the button too.
+* If you press the button while the pen is already touching the tablet, the stroke starts right away.
+
+If you forget that it is on, the [health page](../health.md) shows a message with a **Turn off** button.
