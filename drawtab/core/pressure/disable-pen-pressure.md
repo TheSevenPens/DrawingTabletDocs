@@ -11,7 +11,7 @@ There are several options you can pursue depending on which tablet you have and 
 People usually mean one of two different things when they ask how to "turn off pressure":
 
 * **Disable pressure variation (keep drawing/clicking):** You still want the pen tip to click and draw normally, just with a constant stroke width and opacity instead of varying with pressure.
-* **Disable tip clicking/drawing completely:** You want to draw or click ONLY when you press a button on the pen (for example, when using the pen as a mouse replacement or if hovering is tiring). For this, you need to disable the pen tip itself in the driver - make sure another pen button is mapped to left-click first! See also [Controlling pen tip behavior](../../guides/customizing/controlling-pen-tip-behavior.md).
+* **Disable tip clicking/drawing completely:** You want to draw or click ONLY when you press a button on the pen (for example, when using the pen as a mouse replacement or if hovering is tiring). For this, you need to disable the pen tip itself in the driver - make sure another pen button is mapped to left-click first! See [Hold a button to draw](../../guides/customizing/hold-a-button-to-draw.md) and [Controlling pen tip behavior](../../guides/customizing/controlling-pen-tip-behavior.md).
 
 ## Option 1 - Disable pressure in your drawing app (easiest for uniform strokes)
 

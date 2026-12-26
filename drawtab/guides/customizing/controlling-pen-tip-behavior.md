@@ -15,7 +15,7 @@ However, in some rare circumstances, and depending on the tablet, brand, and dri
 
 {% tabs %}
 {% tab title="Wacom" %}
-Wacom pens just always "click". There's no way to change this behavior.
+In Wacom Center (or Wacom Tablet Properties), you can select your pen's **Tip** assignment and change it from **Click** to **Disabled**. This stops the pen tip from clicking or drawing, though behavior can vary across drawing apps depending on Windows Ink vs. WinTab settings.
 {% endtab %}
 
 {% tab title="XP-Pen" %}
@@ -34,3 +34,7 @@ The default is valid and this means the pen works normally.
 The invalid setting disables clicking.
 {% endtab %}
 {% endtabs %}
+
+## Related
+
+* If you want touching the tablet to move the pointer without clicking, and only click or draw while holding a pen button, see [Hold a button to draw](hold-a-button-to-draw.md).
