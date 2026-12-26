@@ -37,3 +37,5 @@ Drivers from tablet manufacturers offer no user control over the maximum hover h
 ## Turning off hover
 
 With a drawing tablet, hover is an intrinsic part of how the tablet works. There is no way to disable it. In some apps, you may be able to hide the pointer when using the pen, which can achieve a similar effect.
+
+If your goal is to rest or glide the pen tip on the tablet surface to move the pointer without clicking or drawing (instead of having to hover in mid-air), see [Hold a button to draw](../../guides/customizing/hold-button-to-draw.md).
