@@ -37,4 +37,4 @@ The invalid setting disables clicking.
 
 ## Related
 
-* If you want touching the tablet to move the pointer without clicking, and only click or draw while holding a pen button, see [Hold a button to draw](hold-a-button-to-draw.md).
+* If you want touching the tablet to move the pointer without clicking, and only click or draw while holding a pen button, see [Hold a button to draw](hold-button-to-draw.md).

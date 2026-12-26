@@ -168,7 +168,7 @@
     * [Clamping wide-gamut displays to sRGB](guides/customizing/clamping-to-srgb.md)
     * [Using a pen display as a monitor](guides/customizing/pen-display-as-monitor.md)
     * [Controlling the pen tip behavior](guides/customizing/controlling-pen-tip-behavior.md)
-    * [Hold a button to draw](guides/customizing/hold-a-button-to-draw.md)
+    * [Hold a button to draw](guides/customizing/hold-button-to-draw.md)
     * [Replacing the USB port on a drawing tablet](guides/customizing/replace-usb-port.md "Replacing USB port")
     * [Matching colors across displays](guides/customizing/matching-colors-across-displays.md)
     * [Firmware hacking](guides/customizing/firmware-hacking.md)
