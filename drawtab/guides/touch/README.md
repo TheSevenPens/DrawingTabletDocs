@@ -45,9 +45,21 @@ For this reason, using a pen display that supports touch with a Windows device g
 
 For macOS, many of you will have used an iPad, and so your expectations will be driven by how well touch support works with an Apple iPad.
 
-However macOS does not have native touchscreen support built in, unlike iPadOS. While Wacom's macOS driver does emulate some touch gestures (such as pan, zoom, and rotate), it is not native OS-level touch and can feel less consistent or responsive across apps than touch on an iPad or Windows.
+Historically, macOS did not have native touchscreen support built in, unlike iPadOS, and tablet drivers (such as Wacom's) had to emulate touch gestures like pan, zoom, and rotate. That began to change in late 2026 when Apple introduced its first touchscreen Macs - the 14-inch and 16-inch **MacBook Pro with PROLED XDR Display** (released November 2026) - bringing native touch support to macOS (macOS 27).
 
-So you should keep this in mind, because you may be disappointed if you get a pen display with touch support on macOS and expect a smooth, seamless experience just like you had with an iPad.
+However, even with native touch support now arriving in macOS, using a third-party touch pen display on macOS still does not work as expected. In [Teoh on Tech - MacOS 27 touch support still lousy with drawing apps](https://www.youtube.com/watch?v=xE0xEi17xqM) (2026-12-26), Teoh tests touch on macOS 27 with an **XP-Pen Artist Ultra 16** pen display and runs into a number of issues:
+
+* **Inconsistent hardware support:** Touch on the pen display did not work at all when connected to his non-touchscreen MacBook Pro, requiring him to test on a Mac Studio desktop instead.
+* **macOS desktop / Finder:** Buttons, icons, and text are small and hard to hit reliably; single taps, double-tapping to open folders, and tapping to close windows often took multiple tries.
+* **Photoshop:** There is no palm rejection, panning moves the canvas faster than your fingers rather than tracking 1:1, and both zoom and rotation pivot around the center of the canvas instead of between your fingers.
+* **Clip Studio Paint:** Two-finger panning did not work even with the preference enabled, swiping left/right did nothing while swiping up/down zoomed, and pinch-to-zoom only pivoted reliably between the fingers if both fingers landed at the exact same time.
+* **Across drawing apps:** Many macOS drawing apps were not designed with touch in mind - some (like MediBang Paint) do not support touch at all, common gestures like two-finger tap to undo are widely missing, and even supported gestures behave inconsistently from app to app.
+
+This is not surprising. Windows has had well over a decade to mature its touch support across the OS and apps, whereas touchscreen support on macOS is still very new.
+
+Keep in mind that this video is a point-in-time snapshot from December 2026, so things could change with future macOS, driver, or app updates. That said, we do not know whether touch on third-party pen displays will meaningfully improve on macOS. I am personally not counting on it, because I do not think Apple will prioritize optimizing the touch experience for touchscreen displays that are not built by Apple themselves. Tablet drivers themselves might also be able to improve the situation, though again it is unclear whether they can make a meaningful difference.
+
+So for now, keep your expectations in check: you may be disappointed if you buy a touch-enabled pen display for macOS expecting a smooth, seamless experience like an iPad.
 
 ## Compared to the iPad and similar devices
 
