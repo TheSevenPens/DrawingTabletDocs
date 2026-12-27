@@ -71,8 +71,8 @@ Let's suppose both children are drawing simultaneously on their individual table
 ### Support for managing multiple tablets in the driver
 
 * Wacom - YES
-* Huion - YES
-* XP-Pen - YES
+* Huion - YES ([Huion Support - Can I Use Multiple Huion Devices?](https://support.huion.com/en/support/solutions/articles/44002650128-can-i-use-multiple-huion-devices-))
+* XP-Pen - YES ([XP-Pen FAQ - Do I need to install two or more tablet drivers for multiple devices](https://www.xp-pen.com/faq/do-i-need-to-install-two-or-more-tablet-drivers))
 * Xencelabs - YES
 
 ### Setups I tested on Windows
