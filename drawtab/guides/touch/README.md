@@ -45,9 +45,15 @@ For this reason, using a pen display that supports touch with a Windows device g
 
 For macOS, many of you will have used an iPad, and so your expectations will be driven by how well touch support works with an Apple iPad.
 
-Historically, macOS did not have native touchscreen support built in, unlike iPadOS, and tablet drivers (such as Wacom's) had to emulate touch gestures like pan, zoom, and rotate. That began to change in late 2026 when Apple introduced its first touchscreen Macs - the 14-inch and 16-inch **MacBook Pro with PROLED XDR Display** (released November 2026) - bringing native touch support to macOS (macOS 27).
+Historically, macOS did not have native touchscreen support built in, unlike iPadOS, and tablet drivers (such as Wacom's) had to emulate touch gestures like pan, zoom, and rotate.&#x20;
 
-However, even with native touch support now arriving in macOS, using a third-party touch pen display on macOS still does not work as expected. In [Teoh on Tech - MacOS 27 touch support still lousy with drawing apps](https://www.youtube.com/watch?v=xE0xEi17xqM) (2026-12-26), Teoh tests touch on macOS 27 with an **XP-Pen Artist Ultra 16** pen display and runs into a number of issues:
+First time macOS began to support touch was in late 2026 - when Apple introduced its first touchscreen Macs - the 14-inch and 16-inch **MacBook Pro with PROLED XDR Display** (November 2026). This brought native touch support to macOS 27.
+
+However, if you're interested in using a pen display that supports touch with macOS, you are going to be still disappointed. Things don't work very well or as expected.
+
+See this video: [Teoh on Tech - MacOS 27 touch support still lousy with drawing apps](https://www.youtube.com/watch?v=xE0xEi17xqM) (2026-12-26).&#x20;
+
+Teoh tests touch on macOS 27 with an **XP-Pen Artist Ultra 16** pen display and runs into a number of issues:
 
 * **Inconsistent hardware support:** Touch on the pen display did not work at all when connected to his non-touchscreen MacBook Pro, requiring him to test on a Mac Studio desktop instead.
 * **macOS desktop / Finder:** Buttons, icons, and text are small and hard to hit reliably; single taps, double-tapping to open folders, and tapping to close windows often took multiple tries.
