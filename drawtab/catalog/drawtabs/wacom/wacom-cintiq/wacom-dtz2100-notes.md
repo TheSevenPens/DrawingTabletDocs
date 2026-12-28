@@ -53,7 +53,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
   * **DVI** for video
   * **USB-A** for data
   * A proprietary **power** connector (with external AC power brick)
-* Because modern computers rarely have a DVI port, connecting it today requires adapters (for example, HDMI-to-DVI, or chaining a USB-C/Thunderbolt-to-HDMI adapter into an HDMI-to-DVI adapter), which adds cable clutter and extra potential failure points.
+* Modern computers rarely have a DVI port - so connecting this tablet today requires adapters (for example, HDMI-to-DVI, or chaining a USB-C/Thunderbolt-to-HDMI adapter into an HDMI-to-DVI adapter).&#x20;
 
 ## Display experience
 
@@ -87,7 +87,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
   * Shows mild diagonal wobble on slow and fast strokes.&#x20;
   * Brush stabilization hides the wobble well, and it is minor in normal drawing.
 * **Overall feel:**&#x20;
-  * Despite the parallax, tilt compensation drift, and smoother surface, the core pen pressure response still works well and feels surprisingly usable to draw on.
+  * I would characterize this as surprisingly usable for drawing - Even though it is a bit disappointing in terms of the parallax, the tilt compensation, the relatively smooth surface texture, and the slightly washed out colors. I personally would not choose to draw on this tablet in 2026. But if I had to, I certainly could do so and adjust to its limitations.
 
 ## My experience in 2007
 
@@ -122,7 +122,9 @@ With modern experience and better posture:
 
 Used DTZ-2100 units can be found on eBay for roughly $70–$100 (plus \~$45–$50 for a compatible pen if one is not included).
 
-In general, **I do not recommend it** for most buyers - especially beginners on a tight budget, who are usually better served by a modern pen tablet.
+But overall, I do not recommend getting this tablet, even if it can be bought at a really low price. I can definitely understand, for those of you who are beginners or on a very tight budget, this might be very tempting, but I 100% believe you will be far better served by a modern drawing tablet, or at least one that is more modern than this one.&#x20;
+
+The only people who should be getting this tablet are people who are nostalgic about older drawing tablets and are collecting them.
 
 Consider one only if you are collecting, or if you want to experiment on a tight budget and are prepared for the trade-offs:
 
