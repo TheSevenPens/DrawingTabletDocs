@@ -10,6 +10,17 @@ Screen protectors are protective sheets of some material (usually plastic) that 
 
 If you are looking for protection for a pen tablet (screenless) : [Surface protectors](../surface-protectors/)
 
+## Screen protectors do not interfere with the pen
+
+For pen displays, screen protectors do not interfere with the pen. Since screen protectors are made of materials like plastic, they offer no impact on the electromagnetic signals that go between the pen and the tablet.
+
+That screen protectors do not interfere with the drawing experience is to be expected. After all:
+
+* pen tablets. I have a layer of plastic already between the digitizer and the drawing tablet pen. And that layer of plastic causes no interference.
+* Pen displays have a layer of glass between the digitizer and the pen, and that certainly doesn't cause any interference.
+
+There have been some reports for iPads that some screen protectors cause increased diagonal wobble, but I've never seen that effect with a screen protector on a normal drawing tablet. And you should keep in mind that iPads use a different pen technology than drawing tablets.
+
 ## **Amount of texture**
 
 Screen protectors add a little bit of texture.
