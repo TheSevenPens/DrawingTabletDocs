@@ -4,6 +4,12 @@
 
 You may notice that some tablet users wear drawing gloves. Sometimes these gloves even come in the tablet box. Unlike a normal glove, a drawing glove usually covers only the last two fingers and leaves the other fingers uncovered.
 
+<figure><img src="../../.gitbook/assets/image (185).png" alt=""><figcaption></figcaption></figure>
+
+
+
+<figure><img src="../../.gitbook/assets/image (186).png" alt=""><figcaption></figcaption></figure>
+
 ## Why people use drawing gloves
 
 * The gloves keep the tablet surface free from sweat and oil from your hand. This is very useful for screen tablets.
