@@ -126,7 +126,7 @@ But overall, I do not recommend getting this tablet, even if it can be bought at
 
 The only people who should be getting this tablet are people who are nostalgic about older drawing tablets and are collecting them.
 
-Consider one only if you are collecting, or if you want to experiment on a tight budget and are prepared for the trade-offs:
+Here is why I would not recommend it now:
 
 * **Old driver limits:** Modern Wacom drivers have long stopped supporting this tablet. And you may have trouble using older drivers on a modern Windows or Mac OS machine.
 * **Legacy cabling:** Another sign of the age of this tablet is that it uses a proprietary cabling system. Essentially, there's a non-removable 3-in-1 cable coming out the back of the tablet. And instead of an HDMI cable, this system uses a DVI cable. DVI has disappeared from modern computers. So if you want to use this tablet, you're going to have to get some kind of adapter.
