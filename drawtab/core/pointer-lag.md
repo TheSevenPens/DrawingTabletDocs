@@ -69,9 +69,9 @@ Three things contribute to pointer lag:
 
 ## Specific contributors
 
-* **Firmware smoothing:** Done on the tablet hardware to combat electromagnetic noise.
+* **Firmware smoothing:** Done on the tablet hardware to combat electromagnetic noise. More here: [Firmware](../guides/advanced/firmware.md).
 * **Driver smoothing:** Some drivers apply additional filtering for stability.
-* **Report rate:** The frequency at which the tablet sends data to the PC.
+* **Report rate:** The frequency at which the tablet sends data to the PC. More here: [Ultra-high report rates](../guides/advanced/ultra-high-report-rates.md).
 * **Display refresh rate:** A higher refresh rate (e.g., 120Hz) significantly reduces perceived lag compared to standard 60Hz displays.
 
 ## Real vs. Perceived lag

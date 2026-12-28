@@ -14,7 +14,7 @@ In Septer\mber 2026 we saw significant developments in this area that have made 
 
 ## Why are people interested in modifying the firmware?
 
-Primarily the audience is from the osu community. To play play osu they have wanted much higher tablet report rates.&#x20;
+Primarily the audience is from the osu community. To play play osu they have wanted much higher tablet report rates. More here: [Ultra-high report rates](../advanced/ultra-high-report-rates.md).
 
 ## Current status
 
@@ -31,3 +31,10 @@ For artists, currently the changes may improve the report rate but pressure does
 
 * [https://files.shav.it/osu/tablet\_beta/](https://files.shav.it/osu/tablet_beta/)&#x20;
 * [https://tablets.tokken.pl/](https://tablets.tokken.pl/)
+
+## Related
+
+* [Firmware](../advanced/firmware.md)
+* [Ultra-high report rates](../advanced/ultra-high-report-rates.md)
+* [Using a drawing tablet with osu!](../gaming/using-drawtabs-with-osu.md)
+* [osu! recommendations](../../recs/scenario-recs/osu-recs.md)

@@ -19,7 +19,7 @@ Here are some key findings:
 ## Drivers
 
 * Players often do not use manufacturer **drivers**. Instead, they use [OpenTabletDriver](https://docs.sevenpens.com/opentabletdriver) because:
-  * OTD avoids the extra software smoothing and pipeline overhead that many manufacturer drivers add (note: OTD cannot remove hardware/firmware smoothing built into the tablet itself, which is why players are picky about specific tablet models)
+  * OTD avoids the extra software smoothing and pipeline overhead that many manufacturer drivers add (note: OTD cannot remove hardware/firmware smoothing built into the tablet itself, which is why players are picky about specific tablet models; see also [Firmware hacking](../customizing/firmware-hacking.md))
   * OTD is highly customizable through its plug-in system
   * OTD works across many tablet models
   * OTD works on Windows, macOS, and Linux

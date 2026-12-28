@@ -25,3 +25,8 @@ If your budget is less constrained and you also want to do artwork, you could co
 ## Wacom guidance (with caution)
 
 Wacom lists recommended tablets for osu! here: [https://estore.wacom.com/en-us/osu](https://estore.wacom.com/en-us/osu). However, their list includes some tablets that are not recommended for osu!. I suggest ignoring that list and choosing from the models above or the ones Kuuube recommends.
+
+## Related
+
+* [Ultra-high report rates](../../guides/advanced/ultra-high-report-rates.md)
+* [Firmware hacking](../../guides/customizing/firmware-hacking.md)

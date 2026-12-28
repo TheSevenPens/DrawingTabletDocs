@@ -50,3 +50,5 @@ More here: [osu! recommendations](../../recs/scenario-recs/osu-recs.md)
 
 * [Analysis of drawing tablet usage with osu!](osu-drawtab-usage-analysis.md)
 * [Gaming with a drawing tablet](../../basics/scenarios/gaming.md)
+* [Ultra-high report rates](../advanced/ultra-high-report-rates.md)
+* [Firmware hacking](../customizing/firmware-hacking.md)
