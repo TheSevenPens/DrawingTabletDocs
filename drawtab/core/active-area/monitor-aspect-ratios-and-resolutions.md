@@ -17,11 +17,11 @@ We don't have a single data set that captures all the information we need. So we
 
 * [**StatCounter Global Stats (Desktop Screen Resolution Worldwide)**](https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide) - tracks **general desktop and laptop users** across more than 3 billion monthly page views on over 1 million websites. This data set counts all web usage and is not limited to just gamers.
   * The data recorded here uses the units of CSS logical pixels and not a display panel's native hardware resolution. Despite that, these CSS pixels preserve the monitor's true aspect ratio. So we do get information about aspect ratio cleanly here, even if we can't say something stronger about the exact resolutions.
-* [**Steam Hardware & Software Survey**](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam) - Valve's monthly opt-in survey of PC gaming systems. This data does include the native displayed resolution as reported by the operating system. However, as you can imagine, because this information comes from Valve, the data is highly skewed toward gaming scenarios rather than general usage or artistic usage.
+* [**Steam Hardware & Software Survey**](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam) - Valve's monthly opt-in survey of PC gaming systems. This data does include the native display resolution as reported by the operating system. However, as you can imagine, because this information comes from Valve, the data is highly skewed toward gaming scenarios rather than general usage or artistic usage.
 
 ## Aspect ratio summary
 
-Although these data sets talk about two distinct audiences and use different methods, they align very closely on The popularity of aspect ratios.
+Although these data sets talk about two distinct audiences and use different methods, they align very closely on the popularity of aspect ratios.
 
 * A 16:9 aspect ratio is the most popular aspect ratio, and is used a little over 80% of the time.
 * A 16:10 aspect ratio is a distant second and accounts for about 11% of the usage.
