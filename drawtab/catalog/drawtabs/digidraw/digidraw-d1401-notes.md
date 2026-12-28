@@ -5,20 +5,6 @@
 * Explorer: [digidraw.tablet.d1401](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digidraw.tablet.d1401)
 * Vendor store page: [DigiDraw store, Turing 14](https://shop.digidraw.com/products/turing-14-drawing-display)
 
-## Notes on specs
-
-### Pixel density
-
-The Turing 14 has about 20% higher pixel density than the Wacom Cintiq 16 (2025): roughly 227 PPI against 189 PPI. Both use a 2560×1600 panel, so the Turing should look a bit sharper, with everything slightly smaller at 100% scaling.
-
-|               | Turing 14 (D1401)              | Cintiq 16 2025 (DTK-168)     |
-| ------------- | ------------------------------ | ---------------------------- |
-| Resolution    | 2560×1600                      | 2560×1600                    |
-| Active area   | 286.5 × 179 mm (13.3" diagonal) | 345 × 215 mm (16.0" diagonal) |
-| Pixel density | \~227 PPI                      | \~189 PPI                    |
-
-PPI is calculated from each tablet’s active area in the [DrawTab Data Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digidraw.tablet.d1401), which may differ slightly from the visible screen.
-
 ## Design
 
 * Tapers toward the edges, which makes it surprisingly easy to hold.
@@ -28,6 +14,18 @@ PPI is calculated from each tablet’s active area in the [DrawTab Data Explorer
 * Very pleasant in the hands.
 
 ## Display experience
+
+### Pixel density
+
+The Turing 14 has about 20% higher pixel density than the Wacom Cintiq 16 (2025): roughly 227 PPI against 189 PPI. Both use a 2560×1600 panel, so the Turing should look a bit sharper, with everything slightly smaller at 100% scaling.
+
+|               | Turing 14 (D1401)               | Cintiq 16 2025 (DTK-168)      |
+| ------------- | ------------------------------- | ----------------------------- |
+| Resolution    | 2560×1600                       | 2560×1600                     |
+| Active area   | 286.5 × 179 mm (13.3" diagonal) | 345 × 215 mm (16.0" diagonal) |
+| Pixel density | \~227 PPI                       | \~189 PPI                     |
+
+PPI is calculated from each tablet’s active area in the [DrawTab Data Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digidraw.tablet.d1401), which may differ slightly from the visible screen.
 
 ### Panel defects
 
@@ -124,16 +122,28 @@ PPI is calculated from each tablet’s active area in the [DrawTab Data Explorer
 
 ### Fans
 
-* No fans, so it’s completely silent.
+* No fans
+
+### Noise
+
+* completely silent
 
 ### Legs and VESA mount
 
 * Two legs on the back give it a nice drawing angle.
 * No VESA mounting points on the back.
 
-## Setup and software
+## Initial setup notes
 
-* Display mode: duplicated, so my main screen mirrors the tablet.
+I'm leaving this note here, which is about the initial setup of the tablet, and it reflects something that's common to almost all tablets. But I'm leaving it here as a reminder to make sure that everyone knows this is such a common scenario.
+
+When I initially connected this tablet, it showed a screen that was duplicated from another display connected to my computer.
+
+The other screen had a 1920 by 1080 resolution, so my computer was using 1920 by 1080 with this pen display also. And 1920 by 1080 is a 16 by 9 aspect ratio, but the native resolution of the pen display is 16 by 10.
+
+And when you use this combination, you can get a slight tracking problem so that the pointer doesn't appear where the tip of the pen is. And that is exactly what I initially experienced, because my computer was duplicating a screen between a monitor and this tablet.
+
 * At 1920×1080, the pointer was not directly under the pen.
 * At the tablet’s native 2560×1600, the offset went away and the pointer sat directly under the pen.
-* Reader tip: this is a common issue with pen displays. If the pointer seems miscalibrated, first check that the resolution matches the tablet’s native resolution, especially when duplicating the display.
+
+Reader tip: this is a common issue with pen displays. If the pointer seems miscalibrated, first check that the resolution matches the tablet’s native resolution, especially when duplicating the display.
