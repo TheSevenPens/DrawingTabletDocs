@@ -23,9 +23,19 @@ Currently there are several groups working on:
 * modifying tablet firmware
 * potentially even writing entirely new custom firmware
 
-Several thousand people have successfully modified their firmware to achieve higher report rates.&#x20;
+## Firmware hacking for osu! players
 
-For artists, currently the changes may improve the report rate but pressure does not work as well. So for now, we will have to be content with the stock firmware in our tablets.
+Several thousand people have successfully modified their firmware to achieve higher report rates, and the osu! community is where custom firmware has been most practical so far.
+
+In addition to higher report rates (up to 700–1000 Hz depending on the tablet and project), custom firmware can also disable built-in hardware smoothing to lower latency. Because osu! does not rely on pressure sensitivity or tilt—at most, some players only need basic pen-tip click detection—the trade-offs of current custom firmware are often acceptable for osu! players willing to accept the risks.
+
+More here: [Ultra-high report rates](../advanced/ultra-high-report-rates.md) and [osu! recommendations](../../recs/scenario-recs/osu-recs.md).
+
+## Firmware hacking for artists
+
+For artists, current custom firmware is not yet helpful. While the modifications can raise the position report rate, pressure does not work as well—pressure reporting is often degraded, reduced, or disabled—and features such as tilt or wireless connectivity may also be lost.
+
+For now, artists will have to be content with the stock firmware in their tablets.
 
 ## Firmware hacking projects
 
