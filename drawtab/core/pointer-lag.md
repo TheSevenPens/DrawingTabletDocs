@@ -69,9 +69,9 @@ Three things contribute to pointer lag:
 
 ## Specific contributors
 
-* **Firmware smoothing:** Done on the tablet hardware to combat electromagnetic noise.
+* **Firmware smoothing:** Done on the tablet hardware to combat electromagnetic noise. <mark style="color:orange;">More here: [Firmware](../guides/advanced/firmware.md).</mark>
 * **Driver smoothing:** Some drivers apply additional filtering for stability.
-* **Report rate:** The frequency at which the tablet sends data to the PC.
+* **Report rate:** The frequency at which the tablet sends data to the PC. <mark style="color:orange;">More here: [Ultra-high report rates](../guides/advanced/ultra-high-report-rates.md).</mark>
 * **Display refresh rate:** A higher refresh rate (e.g., 120Hz) significantly reduces perceived lag compared to standard 60Hz displays.
 
 ## Real vs. Perceived lag
@@ -90,7 +90,7 @@ Reduction is possible but limited by hardware constraints. You cannot achieve ze
 
 ### Hardware smoothing in tablets
 
-Based on extensive original research by tablet expert Kuuube, here is what we know. You can see Kuuube's results in [his tablet buying guide for osu players](https://docs.google.com/spreadsheets/d/1DYVfiSpQqdpa4sWWYUALPmliOIuGyKog7B7LJJdmlhE/edit?gid=2077726645#gid=2077726645).
+Based on extensive original research by tablet expert Kuuube, here is what we know. You can see Kuuube's results in [his tablet buying guide for osu players](https://docs.google.com/spreadsheets/d/1DYVfiSpQqdpa4sWWYUALPmliOIuGyKog7B7LJJdmlhE/edit?gid=2077726645#gid=2077726645). <mark style="color:orange;">Note that the behavior below applies to **stock firmware**; on select models, community tools and custom firmware can now disable hardware smoothing (see [Firmware hacking](../guides/customizing/firmware-hacking.md)).</mark>
 
 * **Wacom**
   * **Wacom Intuos Pro:** These tablets do not apply firmware-level smoothing, resulting in very low latency.

@@ -22,6 +22,24 @@ If your budget is less constrained and you also want to do artwork, you could co
   * Wacom Intuos Pro Medium 2017 (PTH-660)
   * Wacom Intuos Pro Large 2017 (PTH-860)
 
+## <mark style="color:orange;">Custom firmware changes the equation</mark>
+
+<mark style="color:orange;">The recommendations above assume **stock firmware**. However, late-2026 developments in community-built custom firmware—which unlock ultra-high report rates (up to 700–1000 Hz) and disable built-in hardware smoothing—change the buying equation for osu! players who are willing to accept the risks of modifying their tablet's firmware.</mark>
+
+<mark style="color:orange;">In particular, several tablets that I would **not** recommend for osu! on stock firmware (often because of heavy hardware smoothing while hovering) can become very high-performance osu! tablets once flashed with custom firmware:</mark>
+
+* <mark style="color:orange;">**Wacom Intuos (`CTL-4100` / `CTL-4100WL` / `CTL-6100` / `CTL-6100WL`)** — Avoided by hover players on stock firmware due to hover smoothing, but with custom firmware (1000 Hz, smoothing disabled) many players consider it a strong, affordable alternative—especially as the `CTL-472` becomes harder to find new.</mark>
+* <mark style="color:orange;">**Wacom Intuos (`CTL-490` / `CTH-490` / `CTL-690` / `CTH-690`)** — Historically avoided for osu! because of severe hardware smoothing, now supported by custom firmware that disables smoothing and raises the report rate.</mark>
+* <mark style="color:orange;">**Wacom One Pen Tablet (`CTC-4110WL` / `CTC-6110WL`)** — Also supported by experimental custom firmware (at the cost of Bluetooth).</mark>
+* <mark style="color:orange;">**Select budget non-Wacom tablets** — Community firmware projects have also emerged for models like the Gaomon S620, Huion H420X, and XP-Pen Deco 01 V3, though stability and feature trade-offs vary widely.</mark>
+
+<mark style="color:orange;">**Important caveats:** Modifying tablet firmware is unofficial, voids manufacturer support, can degrade or disable pen pressure (making the tablet unsuitable for drawing), and carries a risk of bricking the device. I do not recommend this path for non-technical users or for anyone who also relies on the tablet for artwork. Read [Firmware hacking](../../guides/customizing/firmware-hacking.md) and [Ultra-high report rates](../../guides/advanced/ultra-high-report-rates.md) before considering a tablet specifically for custom firmware.</mark>
+
 ## Wacom guidance (with caution)
 
 Wacom lists recommended tablets for osu! here: [https://estore.wacom.com/en-us/osu](https://estore.wacom.com/en-us/osu). However, their list includes some tablets that are not recommended for osu!. I suggest ignoring that list and choosing from the models above or the ones Kuuube recommends.
+
+## <mark style="color:orange;">Related</mark>
+
+* <mark style="color:orange;">[Ultra-high report rates](../../guides/advanced/ultra-high-report-rates.md)</mark>
+* <mark style="color:orange;">[Firmware hacking](../../guides/customizing/firmware-hacking.md)</mark>
