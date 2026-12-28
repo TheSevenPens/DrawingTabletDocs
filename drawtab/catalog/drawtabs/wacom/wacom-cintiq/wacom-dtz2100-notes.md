@@ -32,19 +32,18 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
   * At this size, I felt like it really took over my desk rather than being something that was merely sitting upon the desk.&#x20;
 * **Bezels:**&#x20;
   * The bezels are kind of wide, which is unsurprising for this generation of pen displays. And also the bezels have to accommodate the buttons. So that's another reason why they're wider.
-* Auxiliary input&#x73;**:**&#x20;
-  * A tablet has 4 express keys on the left bezel and 4 express keys on the right bezel.
+* **Auxiliary inputs:**
+  * The tablet has 4 express keys on the left bezel and 4 express keys on the right bezel.
   * Having the express keys on both sides like this is a relatively uncommon feature of drawing tablets. However, one advantage of this is that it makes it easy for both left- and right-handed people without having to do some awkward rotation of the tablet.
 * **Status LED:**&#x20;
   * There's a little status LED light at the top edge that you can see from the front.
-  * One nice feature of the tablet is that this light turns on whenever the tablet senses the pen. This is a feature you don't see much on modern drawing tablets. Usually this light on modern tablets is just to indicate that there's power. But the fact that it lights up whenever the pen makes contact is kind of useful because it lets you know that it is detecting the presence of the pen - And that can serve as a little bit of a diagnostic tool itself.&#x20;
+  * One nice feature of the tablet is that this light turns on whenever the tablet senses the pen. This is a feature you don't see much on modern drawing tablets. Usually this light on modern tablets is just to indicate that there's power. But the fact that it lights up whenever the pen makes contact is kind of useful because it lets you know that it is detecting the presence of the pen - and that can serve as a little bit of a diagnostic tool itself.&#x20;
   * I didn't find the light turning on when I touched the tablet with the pen to be very distracting. In fact, I didn't even notice it when I was drawing with the tablet.
 * **Stand:**
   * On the back of the stand, there are 2 paddles that you can use to adjust the tilt.
   * There are also some kind of wheels on the rear part of the stand. So it does help slide the tablet on the desk a bit, though the tablet is still relatively heavy. So I wouldn't characterize it as very easy to move around.
   * The stand also allows you to rotate the tablet, and I didn't exactly measure it, but I think it is spec'd to rotate about 90 degrees. So you could achieve a portrait orientation if you wanted to.
-  * Compared to a modern pen display with their stance, this one seems to hold the screen relatively high off the desk. I didn't find that particularly irritating, but it is, again, something that is not as common these days.
-  * Even at its lowest position, the stand holds the screen relatively high off the desk compared to modern pen displays.
+  * Compared to modern pen displays and their stands, this one seems to hold the screen relatively high off the desk, even at its lowest position. I didn't find that particularly irritating, but it is, again, something that is not as common these days.
   * Another aspect of the stand you should be aware of is that the tablet does not lock into the stand. So, for example, if you were to grab the sides of the tablet and lift straight up, it would come right off the stand. So be a little careful with this tablet. And if you're going to move it around, especially from desk to desk or between locations, don't hold it by just the stand. Actually lift the tablet out of the stand and transport it separately.
 
 ## Connections and cabling
@@ -62,9 +61,9 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
   * As I've noted for many other pen displays, when you get a pen display that has a more square aspect ratio, they tend to feel a bit bigger because of the increased vertical size. That's certainly true with a 16:10 compared to a 16:9. And I think that's very true in this case as well.
   * The 4:3 aspect ratio made it feel, for me, like it was closer to a 24-inch 16:9 pen display.
 * **Resolution and sharpness:**&#x20;
-  * The display has a 1600 by 1200 Native resolution. And I found the pixels to be pretty crisp - Unlike some modern pen displays, I didn't find any slight softness to the pixels.
+  * The display has a 1600 by 1200 native resolution. And I found the pixels to be pretty crisp - unlike some modern pen displays, I didn't find any slight softness to the pixels.
 * **Colors and viewing angles:**&#x20;
-  * Keep in mind, I'm not the best at deciding if color is great with any display, but to me, the colors look decent - But compared to a modern pen display, I did find the colors a bit washed out.. And as I changed viewing angles, I didn't see Any noticeable color shift. However, at more extreme viewing angles, I did see that there was a loss of contrast, which is completely normal, and we see that on a lot of modern IPS pen displays.
+  * Keep in mind, I'm not the best at deciding if color is great with any display, but to me, the colors look decent - but compared to a modern pen display, I did find the colors a bit washed out. And as I changed viewing angles, I didn't see any noticeable color shift. However, at more extreme viewing angles, I did see that there was a loss of contrast, which is completely normal, and we see that on a lot of modern IPS pen displays.
 * **Anti-glare:**&#x20;
   * There does appear to be some anti-glare treatment here, but compared to a modern Wacom Cintiq or Cintiq Pro, the reflections are much more visible in this pen display, even if they are somewhat muted.&#x20;
 * **Heat:**&#x20;
@@ -77,17 +76,17 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 * **Surface texture:**&#x20;
   * Smoother than a modern etched-glass Cintiq - not quite as slippery as an iPad, but noticeably slicker than modern Cintiq surfaces.&#x20;
-  * The tablet does not come with the screen protector, which is not uncommon.&#x20;
+  * The tablet does not come with a screen protector, which is not uncommon.&#x20;
 * **Tilt compensation:**
-  * Like other tablets of this generation from Wacom, I found that the tilt compensation is not great. Compared to a modern Wacom, I think the tilt compensation is poor. In fact, With-till compensation is worse than you would find with a modern non-Wacom brand drawing tablet.
-  * I especially noticed the tilt compensation problems when tilting diagonally in these directions: (NE, SE, SW, NW.
+  * Like other tablets of this generation from Wacom, I found that the tilt compensation is not great. Compared to a modern Wacom, I think the tilt compensation is poor. In fact, the tilt compensation is worse than you would find with a modern non-Wacom brand drawing tablet.
+  * I especially noticed the tilt compensation problems when tilting diagonally in these directions: (NE, SE, SW, NW).
 * **Pointer lag:**&#x20;
   * Noticeable pointer lag - subjectively, I found this to be slightly more than on modern pen displays.
 * **Diagonal wobble:**&#x20;
   * Shows mild diagonal wobble on slow and fast strokes.&#x20;
   * Brush stabilization hides the wobble well, and it is minor in normal drawing.
 * **Overall feel:**&#x20;
-  * I would characterize this as surprisingly usable for drawing - Even though it is a bit disappointing in terms of the parallax, the tilt compensation, the relatively smooth surface texture, and the slightly washed out colors. I personally would not choose to draw on this tablet in 2026. But if I had to, I certainly could do so and adjust to its limitations.
+  * I would characterize this as surprisingly usable for drawing - even though it is a bit disappointing in terms of the parallax, the tilt compensation, the relatively smooth surface texture, and the slightly washed out colors. I personally would not choose to draw on this tablet in 2026. But if I had to, I certainly could do so and adjust to its limitations.
 
 ## My experience in 2007
 
