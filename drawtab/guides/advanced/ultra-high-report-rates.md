@@ -33,7 +33,7 @@ Yes.
 
 People have wanted higher report rates for a very long time but no one's ever been able to achieve these higher report rates beyond what a manufacturer provides.
 
-In late 2026, tablet experts and enthusiasts began modifying drawing-tablet firmware <mark style="color:orange;">(see [Firmware hacking](../customizing/firmware-hacking.md))</mark>. They produced patches with report rates of 500 Hz, 700 Hz, and slightly above 1,000 Hz.
+In late 2026, tablet experts and enthusiasts began modifying drawing-tablet firmware (see [Firmware hacking](../customizing/firmware-hacking.md)). They produced patches with report rates of 500 Hz, 700 Hz, and slightly above 1,000 Hz.
 
 I've tested this firmware out and can confirm that they have indeed achieved these ultra high report rates.
 
@@ -46,7 +46,7 @@ It depends on what you want to do.
 
 ## Benefits for osu! players
 
-The firmware-hacking community initially explored high report rates to play a game called osu!. Players often use drawing tablets for osu! and an ultra-high report rate can benefit serious players. <mark style="color:orange;">More here: [Using a drawing tablet with osu!](../gaming/using-drawtabs-with-osu.md) and [osu! recommendations](../../recs/scenario-recs/osu-recs.md).</mark>
+The firmware-hacking community initially explored high report rates to play a game called osu!. Players often use drawing tablets for osu! and an ultra-high report rate can benefit serious players. More here: [Using a drawing tablet with osu!](../gaming/using-drawtabs-with-osu.md) and [osu! recommendations](../../recs/scenario-recs/osu-recs.md).
 
 However, you must keep in mind that playing this game has different priorities than drawing. For example, an osu! player does not need pressure or tilt sensitivity. The game does not use those pen capabilities.
 
