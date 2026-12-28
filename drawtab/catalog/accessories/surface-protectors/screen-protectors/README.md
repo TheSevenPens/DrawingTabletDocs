@@ -10,7 +10,7 @@ Screen protectors are protective sheets of some material (usually plastic) that 
 
 If you are looking for protection for a pen tablet (screenless) : [Surface protectors](../surface-protectors/)
 
-## Screen protectors do not interfere with the pen
+## Screen protectors do not interfere with the pen's position, pressure, tilt, or buttons
 
 For pen displays, screen protectors do not interfere with the pen. Since screen protectors are made of materials like plastic, they offer no impact on the electromagnetic signals that go between the pen and the tablet.
 
