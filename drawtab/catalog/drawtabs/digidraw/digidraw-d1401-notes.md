@@ -101,7 +101,7 @@ PPI is calculated from each tablet’s active area in the [DrawTab Data Explorer
 ### Ports
 
 * Two USB-C ports on the top edge. Both are flush, not recessed.
-* Right port (toward the middle): the full-featured USB-C. A single-cable connection worked here, using a Cable Matters Thunderbolt 3 cable from a CalDigit Thunderbolt 4 dock (exact model to confirm) attached to my mini PC.
+* Right port (toward the middle): the full-featured USB-C. A single-cable connection worked here, using a Cable Matters Thunderbolt 3 cable from a CalDigit TS4 Thunderbolt 4 dock attached to my mini PC.
 * Left port (toward the edge): for the 3-in-1 cable. The same single USB-C cable here gave a “No signal” message.
 * For a single USB-C cable connection, use the right port.
 
