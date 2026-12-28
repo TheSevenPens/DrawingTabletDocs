@@ -30,6 +30,7 @@ If you want to see the full set recommendations go here: [Recommendations](./)
 * XP-Pen Artist 12 3rd (CD121FH) [XP-Pen Artist 12 GEN3 (CD121FH) notes](../catalog/drawtabs/xppen/xppen-cd121fh-notes.md)
 * XP-Pen Artist 12 GEN2 (CD120FH)
 * XP-Pen Artist 13 GEN2 (CD130FH)
+* DigiDraw Turing 14 (D1401) [DigiDraw Turing 14 (D1401) notes](../catalog/drawtabs/digidraw/digidraw-d1401-notes.md)
 
 ## DECENT
 
