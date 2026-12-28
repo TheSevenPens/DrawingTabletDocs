@@ -22,6 +22,6 @@ In general, it is best to have the latest firmware. However, unless there is a s
 
 If you are considering installing firmware to fix a problem, please make sure you have contacted support first. They may have specific firmware versions they want you to use. They may want you to try a different firmware version to test something. They may also know that certain firmware should not be installed.
 
-## Related
+## <mark style="color:orange;">Related</mark>
 
-* [Firmware hacking](../customizing/firmware-hacking.md)
+* <mark style="color:orange;">[Firmware hacking](../customizing/firmware-hacking.md)</mark>
