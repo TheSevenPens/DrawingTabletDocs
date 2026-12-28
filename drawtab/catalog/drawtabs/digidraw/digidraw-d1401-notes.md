@@ -5,6 +5,14 @@
 * Explorer: [digidraw.tablet.d1401](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digidraw.tablet.d1401)
 * Vendor store page: [DigiDraw store, Turing 14](https://shop.digidraw.com/products/turing-14-drawing-display)
 
+## Other links
+
+The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/digidraw.tabletfamily.digidraw_turing_display). To add or fix a link, change it in DrawTabData.
+
+| Source | Link | Date |
+| --- | --- | --- |
+| Parka Blogs | [Review: DIGIDRAW Turing 14 Pen Display](https://www.parkablogs.com/content/digidraw-turing-14-pen-display-review) |  |
+
 ## Notes on specs
 
 ### Pixel density
