@@ -16,13 +16,6 @@ In September 2026 we saw significant developments in this area that have made fi
 
 Primarily the audience is from the osu community. To play osu they have wanted much higher tablet report rates. More here: [Ultra-high report rates](../advanced/ultra-high-report-rates.md).
 
-## Current status
-
-Currently there are several groups working on:
-
-* modifying tablet firmware
-* potentially even writing entirely new custom firmware
-
 ## Firmware hacking for osu! players
 
 Several thousand people have successfully modified their firmware to achieve higher report rates, and the osu! community is where custom firmware has been most practical so far.
@@ -38,6 +31,8 @@ For artists, current custom firmware is not yet helpful. While the modifications
 For now, artists will have to be content with the stock firmware in their tablets.
 
 ## Firmware hacking projects
+
+Currently there are several groups working on modifying existing tablet firmware—and in some cases writing entirely new custom firmware.
 
 Two of the most prominent projects focus on Wacom pen tablets and provide browser-based (Chromium / WebUSB) flashing tools:
 
