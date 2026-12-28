@@ -607,6 +607,7 @@
     * [Ugee](catalog/drawtabs/ugee.md)
     * [DigiDraw](catalog/drawtabs/digidraw/README.md)
       * [DigiDraw Turing Basic M (T610)](catalog/drawtabs/digidraw/digidraw-t610-notes.md)
+      * [DigiDraw Turing 14 (D1401) notes](catalog/drawtabs/digidraw/digidraw-d1401-notes.md "Turing 14 (D1401)")
   * [Catalog: Pens](catalog/pens/README.md "Pens")
     * [Samsung pens](catalog/pens/samsung-s-pen/README.md "Samsung")
       * [Samsung S Pen notes](catalog/pens/samsung-s-pen/samsung-s-pen-notes.md "S Pen notes")
