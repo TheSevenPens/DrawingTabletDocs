@@ -10,7 +10,7 @@ Despite the many drawing tablet brands you see, there are only a couple of digit
 
 * **Wacom** digitizers are used in their own products.
 * **Hanvon Ugee** supplies digitizers to Ugee, Xencelabs and XP-Pen tablets.
-* **Huion** supplies digitizers for Gaomon, Huion, and Veikk tablets. Huion acquired Artisul/UCLogic in 2019 - though it is unclear if Huion digitizers are in Artisul tablets or if Artisul tablets use some other digitizer.
+* **Huion** supplies digitizers for Gaomon, Huion, and Veikk tablets. As far as I can tell, **DigiDraw** also uses the same Huion tech stack - a Huion pen and a DigiDraw pen tablet worked seamlessly when swapped. Huion acquired Artisul/UCLogic in 2019 - though it is unclear if Huion digitizers are in Artisul tablets or if Artisul tablets use some other digitizer.
 
 ## Acquisitions
 
