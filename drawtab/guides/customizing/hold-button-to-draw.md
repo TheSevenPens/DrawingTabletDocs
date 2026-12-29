@@ -4,27 +4,27 @@
 
 Some tablet users, especially those who are new to tablets, want the tablet to behave a certain way. This document is going to explain what it is they want, how it differs from the normal behavior of a tablet, and if it's even possible to get the behavior they want.
 
-The normal tablet behavior
+**The normal tablet behavior**
 
 If the tip of the pen makes contact with the tablet, it will register pressure, and this will count as either a click or a drag or draw, depending on the application you're in. This is the way all drawing tablets behave.
 
-The behavior some people want.
+**The behavior some people want**
 
 What some people want is that any clicking or drawing will only happen with a pen if they are also holding down a button.
 
-Is it possible?
+**Is it possible?**
 
 * Yes, it is possible, but you have to be using a special tablet driver or a customized tablet driver.
-* However, no manufactured tablet driver offers this feature. So in practice, the answer is actually no.
+* However, no manufacturer tablet driver offers this feature. So in practice, the answer is actually no.
 
 ### Why people want this
 
-While this is not a super popular request, it does come up often enough in online forums. Based on what I've seen, Here are some common reasons it gets brought up.
+While this is not a super popular request, it does come up often enough in online forums. Based on what I've seen, here are some common reasons it gets brought up.
 
 * **Beginners adjusting to a screenless tablet** - They find it hard to hover the pen in a steady way, especially as they're looking at a monitor. And they really want that tactile feedback as the pen makes contact with the tablet, because it helps them aim their stroke.
-* **note-takers** - want to know exactly where the next stroke will land before committing to it.
+* **Note-takers** - They want to know exactly where the next stroke will land before committing to it.
 * **People who want to use their pen like a mouse** - With the normal tablet behavior, they accidentally touch the tablet, and this will trigger an unwanted click or a drag and drop operation or unwanted strokes in a painting program.
-* **Users with unsteady or shaky hands** who struggle to keep the nib floating in the hover zone without touching down.
+* **Users with unsteady or shaky hands** - They struggle to keep the nib floating in the hover zone without touching down.
 
 ## Manufacturer drivers do not have this feature
 
@@ -32,7 +32,7 @@ These drivers simply do not have the feature to enable this. It's certainly tech
 
 There are some workarounds people try, but they come with some real limitations.
 
-* **Disabling the pen tip and binding a button to Click:** Some drivers (such as Wacom Center, where the pen tip can be set to **Disabled** and a button set to **Click** with **Click & Tap** mode) can approximate The behavior that people want. However, it seems that depending on the application or the operating system, this may not be effective in giving people what they desire. For example, the setting might be ignored in some cases.
+* **Disabling the pen tip and binding a button to Click:** Some drivers (such as Wacom Center, where the pen tip can be set to **Disabled** and a button set to **Click** with **Click & Tap** mode) can approximate the behavior that people want. However, it seems that depending on the application or the operating system, this may not be effective in giving people what they desire. For example, the setting might be ignored in some cases.
 * **Raising the initial activation force (IAF):** Shifting the lower-left point of the pressure curve to the right ignores very light contact so you can rest the nib more easily (see [Raising IAF](raising-iaf.md)). This helps with accidental light touches, but it does not cleanly separate aiming from drawing and forces you to press noticeably harder for normal strokes.
 
 ## OpenTabletDriver
@@ -53,7 +53,7 @@ You can unbind the pen tip so touching the tablet does not click, but binding a 
 As of December 2026, the latest version of [OpenTabletArtist](https://docs.sevenpens.com/opentabletartist) (v0.90.0+) includes an **experimental** **Hold a button to draw** feature. Because it is experimental, it may change or be removed in a future release based on user feedback.
 {% endhint %}
 
-If you want this behavior on Windows and your tablet is supported by OpenTabletDriver / OpenTabletArtist, you can enable **Hold a button to draw** per tablet under **Pen > Buttons** in OpenTabletArtist
+If you want this behavior on Windows and your tablet is supported by OpenTabletDriver / OpenTabletArtist, you can enable **Hold a button to draw** per tablet under **Pen > Buttons** in OpenTabletArtist.
 
 For setup details, see [OpenTabletArtist - pen buttons tab](https://docs.sevenpens.com/opentabletartist/use-ota/pen/buttons-tab#hold-a-button-to-draw). Feedback on this experimental feature is tracked in [OpenTabletArtist issue #471](https://github.com/TheSevenPens/OpenTabletArtist/issues/471).
 
