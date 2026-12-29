@@ -6,7 +6,7 @@ Mini PCs (also sometimes called "small form factor PCs") are compact desktop com
 
 ### As an alternative to laptops
 
-If you are primarily working at a desk in one location, then I think instead of a laptop, you should consider a mini PC. Because what you'll find is that a mini PC costs substantially less compared to a similarly equipped laptop.Also, a mini PC will tend to have more of a selection of ports, and some of them are actually upgradable, so you can upgrade the RAM or SSD.&#x20;
+If you are primarily working at a desk in one location, then I think instead of a laptop, you should consider a mini PC. Because what you'll find is that a mini PC costs substantially less compared to a similarly equipped laptop. Also, a mini PC will tend to have more of a selection of ports, and some of them are actually upgradable, so you can upgrade the RAM or SSD.&#x20;
 
 Of course, a mini PC does not include a monitor, keyboard, or mouse. So you have to factor that into the budget. But a monitor and keyboard may not cost that much. You can find them for pretty cheap.
 
@@ -16,7 +16,7 @@ As for a monitor, there are plenty of very inexpensive monitors, and you have an
 
 * **Windows** - Broadest selection of Mini PCs (Minisforum, Beelink, GMKtec, Geekom, ASUS NUC) and strong support for drawing tablets and creative apps. Most Windows Mini PCs use standard x64 (AMD or Intel) processors.
 * **macOS** - The **Apple Mac mini** is one of the quietest, most reliable Mini PCs for digital art, with strong single-core performance for brush engines and multiple Thunderbolt ports for pen displays.
-* **Linux** - Works well on many x64 Mini PCs for apps like Krita, Blender, and Inkscape. See [Using a drawing tablet on Linux](../platforms/linux/using-drawtabs-with-linux.md). I don't have any experience with using Linux on many PCs.
+* **Linux** - Works well on many x64 Mini PCs for apps like Krita, Blender, and Inkscape. See [Using a drawing tablet on Linux](../platforms/linux/using-drawtabs-with-linux.md). I don't have any experience with using Linux on Mini PCs.
 
 ## Hardware specs
 
@@ -25,12 +25,12 @@ As for a monitor, there are plenty of very inexpensive monitors, and you have an
 Keep in mind that a drawing tablet itself will not strain the CPU of a mini PC. What will strain the mini PC's CPU is the applications you use.
 
 * **2D art (illustration, comics, photo editing)**: Even budget processors (like Intel N100/N150) can handle light 2D drawing, while mid-range AMD Ryzen (with Radeon 780M/890M integrated graphics) or Apple Silicon handle large canvases smoothly.
-* **3D art, animation, and heavy video**: Look for either a Mini PC with a **dedicated GPU** (such as Minisforum's discrete-GPU models), a higher-tier Apple Silicon chip (Mac mini Pro / Mac Studio)
-  * Some Mini PCs with an **OCuLink** port so you can connect an external desktop GPU later. But I don't have any experience with this.
+* **3D art, animation, and heavy video**: Look for either a Mini PC with a **dedicated GPU** (such as Minisforum's discrete-GPU models) or a higher-tier Apple Silicon chip (Mac mini Pro / Mac Studio).
+  * Some Mini PCs come with an **OCuLink** port so you can connect an external desktop GPU later. But I don't have any experience with this.
 
 ### RAM
 
-For a **new Mini PC**, Here are my breakdowns for recommended RAM:
+For a **new Mini PC**, here are my breakdowns for recommended RAM:
 
 <table data-search="false"><thead><tr><th width="115">RAM</th><th>RATING</th></tr></thead><tbody><tr><td>4 GB</td><td>NOT ENOUGH. Avoid.</td></tr><tr><td>8 GB</td><td>TOO LOW FOR A NEW PC. Only serviceable for light 2D art if you already own an 8 GB machine; avoid buying new.</td></tr><tr><td>16 GB</td><td>GOOD. The practical minimum for a new Mini PC; handles typical 2D workloads in Clip Studio Paint, Krita, and Photoshop comfortably.</td></tr><tr><td>32 GB+</td><td>EXCELLENT. Great for heavy layered files, animation, 3D workflows, and longevity.</td></tr></tbody></table>
 
@@ -50,7 +50,7 @@ Double-check the listing before buying - a barebone price can look dramatically 
 
 ### Pen display connection
 
-Before you purchase a mini PC, just like you would with any other computer, you need to verify how your pen display will connect before buying. More here: [Connecting a pen display](../connecting/connecting-pen-display/).
+Before you purchase a mini PC, just like with any other computer, you need to verify how your pen display will connect. More here: [Connecting a pen display](../connecting/connecting-pen-display/).
 
 * **Single USB-C cable**: Requires a **USB4 or Thunderbolt** port (or a USB-C port with **DisplayPort Alt Mode** and sufficient power delivery). Note that many budget Mini PCs (such as Intel N100/N150 models) do **not** have USB-C video output and require an HDMI connection instead. See [USB-C DisplayPort alt mode](../pen-displays/usbc-dp-alt-mode.md) and [Connecting a pen display with USB-C](../connecting/connecting-pen-display/connecting-pen-display-usbc.md).
 * **3-in-1 cable**: Most Mini PCs include full-size HDMI (and often DisplayPort) plus plenty of USB-A ports. Having these ports will make it easy to connect with a 3-in-1 cable.
@@ -70,20 +70,20 @@ Most mid-range Mini PCs (and the Apple Mac mini) support **3 simultaneous displa
 
 Verify the exact display limit in the manufacturer's specs before buying.
 
-### Noise & thermals,&#x20;
+### Noise & thermals
 
 Because Mini PCs pack laptop hardware into a small box, fan noise varies widely by model. Apple's Mac mini and larger-chassis Windows Mini PCs (such as Beelink's SER series) tend to stay quieter under load than ultra-thin models.&#x20;
 
 Here's what I found in my experience:
 
 * Apple Mac Mini (Apple Silicon) - Completely silent whenever I use it. I've never even heard the fan turn on. But I don't stress my Mac Mini with anything too heavy.
-* Minus Forum UM870 Slim - Very quiet, but not totally silent. Occasionally I'll hear a light whirring from the fan.
+* Minisforum UM870 Slim - Very quiet, but not totally silent. Occasionally I'll hear a light whirring from the fan.
 
-Lots of YouTube reviewers do perform noise analysis on mini PCs, so I advise you to take a look at that. Take a look at those videos to help you get a better sense of how much noise you can expect.
+Lots of YouTube reviewers do perform noise analysis on mini PCs, so I advise you to take a look at those videos to help you get a better sense of how much noise you can expect.
 
 ### OCuLink eGPU expansion
 
-Some newer Windows Mini PCs (such as the GMKtec NucBox K8 Plus and Minisforum UM880 Plus / UM890 Pro) include an **OCuLink** port. The OCuLink ports lets 3D artists to attach an external desktop GPU later with much higher bandwidth than USB4.
+Some newer Windows Mini PCs (such as the GMKtec NucBox K8 Plus and Minisforum UM880 Plus / UM890 Pro) include an **OCuLink** port. The OCuLink port lets 3D artists attach an external desktop GPU later with much higher bandwidth than USB4.
 
 ## Models and examples
 
