@@ -53,7 +53,7 @@ Double-check the listing before buying - a barebone price can look dramatically 
 Before you purchase a mini PC, just like you would with any other computer, you need to verify how your pen display will connect before buying. More here: [Connecting a pen display](../connecting/connecting-pen-display/).
 
 * **Single USB-C cable**: Requires a **USB4 or Thunderbolt** port (or a USB-C port with **DisplayPort Alt Mode** and sufficient power delivery). Note that many budget Mini PCs (such as Intel N100/N150 models) do **not** have USB-C video output and require an HDMI connection instead. See [USB-C DisplayPort alt mode](../pen-displays/usbc-dp-alt-mode.md) and [Connecting a pen display with USB-C](../connecting/connecting-pen-display/connecting-pen-display-usbc.md).
-* **3-in-1 cable**: Most Mini PCs include full-size HDMI (and often DisplayPort) plus plenty of USB-A ports, making 3-in-1 pen display cables easy to connect.
+* **3-in-1 cable**: Most Mini PCs include full-size HDMI (and often DisplayPort) plus plenty of USB-A ports. Having these ports will make it easy to connect with a 3-in-1 cable.
 
 ### Ports
 
@@ -83,7 +83,7 @@ Lots of YouTube reviewers do perform noise analysis on mini PCs, so I advise you
 
 ### OCuLink eGPU expansion
 
-sp,e newer Windows Mini PCs (such as the GMKtec NucBox K8 Plus and Minisforum UM880 Plus / UM890 Pro) include an **OCuLink** port, allowing 3D artists to attach an external desktop GPU later with much higher bandwidth than USB4.
+Some newer Windows Mini PCs (such as the GMKtec NucBox K8 Plus and Minisforum UM880 Plus / UM890 Pro) include an **OCuLink** port. The OCuLink ports lets 3D artists to attach an external desktop GPU later with much higher bandwidth than USB4.
 
 ## Models and examples
 
