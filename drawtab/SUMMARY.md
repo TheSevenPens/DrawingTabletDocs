@@ -40,7 +40,7 @@
   * [Choosing the resolution for a pen display](buying/choosing-pendisplay-resolution.md "Choosing display resolution")
   * [Gifting tablets](buying/gifting-drawtabs.md)
   * ["PRO" tablets](buying/pro-drawtabs.md)
-  * [Switching from pen tablet to a pen display](buying/switch-pentab-to-pendisplay.md)
+  * [Switching from a pen tablet to a pen display](buying/switch-pentab-to-pendisplay.md)
   * [Switching from an iPad to a drawing tablet](buying/switch-ipad-to-drawtab.md)
   * [Switching brands](buying/switch-brands.md)
 * [Recommendations](recs/README.md)
