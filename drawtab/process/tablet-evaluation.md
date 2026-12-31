@@ -1,114 +1,169 @@
 # Tablet notes template
 
-These are my notes on the things to look at when I evaluate a tablet. This is a work in progress. It evolves over time.
+This is the process I follow when I evaluate a tablet, whether on a live stream or in a recorded video. It covers what to test, what to look for, and what to think about. It is a work in progress and evolves over time.
 
-* Overview
-  * Verdict
-  * Highlights
-  * Tradeoffs
-  * Known issues
-  * Who should buy it
-  * Changes from previous model - if this is an upgrade to an older model explain the key differences
-* Video - and youtube videos or streams I have authored
-* Core links
-  * Link to explorer page (example: [https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.gs1333](https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tablet.gs1333) )
-    * NOTE: the explorer page covers
-      * Model IDs, sizes and variants
-      * Unit reviewed and purchase details
-      * Specifications and corrections
-      * What’s in the box
-  * vendor product page
-  * vendor store page
-* Other links
-  * NOTE: these are found in the explorer
-  * NOTE: If we find good resources (trusted reviewers) we should add them to the links in the explorer and then also list them here
-* Design
-  * Size, active area, bezels and weight
-  * Build quality
-* Ergonomics
-  * Desk stability - how well it stays on desk when pushed - we don’t want it sliding around too easily
-  * Stands
-  * Legs
-  * VESA mounting
-  * Heat
-  * fans
-  * noise
-* Connections and power
-  * Ports
-  * included cables
-  * Connection options and what worked
-  * Power requirements
-  * Wireless support (pen tablets only)
-  * Can the standalone tablet drive an external monitor? If so, can it extend the desktop or only mirror the tablet’s screen?
-  * Can the standalone tablet act as a pen display for a computer? Note whether it connects directly via a video-capable USB-C cable or uses a separate app, what driver or software it needs, and how well it works.
-  * Can I use this pen display as a pen tablet? Check whether I can turn off its screen and keep drawing with the pen.
-* Setup and software
-  * Test setup: OS, driver, firmware
-  * Calibration - did it need it out-of-the box. not a bad sign if it did but worth callingout
-* Notes on specs
-  * NOTE: this is not a list of specs - that is covered by the explorer. This is for my additional thoughts about those specs. It’s highly variable what might come to mind
-* Drawing experience
-  * NOTE: Again we aren’t just re-listing specs, these are my thoughts on the drawing experience
-  * Surface texture
-  * Pen compatibility I tested (optional): note the exact model of any non-bundled pen I tried, whether it worked, and any differences I noticed.
-  * Static Pen tracking accuracy :&#x20;
-    * **Pointer tracking accuracy (vertical and static)** - When holding a pen still and perpendicular to the tablet surface, is the pointer directly under the pen tip?
-    * center, edges and corners
-  * Hover height
-  * Pressure
-    * Initial activation force and maximum pressure for pen
-    * Smooth pressure transition - Strokes move from low to high pressure without weird hiccups.
-    * low-pressure artifacts - See: [Drawing at low physical pressure](../core/pressure/drawing-low-pressure.md)
-    * Pressure scan rate - A high rate means fast dots and quick strokes are not missed.
-    * Pressure to brush size or brush opacity
-  * Tilt
-    * Tilt to brush size, usually along one dimension, or brush rotation
-  * [Tilt compensation](../core/tilt/tilt-compensation.md)
-  * [Diagonal wobble](../core/diagonal-wobble.md)
-  * [Parallax](../guides/pen-displays/parallax.md)
-  * [Pointer lag](../core/pointer-lag.md)
-* Display experience (for tablets with screens)
-  * Sharpness and pixel structure
-  * Glare
-    * Glare - basic test is if lights behind me appears diffuse or or not
-    * anti-glare treatment
-    * anti-glare sparkle
-  * Brightness (tablets with screens)
-  * Color
-    * contrast (tablets with screens)
-    * blacks (tablets with screens - usually only mention if the black levels are really good like with OLED)
-    * color modes (tablets with screens)
-    * color general - I’m not a color expert I just point out whether it looks washed out or not looks colorful enough - no comment on color accuracy
-  * PWM flicker - I test this sometimes
-  * Viewing angles - looking for drop in saturation and color shifting at extreme angles - most tablets and are pretty good at this
-  * panel defects - bad pixels, etc.
-* Other inputs and controls
-  * Touch
-  * Shortcut buttons & dials
-  * remotes
-  * On-screen display and hardware controls
-* Standalone experience
-  * Operating system
-  * OS updates - has the vender stated a policy or indicated if updates are coming
-  * First run experience - is it quick to get started
-  * Drawing apps - which are pre-installed, which ones I used with it
-  * Everyday usage - can I use to for normal things - youtube, web browsing, etc
-  * Battery life - I don’t measure
-  * Charging while drawing
-  * SD card support
-  * Does it have camera
-  * Does it support biometric login or not
-* Comparisons and value
-  * Compared with the previous generation
-  * Alternatives by size, use and price
-  * Accessories, total cost and warranty
-* Videos and references
-  * Companion videos
-  * Other reviews and community discussions
-  * Test images, measurements and photos
+## How to use this template
+
+* Work from top to bottom. The order matters: a wrong resolution or a missed calibration can spoil the tests that come after it.
+* The headings in "During the review" are also the headings for the notes page, so each observation has a place to go.
+* Skip what doesn't apply. A pen tablet has no display section, and only a standalone tablet needs the standalone section.
+* For each thing I test, say:
+  * **What I saw** - with a number and a direction if I can, such as "about 1.5 mm to the right".
+  * **Compared to what** - name a specific tablet and pen.
+  * **Whether it matters** - would I notice it in normal drawing, or only if I go looking for it?
+* If I didn't test something, say "not tested". If I looked and found nothing, say "none found". They mean different things.
+* Don't list specs. The explorer covers model IDs, sizes, variants, what's in the box, purchase details, and spec corrections. Only bring up a spec if I have something to say about it.
+
+## Before the review
+
+* **Read the explorer page** - know the native resolution, refresh rate, rated accuracy, ports, and bundled pen. Fix anything wrong or missing in the explorer.
+* **Pick a comparison tablet** - ideally close in size and price, or one that many people know. Have it on the desk with its own pen.
+* **Update the software** - install the latest driver and firmware, and write down the versions and the OS.
+* **Set up Krita** - turn off brush smoothing, and use linear pressure curves in both Krita and the driver.
+* **Gather the gear**
+  * Pen, spare nibs, and any other pens I want to try
+  * Known good cables, including a full-featured USB-C cable
+  * Plastic ruler and the [diagonal wobble template](measuring/measuring-diagonal-wobble.md)
+  * [Hover staircase](measuring/measuring-hover.md) and [pressure scale](measuring/measuring-pressure.md), if I'm measuring those
+  * Phone with a manual shutter speed, for PWM flicker. Keep it away from the tablet during the pen tests.
+
+## During the review
+
+### Design
+
+* **First impression** - pick it up. Is it comfortable to hold? Does it feel lighter or heavier than expected?
+* **Build quality** - does it feel solid or cheap? Twist it gently. How much does it flex?
+* **Size** - active area, bezels, thickness, and weight. How does it look next to the comparison tablet?
+
+### Connections and power
+
+* **Ports** - where are they, what does each one do, and are they flush or recessed?
+* **Included cables** - what comes in the box, and is anything missing?
+* **Connection options** - try each one: single USB-C cable, 3-in-1 cable, HDMI. For each, write down the tablet port, the cable, what it was plugged into, and whether it worked. Try every USB-C port, because they may not all accept video.
+* **Power** - does it run from a single cable, or does it need the power adapter? A dock may supply more power than a computer, so also try it plugged directly into a computer.
+* **Wireless** (pen tablets) - does it work, and does it feel any different from wired?
+* **As a pen tablet** (pen displays) - can I turn off the screen and keep drawing with the pen?
+* **With other screens** (standalone tablets)
+  * Can it drive an external monitor? If so, can it extend the desktop or only mirror the tablet's screen?
+  * Can it act as a pen display for a computer? Does it connect directly with a video-capable USB-C cable or through a separate app, what driver or software does it need, and how well does it work?
+
+### Setup and software
+
+Do this before judging the display or the pen.
+
+* **Test setup** - say the OS, driver version, firmware version, app, and how the tablet is connected.
+* **Resolution** (pen displays) - check that the OS is set to the tablet's native resolution. When a tablet is first connected, it often [duplicates another display](../guides/customizing/mirroring-or-extending.md) and takes on that display's resolution. If the aspect ratio is different, the pointer won't line up with the pen.
+* **Duplicate or extend** - say which one I'm using. If something looks off while duplicating, check it again while extending.
+* **Refresh rate** - what does the OS offer, and does it match the spec? If not, connect directly to a computer before blaming the tablet, because it could be the dock.
+* **Scaling** - what UI scaling do I need to read things comfortably?
+* **Tracking before calibration** - check [static tracking accuracy](#drawing-experience) now, so I know how it is out of the box.
+* **[Calibration](../guides/customizing/calibrate-pen-position.md)** - did it need it? Needing it isn't a bad sign, but it is worth calling out. Hold the pen the way I normally draw, not vertically. Note how many times I calibrated and what changed.
+* **Driver experience** - was it easy to install, and did it detect the tablet right away?
+
+### Display experience
+
+For tablets with screens. Clean the screen first.
+
+* **Sharpness** - do text and pixels look crisp or soft? Compare with the comparison tablet, and use the [sharpness tester](measuring/measuring-display-sharpness.md).
+* **Pixel density** - how does the PPI compare with the comparison tablet, and can I see the difference?
+* **Anti-glare treatment** - look at the reflection of a light behind me. Is it diffuse, or can I make out the edges of the light?
+* **[Anti-glare sparkle](../guides/pen-displays/ag-sparkle.md)** - look at a white or light gray canvas, first at my normal drawing distance and then up close. Would I notice it if I weren't looking for it?
+* **Brightness** - is it bright enough for the room I'm in?
+* **Color** - does it look colorful enough, or washed out? I'm not a color expert, so no comment on color accuracy.
+  * Contrast
+  * Blacks - usually only worth mentioning if they are really good, as with OLED
+  * Color modes - which ones are there, and which did I use?
+* **Viewing angles** - tilt it to extreme angles. Does it lose contrast or saturation, or do the colors shift? Most tablets are pretty good at this.
+* **[Panel defects](../guides/pen-displays/dead-pixels.md)** - show solid red, green, blue, white, and black. Look for dead or stuck pixels and dust under the glass.
+* **[PWM flicker](measuring/measuring-pwm-flicker.md)** (optional) - I test this sometimes.
+
+### Drawing experience
+
+Use the bundled pen, and say which pen it is.
+
+* **Surface texture** - more or less texture than the comparison tablet? Is there enough grip, or does the pen slide around?
+* **[Static tracking accuracy](../core/tracking.md)** - hold the pen still and vertical, and look straight down at the tip. Is the pointer directly under it?
+  * Check the center, edges, and corners.
+  * Note how far off it is, in which direction, and whether that changes across the screen.
+  * Compare the result after calibration with the one before, and with the vendor's rated accuracy.
+* **[Tilt compensation](../core/tilt/tilt-compensation.md)** - keep the tip in one spot, tilt the pen about 45 degrees, and move the tail in a full circle. How far does the pointer drift, and in which direction? Repeat in the center and near the corners.
+* **[Parallax](../guides/pen-displays/parallax.md)** (tablets with screens) - keep the pen still and move my head. Is it noticeable from a normal drawing position, or only up close?
+* **[Pointer lag](../core/pointer-lag.md)** - move the pen slowly, then fast. Is it typical, better, or worse?
+* **[Diagonal wobble](../core/diagonal-wobble.md)** - draw diagonal lines along the ruler at slow, medium, and fast speeds. Rate each speed separately.
+* **Hover** - how high does the tablet still detect the pen, and is there any [hover jitter](../core/hover/hover-jitter.md)?
+* **Pressure** - use a brush with pressure mapped to size, then one with pressure mapped to opacity.
+  * **Smooth transitions** - go from light to heavy and back. Are there any sudden jumps?
+  * **Control** - how easy is it to hold a steady pressure?
+  * **Light and heavy ends** - how light a touch starts a stroke, and how hard do I have to press for full pressure? See [initial activation force](../core/pressure/iaf.md) and [maximum pressure](../core/pressure/maximum-physical-pressure.md).
+  * **Fast dots and quick strokes** - are any missed?
+* **[Low-pressure artifacts](../core/pressure/drawing-low-pressure.md)** - use a very large brush (about 500 px) and very light strokes. Is it typical for an EMR pen, and does a pressure curve with some smoothing fix it?
+* **Tilt** - use a brush with tilt mapped to size or rotation. Does it respond smoothly?
+* **Other pens** (optional) - for each pen that isn't bundled, note the exact model, whether it worked, and any differences.
+
+### Other inputs and controls
+
+* **Buttons and dials** - what is there, where is it, and is it useful? If there is nothing, say so.
+* **Remote** - is one included, and does it work well?
+* **Touch** - does it have it, how well does it work, and can I turn it off?
+* **On-screen display and hardware controls** - what can I adjust, and is it easy to use?
+
+### Ergonomics
+
+Check heat, fans, and noise at the end, after the tablet has been running for a while. Say how long it has been on.
+
+* **Stand or legs** - what is included, is the drawing angle comfortable, and does it stay firm when I press down?
+* **Desk stability** - push it while drawing. Does it stay in place or slide around?
+* **VESA mounting** - does it have mounting points?
+* **Heat** - where does it get warm, and would my hand notice?
+* **Fans** - does it have any?
+* **Noise** - put my ear close. Is there any fan noise, buzz, or whine?
+
+### Standalone experience
+
+For standalone tablets.
+
+* **Operating system** - which version, and has the vendor said anything about updates?
+* **First run** - is it quick to get started?
+* **Drawing apps** - which are pre-installed, and which did I use?
+* **Everyday usage** - can I use it for normal things like YouTube and web browsing?
+* **Battery** - I don't measure battery life. Does it charge while I'm drawing?
+* **Hardware features** - SD card, camera, speakers, and biometric login.
+
+### Wrap up
+
+Say these out loud before ending the video. They become the Overview on the notes page.
+
+* **Verdict** - one or two sentences.
+* **Highlights** - what did I like most?
+* **Tradeoffs and known issues** - what would bother someone?
+* **Who should buy it** - and who shouldn't.
+* **Versus the previous model** - if this is an upgrade, what are the key differences?
+* **Alternatives** - what else should people consider by size, use, and price?
+* **Value** - total cost with accessories, and the warranty.
+* **What I didn't test** - and whether I plan to come back to it.
+
+## After the review
+
+Put the notes page together in this order:
+
+1. **Overview** - from the wrap up
+2. **Video** - my videos or streams about this tablet
+3. **Core links** - explorer page, vendor product page, vendor store page, and user manual
+4. **Other links** - reviews from trusted reviewers. Add these to the explorer first, then list them on the page.
+5. **Notes on specs** - my thoughts about the specs, not a list of them. This varies a lot from tablet to tablet.
+6. **The sections from "During the review"** - with the same headings, except Wrap up
+7. **Comparisons and value** - the previous model, alternatives, accessories, total cost, and warranty
+8. **References** - community discussions, test images, measurements, and photos
+
+Before publishing:
+
+* Leave out empty sections, and resolve every "TBD" and "to confirm".
+* Name the exact model of anything I used in a test, such as docks, cables, and pens.
+* If a problem I hit is common to most tablets, such as the wrong resolution, write it as a tip and say it isn't specific to this tablet.
 
 ## Resources
 
+* [Inspecting a drawing tablet](../buying/inspecting-drawtab.md) - the shorter checklist I give to buyers
 * [Teoh on Tech - About those line tests in my drawing tablet reviews](https://www.youtube.com/watch?v=KTLsWe08Bd0) 2026-06-24
   * Which software is used and why
   * Various tests, including IAF and diagonal wobble

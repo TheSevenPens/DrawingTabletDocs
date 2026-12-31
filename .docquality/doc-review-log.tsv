@@ -590,7 +590,7 @@ process/measuring/measuring-report-rate.md	process	50	low
 process/microscope.md	process	20	low		
 process/perfect-pressure-strokes.md	process	28	low		
 process/pressure-range-data.md	process	15	low		
-process/tablet-evaluation.md	process	27	low		
+process/tablet-evaluation.md	process	27	low	2026-12-30	Restructured into before/during/after a review, with learnings from the Turing 14 notes
 process/testing-drawing-experience.md	process	13	low		
 process/testing-usbc-cables.md	process	28	low		
 recs/2-in-1-laptop-recs.md	recs	834	medium		
