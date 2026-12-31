@@ -27,6 +27,10 @@ One of the reasons I got this tablet is to use it while I'm streaming, because I
 * Hover, pen tilt in brushes, and PWM flicker
 * VESA mounting and noise
 
+## Video
+
+{% embed url="https://www.youtube.com/watch?v=uUaDbkarPNk" %}
+
 ## Core links
 
 * DrawTabData Explorer: [MD160UH specs](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tablet.md160uh)
@@ -230,7 +234,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ## Comparisons and value
 
-Prices are what I saw in the US when I did the stream.
+Prices are what I saw in the US when I did the stream (2026-12-06).
 
 | Tablet                                                         | Price  | Compared with the Artist Ultra 16         |
 | -------------------------------------------------------------- | ------ | ----------------------------------------- |
