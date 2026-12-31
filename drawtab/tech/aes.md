@@ -1,20 +1,35 @@
-# Active Electrostatic (AES) pen tech
+# Active Electrostatic AES pen tech
 
 ## Overview
 
-Wacom introduced **Active Electrostatic (Active ES / AES)** pen technology in March 2014 as a thinner, lower-cost alternative to EMR, aimed primarily at 2-in-1 laptops, tablets, and mobile devices. (Wacom's dedicated creative pen tablets and pen displays continue to use EMR.)
+Wacom introduced **Active Electrostatic (Active ES / AES)** pen technology in March 2014. Wacom positioned AES as a thinner, lower-cost alternative to EMR, aimed primarily at 2-in-1 laptops, tablets, and mobile devices.&#x20;
 
-AES works in a fundamentally different way from EMR, and AES pens and digitizers are not compatible with EMR hardware.
+Wacom's dedicated creative drawing tablets continue to use EMR.
+
+## Not compatible with EMR
+
+AES works in a fundamentally different way from EMR. result:
+
+* EMR tablets cannot use AES pens.
+* EMR pens cannot be used with AES tablets.
 
 ## The basics
 
-* **Power -** Unlike battery-free EMR pens, AES pens require a battery (either a replaceable AAAA battery or a built-in rechargeable battery).
-* **Shared capacitive sensor layer -** EMR requires a dedicated electromagnetic sensor board behind the display. AES instead shares the display's capacitive touch sensor and processes both finger touch and pen input with a single controller IC, which allows thinner and less expensive screens.
-* **How data is sent -** The pen emits an electrostatic signal from its tip that capacitively couples with the screen's row/column electrode grid. Position, hover, pressure, tilt (on AES 2.0 and newer), and barrel buttons are sent over this electrostatic link.
-* **Bluetooth is optional -** Unlike the Apple Pencil, AES pens do not require Bluetooth pairing to write or draw. When an AES pen includes Bluetooth, it is typically only for extra features like top-button shortcuts, battery status, or firmware updates.
-* **Multi-protocol pens -** Many Windows pens (such as the Wacom Bamboo Ink, Dell Active Pens, and Lenovo Precision/Yoga Pens) support multiple active capacitive protocols—combining AES with MPP, WGP, or USI.
+* **Power -** AES pens require a battery. May be replaceable or a rechargeable battery.
+* **Sensor layer**&#x20;
+  * EMR requires a dedicated electromagnetic digitier PCB the display.&#x20;
+  * AES uses the capacitive touch sensor above the display
+  * AES and processes both finger touch and pen input with a single controller IC, which allows thinner and less expensive screens.
+* **How data is sent -**&#x20;
+  * An AES pen emits an electrostatic signal from its tip that capacitively couples with the screen's row/column electrode grid.&#x20;
+  * Position, hover, pressure, tilt (on AES 2.0 and newer), and barrel buttons are sent over this electrostatic link.
+* **Bluetooth is optional -**&#x20;
+  * Unlike the Apple Pencil, AES pens do not require Bluetooth pairing to write or draw.&#x20;
+  * When an AES pen includes Bluetooth, it is typically only for extra features like top-button shortcuts, battery status, or firmware updates.
+* **Multi-protocol pens -**&#x20;
+  * Some  pens for Windows devices (such as the Wacom Bamboo Ink, Dell Active Pens, and Lenovo Precision/Yoga Pens) support multiple active capacitive protocols - combining AES with MPP, WGP, or USI.
 
-## Versions
+## AES versions
 
 * **AES 1.0 -** The original generation. Typically supports 2,048 or 4,096 levels of pressure sensitivity, without tilt detection.
 * **AES 2.0 -** Adds tilt detection, higher polling/report rates, and improved accuracy on supported devices. AES 2.0-only pens are generally not backward-compatible with AES 1.0-only digitizers, though many multi-protocol pens support both.
@@ -44,4 +59,3 @@ AES works in a fundamentally different way from EMR, and AES pens and digitizers
 * IEC: [IEC TR 62908-1-3:2026 — Touch and interactive displays: Generic information on pen touch technology](https://cdn.standards.iteh.ai/samples/iec/iec-tr-62908-1-3-2026/544618ed1a894f4a9a52bef2d6a7202a/iec-tr-62908-1-3-2026.pdf) (sample PDF covering pen tech classification and AES terminology)
 * [r/stylus Wiki: A Guide to Pressure-Sensitive Pens](https://www.reddit.com/r/stylus/wiki/index/)
 * [r/stylus - About MPP and AES](https://www.reddit.com/r/stylus/comments/wu0rt1/about_mpp_and_aes/) 2022-08-22
-
