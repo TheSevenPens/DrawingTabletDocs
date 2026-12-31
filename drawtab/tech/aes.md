@@ -8,7 +8,7 @@ Wacom's dedicated creative drawing tablets continue to use EMR.
 
 ## Not compatible with EMR
 
-AES works in a fundamentally different way from EMR. result:
+AES works in a fundamentally different way from EMR. Result:
 
 * EMR tablets cannot use AES pens.
 * EMR pens cannot be used with AES tablets.
@@ -16,18 +16,18 @@ AES works in a fundamentally different way from EMR. result:
 ## The basics
 
 * **Power -** AES pens require a battery. May be replaceable or a rechargeable battery.
-* **Sensor layer**&#x20;
-  * EMR requires a dedicated electromagnetic digitier PCB the display.&#x20;
-  * AES uses the capacitive touch sensor above the display
-  * AES and processes both finger touch and pen input with a single controller IC, which allows thinner and less expensive screens.
-* **How data is sent -**&#x20;
-  * An AES pen emits an electrostatic signal from its tip that capacitively couples with the screen's row/column electrode grid.&#x20;
+* **Sensor layer**
+  * EMR requires a dedicated electromagnetic digitizer PCB behind the display.
+  * AES uses the capacitive touch sensor above the display.
+  * AES processes both finger touch and pen input with a single controller IC, which allows thinner and less expensive screens.
+* **How data is sent**
+  * An AES pen emits an electrostatic signal from its tip that capacitively couples with the screen's row/column electrode grid.
   * Position, hover, pressure, tilt (on AES 2.0 and newer), and barrel buttons are sent over this electrostatic link.
-* **Bluetooth is optional -**&#x20;
-  * Unlike the Apple Pencil, AES pens do not require Bluetooth pairing to write or draw.&#x20;
+* **Bluetooth is optional**
+  * Unlike the Apple Pencil, AES pens do not require Bluetooth pairing to write or draw.
   * When an AES pen includes Bluetooth, it is typically only for extra features like top-button shortcuts, battery status, or firmware updates.
-* **Multi-protocol pens -**&#x20;
-  * Some  pens for Windows devices (such as the Wacom Bamboo Ink, Dell Active Pens, and Lenovo Precision/Yoga Pens) support multiple active capacitive protocols - combining AES with MPP, WGP, or USI.
+* **Multi-protocol pens**
+  * Some pens for Windows devices (such as the Wacom Bamboo Ink, Dell Active Pens, and Lenovo Precision/Yoga Pens) support multiple active capacitive protocols - combining AES with MPP, WGP, or USI.
 
 ## AES versions
 
