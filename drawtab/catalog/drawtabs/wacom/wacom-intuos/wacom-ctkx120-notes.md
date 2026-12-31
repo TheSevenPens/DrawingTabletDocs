@@ -1,7 +1,7 @@
 # Wacom Intuos 2026 (CTK-x120) notes
 
 {% hint style="warning" %}
-**Unreleased.** Wacom announced these tablets and opened pre-orders on 2026-09-29, but they have not shipped yet. Everything below comes from Wacom's published specs, not from hands-on testing.
+* RELEASE STATUS: Only released in China. Not released globally yet.
 {% endhint %}
 
 ## Overview
@@ -26,7 +26,7 @@ There are two models:
 * 8192 pressure levels
 * 300 Hz report rate
 * a 16:9 active area
-* USB-C port (older models suppored micro-USB)&#x20;
+* USB-C port (older models suppored micro-USB)
 
 ## Notes on specs
 
