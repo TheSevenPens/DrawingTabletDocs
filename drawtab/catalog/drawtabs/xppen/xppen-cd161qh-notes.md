@@ -23,11 +23,23 @@ I like this tablet. It feels sturdy, the screen is sharp, and I have no complain
 * Hover, pen tilt in brushes, and PWM flicker
 * Report rate. I tried a couple of websites that measure it, but I didn't trust the numbers.
 
+## Video
+
+{% embed url="https://www.youtube.com/watch?v=30kBHQ73kQA" %}
+
 ## Core links
 
 * DrawTabData Explorer: [CD161QH specs](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tablet.cd161qh)
 * [Product page](https://www.xp-pen.com/product/artist-16-3rd-25k.html)
 * [Product information](https://prtimes.jp/main/html/rd/p/000000050.000090174.html)
+
+## Other links
+
+The reviews in this table come from the [DrawTabData Explorer](https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistgen3). To add or fix a link, change it in DrawTabData.
+
+| Source | Link | Date |
+| --- | --- | --- |
+| Seven Pens | [Tablets & Chill: XP-Pen Artist 16 3rd 2.5K, Chat, Q&A](https://www.youtube.com/watch?v=30kBHQ73kQA) | 2026-12-06 |
 
 ## Notes on specs
 
@@ -189,7 +201,7 @@ I like this tablet. It feels sturdy, the screen is sharp, and I have no complain
 
 ## Comparisons and value
 
-Prices are what I saw in the US when I did the stream (December 2026).
+Prices are what I saw in the US when I did the stream (2026-12-06).
 
 | Tablet                                                                         | Price                    |
 | ------------------------------------------------------------------------------ | ------------------------ |
