@@ -8,6 +8,26 @@ You can use a pen display like a regular monitor. However, there are a few thing
 
 **It's completely safe. It's safe for your pen display, your computer, and the cables connecting them.**
 
+## Display panel technology
+
+Monitors and pen displays do use some of the same panel technologies, but you'll see a much greater variation in monitors.
+
+Monitors&#x20;
+
+* IPS
+* TN
+* VA
+* OLED
+
+pen displays
+
+* IPS (the vast majorty
+* OLED (a handful of newer pen displays)
+
+## OLED
+
+OLED is a recent addition to pen displays. Starting around May 2024, we've seen the introduction of a few pen displays with OLED panels. The first pen display to use OLED was the Wacom Movink 13 (DTH-135), and the second was the Xencelabs Pen Display 16.
+
 ## Leaving them on continuously
 
 ### Pen displays that use LCD display panels
@@ -34,11 +54,23 @@ Specific pen displays I have used this way (each has been continuously turned on
 
 ### Pen displays that use OLED display panels
 
-OLED panels are relatively new to pen displays. They only started appearing in 2024 with the arrival of the Wacom Movink. How long OLED panels can last without issues like burn-in is unknown, but it is widely understood that their lifetime is less than that of an IPS panel. For now, my recommendation is to turn off OLED pen displays if you are not actively using them.
+OLED panels are relatively new to pen displays. They only started appearing in 2024 with the arrival of the Wacom Movink 13 (DTH-135).&#x20;
 
-## Refresh Rate
+How long OLED panels can last without issues like burn-in is unknown, but it is widely thought that their lifetime is less than that of an IPS panel.&#x20;
 
-Pen displays typically only go up to 60 Hz. Higher refresh rates are EXTREMELY rare. More here: [Pen display refresh rate](../pen-displays/refresh-rate.md)
+Here's how I treat my OLED pen displays: I leave them on when I'm using them or for maybe a short period after, but I almost always turn them off or disconnect them when I am not using them.&#x20;
+
+Time I have used pen displays with OLED panels, I haven't noticed any image degradation, but I'm not a heavy user of these panels. And as you can see, I don't leave them on 24/7.
+
+For now, my recommendation is to turn off OLED pen displays if you are not actively using them.
+
+## Refresh rate
+
+**60Hz is the norm** - Pen displays typically only go up to 60 Hz. Higher refresh rates are uncommon - about 10 support refresh rates greater than 60hz at the end of 2026. Expect this number to grow over time.
+
+**Variable Refresh Rates (VRR)** - As far as I am aware, no pen displays as of 2026 support such as G-Sync or FreeSync.
+
+More here: [Pen display refresh rate](../pen-displays/refresh-rate.md)
 
 ## Display inputs and cabling
 
@@ -58,16 +90,7 @@ Pen displays have much less diversity of aspect ratios. The vast majority of mod
 
 Learn more: [Active area aspect ratio](../../core/active-area/active-area-aspect-ratio.md)
 
-## Display panel technology
-
-Monitors and pen displays use various panel technologies, such as:
-
-* IPS
-* TN
-* VA
-* OLED
-
-OLED is a recent addition to pen displays. Starting around May 2024, we've seen the introduction of a few pen displays with OLED panels. The first pen display to use OLED was the Wacom Movink 13 (DTH-135), and the second was the Xencelabs Pen Display 16.
+##
 
 ## Display panel brightness
 
@@ -106,7 +129,9 @@ One of the benefits of supporting multiple display input ports is that it makes 
 
 ## Heat
 
-It's a common question whether pen displays would get too hot if they are used continuously. Pen displays don't get any hotter than a normal monitor. More here: [Heat](../ergonomics/heat.md)
+It's a common question whether pen displays would get too hot if they are used continuously. experience, pen displays don't get any hotter than a normal monitor. But on the other hand, your hands are not touching a monitor, whereas they will be touching your pen display. So it is likely that you're going to notice the heat more with the pen display. You'll often find with the pen display is that the heat is a bit localized near the ports of the pen display.
+
+More here: [Heat](../ergonomics/heat.md)
 
 ## Noise
 
@@ -125,4 +150,12 @@ But make sure you are clear on
 
 If you are just planning on using the pen display as a monitor, the computer you connect it to does not need any tablet driver installed.
 
-You only need the tablet driver if you intend to draw on the tablet.
+But you will need to install the drawing tablet driver in these cases:
+
+* You intend to draw on the pen display
+* Some pen displays rely on the tablet driver To communicate to the pen display to adjust the brightness, color, space, or contrast.
+* To use the auxiliary inputs such as buttons, dials, etc. on a pen display.
+* Use touch screens of pen displays, you may need to install the driver.
+
+But if you're just looking to view a video signal on the pen display, you don't need to install drivers.
+
