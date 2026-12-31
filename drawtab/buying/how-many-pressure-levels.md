@@ -33,13 +33,13 @@ If your pen supports 8,000 levels of pressure and you are drawing with a 100-pix
 
 ### **Opacity / transparency**
 
-Most people work in 8-bit color, which provides 256 levels of transparency per channel. While low-flow (Low amount of paint per dab) overlapping dabs can blend smoothly, the vast majority of 8,000 or 16,000 pressure levels still collapse into identical or indistinguishable tonal steps.
+Most people work in 8-bit color, which provides 256 levels of transparency per channel. While low-flow (low amount of paint per dab) overlapping dabs can blend smoothly, the vast majority of 8,000 or 16,000 pressure levels still collapse into identical or indistinguishable tonal steps.
 
 ### Where extra levels might still help
 
 Having 4,096 or 8,192 levels isn't completely pointless - in theory, it **may** serve as **internal headroom** that could be beneficial when you apply steep pressure curves or linearize a strongly curved EMR pen response (where a small slice of logical pressure levels gets stretched across a wider range of brush sizes or opacity), _provided_ the pen's sensor actually resolves those extra bits cleanly above hardware noise.
 
-There are also specialized workflows - such as working with very large hard-edged brushes, 16-bit canvases, or 3D sculpting - where extra headroom is might be useful.
+There are also specialized workflows - such as working with very large hard-edged brushes, 16-bit canvases, or 3D sculpting - where extra headroom might be useful.
 
 ### Why do some people say newer 8K or 16K pressure tablets feel better
 
@@ -52,12 +52,12 @@ Here is an older video I made on this topic (September 2024). I think the core c
 * All the tests in the video were done with a linear or null pressure curve. If I had used a pressure curve that was tuned to the pen, I might have seen different results.&#x20;
 * I only tested with 8-bit opacity
 * I tested basic two-dimensional strokes and not something like 3D sculpting
-* I tested a very specific brush in Krita, and This may not generalize to all brushes.
+* I tested a very specific brush in Krita, and this may not generalize to all brushes.
 * In the video, I primarily argued about the limits in terms of how pressure levels would affect the output. And I did not consider any factors from the input side, like jitter from my hand, sensor noise, or pressure scan rate.
-* And you should keep in mind that As the industry migrated to newer 8K or 16K pressure level tablets, there were improvements in how the pens worked in terms of their IAF, their maximum pressure, their report rate, and there may have been other improvements. practice, you might get better looking strokes from an 8K pressure level tablet. But these improvements don't have anything directly to do with the number of pressure levels.
+* And you should keep in mind that as the industry migrated to newer 8K or 16K pressure level tablets, there were improvements in how the pens worked in terms of their IAF, their maximum pressure, their report rate, and there may have been other improvements. In practice, you might get better looking strokes from an 8K pressure level tablet. But these improvements don't have anything directly to do with the number of pressure levels.
 
 {% embed url="https://youtu.be/PRbI02Y0CAo" %}
 
 ## More investigation needed
 
-For now, I'm still standing by my statement that 2K pressure levels is enough for the vast majority of people. But in the future, I really would like to provide a stronger argument with more research and more data. And I really would like to find specific scenarios where pressure levels we're 2K do make a clear difference. I do believe they exist. I just want to clearly identify them.
+For now, I'm still standing by my statement that 2K pressure levels is enough for the vast majority of people. But in the future, I really would like to provide a stronger argument with more research and more data. And I really would like to find specific scenarios where pressure levels over 2K do make a clear difference. I do believe they exist. I just want to clearly identify them.
