@@ -2,27 +2,27 @@
 
 ## Overview
 
-Introduced the first generation of its Apple Pencil in late 2015. Apple has published very few technical details. So largely, we don't know how it works. And what we do know comes from people who've done hardware teardowns, X-ray scans, patents that have been published, and iPadOS developer API documentation.
+Apple introduced the first generation of its Apple Pencil in late 2015. Apple has published very few technical details. So largely, we don't know how it works. And what we do know comes from people who've done hardware teardowns, X-ray scans, patents that have been published, and iPadOS developer API documentation.
 
-The one fundamental thing we do know is that the Apple Pen technology is absolutely not based on or related to EMR technology. Very different from EMR, and we believe it is similar to the AES pen technology.&#x20;
+The one fundamental thing we do know is that the Apple Pencil technology is absolutely not based on or related to EMR technology. It is very different from EMR, and we believe it is similar to the AES pen technology.
 
 ## The basics
 
-* **Power -** The Apple Pencil is battery-powered&#x20;
-* **Active electrostatic sensing - The apple pencil** emits weak electrical signals from two electrodes near the tip
+* **Power -** The Apple Pencil is battery-powered
+* **Active electrostatic sensing -** The Apple Pencil emits weak electrical signals from two electrodes near the tip
   * a **tip electrode** inside the replaceable nib
   * a **ring electrode** inset behind the tip electrode.
   * The iPad's capacitive touch screen detects these signals separately from finger touches.
-* **Position detection -** When an Apple Pencil is detected, the iPad scans the screen at up to 240 Hz to track the tip's X/Y position.&#x20;
+* **Position detection -** When an Apple Pencil is detected, the iPad scans the screen at up to 240 Hz to track the tip's X/Y position.
 * **Tilt detection** - Comparing the signal from the tip electrode against the ring electrode lets the iPad calculate tilt angle and direction (azimuth).
-* **Pressure**&#x20;
+* **Pressure**
   * Unlike EMR pens, pressure (force) is measured inside the Pencil and sent to the iPad over **Bluetooth**
   * **No official pressure-level count:** Apple does not publish a fixed number of pressure levels (such as 4,096 or 8,192). In iPadOS, pressure is exposed to apps as a floating-point `force` value.
-* **Data sent over bluetooth**
+* **Data sent over Bluetooth**
   * Pressure
   * gestures like double-tap or squeeze
   * barrel roll (on some models)
-* Bluetooth connection - Bluetooth is also required to pair the Pencil and tell the iPad which frequencies the ipad listen for.
+* **Bluetooth connection -** Bluetooth is also required to pair the Pencil and tell the iPad which frequencies to listen for.
 * **Hover detection**&#x20;
   * Apple Pencil hover goes up to 12 mm on supported iPads
   * Hover is handled by the iPad's touch sensing and signal processing rather than a separate emitter in the Pencil.
