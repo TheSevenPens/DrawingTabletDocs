@@ -31,7 +31,7 @@ OLED is a recent addition to pen displays. Starting in 2024, we've seen a small 
 * Wacom Movink 13 (DTH-135)
 * Xencelabs Pen Display 16 and 16 Lite
 * XP-Pen Artist Ultra 16
-* XP-Pen Artist Ultra 14.
+* XP-Pen Artist Ultra 14
 
 More here: [OLED](../../tech/oled.md)
 
@@ -61,7 +61,7 @@ Specific pen displays I have used this way (each has been continuously turned on
 
 ### Pen displays that use OLED display panels
 
-How long OLED panels can last without issues like burn-in is unknown, but it is widely thought that their lifetime is less than that of an IPS panel. When using an OLED pen display as a regular monitor, the main concern is burn-in (permanent uneven wear) from static desktop UI elements like taskbars, menu bars, window borders, and browser tabs sitting in the same spot for hours. If you're an artist and you're using apps like Krita and Clip Studio Paint, this is of particular concern because we tend to leave these apps up all the time with their UI elements in the same place.&#x20;
+How long OLED panels can last without issues like burn-in is unknown, but it is widely thought that their lifetime is less than that of an IPS panel. When using an OLED pen display as a regular monitor, the main concern is burn-in (permanent uneven wear) from static desktop UI elements like taskbars, menu bars, window borders, and browser tabs sitting in the same spot for hours. If you're an artist and you're using apps like Krita and Clip Studio Paint, this is of particular concern because we tend to leave these apps up all the time with their UI elements in the same place.
 
 Here's how I treat my OLED pen displays: I leave them on when I'm using them or for maybe a short period after, but I almost always turn them off or disconnect them when I am not using them.
 
@@ -79,17 +79,17 @@ More here: [OLED](../../tech/oled.md)
 
 More here: [Pen display refresh rate](../pen-displays/refresh-rate.md)
 
-## Display response time&#x20;
+## Display response time
 
-* Most LCD pen displays have slower pixel response times (often 10 ms to 25 ms) than typical desktop or gaming monitors.&#x20;
-* For general productivity, watching videos, or casual gaming, this is usually fine, though fast motion can show more ghosting than a gaming monitor. If low response time matters to you, OLED pen displays are much faster.&#x20;
+* Most LCD pen displays have slower pixel response times (often 10 ms to 25 ms) than typical desktop or gaming monitors.
+* For general productivity, watching videos, or casual gaming, this is usually fine, though fast motion can show more ghosting than a gaming monitor. If low response time matters to you, OLED pen displays are much faster.
 * More here: [Display response time](../pen-displays/display-response-time.md)
 
-## **HDR**
+## HDR
 
-* Regular monitors increasingly offer HDR support. Can range from from basic HDR400 up to true local-dimming or OLED HDR.&#x20;
+* Regular monitors increasingly offer HDR support. This can range from basic HDR400 up to true local-dimming or OLED HDR.
 * Pen displays generally do not support true HDR.
-* Pen displays say they offer an HDR-like experience, but I don't know how accurate those claims are.
+* Some pen displays say they offer an HDR-like experience, but I don't know how accurate those claims are.
 
 ## Display inputs and cabling
 
@@ -107,27 +107,27 @@ Monitors tend to have the normal power cables and adapters.
 
 Modern pen displays may also use normal power adapters. But some support getting power via their USB-C ports.
 
-### <mark style="color:orange;">USB-C power delivery (from the display to your computer)</mark>
+### USB-C power delivery (from the display to your computer)
 
-Terminology clarification <mark style="color:orange;">-</mark> formally <mark style="color:orange;">USB-C power delivery can go in either direction.</mark> But as I describe the topic in this document, I'm only talking about power delivery from the display to your computer.
+Terminology clarification - formally USB-C power delivery can go in either direction. But as I describe the topic in this document, I'm only talking about power delivery from the display to your computer.
 
-USB-C monitor support for power delivery - Some USB-C monitors can deliver power out to charge a connected laptop over the same cable. However, this is certainly not universal among USB-C monitors.&#x20;
+USB-C monitor support for power delivery - Some USB-C monitors can deliver power out to charge a connected laptop over the same cable. However, this is certainly not universal among USB-C monitors.
 
-Display support for power delivery - Only a small number of pen displays are known to support power delivery. And of that small list, I only know of one model which supplies a significant amount of power&#x20;
+Pen display support for power delivery - Only a small number of pen displays are known to support power delivery. And of that small list, I only know of one model which supplies a significant amount of power:
 
-* **Huion Kamvas Pro 19 (GT1902)**, which supports up to 40W of reverse charging to a connected laptop, phone, or tablet when powered by its included 65W PD adapter.&#x20;
-* **ASUS ProArt pen display** supports up to 15W out
-* **Wacom Cintiq 24 touch (2025)** outputs a very small, unadvertised amount of power that can slowly charge a phone - but neither is enough to charge a laptop.
+* **Huion Kamvas Pro 19 (GT1902)** supports up to 40W of reverse charging to a connected laptop, phone, or tablet when powered by its included 65W PD adapter.
+* **ASUS ProArt pen display** supports up to 15W out (not enough to charge a laptop).
+* **Wacom Cintiq 24 touch (2025)** outputs a very small, unadvertised amount of power that can slowly charge a phone (not enough to charge a laptop).
 
 ### Built-in USB hubs
 
-Many regular monitors include a built-in USB hub (multiple USB-A or USB-C ports, and sometimes Ethernet) so you can plug peripherals into the monitor.&#x20;
+Many regular monitors include a built-in USB hub (multiple USB-A or USB-C ports, and sometimes Ethernet) so you can plug peripherals into the monitor.
 
-The vast majority of pen displays simply do not offer this feature. There are a few exceptions, but these tend to be larger professional pen displays.
+The vast majority of pen displays simply do not offer this feature. There are a few exceptions, but these tend to be larger professional pen displays:
 
-* older **Wacom Cintiq Pro 24 / 32** models
-* **Huion Kamvas Pro 24 (4K)**&#x20;
-* Huion **Kamvas Pro 27**
+* Older **Wacom Cintiq Pro 24 / 32** models
+* **Huion Kamvas Pro 24 (4K)**
+* **Huion Kamvas Pro 27**
 
 ## Aspect ratio
 
@@ -145,7 +145,7 @@ More here: [Brightness](../pen-displays/brightness.md)
 
 ## Wide color gamut and sRGB clamping
 
-Many modern pen displays cover wide color gamuts such as DCI-P3 or Adobe RGB.&#x20;
+Many modern pen displays cover wide color gamuts such as DCI-P3 or Adobe RGB.
 
 That is great for color-managed art apps, but when you use the pen display as a regular monitor in non-color-managed apps (such as the Windows desktop UI, some browsers, or games), colors can look overly saturated unless you clamp the display to sRGB.
 
@@ -164,18 +164,18 @@ More here:
 
 ## Stands and ergonomics
 
-Regular monitors almost always come with a stand that puts the screen near eye level.&#x20;
+Regular monitors almost always come with a stand that puts the screen near eye level.
 
-The story with pen displays is quite different, and there's a lot of variety. Depending on the specific model you get, it may come with
+The story with pen displays is quite different, and there's a lot of variety. Depending on the specific model you get, it may come with:
 
-* no stand at all
-* small flip-out legs
-* a low slanted stand meant for drawing - and may not secure itself to the tablet, but simply rely on the tablet resting on top of it.
-* An adjustable stand where the tablet is secured to the stand via VESA mounting.
+* No stand at all
+* Small flip-out legs
+* A low slanted stand meant for drawing - which may not secure itself to the tablet, but simply rely on the tablet resting on top of it
+* An adjustable stand where the tablet is secured to the stand via VESA mounting
 
 If you use a pen display at that low desk-level angle as a regular monitor for hours, it can cause neck strain unless you raise it with a taller stand or a monitor arm (if the tablet supports VESA).
 
-Using a monitor arm A pen display. is something you have to think about carefully, because not only is it a significant additional cost, but a monitor arm will also never keep the pen display completely stable. There'll always be a little bit of wobble when You press down to draw.
+Using a monitor arm with a pen display is something you have to think about carefully, because not only is it a significant additional cost, but a monitor arm will also never keep the pen display completely stable. There'll always be a little bit of wobble when you press down to draw.
 
 ## Surface construction, glossy vs. matte, and text clarity
 
@@ -191,20 +191,20 @@ It varies quite a bit among pen displays, but often they exhibit more Anti-Glare
 
 ## Speakers
 
-Many monitors come with built-in speakers. They usually sound terrible, but they can be useful. Almost no pen displays have built-in speakers. Only one I'm aware of in 2026 is the ASUS ProArt pen display.
+Many monitors come with built-in speakers. They usually sound terrible, but they can be useful. Almost no pen displays have built-in speakers. The only one I'm aware of in 2026 is the ASUS ProArt pen display.
 
 A small number of pen displays do include a 3.5mm headphone jack:
 
 * Huion Kamvas Pro 19
-* Kamvas Pro 24 4K
-* Kamvas Pro 24 GEN3
+* Huion Kamvas Pro 24 4K
+* Huion Kamvas Pro 24 GEN3
 * Wacom Cintiq Pro 16 (2016)
-* Cintiq Pro 24
+* Wacom Cintiq Pro 24
 * XP-Pen Artist 22 Plus
-* Artist Pro 22 GEN2
-* Artist Pro 27 (Gen 2)
+* XP-Pen Artist Pro 22 GEN2
+* XP-Pen Artist Pro 27 (Gen 2)
 
-**Be aware fo audio routing changes when you plug in a pen display with audio support** -  One thing to watch out for: when you connect a pen display that exposes an audio device (via its headphone jack or HDMI/DisplayPort audio), Windows or macOS may automatically switch your default audio output to the tablet. Because the tablet has no speakers, it can look like your computer lost sound until you switch your audio output back.
+**Be aware of audio routing changes when you plug in a pen display with audio support** - When you connect a pen display that exposes an audio device (via its headphone jack or HDMI/DisplayPort audio), Windows or macOS may automatically switch your default audio output to the tablet. Because the tablet has no speakers, it can look like your computer lost sound until you switch your audio output back.
 
 ## Display settings (OSD, DDC/CI, and input switching)
 
