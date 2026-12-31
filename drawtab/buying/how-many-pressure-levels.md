@@ -17,15 +17,15 @@ Let me be clear:
 * I am NOT saying that more pressure levels make no difference
 * I am saying that the differences more pressure levels cause are very hard to distinguish in most common cases.
 
-## **How strokes are actually sampled and drawn**
+## **Stroke rendering considerations**
 
-* Real EMR pens allocate their pressure levels unevenly -&#x20;
-  * For example for a pen it might be that 11% of the bottom part of the physical pressure range gets 50% of the pressure levels available.&#x20;
-* During slow strokes - your hand's natural pressure jitter **hides** the tiny stair-step transitions between individual levels.
-* During fast strokes - Suppose you draw a **quick tapered stroke** across **200 pixels** that ramps from 0% to 100% pressure in **0.1 seconds (100 ms)**:
-  * **The tablet only sends \~20 reports during the whole stroke.** A typical 200 Hz tablet sends one data packet every 5 ms—so in 100 ms, your app only receives **20 snapshots** of your pen, spaced about **10 pixels apart**.
-  * **Each report jumps by hundreds of pressure levels at once.** On an 8,192-level tablet, those 20 snapshots jump by roughly **\~410 levels per report** (`0 → 410 → 820 → 1,230 → ...`). On a 2,048-level tablet, they jump by **\~102 levels per report** (`0 → 102 → 205 → 307 → ...`). Either way, consecutive reports are jumping by \~5% of full pressure at a time—not 1 level at a time.
-  * **The drawing app fills in the gaps between reports.** To draw a solid line between pixel 0 (0% pressure) and pixel 10 (5% pressure), your art app (Krita, Clip Studio Paint, Photoshop, Procreate) stamps brush dabs every pixel or two and **smoothly blends (interpolates) the pressure in between** (`0.5%`, `1.0%`, `1.5%`, `2.0%`, ...).
+### **Stroke speed and duration**
+
+* During slow strokes - your hand's natural pressure jitter hides the tiny stair-step transitions between individual levels.&#x20;
+* During fast strokes - Imagine a quick tapered stroke across 200 pixels that ramps from 0% to 100% pressure in 0.1 seconds:
+  * The tablet sends \~20 reports spaced about 10 pixels apart.
+  * Each report jumps by hundreds of pressure levels at once. For example:  `0 → 410 → 820 → 1,230 → ...` - not 1 level at a time.
+  * Your drawing application may synthesize points between those reports and interpolate pressure for those points.
 
 ### **Brush size**
 
@@ -47,22 +47,17 @@ If a newer 8K tablet feels noticeably better than an older 2K tablet, that diffe
 
 ## Video
 
-Here is an older video I made on this topic (September 2024). While my core conclusion still holds, my understanding has evolved since I recorded it, and there are a few important qualifications to keep in mind when watching:
+Here is an older video I made on this topic (September 2024). I think the core conclusion is still true, but here are a few qualifications to keep in mind if you watch the video now.
 
-* **Linear ("null") pressure curves only:** All tests in the video used linear driver and brush curves. That doesn't test what happens when a steep custom curve - or a curve that linearizes a strongly bowed EMR pen response - stretches a small slice of pressure levels across a wider range of brush size or opacity.
-* **2D raster tests only:** The video tested stroke width and 8-bit opacity individually, and did not test 16-bit canvases, low-flow dab accumulation, or 3D sculpting.
-* **Output-focused framing:** The video argued primarily from output limits (brush size in pixels and 8-bit alpha) and did not measure input-side factors such as hand force wobble, pen sensor noise / missing codes, or effective pressure scan rate.
-* **Downsampled replay from one tablet:** Replaying recorded packets from a single Wacom Intuos Pro (PTH-660) isolates logical quantization well, but real-world differences between older 2K tablets and newer 8K tablets also involve IAF, max force, linearity, and report rate.
+* All the tests in the video were done with a linear or null pressure curve. If I had used a pressure curve that was tuned to the pen, I might have seen different results.&#x20;
+* I only tested with 8-bit opacity
+* I tested basic two-dimensional strokes and not something like 3D sculpting
+* I tested a very specific brush in Krita, and This may not generalize to all brushes.
+* In the video, I primarily argued about the limits in terms of how pressure levels would affect the output. And I did not consider any factors from the input side, like jitter from my hand, sensor noise, or pressure scan rate.
+* And you should keep in mind that As the industry migrated to newer 8K or 16K pressure level tablets, there were improvements in how the pens worked in terms of their IAF, their maximum pressure, their report rate, and there may have been other improvements. practice, you might get better looking strokes from an 8K pressure level tablet. But these improvements don't have anything directly to do with the number of pressure levels.
 
 {% embed url="https://youtu.be/PRbI02Y0CAo" %}
 
 ## More investigation needed
 
-Although I stand by my statement that 2K pressure levels will meet the needs of most people in most cases, I think I could provide a stronger argument with more experiments and research. In particular I want to identify those situations where more pressure levels DOES make a difference and where my 2K rule breaks down.
-
-* **Stress-testing pressure curves (driver vs. app):** Replaying strokes at 1,024, 2,048, and 8,192 levels with a real measured EMR response curve and an aggressive light-touch curve - and comparing a curve applied in the **tablet driver** (before OS quantization) versus inside the **drawing app** afterward.
-* **Measuring hand force wobble:** Logging pressure while holding a pen as steadily as possible (and during slow ramps) to see how wide natural human force fluctuation is compared to a single pressure level.
-* **Checking real hardware resolution on 8K and 16K pens:** Recording raw pressure streams to look for sensor noise and missing codes, to verify whether advertised 16K pens actually emit 16,384 usable, distinct levels.
-* **Auditing Windows input paths across apps:** Counting how many distinct pressure values major apps (Krita, Photoshop, Clip Studio Paint, Rebelle, Blender, ZBrush) actually receive under Windows Ink (`WM_POINTER` / `GetRawPointerDeviceData`) versus Wintab.
-* **Measuring effective pressure scan rates:** Checking how often pressure values actually update per second (not just headline position report rate) across different pens and brands.
-* **Testing specialized workflows:** Checking whether 1,024 vs. 2,048 vs. 8,192 levels produces visible differences in 16-bit low-flow painting or 3D sculpting (Blender / ZBrush).
+For now, I'm still standing by my statement that 2K pressure levels is enough for the vast majority of people. But in the future, I really would like to provide a stronger argument with more research and more data. And I really would like to find specific scenarios where pressure levels we're 2K do make a clear difference. I do believe they exist. I just want to clearly identify them.
