@@ -6,7 +6,7 @@
 
 ## Companion Video
 
-{% embed url="https://youtu.be/lGAhzRcMS3s" fullWidth="false" %}
+{% embed url="https://youtu.be/N407U9pQfg4" %}
 
 ## My size categories
 
