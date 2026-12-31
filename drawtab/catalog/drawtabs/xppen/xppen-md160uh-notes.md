@@ -45,6 +45,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 | Source | Link | Date |
 | --- | --- | --- |
+| Seven Pens | [XP-Pen Artist Ultra 16 4K OLED](https://www.youtube.com/watch?v=uUaDbkarPNk) | 2026-12-06 |
 | Gartzia Artz | [Review Xencelabs 16 Lite VS Artist 16 Ultra ¿La Mejor Tableta Gráfica OLED?](https://www.youtube.com/watch?v=CbW03mQvygA) | 2025-11-28 |
 | EyekooDrawsStuff | [Artist Ultra 16 review - XPPEN’s 4k OLED with multitouch](https://www.youtube.com/watch?v=0vqgJaxFvvo) | 2025-11-06 |
 | Teoh on Tech | [Xppen Artist Ultra 16 (review): Good pen, 4K OLED, but touchscreen is...](https://www.youtube.com/watch?v=4zCKJx8XZ6g) | 2025-10-03 |
