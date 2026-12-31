@@ -12,16 +12,16 @@ You can use a pen display like a regular monitor. However, there are a few thing
 
 Monitors and pen displays do use some of the same panel technologies, but you'll see a much greater variation in monitors.
 
-Monitors&#x20;
+Monitors:
 
 * IPS
 * TN
 * VA
 * OLED
 
-pen displays
+Pen displays:
 
-* IPS (the vast majorty
+* IPS (the vast majority)
 * OLED (a handful of newer pen displays)
 
 ## OLED
@@ -48,27 +48,27 @@ Specific pen displays I have used this way (each has been continuously turned on
 * Wacom One 12 GEN2 (DTC-121)
 * Huion Kamvas 22 Plus (GS2202)
 * Huion Kamvas 13 (GS1331)
-* Huion Kamvas Pro 16 Plus 4k (GT1562)
+* Huion Kamvas Pro 16 Plus 4K (GT1562)
 * Huion Kamvas Pro 24 4K (GT2401)
 * Xencelabs Pen Display 24 (LPH2412U-A)
 
 ### Pen displays that use OLED display panels
 
-OLED panels are relatively new to pen displays. They only started appearing in 2024 with the arrival of the Wacom Movink 13 (DTH-135).&#x20;
+OLED panels are relatively new to pen displays. They only started appearing in 2024 with the arrival of the Wacom Movink 13 (DTH-135).
 
-How long OLED panels can last without issues like burn-in is unknown, but it is widely thought that their lifetime is less than that of an IPS panel.&#x20;
+How long OLED panels can last without issues like burn-in is unknown, but it is widely thought that their lifetime is less than that of an IPS panel.
 
-Here's how I treat my OLED pen displays: I leave them on when I'm using them or for maybe a short period after, but I almost always turn them off or disconnect them when I am not using them.&#x20;
+Here's how I treat my OLED pen displays: I leave them on when I'm using them or for maybe a short period after, but I almost always turn them off or disconnect them when I am not using them.
 
-Time I have used pen displays with OLED panels, I haven't noticed any image degradation, but I'm not a heavy user of these panels. And as you can see, I don't leave them on 24/7.
+In the time I have used pen displays with OLED panels, I haven't noticed any image degradation, but I'm not a heavy user of these panels. And as you can see, I don't leave them on 24/7.
 
 For now, my recommendation is to turn off OLED pen displays if you are not actively using them.
 
 ## Refresh rate
 
-**60Hz is the norm** - Pen displays typically only go up to 60 Hz. Higher refresh rates are uncommon - about 10 support refresh rates greater than 60hz at the end of 2026. Expect this number to grow over time.
+**60Hz is the norm** - Pen displays typically only go up to 60Hz. Higher refresh rates are uncommon - about 10 support refresh rates greater than 60Hz at the end of 2026. Expect this number to grow over time.
 
-**Variable Refresh Rates (VRR)** - As far as I am aware, no pen displays as of 2026 support such as G-Sync or FreeSync.
+**Variable Refresh Rates (VRR)** - As far as I am aware, no pen displays as of 2026 support VRR technologies such as G-Sync or FreeSync.
 
 More here: [Pen display refresh rate](../pen-displays/refresh-rate.md)
 
@@ -89,8 +89,6 @@ Typically, monitors have two common aspect ratios: 16:9 and 16:10. There are als
 Pen displays have much less diversity of aspect ratios. The vast majority of modern pen displays are exactly 16:9. A very small number are 16:10.
 
 Learn more: [Active area aspect ratio](../../core/active-area/active-area-aspect-ratio.md)
-
-##
 
 ## Display panel brightness
 
@@ -129,7 +127,7 @@ One of the benefits of supporting multiple display input ports is that it makes 
 
 ## Heat
 
-It's a common question whether pen displays would get too hot if they are used continuously. experience, pen displays don't get any hotter than a normal monitor. But on the other hand, your hands are not touching a monitor, whereas they will be touching your pen display. So it is likely that you're going to notice the heat more with the pen display. You'll often find with the pen display is that the heat is a bit localized near the ports of the pen display.
+It's a common question whether pen displays would get too hot if they are used continuously. In my experience, pen displays don't get any hotter than a normal monitor. But on the other hand, your hands are not touching a monitor, whereas they will be touching your pen display. So it is likely that you're going to notice the heat more with the pen display. What you'll often find with a pen display is that the heat is a bit localized near the ports.
 
 More here: [Heat](../ergonomics/heat.md)
 
@@ -141,7 +139,7 @@ Monitors are almost always completely silent and don't even have fans. However, 
 
 A pen display can certainly be used as a secondary display for your laptop.
 
-But make sure you are clear on
+But make sure you are clear on:
 
 * How it will connect
 * That the display inside the tablet will need power. Your laptop may not be enough. You may need to use a power adapter. Even if your laptop is capable of supplying power, it may drain your battery faster than you expect.
@@ -152,10 +150,10 @@ If you are just planning on using the pen display as a monitor, the computer you
 
 But you will need to install the drawing tablet driver in these cases:
 
-* You intend to draw on the pen display
-* Some pen displays rely on the tablet driver To communicate to the pen display to adjust the brightness, color, space, or contrast.
-* To use the auxiliary inputs such as buttons, dials, etc. on a pen display.
-* Use touch screens of pen displays, you may need to install the driver.
+* You intend to draw on the pen display.
+* Some pen displays rely on the tablet driver to communicate with the pen display to adjust the brightness, color space, or contrast.
+* To use auxiliary inputs such as buttons, dials, etc. on a pen display.
+* To use touchscreens on pen displays, you may need to install the driver.
 
 But if you're just looking to view a video signal on the pen display, you don't need to install drivers.
 
