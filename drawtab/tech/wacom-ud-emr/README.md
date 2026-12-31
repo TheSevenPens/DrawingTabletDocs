@@ -50,11 +50,21 @@ Here is a partial list of compatibility cases:
 
 * Samsung S Pen can be used with Wacom One tablets and the Wacom Movink 13
 * Wacom CP-913 and CP-923 pens can be used with Samsung Galaxy Tab S series
-* Newer Wacom professional tablets (including the Wacom Movink 13, Wacom MovinkPad Pro 14, and Wacom Intuos Pro 2025) support both traditional Wacom Pro EMR pens and Wacom UD EMR pens (see [Tablets that support UD EMR 2nd gen](ud-emr-tablets.md))
+* Wacom CP-923 pen works with the older Wacom One 2019 (DTC-133), though the Wacom driver only lets you use 1 of its 2 buttons on the DTC-133 (see [Wacom One 2023 Standard Pen (CP-923) notes](../../catalog/pens/wacom-pens/wacom-cp923-notes.md))
+* Newer Wacom tablets with **Dual Pen Technology**—including the Wacom Movink 13, Wacom MovinkPad 11, Wacom MovinkPad Pro 14, and Wacom Intuos Pro 2025—support both traditional Wacom Pro EMR pens and Wacom UD EMR pens (see [Tablets that support UD EMR 2nd gen](ud-emr-tablets.md))
 
 But there are cases where incompatibilities do exist:
 
-* Wacom CP-923 pen cannot be used with Wacom One 2019 tablet. I am not sure why this specific case does not work. I suspect it could be due to a deliberate forcing of incompatibility in the Wacom driver.
+* **Samsung Galaxy Z Fold S Pens (Fold 3 and later):** Although these use Wacom UD EMR, Samsung tuned the nib to the eraser frequency (to prevent standard hard-tip S Pens from damaging the soft foldable screen). As a result, Fold S Pens do not work normally on standard UD EMR tablets, and standard UD EMR pens do not work normally on Fold screens.
+
+## Why UD EMR is not compatible with Wacom Pro EMR
+
+Both Wacom Pro EMR and Wacom UD EMR use electromagnetic resonance (see [Electromagnetic Resonance (EMR) pen tech](../emr/README.md)), but they are not interchangeable on standard single-protocol tablets:
+
+* **Different carrier frequencies:** Wacom Feel / S Pen / UD EMR runs around **~500 kHz** (the classic frequency from Wacom's foundational 1980s EMR patents), whereas Wacom Pro EMR runs at different carrier frequencies (for example, ~669 kHz on Intuos 4 / Pro Pen 1).
+* **Different data encoding:** Classic UD EMR pens rely on simpler analog frequency/resonance shifts to transmit pressure and button states, whereas Wacom's Pro EMR pens use digital encoding (PSK) for higher-resolution pressure, pen ID, and additional buttons.
+* **Compact "cartridge" design:** Because the UD EMR core is small and inexpensive, Wacom supplies it as a battery-free cartridge to stationery partners (such as LAMY, STAEDTLER, Pilot Dr. Grip, and Kaweco) to put inside conventional pen bodies—an ecosystem Wacom markets as "digital stationery."
+* **Dual Pen Technology:** Starting with the Wacom Movink 13 in 2024, Wacom introduced **Dual Pen Technology** in newer tablets so a single digitizer can recognize both Wacom Pro EMR pens and UD EMR pens.
 
 ## Limitations of UD EMR
 
@@ -68,13 +78,19 @@ Most UD EMR pens have only one button or in some cases no buttons. Some, like th
 
 ### Erasers
 
-The vast majority of UD EMR pens do NOT have an eraser.
-
-The only one I know of that does have an eraser is the Asus ProArt Pen MPA01. More here: [ASUS ProArt Pen (MPA01) notes](../../catalog/pens/asus/aus-mpa01-notes.md)
+The vast majority of UD EMR pens do NOT have an eraser, though there are exceptions—for example, the **ASUS ProArt Pen (MPA01)** ([notes](../../catalog/pens/asus/aus-mpa01-notes.md)), **Staedtler Noris Digital Jumbo**, **HP ZBook x2 Pen**, **Kindle Scribe Premium Pen**, and **reMarkable Marker Plus**.
 
 ## Resources
 
-* [Wacom: our key technologies](https://www.wacom.com/en-us/about-wacom/technologies) - brief overview of UD EMR and AES
+Wacom rarely uses the label "UD EMR" in public marketing; instead, official Wacom documentation refers to **Wacom Feel IT technologies**, **digital stationery / third-party EMR pens**, and **Dual Pen Technology**.
+
+* [Wacom: our key technologies](https://www.wacom.com/en-us/about-wacom/technologies) - brief overview of EMR and AES
+* Wacom Press Release (2016-06-03): [Wacom's "feel" Digital Pen Solution](https://www.wacom.com/en-jp/about-wacom/news-and-events/2016/jp-1180) — defines *Wacom Feel IT technologies* as Wacom's OEM interface solution for partners
+* Wacom Community Blog (2020-01-07): [Introducing Wacom One](https://community.wacom.com/en-us/draw-on-screen-wacom/) & [Wacom One product page](https://www.wacom.com/en-us/products/wacom-one-pen-tablet) — official third-party pen compatibility (LAMY, STAEDTLER, Pilot Dr. Grip, Kaweco, Samsung)
+* Wacom: [Wacom Movink product page](https://www.wacom.com/en-us/products/pen-displays/wacom-movink) & [Wacom Movink's Most Impressive Features](https://community.wacom.com/en-us/wacom-movink-features/) (2024-04-23) — introduces Wacom's Dual Pen Technology
+* Wacom Community Blog (2025-03-12): [Questions And Answers About The New Wacom Intuos Pro](https://community.wacom.com/en-us/answers-to-questions-wacom-intuos-pro-2025/) — confirms Dual Pen Technology on Intuos Pro (2025)
+* Wacom Community Blog (2025-07-24): [Everything You Need To Know About Wacom's New All-in-one: MovinkPad 11](https://community.wacom.com/en-us/everything-you-need-to-know-about-wacom-movinkpad-11/) — confirms Pro Pen 3 + third-party UD EMR pen support
+* Wacom Community Blog (2025-10-08): [Everything You Need To Know About The New Wacom MovinkPad Pro 14](https://community.wacom.com/en-us/everything-you-need-to-know-about-the-new-wacom-movinkpad-pro-14/) — confirms Pro Pen 3 + third-party UD EMR pen support
 
 ## Wacom Feel branding examples
 
