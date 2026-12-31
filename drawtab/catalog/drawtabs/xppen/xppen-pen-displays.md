@@ -3,7 +3,7 @@
 | Name | Id | Year | Notes |
 | --- | --- | --- | --- |
 | Artist Pro 19 (Gen 2) Touch | CPBD180UH | 2026-12-14 | |
-| Artist 16 3rd (2.5K) | CD161QH | 2026-11-16 | |
+| Artist 16 3rd (2.5K) | CD161QH | 2026-11-16 | [XP-Pen Artist 16 3rd 2.5K (CD161QH) notes](xppen-cd161qh-notes.md) |
 | Artist Ultra 14 | MD140QH | 2026-08-17 | [XP-Pen Artist Ultra 14 (MD140QH) notes](xppen-md160uh-notes-1.md) |
 | Artist 16 3rd | CD161FH | 2026-04-17 | |
 | Artist Pro 27 (Gen 2) | MD270UH | 2026-03-20 | [XP-Pen Artist Pro 27 GEN2 (MD270UH) notes](xppen-md270uh-notes.md) |

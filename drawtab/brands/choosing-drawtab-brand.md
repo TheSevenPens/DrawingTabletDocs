@@ -25,7 +25,8 @@ I generally steer people toward:
 * Wacom
 * Huion
 * XP-Pen
-* Xencelabs
+
+Newer brands like Xencelabs and DigiDraw use the same underlying technology as XP-Pen or Huion, so the issue is not the tech. However, they have very small user bases and small product portfolios (and in Xencelabs' case, a narrow focus on studio professionals; in DigiDraw's case, an unproven track record for support). For most people, sticking with Wacom, Huion, or XP-Pen is the safer choice.
 
 More here: [Brands](./)
 
@@ -37,7 +38,7 @@ For how long tablets from each brand last: [Brand reliability and longevity](bra
 
 Within a brand, there will be good tablets and bad tablets. Even Wacom, which is the market leader, has some tablets I would not recommend.
 
-Instead of only thinking of the brand, consider specific tablet models.
+Instead of only thinking of the brand, consider the specific tablet model and pen model - the pen is just as important as the tablet itself.
 
 ## Online communities
 
