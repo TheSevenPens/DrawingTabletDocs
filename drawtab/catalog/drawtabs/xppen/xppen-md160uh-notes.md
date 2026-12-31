@@ -64,7 +64,7 @@ The reviews in this table come from the [DrawTabData Explorer](https://thesevenp
 
 ### Build quality
 
-* It feels solid, and it's very elegant looking. Definitely more elegant looking than the XP-Pen Artist 16 3rd.
+* It feels solid, and it's very elegant looking. Definitely more elegant looking than the [XP-Pen Artist 16 3rd](xppen-cd161qh-notes.md).
 * Even the rounded corners somehow feel Cintiq-ish. I don't know why. It just has that quality.
 
 ### Bezels

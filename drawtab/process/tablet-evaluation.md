@@ -13,7 +13,7 @@ This is the process I follow when I evaluate a tablet, whether on a live stream 
   * **Whether it matters** - would I notice it in normal drawing, or only if I go looking for it?
 * If I didn't test something, say "not tested". If I looked and found nothing, say "none found". They mean different things.
 * Say it in words, don't just point. "Warmer here" means nothing in a transcript. "Warmer near the top right corner" does.
-* Use full model names, such as "Artist 16 3rd" and not "the 16 3rd". Many names are nearly the same.
+* Use full model names, such as "Artist 16 3rd" and not "the 16 3rd". Many names are nearly the same. If there are versions with different resolutions, say which one I have.
 * Don't list specs. The explorer covers model IDs, sizes, variants, what's in the box, purchase details, and spec corrections. Only bring up a spec if I have something to say about it.
 
 ## Before the review
@@ -41,7 +41,7 @@ This is the process I follow when I evaluate a tablet, whether on a live stream 
 ### Connections and power
 
 * **Ports** - where are they, what does each one do, and are they flush or recessed?
-* **Included cables** - what comes in the box, and is anything missing?
+* **Included cables** - what comes in the box, and is anything missing? Before saying something is missing, check the vendor's list and the rest of the package. If two cables look alike, say how to tell them apart.
 * **Connection options** - try each one: single USB-C cable, 3-in-1 cable, HDMI. For each, write down the tablet port, the cable, what it was plugged into, and whether it worked. Try every USB-C port, because they may not all accept video.
 * **Power** - does it run from a single cable, or does it need the power adapter? A dock may supply more power than a computer, so also try it plugged directly into a computer.
   * If the screen stays off, press the power button before blaming the cable or the port.
@@ -58,10 +58,11 @@ Do this before judging the display or the pen.
 * **Test setup** - say the OS, driver version, firmware version, app, and how the tablet is connected.
 * **Resolution** (pen displays) - check that the OS is set to the tablet's native resolution. When a tablet is first connected, it often [duplicates another display](../guides/customizing/mirroring-or-extending.md) and takes on that display's resolution. If the aspect ratio is different, the pointer won't line up with the pen.
 * **Duplicate or extend** - say which one I'm using. If something looks off while duplicating, check it again while extending.
+* **Accidental presses** - if the tablet has buttons near my arm, turn them off for the pen tests, and say that I did.
 * **Refresh rate** - what does the OS offer, and does it match the spec? If not, connect directly to a computer before blaming the tablet, because it could be the dock.
 * **Scaling** - what UI scaling do I need to read things comfortably?
 * **Tracking before calibration** - check [static tracking accuracy](#drawing-experience) now, so I know how it is out of the box.
-* **[Calibration](../guides/customizing/calibrate-pen-position.md)** - did it need it? Needing it isn't a bad sign, but it is worth calling out. Hold the pen the way I normally draw, not vertically. Note how many times I calibrated and what changed.
+* **[Calibration](../guides/customizing/calibrate-pen-position.md)** - did it need it? Needing it isn't a bad sign, but it is worth calling out. Hold the pen the way I normally draw, not vertically. Note how many times I calibrated and what changed. Say where the option is in the driver if it's hard to find.
 * **Driver experience** - was it easy to install, and did it detect the tablet right away?
 * **Touch** (if it has it) - check that touch goes to the tablet and [not to another display](../troubleshoot/tsg-touch-on-wrong-display-windows.md). Then turn touch off for the pen tests, so my hand doesn't change a setting by accident.
 
@@ -110,11 +111,13 @@ Use the bundled pen, and say which pen it is.
   * **Fast dots and quick strokes** - are any missed?
 * **[Low-pressure artifacts](../core/pressure/drawing-low-pressure.md)** - use a very large brush (about 500 px) and very light strokes. Is it typical for an EMR pen, and does a pressure curve with some smoothing fix it? Turn the smoothing back off afterwards.
 * **Tilt** - use a brush with tilt mapped to size or rotation. Does it respond smoothly?
-* **Other pens** (optional) - for each pen that isn't bundled, note the exact model, whether it worked, and any differences.
+* **Other pens** - try the brand's better pens if I have them, because one of them may be a worthwhile upgrade. For each, note the exact model, whether it worked, including the buttons and eraser, and any differences. Say if the vendor lists it as compatible.
+* **Measured or felt** - if I say a pressure number from feel, say it's a guess. My measurements are in the explorer, so use those on the notes page.
 
 ### Other inputs and controls
 
-* **Buttons and dials** - what is there, where is it, and is it useful? If there is nothing, say so.
+* **Buttons and dials** - what is there, where is it, and is it useful? Do I press them by accident? If there is nothing, say so.
+* **Pen storage** - is there a magnetic area, a loop, or a holder for the pen, and does the pen stay there?
 * **Remote** - is one included, and does it work well?
 * **Touch** - does it have it, how well does it work, and can I turn it off?
 * **On-screen display and hardware controls** - what can I adjust, and is it easy to use?
@@ -171,6 +174,7 @@ Before publishing:
 
 * Check every spec and price I said out loud against the explorer. If they don't match, find out which is right first.
 * If I redid a test, use only the final result. If I said two different things about the same test, decide which one is right.
+* If a later review changes what I think of this tablet, such as its recommendation tier, use the later opinion.
 * If the page already existed, remove anything the review made out of date, such as "I do not have this tablet".
 * Link the notes page from my recommendations.
 * Leave out empty sections, and resolve every "TBD" and "to confirm".

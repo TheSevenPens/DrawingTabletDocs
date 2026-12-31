@@ -35,6 +35,7 @@ If you want to see the full set recommendations go here: [Recommendations](./)
 
 * Huion Kamvas Pro 16 V2
 * Xencelabs Pen Display 16
+* XP-Pen Artist 16 3rd 2.5K (CD161QH) [XP-Pen Artist 16 3rd 2.5K (CD161QH) notes](../catalog/drawtabs/xppen/xppen-cd161qh-notes.md)
 
 ## DECENT
 

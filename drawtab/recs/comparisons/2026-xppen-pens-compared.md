@@ -67,7 +67,7 @@ NOTE: This is a partial list. More here: [XP-Pen pens](../../catalog/pens/xppen-
 * **X4 Smart Chip Stylus**
   * Artist 12 3rd - [XP-Pen Artist 12 3rd (CD121FH) notes](../../catalog/drawtabs/xppen/xppen-cd121fh-notes.md)
   * Magic Pro 13 - [XP-Pen Magic Pro 13 (MDP1311) notes](../../catalog/drawtabs/xppen/xppen-mdp1311-notes.md)
-  * Artist 16 3rd
+  * Artist 16 3rd - [XP-Pen Artist 16 3rd 2.5K (CD161QH) notes](../../catalog/drawtabs/xppen/xppen-cd161qh-notes.md)
 * **P05**
   * Deco 01 V3 - [XP-Pen Deco 01 V3 notes](../../catalog/drawtabs/xppen/xppen-deco01v3-notes.md)
   * Deco 01 V2, Deco 03, Artist 13.3 V2, Artist 15.6, Star G640S V2
