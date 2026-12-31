@@ -49,13 +49,13 @@ AES works in a fundamentally different way from EMR. Result:
 
 ## Key Wacom AES patents
 
-* [US9778761B2 — Capacitive stylus pen](https://patents.google.com/patent/US9778761B2/en) — capacitive tip electrode, variable-capacitor pressure sensor, and contactless charging
-* [US10209829B2 — Position indicator, position detecting device](https://patents.google.com/patent/US10209829/en) — self-capacitance X/Y electrode sensing with modulated pen ID and status blocks
-* [US11132074B2 — Active stylus](https://patents.google.com/patent/US11132074B2/en) — bidirectional uplink/downlink signaling explicitly describing the Active ES (AES) method
-* [US11132895B2 — Method carried out in system including active stylus and sensor controller](https://patents.google.com/patent/US11132895/en) — spread-spectrum uplink synchronization between touch controller and active stylus
+* [US9778761B2 - Capacitive stylus pen](https://patents.google.com/patent/US9778761B2/en) - capacitive tip electrode, variable-capacitor pressure sensor, and contactless charging
+* [US10209829B2 - Position indicator, position detecting device](https://patents.google.com/patent/US10209829/en) - self-capacitance X/Y electrode sensing with modulated pen ID and status blocks
+* [US11132074B2 - Active stylus](https://patents.google.com/patent/US11132074B2/en) - bidirectional uplink/downlink signaling explicitly describing the Active ES (AES) method
+* [US11132895B2 - Method carried out in system including active stylus and sensor controller](https://patents.google.com/patent/US11132895/en) - spread-spectrum uplink synchronization between touch controller and active stylus
 
 ## Other resources
 
-* IEC: [IEC TR 62908-1-3:2026 — Touch and interactive displays: Generic information on pen touch technology](https://cdn.standards.iteh.ai/samples/iec/iec-tr-62908-1-3-2026/544618ed1a894f4a9a52bef2d6a7202a/iec-tr-62908-1-3-2026.pdf) (sample PDF covering pen tech classification and AES terminology)
+* IEC: [IEC TR 62908-1-3:2026 - Touch and interactive displays: Generic information on pen touch technology](https://cdn.standards.iteh.ai/samples/iec/iec-tr-62908-1-3-2026/544618ed1a894f4a9a52bef2d6a7202a/iec-tr-62908-1-3-2026.pdf) (sample PDF covering pen tech classification and AES terminology)
 * [r/stylus Wiki: A Guide to Pressure-Sensitive Pens](https://www.reddit.com/r/stylus/wiki/index/)
 * [r/stylus - About MPP and AES](https://www.reddit.com/r/stylus/comments/wu0rt1/about_mpp_and_aes/) 2022-08-22
