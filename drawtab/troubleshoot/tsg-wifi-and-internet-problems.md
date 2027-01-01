@@ -4,79 +4,102 @@
 
 Sometimes people report that plugging in their drawing tablet slows down, disconnects, or completely kills their WiFi connection or internet access.
 
-It isn't a super-common problem, but it does happen, and people report it across all tablet brands. Almost every report involves a **pen display** rather than a screenless pen tablet.
+It isn't a super-common problem, but it does happen across multiple tablet brands. Many of the reports below involve **pen displays**, though screenless tablets and USB hubs can occasionally trigger WiFi issues too.
 
-This is one of the trickiest drawing tablet problems to troubleshoot because there is not just one single cause - several different physical and electrical issues produce the exact same symptom ("I plugged in my tablet and my WiFi died"). That is why a fix that works immediately for one person can do nothing for someone else.
+{% hint style="info" %}
+**Quick fix to try first:** Switch your computer to **5 GHz** (or **6 GHz**) WiFi, or connect with **Ethernet**. If that solves it, you can stop here.
+{% endhint %}
 
-## Why this happens
+This is one of the trickiest drawing tablet problems to troubleshoot because several different physical, electrical, and software issues can produce the exact same symptom ("I plugged in my tablet and my WiFi died"). That is why a fix that works immediately for one person can do nothing for someone else.
 
-* **RF / Electromagnetic Interference (EMI) from cables and adapters (most common):** Pen displays carry high-frequency video signals (HDMI, DisplayPort, or USB-C DisplayPort Alt Mode) and often use thin 3-in-1 cables or USB-C-to-HDMI dongles. Poorly shielded HDMI cables, USB-C hubs/adapters, and USB 3.0 connections can radiate radio-frequency noise right inside the **2.4 GHz** and/or **5 GHz** WiFi bands. More here: [Electromagnetic Interference](../guides/general/electromagnetic-interference.md)
-* **Physical proximity to your WiFi antenna:** RF noise drops off quickly with distance. That is why your phone sitting two feet away can stay online while the computer connected to the tablet loses WiFi completely. On laptops (especially MacBooks), internal WiFi antennas often sit near the display hinge right next to the USB-C or HDMI ports. On desktops, motherboard/PCIe WiFi antennas and rear USB WiFi dongles sit inches away from the GPU's HDMI port.
-* **Shared USB controller or USB power draw:** If you use a USB WiFi adapter plugged into the same USB controller or hub as your tablet, electrical noise or power draw on that port can cause the WiFi adapter to slow down or drop out.
-* **Power brick noise or rare OS network quirks:** Occasionally, a noisy AC power adapter causes interference as soon as it is plugged in. Rarely, plugging in a standalone/Android tablet over USB can make Windows detect a virtual network adapter and disable WiFi if a "disable wireless when wired" setting is active.
+## First: check what actually stops working
+
+Plug in your tablet. When the problem starts, check what is actually happening on your computer:
+
+* **WiFi disappears from your settings (the adapter vanishes):** Check Device Manager / Network settings to see if your WiFi adapter is still listed. If you use a USB WiFi adapter, plug it directly into another port away from the tablet's hub, and test the original port with another USB device.
+* **WiFi disconnects or gets very slow:** This usually points to local radio-frequency (RF) interference. Move the tablet's cables and any USB hub away from your WiFi antenna, and try the other WiFi band (Step 2 below).
+* **WiFi stays connected, but websites stop loading:** Check if another device (like a phone with cellular data turned off) on the **same WiFi network and band** still loads pages. On Windows, you can also [ping your WiFi default gateway](https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c) before and after plugging in the tablet - new packet loss or high latency points to the local connection, while stable gateway replies point to DNS, a VPN, or your internet connection rather than the tablet's cables.
 
 ## Step 1: Narrow down what triggers it
 
-Before buying cables or changing lots of settings, run these quick tests to see what is actually causing the drop:
+Before buying new cables or changing lots of settings, run a few quick checks. Change only one thing at a time, and repeat a quick speed test twice (tablet unplugged vs. plugged in) to rule out coincidence:
 
-* **Test which cable triggers it (Video vs. USB vs. Power):**
-  * Unplug only the HDMI/video cable (leave USB plugged in) and check WiFi.
-  * Plug the video cable back in, unplug the USB data cable, and check WiFi.
-  * If WiFi only drops when the tablet is actively outputting a video signal, you are almost certainly dealing with RF interference from the display cable or video adapter.
-* **Test the other WiFi band (2.4 GHz vs. 5 GHz):**
-  * Switch your computer to the **other** band (from 2.4 GHz to 5 GHz, *or* from 5 GHz to 2.4 GHz).
-  * If switching bands immediately fixes it, that confirms RF interference on the original band.
-* **Test with a strong nearby signal:**
-  * Turn on a mobile hotspot on your phone and set the phone right next to your computer. If your computer stays connected to the hotspot right next to it while dropping your router across the room, local RF noise is drowning out the weaker router signal.
+* **Same-network phone check:** Put your phone right next to your computer on the **same WiFi network and band** (with cellular data turned off). If the phone works fine while only your computer slows down or drops, the issue is local to your computer and its cabling.
+* **Wired / Ethernet check (rule out non-WiFi causes):** Connect your computer with Ethernet (or USB tethering from a phone) and test again with the tablet plugged in. If wired internet *also* slows down or fails, it is not WiFi interference - look at USB hubs/docks (especially hubs with built-in Ethernet), drivers, background software, or whether a standalone/Android tablet created a virtual network adapter.
+* **Video vs. USB test (for pen displays):**
+  * **Split / 3-in-1 cables:** Keep external power connected, unplug only the HDMI/video cable (leave USB data plugged in), and check WiFi. Then plug video back in, unplug USB data, and confirm the screen still stays on (if the screen goes dark, the test changed two things). If WiFi only drops when the screen is actively displaying video, you are very likely dealing with interference from the display connection.
+  * **Single USB-C cable:** Since you cannot unplug USB data separately, leave the cable plugged in and turn that display off in your computer's display settings (or switch to pen-tablet-only mode if your model supports it). If WiFi recovers when the video output turns off, the display signal is the likely trigger.
+  * **Screenless pen tablets:** Skip the video steps. If you connect via **Bluetooth**, test wired over USB - Bluetooth shares the 2.4 GHz band with WiFi.
+* **Resolution or refresh-rate test (for pen displays):** Temporarily switch the pen display to a different supported resolution or refresh rate. In some hardware setups, a specific video mode's clock frequency can land right on a WiFi channel. If WiFi recovers in another mode, the video signal is the likely cause.
 
 ## Step 2: Things to try
 
 Try these roughly in order from easiest to most involved:
 
-### 1. Switch WiFi bands (try both 5 GHz and 2.4 GHz)
+### 1. Switch WiFi bands (and try a different channel)
 
-* Switching from **2.4 GHz to 5 GHz** is one of the most common fixes, especially for USB 3.0 and USB-C hub/dongle interference (which heavily affects the 2.4 GHz band).
-* If you are already on **5 GHz** and WiFi drops when HDMI is plugged in, try **2.4 GHz** - HDMI clock harmonics can hit the 5 GHz band too.
-* If your router combines 2.4 GHz and 5 GHz under one network name (SSID), you may need to split them in your router settings or set a preferred band in your computer's WiFi adapter properties.
-* You can also try changing your router's WiFi channel (for example, channel 1 vs. 11 on 2.4 GHz, or a non-DFS channel like 36 or 149 on 5 GHz).
+* Switching from **2.4 GHz to 5 GHz** (or **6 GHz**, if your router and computer support it) is one of the most common fixes - especially for USB 3.x, USB-C hub/dongle, and Bluetooth interference, which heavily affect the 2.4 GHz band.
+* If you are already on **5 GHz** and WiFi drops when your pen display is connected, try **2.4 GHz** - a few people report the problem on 5 GHz instead, and switching bands resolved it for them.
+* Check which band your computer is actually using first. If your router combines bands under one network name (SSID), you can set a preferred band in your WiFi adapter settings or split the bands in your router settings.
+* If you are stuck on 2.4 GHz, try changing your router's channel between **1, 6, and 11** (or try a non-DFS channel like 36 or 149 on 5 GHz). Keep in mind that changing channels helps less with USB 3.x noise, which spreads across the entire 2.4 GHz band.
 
-### 2. Move the tablet's cables and adapters away from your WiFi antenna
+### 2. Create physical distance from your WiFi antenna
 
-* **Desktop with PCIe or motherboard WiFi:** Reposition the rear antennas away from the GPU's HDMI port. If your antennas screw directly onto the back of the PC case, switching to a corded magnetic-base antenna that sits up on your desk often helps a lot.
-* **Desktop with a USB WiFi dongle:** Move the WiFi dongle to a different USB controller (for example, a front-panel port instead of the rear panel next to the GPU) or put the dongle on a short USB 2.0 extension cable to get it away from the tablet's cables.
-* **Laptop (including MacBooks):** Try plugging the tablet or USB-C adapter into the port farthest from the screen hinge, or on the opposite side of the laptop.
+RF interference drops off quickly with distance - even a few inches can make a big difference:
 
-### 3. Change the video cable, adapter, or connection type
+* **Desktop with PCIe or motherboard WiFi:** Reposition the rear antennas away from the GPU's HDMI/DisplayPort cables. If your antennas screw directly onto the back of the PC case, switching to a corded magnetic-base antenna placed up on your desk often helps a lot.
+* **Desktop with a USB WiFi dongle:** Move the WiFi dongle to another USB port farther from the tablet's cables, or put the dongle on a compatible USB extension cable (note that a USB 2.0 extension can limit speed on a USB 3 WiFi adapter).
+* **Laptop (including MacBooks):** Try plugging the tablet or USB-C adapter into the port farthest from the screen hinge, or on the opposite side of the laptop. Avoid setting the tablet or USB hub right behind the laptop hinge where internal WiFi antennas are commonly placed.
 
-* If your pen display and computer support it, try **DisplayPort** or a direct **USB-C (DisplayPort Alt Mode)** cable instead of HDMI.
-* If you are using a cheap USB-C-to-HDMI adapter or hub, try a different, better-shielded adapter - dongles are a very common source of RF leakage.
+### 3. Try a different video path, cable, or adapter
+
+* If your pen display and computer support it, try **DisplayPort** or a direct **USB-C (DisplayPort Alt Mode)** cable instead of HDMI (or vice versa). Neither path is guaranteed to be cleaner in every setup, so treat it as an alternative path to test.
+* If you are using a USB-C-to-HDMI adapter or hub, try a different, better-shielded adapter - cheap dongles are a frequent source of RF leakage.
 * If your tablet uses a standard detachable HDMI cable, try a shorter, better-shielded HDMI cable.
-* **Snap-on ferrite chokes** placed near the cable connectors are inexpensive and worth a try, though results are mixed. (Some people have had luck wrapping a leaky HDMI connector in aluminum foil as a quick test, but ungrounded foil is an unreliable long-term shield.)
+* **Snap-on ferrite chokes** near the cable connectors are a cheap experiment to try last, though results are mixed and I have not seen a confirmed drawing-tablet fix from them alone. (Avoid wrapping cables or connectors in kitchen aluminum foil - conductive foil can short exposed contacts.)
 
 ### 4. Check power and USB ports
 
-* Power the pen display from its **wall power adapter** instead of drawing power from your computer's USB port.
-* If the problem appears as soon as you plug in the power brick, try a different wall outlet or power strip.
-* Make sure a USB WiFi adapter and your drawing tablet are not plugged into the same USB hub.
+* If your pen display supports external wall power from the manufacturer, use the **manufacturer-supported power adapter** rather than drawing power from your computer's USB port.
+* If the problem starts as soon as you plug in the power brick, try a different wall outlet or power strip.
+* Avoid plugging a USB WiFi adapter and your drawing tablet into the same USB hub.
 
-### 5. Use Ethernet (the guaranteed workaround)
+### 5. Try Ethernet (the most reliable workaround)
 
-If you have tried the steps above and WiFi still drops, connecting your computer with an **Ethernet cable** (directly or via a USB-to-Ethernet adapter) completely bypasses WiFi RF interference. For people with stubborn setups, Ethernet is often the one fix that solves the problem for good.
+If WiFi still drops after trying the steps above, connecting your computer with an **Ethernet cable** bypasses WiFi RF interference altogether. Plug Ethernet directly into the computer if you can (not into the same USB hub as the tablet, which can still drop if the hub itself is unstable).
+
+## Why this happens
+
+If you are curious *why* plugging in a drawing tablet can affect WiFi at all, there are a few documented mechanisms:
+
+* **RF noise from video signals:** High-speed video interfaces (HDMI and DisplayPort) can radiate radio-frequency noise into WiFi bands - especially when cables or adapters are poorly shielded. A well-documented non-tablet proof of this mechanism is the Raspberry Pi 4 losing 2.4 GHz WiFi specifically at 2560x1440 over HDMI (see Technical references below).
+* **RF noise from USB 3.x links, hubs, and cables:** Intel documented in 2012 that active USB 3.0 SuperSpeed links can raise the 2.4 GHz noise floor by nearly 20 dB near a wireless receiver. Note that USB-C is just a connector shape - its presence alone does not mean USB 3 SuperSpeed signaling is active, and a screenless pen tablet running at USB 2.0 speed does not generate USB 3 noise on its own.
+* **2.4 GHz sharing (Bluetooth):** Wireless drawing tablets using Bluetooth or 2.4 GHz dongles share the 2.4 GHz band with WiFi.
+* **Non-radio causes:** Faulty USB ports or hubs, a dock with its own Ethernet port, background software, or an Android/standalone tablet enabling USB tethering can disrupt internet access even without RF interference.
+
+More on EMI in general: [Electromagnetic Interference](../guides/general/electromagnetic-interference.md)
+
+## Technical references
+
+* [Intel - USB 3.0 Radio Frequency Interference Impact on 2.4 GHz Wireless Devices (PDF)](https://www.usb.org/sites/default/files/327216.pdf)
+* [Apple Support - Resolve Wi-Fi and Bluetooth issues caused by wireless interference](https://support.apple.com/en-us/102319)
+* [RTL-SDR - Investigating why WiFi on the Raspberry Pi 4 doesn't work when running HDMI at 1440p](https://www.rtl-sdr.com/using-a-hackrf-to-investigate-why-wifi-on-the-raspberry-pi-4-doesnt-work-when-running-hdmi-at-1440p/) and [Enrico Zini's reproduction](https://www.enricozini.org/blog/2019/himblick/raspberry-pi-4-loses-wifi-at-2560x1440-screen-resolution/)
 
 ## Discussion threads
 
-Here are real-world reports and threads where people have discussed and solved this issue:
+Here are real-world reports where people have discussed this issue:
 
-* [https://superuser.com/questions/820693/wi-fi-turns-off-when-usb-device-is-plugged-in](https://superuser.com/questions/820693/wi-fi-turns-off-when-usb-device-is-plugged-in)
-* [**r/techsupport - Graphics tablet disrupts wifi connection**](https://www.reddit.com/r/techsupport/comments/1qm4kpb/graphics_tablet_disrupts_wifi_connection/) 2026-01-25 - Huion Kamvas 22 Plus; solved with Ethernet
+* [https://superuser.com/questions/820693/wi-fi-turns-off-when-usb-device-is-plugged-in](https://superuser.com/questions/820693/wi-fi-turns-off-when-usb-device-is-plugged-in) - WiFi adapter turning off on one USB port
+* [Linus Tech Tips - Connecting a pen tablet (XP-Pen Artist 12) kills my WiFi](https://linustechtips.com/topic/1435062-connecting-a-pen-tablet-xp-pen-artist-12-kills-my-wifi/) 2022 - no confirmed fix
+* [**r/techsupport - Graphics tablet disrupts wifi connection**](https://www.reddit.com/r/techsupport/comments/1qm4kpb/graphics_tablet_disrupts_wifi_connection/) 2026-01-25 - Huion Kamvas 22 Plus; reported fix: Ethernet
 * [**r/wacom - My tablet might be ruining my wifi**](https://www.reddit.com/r/wacom/comments/13h4fuj/my_tablet_might_be_ruining_my_wifi/) 2023-05-13
 * [**r/huion - KAMVAS 13 - No wifi when it’s plugged into my computer?**](https://www.reddit.com/r/huion/comments/wtmulg/kamvas_13_no_wifi_when_its_plugged_into_my/) 2022-08-20
 * [**r/huion - Kamvas Pro 13 cutting off internet**](https://www.reddit.com/r/huion/comments/u5rg79/kamvas_pro_13_cutting_off_internet/) 2022-04-17
-* [**r/XPpen - Internet connection slows down when connecting my Tablet**](https://www.reddit.com/r/XPpen/comments/u3wusj/internet_connection_slows_down_when_connecting_my/) 2022-04-15 - separating USB WiFi adapter and tablet across USB hubs / Ethernet
-* [**r/techsupport - Graphics tablet causes wifi to drop out when using HDMI (Huion Pro 13)**](https://www.reddit.com/r/techsupport/comments/mn1khm/graphics_tablet_causes_wifi_to_drop_out_when/) 2021-04-08 - HDMI-only trigger; antenna repositioning, foil test, and switching 5 GHz to 2.4 GHz
+* [**r/XPpen - Internet connection slows down when connecting my Tablet**](https://www.reddit.com/r/XPpen/comments/u3wusj/internet_connection_slows_down_when_connecting_my/) 2022-04-15 - suggestions: separate USB WiFi adapter and tablet across ports/hubs, or use Ethernet
+* [**r/techsupport - Graphics tablet causes wifi to drop out when using HDMI (Huion Pro 13)**](https://www.reddit.com/r/techsupport/comments/mn1khm/graphics_tablet_causes_wifi_to_drop_out_when/) 2021-04-08 - HDMI-only trigger; reported fixes in thread: repositioning antennas, switching 5 GHz to 2.4 GHz
 * [**r/wacom - Wacom one killing wifi connection**](https://www.reddit.com/r/wacom/comments/l02xhj/wacom_one_killing_wifi_connection/) 2021-01-18 - HDMI-only trigger with USB WiFi adapter
 * [**r/wacom - Wifi Interference Problems**](https://www.reddit.com/r/wacom/comments/jpusqc/wifi_interference_problems/) 2020-11-07
-* [**r/wacom - Internet Speed Drops Dramatically When Wacom One Tablet Is Plugged In**](https://www.reddit.com/r/wacom/comments/in4uaf/internet_speed_drops_dramatically_when_wacom_one/) 2020-09-05 - Wacom One + MacBook Pro; solved by switching to 5 GHz
+* [**r/wacom - Internet Speed Drops Dramatically When Wacom One Tablet Is Plugged In**](https://www.reddit.com/r/wacom/comments/in4uaf/internet_speed_drops_dramatically_when_wacom_one/) 2020-09-05 - Wacom One + MacBook Pro; reported fix: switching to 5 GHz
 * [**r/huion - Kamvas Pro 12 Internet/wi-fi problems**](https://www.reddit.com/r/huion/comments/icegs1/kamvas_pro_12_internetwifi_problems/) 2020-08-18
 * [**r/huion - kamvas 16 pro + macbook pro 15 = no 2.4ghz wifi**](https://www.reddit.com/r/huion/comments/fm12b3/kamvas_16_pro_macbook_pro_15_no_24ghz_wifi/) 2020-03-20 - HDMI-to-USB-C dongle killing 2.4 GHz while 5 GHz worked
 * [**r/wacom - Cintiq 22HDT interferes with WiFi when plugged in**](https://www.reddit.com/r/wacom/comments/8iny9u/cintiq_22hdt_interferes_with_wifi_when_plugged_in/) 2018-05-11
